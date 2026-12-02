@@ -1,13 +1,14 @@
-Run the full job scraping pipeline for a new month. Execute these steps sequentially from `job-market/_internal/`:
+Run one staged Greenhouse employer-board sample from the repository root.
 
-1. Scrape listings: `uv run python scrapers/scrape_builtin_requests.py`
-2. Deduplicate: `uv run python scrapers/clean_dedup.py all_jobs_{YYYYMMDD}.csv` (use the date from step 1 output)
-3. Download HTML: `uv run python scrapers/download_all_html.py --csv all_jobs_{YYYYMMDD}_dedup.csv`
-4. Extract to YAML: `uv run python scrapers/extract_from_html.py --all --csv all_jobs_{YYYYMMDD}_dedup.csv`
-5. LLM enrichment: `uv run python extract_llm.py --all --csv all_jobs_{YYYYMMDD}_dedup.csv`
+```bash
+python3 -u job-market/_internal/scrapers/collect_greenhouse.py
+```
 
-Replace `{YYYYMMDD}` with today's date throughout.
+Report the run receipt, per-board fetch outcomes, eligible and deduplicated
+listing totals, and coverage across the six historical markets. An unsuccessful
+exit requires reporting the receipt's error or zero-result status.
 
-After each step, report the output (number of jobs scraped, deduplicated, downloaded, extracted, enriched). If a step fails, stop and report the error.
-
-Working directory: `job-market/_internal/`
+Keep the output under the ignored `.tmp/job-market/` directory. The Greenhouse
+sample has different employer coverage and eligibility rules from historical
+Built In snapshots. See [the pipeline runbook](../../job-market/_internal/PIPELINE.md)
+for the source restrictions and scope.

@@ -1,0 +1,17 @@
+name: Job market
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  acquisition-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - run: python3 -m unittest discover -s job-market/_internal/scrapers -p 'test_collect_greenhouse.py'

@@ -7,20 +7,21 @@ No Playwright/browser automation needed.
 Scrapes all 5 Built In locations, saves per-location JSONs with date stamp,
 then combines into a single CSV.
 """
+if __name__ == "__main__":
+    raise SystemExit(
+        "Built In collection is suspended. See PIPELINE.md or run scrapers/collect_greenhouse.py."
+    )
+
 import sys
-import csv
-import json
 import time
 import random
-import argparse
-from datetime import date
 from pathlib import Path
 
 import requests
 from bs4 import BeautifulSoup
 from dotenv import load_dotenv
 
-from proxy_config import get_requests_proxies, proxy_provider
+from proxy_config import get_requests_proxies
 
 if sys.stdout.encoding != "utf-8":
     import io
@@ -32,8 +33,6 @@ SCRIPT_DIR = Path(__file__).parent
 PROJECT_ROOT = SCRIPT_DIR.parent  # _internal/
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
-
-from pipeline_paths import BUILTIN_JSON_DIR, combined_csv_path
 
 BUILTIN_SITES = {
     "la": {
@@ -65,9 +64,6 @@ BUILTIN_SITES = {
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
-
-CSV_FIELDS = ["title", "company", "location", "work_type", "level", "compensation", "link", "id", "scraped_date"]
-
 
 def get_proxy():
     """Proxies dict for requests — DataImpulse first, Oxylabs fallback."""
@@ -242,58 +238,3 @@ def scrape_site(site_id, site_config, scraped_date):
         time.sleep(2 + random.uniform(0, 2))
 
     return all_jobs
-
-
-def main():
-    parser = argparse.ArgumentParser(description="Scrape Built In job listings (requests-based)")
-    parser.add_argument("sites", nargs="*", help="Sites to scrape (default: all)")
-    parser.add_argument("--date", default=date.today().isoformat(), help="Date label (default: today)")
-    args = parser.parse_args()
-
-    scraped_date = args.date
-    date_stamp = scraped_date.replace("-", "")
-    sites = args.sites if args.sites else list(BUILTIN_SITES.keys())
-
-    print("=" * 60)
-    print("Built In Job Scraper (requests-based)")
-    print(f"Date: {scraped_date}")
-    print(f"Proxy: {proxy_provider() or 'none (direct)'}")
-    print(f"Sites: {', '.join(sites)}")
-    print("=" * 60)
-
-    all_jobs = []
-
-    for site_id in sites:
-        if site_id not in BUILTIN_SITES:
-            print(f"Unknown site: {site_id}")
-            print(f"Available: {', '.join(BUILTIN_SITES.keys())}")
-            continue
-
-        site_jobs = scrape_site(site_id, BUILTIN_SITES[site_id], scraped_date)
-
-        # Save per-site JSON (date-stamped)
-        if site_jobs:
-            json_file = BUILTIN_JSON_DIR / f"{site_id}_{date_stamp}.json"
-            with open(json_file, "w", encoding="utf-8") as f:
-                json.dump(site_jobs, f, indent=2, ensure_ascii=False)
-            print(f"\n  Saved {len(site_jobs)} jobs -> {json_file.name}")
-
-        all_jobs.extend(site_jobs)
-
-    # Combine into CSV
-    if all_jobs:
-        csv_file = combined_csv_path(scraped_date)
-        with open(csv_file, "w", encoding="utf-8", newline="") as f:
-            writer = csv.DictWriter(f, fieldnames=CSV_FIELDS, lineterminator="\n")
-            writer.writeheader()
-            for job in all_jobs:
-                writer.writerow({field: job.get(field, "") for field in CSV_FIELDS})
-        print(f"\nCombined CSV: {csv_file} ({len(all_jobs)} jobs)")
-
-    print(f"\n{'='*60}")
-    print(f"COMPLETE - {len(all_jobs)} total jobs across {len(sites)} sites")
-    print(f"{'='*60}")
-
-
-if __name__ == "__main__":
-    main()
