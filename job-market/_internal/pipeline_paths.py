@@ -12,6 +12,9 @@ JOB_MARKET_ROOT = INTERNAL_ROOT.parent
 PIPELINE_DATA_DIR = INTERNAL_ROOT / "data"
 SCRAPES_DIR = PIPELINE_DATA_DIR / "scrapes"
 GLOBAL_DEDUP_CSV = PIPELINE_DATA_DIR / "all_jobs_dedup.csv"
+LISTING_CSV_FIELDS = (
+    "title", "company", "location", "work_type", "level", "compensation", "link", "id", "scraped_date",
+)
 
 BUILTIN_JSON_DIR = INTERNAL_ROOT / "jobs" / "builtin"
 RAW_HTML_DIR = INTERNAL_ROOT / "jobs" / "raw"

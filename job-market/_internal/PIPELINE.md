@@ -1,6 +1,42 @@
 # Job Scraping Pipeline
 
-## Overview
+## Current acquisition
+
+Built In collection is suspended. The wildcard crawler rules on [Built In](https://builtin.com/robots.txt)
+and [Built In LA](https://www.builtinla.com/robots.txt) disallow the `/jobs*?search=` pattern used by
+all six configured searches. The [Community Terms of Use](https://builtin.com/legal/community-terms-of-use)
+prohibit automated access. Resuming the historical acquisition requires a sanctioned outbound feed
+or written permission covering the intended access.
+
+Run one staged Greenhouse employer-board sample from the repo root.
+
+```bash
+python3 -u job-market/_internal/scrapers/collect_greenhouse.py
+```
+
+- The [public Greenhouse Job Board API](https://docs.greenhouse.io/job-board.html#list-jobs)
+  documents the unauthenticated GET used here. The collector requests listing metadata once
+  for each of five configured employers, sequentially, with one second between requests.
+  It stops sending requests on an access restriction or rate limit.
+- Eligibility requires an engineering title with an AI or ML term and a matching board-listed
+  location. The matcher covers Los Angeles, Berlin, London, Amsterdam, New York, and India
+  (country name and selected large cities). Unspecified remote locations are excluded.
+  One posting can count in several markets.
+- `run.json` records fetch outcomes and coverage, including markets with zero matches.
+  All-source failure, zero eligible postings, and partial board coverage exit with status 1.
+- Matching rows use the pipeline's listing CSV columns plus source provenance and market labels.
+  `all_jobs_dedup.csv` keeps one row per Greenhouse board and posting ID in the snapshot.
+  The same ID identifies a repeat in later snapshots. Different posting IDs can describe the
+  same vacancy, and the historical Built In IDs cannot be matched reliably to Greenhouse IDs.
+- The collector stages output in the ignored `.tmp/job-market/greenhouse_employer_board_sample/`
+  directory. Keep these snapshots local and outside the historical corpus and enrichment workflow.
+  Counts reflect the selected employers and this title and location filter. The coverage and
+  eligibility rules differ from the Built In search series, so a change in count cannot measure a
+  change in market demand.
+
+## Historical Built In pipeline
+
+The remaining sections describe the stored Built In corpus and its offline processing.
 
 ```
 Built In listing pages
@@ -66,20 +102,10 @@ job-market/
 
 ## Steps
 
-### Step 1: Scrape Listings
+### Step 1: Stored listings
 
-```bash
-cd job-market/_internal
-python scrapers/scrape_builtin_requests.py
-```
-
-- Scrapes all 5 Built In locations (LA, Berlin, London, Amsterdam, New York)
-- Saves per-location JSONs: `jobs/builtin/{site}_{YYYYMMDD}.json`
-- Combines into: `data/scrapes/{YYYY-MM-DD}/all_jobs.csv`
-- Pass site names to scrape specific locations: `python scrapers/scrape_builtin_requests.py la berlin`
-- Pass `--date 2026-03-15` to override date stamp
-
-If requests fails (Built In requires JS rendering), fall back to the Playwright scraper in `scrapers/pagination/scrape_builtin_cards.py`.
+The historical collection covered Los Angeles, Berlin, London, Amsterdam, New York, and India.
+Its outputs were per-market JSONs and dated `all_jobs.csv` files.
 
 ### Step 2: Deduplicate
 
@@ -93,16 +119,9 @@ python scrapers/clean_dedup.py data/scrapes/{YYYY-MM-DD}/all_jobs.csv
 - Saves date-specific: `data/scrapes/{YYYY-MM-DD}/all_jobs_dedup.csv`
 - Appends new jobs to global: `data/all_jobs_dedup.csv` (with `scraped_date` column)
 
-### Step 3: Download HTML
+### Step 3: Stored HTML
 
-```bash
-python scrapers/download_all_html.py --csv data/scrapes/{YYYY-MM-DD}/all_jobs_dedup.csv
-```
-
-- Downloads full job pages for each URL in the CSV
-- 8 concurrent threads, 3 retries per URL
-- Skips already-downloaded files across `jobs/raw/`
-- Failed URLs saved to `jobs/queue/failed_urls.txt`
+Existing HTML files live under `jobs/raw/` in dated directories.
 
 ### Step 4: Extract to YAML
 
@@ -154,9 +173,7 @@ python backfill_location.py --dry-run
 python backfill_location.py
 ```
 
-Re-reads the stored HTML in `jobs/raw/` and patches only the location lines in `data_raw` and `data_structured`, leaving descriptions and every other field byte-identical. Safe to re-run; it is idempotent.
-
-Use it after fixing a location parsing bug, or to fill in months scraped before those fields existed. Jobs whose HTML is no longer on disk keep whatever `data_raw` already holds - re-download their pages first with `download_all_html.py` if you need them re-parsed.
+Re-reads the stored HTML in `jobs/raw/` and patches only the location lines in `data_raw` and `data_structured`, leaving descriptions and every other field byte-identical. The backfill is idempotent. Jobs whose HTML is unavailable keep their stored location fields.
 
 ## Deduplication Strategy
 
@@ -165,32 +182,6 @@ Use it after fixing a location parsing bug, or to fill in months scraped before 
 3. **Cross-month dedup**: Remove IDs already in global `data/all_jobs_dedup.csv`
 
 Job IDs are extracted from Built In URLs (last path segment) and are stable across scrapes. The global `data/all_jobs_dedup.csv` is the single source of truth for which jobs have been processed and which dated folder a job belongs to.
-
-## Running for a New Month
-
-```bash
-cd job-market/_internal
-
-# 1. Scrape
-python scrapers/scrape_builtin_requests.py
-
-# 2. Dedup
-python scrapers/clean_dedup.py data/scrapes/{YYYY-MM-DD}/all_jobs.csv
-
-# 3. Download HTML
-python scrapers/download_all_html.py --csv data/scrapes/{YYYY-MM-DD}/all_jobs_dedup.csv
-
-# 4. Extract YAML
-python scrapers/extract_from_html.py --all --csv data/scrapes/{YYYY-MM-DD}/all_jobs_dedup.csv
-
-# 5. LLM enrichment
-python extract_llm.py --all --csv data/scrapes/{YYYY-MM-DD}/all_jobs_dedup.csv
-
-# 6. Canonicalize skill names
-python analysis/canonicalize_skills.py
-
-# 7. Re-run analysis.ipynb on combined dataset
-```
 
 ## Before Changing the Model or the Prompt
 
