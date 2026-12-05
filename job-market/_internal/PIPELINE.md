@@ -8,9 +8,12 @@ all six configured searches. The [Community Terms of Use](https://builtin.com/le
 prohibit automated access. Resuming the historical acquisition requires a sanctioned outbound feed
 or written permission covering the intended access.
 
-Run one staged Greenhouse employer-board sample from the repo root.
+Run one staged Greenhouse employer-board sample from the repo root. The collector is the shared
+[field-guide-core](https://github.com/alexeygrigorev/field-guide-core) package, pinned by commit in
+`scrapers/requirements.txt`; this guide keeps its boards, markets and layout in `scrapers/guide_config.py`.
 
 ```bash
+pip install -r job-market/_internal/scrapers/requirements.txt
 python3 -u job-market/_internal/scrapers/collect_greenhouse.py
 ```
 

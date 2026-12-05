@@ -1,6 +1,8 @@
 name: Job market
 
 on:
+  push:
+    branches: [main]
   pull_request:
 
 permissions:
@@ -12,6 +14,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r job-market/_internal/scrapers/requirements.txt
       - run: python3 -m unittest discover -s job-market/_internal/scrapers -p 'test_collect_greenhouse.py'
+      - name: Default job runs the pinned shared collector
+        run: python3 -c "import sys; sys.path.insert(0, 'job-market/_internal/scrapers'); import collect_greenhouse as c; assert c.greenhouse.collect.__module__ == 'field_guide_core.greenhouse'; print(c.greenhouse.__file__)"

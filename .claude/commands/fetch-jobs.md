@@ -1,6 +1,7 @@
 Run one staged Greenhouse employer-board sample from the repository root.
 
 ```bash
+pip install -r job-market/_internal/scrapers/requirements.txt
 python3 -u job-market/_internal/scrapers/collect_greenhouse.py
 ```
 
