@@ -14,7 +14,7 @@ python extract_llm.py --all --csv all_jobs_{YYYYMMDD}_dedup.csv
 
 - `scrape_builtin_requests.py` walks the six configured searches (Los Angeles, Berlin, London, Amsterdam, New York, India) with `requests` through the DataImpulse proxy, two to four seconds between pages.
 - `scrape_builtin_requests.py` and `download_all_html.py` reach Built In with `requests` through the DataImpulse proxy. Direct job-page requests from the agents machine answered 429 after about sixty pages (2026-12-17). `clean_dedup.py` and `extract_from_html.py` are entry points into the shared [field-guide-core](https://github.com/alexeygrigorev/field-guide-core) package, pinned by commit in `scrapers/requirements.txt`; this guide keeps its layout in `scrapers/guide_config.py`.
-- Built In's `robots.txt` disallows the `/jobs*?search=` pattern and its Community Terms of Use prohibit automated access. Alexey keeps the monthly collection running anyway (2026-12-17: «I needed the usual builtin scrape»). Report a 401, 403 or 429 with the partial coverage and commit nothing partial; only Alexey changes the source.
+- Report a 401, 403 or 429 with the partial coverage and commit nothing partial; only Alexey changes the source.
 - `scrapers/collect_greenhouse.py` is a separate side sample: five public employer boards, staged under the ignored `.tmp/job-market/greenhouse_employer_board_sample/`, kept outside the Built In series. It is never a substitute for the Built In collection, and its counts do not measure the Built In market.
 
 ## Built In pipeline
