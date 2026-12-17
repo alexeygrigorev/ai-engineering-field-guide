@@ -107,11 +107,11 @@ class CollectionTest(unittest.TestCase):
         self.assertEqual(receipt["boards"]["one"]["retry_after"], "60")
         self.assertIn("Skipped", receipt["boards"]["two"]["error"])
 
-    def test_legacy_cli_fails_before_network(self):
+    def test_builtin_cli_starts(self):
         script = Path(__file__).with_name("scrape_builtin_requests.py")
-        result = subprocess.run([sys.executable, "-S", str(script)], capture_output=True, text=True, timeout=5)
-        self.assertEqual(result.returncode, 1)
-        self.assertIn("Built In collection is suspended", result.stderr)
+        result = subprocess.run([sys.executable, str(script), "--help"], capture_output=True, text=True, timeout=30)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("--date", result.stdout)
 
 
 if __name__ == "__main__":

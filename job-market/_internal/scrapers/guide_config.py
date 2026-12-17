@@ -11,8 +11,8 @@ from field_guide_core.greenhouse import GreenhouseConfig
 
 from pipeline_paths import JOB_MARKET_ROOT, LISTING_CSV_FIELDS
 
-# Built In collection is suspended for this guide (see PIPELINE.md); the layout is kept so the
-# stored corpus can still be reprocessed (dedup, extraction) with the shared implementation.
+# Built In is the collection source (see AGENTS.md § Scrape); the shared layout also reprocesses
+# the stored corpus (dedup, download, extraction) with the shared implementation.
 CONFIG = GuideConfig(
     name="AI Engineering",
     root=INTERNAL_ROOT,

@@ -2,44 +2,22 @@
 
 ## Current acquisition
 
-Built In collection is suspended. The wildcard crawler rules on [Built In](https://builtin.com/robots.txt)
-and [Built In LA](https://www.builtinla.com/robots.txt) disallow the `/jobs*?search=` pattern used by
-all six configured searches. The [Community Terms of Use](https://builtin.com/legal/community-terms-of-use)
-prohibit automated access. Resuming the historical acquisition requires a sanctioned outbound feed
-or written permission covering the intended access.
-
-Run one staged Greenhouse employer-board sample from the repo root. The collector is the shared
-[field-guide-core](https://github.com/alexeygrigorev/field-guide-core) package, pinned by commit in
-`scrapers/requirements.txt`; this guide keeps its boards, markets and layout in `scrapers/guide_config.py`.
+Built In is the collection source (AGENTS.md § Scrape). The five steps run from `job-market/_internal/`:
 
 ```bash
-pip install -r job-market/_internal/scrapers/requirements.txt
-python3 -u job-market/_internal/scrapers/collect_greenhouse.py
+python scrapers/scrape_builtin_requests.py        # listings, six searches
+python scrapers/clean_dedup.py all_jobs_{YYYYMMDD}.csv
+python scrapers/download_all_html.py --csv all_jobs_{YYYYMMDD}_dedup.csv
+python scrapers/extract_from_html.py --all --csv all_jobs_{YYYYMMDD}_dedup.csv
+python extract_llm.py --all --csv all_jobs_{YYYYMMDD}_dedup.csv
 ```
 
-- The [public Greenhouse Job Board API](https://docs.greenhouse.io/job-board.html#list-jobs)
-  documents the unauthenticated GET used here. The collector requests listing metadata once
-  for each of five configured employers, sequentially, with one second between requests.
-  It stops sending requests on an access restriction or rate limit.
-- Eligibility requires an engineering title with an AI or ML term and a matching board-listed
-  location. The matcher covers Los Angeles, Berlin, London, Amsterdam, New York, and India
-  (country name and selected large cities). Unspecified remote locations are excluded.
-  One posting can count in several markets.
-- `run.json` records fetch outcomes and coverage, including markets with zero matches.
-  All-source failure, zero eligible postings, and partial board coverage exit with status 1.
-- Matching rows use the pipeline's listing CSV columns plus source provenance and market labels.
-  `all_jobs_dedup.csv` keeps one row per Greenhouse board and posting ID in the snapshot.
-  The same ID identifies a repeat in later snapshots. Different posting IDs can describe the
-  same vacancy, and the historical Built In IDs cannot be matched reliably to Greenhouse IDs.
-- The collector stages output in the ignored `.tmp/job-market/greenhouse_employer_board_sample/`
-  directory. Keep these snapshots local and outside the historical corpus and enrichment workflow.
-  Counts reflect the selected employers and this title and location filter. The coverage and
-  eligibility rules differ from the Built In search series, so a change in count cannot measure a
-  change in market demand.
+- `scrape_builtin_requests.py` walks the six configured searches (Los Angeles, Berlin, London, Amsterdam, New York, India) with `requests` through the DataImpulse proxy, two to four seconds between pages.
+- `clean_dedup.py`, `download_all_html.py` and `extract_from_html.py` are entry points into the shared [field-guide-core](https://github.com/alexeygrigorev/field-guide-core) package, pinned by commit in `scrapers/requirements.txt`; this guide keeps its layout in `scrapers/guide_config.py`.
+- Built In's `robots.txt` disallows the `/jobs*?search=` pattern and its Community Terms of Use prohibit automated access. Alexey keeps the monthly collection running anyway (2026-12-17: «I needed the usual builtin scrape»). Report a 401, 403 or 429 with the partial coverage and commit nothing partial; only Alexey changes the source.
+- `scrapers/collect_greenhouse.py` is a separate side sample: five public employer boards, staged under the ignored `.tmp/job-market/greenhouse_employer_board_sample/`, kept outside the Built In series. It is never a substitute for the Built In collection, and its counts do not measure the Built In market.
 
-## Historical Built In pipeline
-
-The remaining sections describe the stored Built In corpus and its offline processing.
+## Built In pipeline
 
 ```
 Built In listing pages
@@ -105,10 +83,15 @@ job-market/
 
 ## Steps
 
-### Step 1: Stored listings
+### Step 1: Scrape listings
 
-The historical collection covered Los Angeles, Berlin, London, Amsterdam, New York, and India.
-Its outputs were per-market JSONs and dated `all_jobs.csv` files.
+```bash
+python scrapers/scrape_builtin_requests.py
+```
+
+- Searches Built In for «AI Engineer» in Los Angeles, Berlin, London, Amsterdam, New York and India
+- Saves per-market JSONs in `jobs/builtin/{site}_{YYYYMMDD}.json`
+- Combines them into `data/scrapes/{YYYY-MM-DD}/all_jobs.csv`
 
 ### Step 2: Deduplicate
 
