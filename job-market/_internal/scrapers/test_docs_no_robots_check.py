@@ -9,7 +9,14 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-DOCS = ("AGENTS.md", "README.md", "job-market/_internal/PIPELINE.md", "job-market/_internal/extract_process.md")
+DOCS = (
+    "AGENTS.md",
+    "README.md",
+    "job-market/README.md",
+    "job-market/_internal/PIPELINE.md",
+    "job-market/_internal/extract_process.md",
+    ".claude/commands/fetch-jobs.md",
+)
 RULE = "we don't check robots"
 
 # A line that treats a source's robots.txt or Terms of Use as a reason to check, stop or ask.
