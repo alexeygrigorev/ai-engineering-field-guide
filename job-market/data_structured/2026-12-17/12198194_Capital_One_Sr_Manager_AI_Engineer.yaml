@@ -1,0 +1,57 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Banking and financial services with AI/ML products
+position:
+  title: Sr. Manager, AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior: overseeing foundation model
+      training, LLM inference, guardrails, model evaluation, and
+      building agentic workflows. LLM components are central, so
+      it is ai-first.
+  responsibilities:
+  - Partner with cross-functional teams to deliver AI-powered products
+  - Oversee design, development, testing, deployment, and support of AI software components
+    including foundation model training, LLM inference, similarity search, guardrails,
+    and model evaluation
+  - Make build-vs-buy decisions across open source and SaaS AI technologies
+  - Introduce foundation model optimization techniques to improve performance, scalability,
+    cost, and latency of production AI systems
+  - Attract and retain top AI talent and foster team development
+  - Operationalize Responsible AI with review gates, evaluation requirements, and
+    rollout/rollback standards
+  - Translate enterprise AI goals into team roadmaps with measurable outcomes
+  use_cases:
+  - Real-time personalized banking customer experiences
+  - Fraud alerts informing customers about unusual charges
+  - Real-time customer question answering
+  - AI platforms empowering internal teams to enhance products with AI
+  - Foundation model optimization for large-scale production AI systems
+  skills:
+    genai: [LLMs, Agentic Workflows, Guardrails, Agentic AI Systems]
+    ml: [Hugging Face, PyTorch, Foundation Model Training, Model Evaluation, Machine
+        Learning, Similarity Search, CUDA]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure, AWS Ultraclusters]
+    ops: [MLOps, Model Monitoring, LLM Inference]
+    languages: [Python, C++, C#, Java, Golang]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12198194'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - Cambridge, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:34:31.144665'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

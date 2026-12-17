@@ -1,0 +1,59 @@
+company:
+  name: UFORCE
+  stage: null
+  focus: |-
+    Defence technology: uncrewed vessels, ground robotics,
+    autonomy software
+position:
+  title: Staff AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes model behavior through training, fine-
+      tuning, active learning, and evaluation pipelines, so it is
+      not ai-support. The core target is classical computer-vision
+      models (detection, segmentation) adapted on customer data;
+      LLM steering and prompt-driven foundation models (SAM-2,
+      Grounding DINO) appear as labeling tools, not as the shaped
+      product, so ml-first.
+  responsibilities:
+  - Own the ML adaptation pipeline from raw customer data to trained, evaluated, deployable
+    models
+  - Build foundation-model-assisted labeling workflows with human-in-the-loop review
+  - Design self-serve operator workflows using simple feedback and natural-language
+    corrections
+  - Create versioned datasets with lineage, data cards, and label provenance
+  - Build QA methods to catch pseudo-label errors and long-tail data gaps
+  - Develop active-learning loops prioritizing high-value frames for operator review
+  - Build reproducible train/eval pipelines with experiment tracking and promotion
+    gates
+  - Package the toolchain for on-prem, air-gapped, and customer-held environments
+  use_cases:
+  - Adapting UFORCE detection and segmentation models to customers' private vision
+    data on-site
+  - Foundation-model-assisted labeling with human-in-the-loop QA for defense imagery
+  - Active learning to prioritize operator review effort on high-value frames
+  - Reproducible training, evaluation, and model promotion for air-gapped or regulated
+    deployments
+  - Field-failure feedback loops feeding the next training cycle
+  skills:
+    genai: [LLMs, Context Engineering, Structured Outputs, LLM Evaluation]
+    ml: [PyTorch, Model Training, Model Evaluation, Embeddings, FiftyOne, SAM-2, Grounding
+        DINO, Active Learning, Synthetic Data, Federated Learning, MLflow, Weights
+        & Biases]
+    web: []
+    databases: []
+    data: [Data Pipelines, DVC, lakeFS]
+    cloud: []
+    ops: [Kubernetes, Kubeflow, Dagster, Airflow, Argo, Model Deployment]
+    languages: [Python]
+    domains: [Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12142982'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:27:31.697567'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

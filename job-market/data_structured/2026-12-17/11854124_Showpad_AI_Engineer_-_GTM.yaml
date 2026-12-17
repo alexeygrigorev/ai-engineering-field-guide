@@ -1,0 +1,58 @@
+company:
+  name: Showpad
+  stage: null
+  focus: B2B SaaS sales enablement platform
+position:
+  title: AI Engineer - GTM
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, agentic workflows,
+      MCP tools, prompts/context design, structured outputs, and
+      evaluation/guardrails for LLM output quality — squarely
+      shaping model behavior on LLM targets, making it ai-first.
+  responsibilities:
+  - Design, build, deploy, and maintain AI agents and agentic workflows for GTM teams
+    on Amazon Bedrock
+  - Build and consume MCP servers and tools giving agents governed access to systems
+    like Salesforce, Gong, and Zendesk, with clear tool contracts and human approvals
+  - Implement serverless orchestration on AWS (Lambda, Step Functions, EventBridge,
+    API Gateway) with retries, logging, and alerting
+  - Test agents for accuracy, reliability, latency, cost, and security; compare models
+    and choose the best fit per use case
+  - Design human-in-the-loop steps, structured outputs, and monitoring for production
+    trust
+  - Decide between deterministic logic, low-code workflows, API integrations, or agents,
+    and challenge automating broken processes
+  - Build reusable shared services and connectors and document them for reuse
+  - Use approved scraping and browser automation for web data acquisition where APIs
+    are insufficient
+  use_cases:
+  - Internal GTM agents for reasoning, classification, summarization, research, and
+    recommendations
+  - Automating lead-to-revenue and customer lifecycle processes (lead routing, pipeline,
+    renewals)
+  - Governed agent access to Salesforce, Gong, Zendesk, and product data via MCP
+  - Removing manual administrative work for sellers, marketers, and customer success
+    managers
+  - Web data acquisition and enrichment for prospecting
+  skills:
+    genai: [MCP, AI Agents, Agentic Workflows, LLMs, Prompt Engineering, Structured
+        Outputs, Function Calling, RAG, Guardrails]
+    ml: []
+    web: [REST APIs, Webhooks, JSON, OAuth, Web Scraping]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock, AWS, AWS Lambda, IAM, AWS S3, API Gateway]
+    ops: [Monitoring]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Salesforce, Gong, Zendesk, n8n, Zapier, Slack]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11854124'
+  location: Pune, IND
+  extracted_at: '2026-12-17T18:05:46.682786'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

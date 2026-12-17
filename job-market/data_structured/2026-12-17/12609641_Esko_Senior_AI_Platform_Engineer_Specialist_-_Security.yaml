@@ -1,0 +1,59 @@
+company:
+  name: Esko
+  stage: null
+  focus: |-
+    Software products for packaging and content-centric
+    workflows
+position:
+  title: Senior AI Platform Engineer Specialist - Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds security controls for LLM and
+      agentic systems directly — authorization, permission-aware
+      retrieval, tool-level permissions, prompt-injection
+      defenses, and audit/guardrail mechanisms on the AI platform
+      itself. Building guardrails and securing agent behavior is
+      shaping model output quality, and an LLM/agent component is
+      central, so it is ai-first.
+  responsibilities:
+  - Shape the AI Platform's security architecture with end-to-end ownership of substantial
+    security components
+  - Design and build identity, authorization, delegated-access, and policy-enforcement
+    controls for AI systems at tenant, user, document, and tool level
+  - Secure retrieval, tool use, and execution against prompt injection, unauthorized
+    actions, and data leakage
+  - Design risk-proportionate controls including approval gates, isolation, execution
+    limits, and recovery mechanisms
+  - Build audit and monitoring capabilities for traceable, detectable high-risk agent
+    behavior
+  - Conduct threat modelling and adversarial testing, translating findings into shared
+    platform controls and secure defaults
+  - Collaborate with cloud platform, security, compliance, and product engineering
+    teams to integrate reusable controls
+  use_cases:
+  - Securing agentic AI workflows that access sensitive customer content
+  - Authorization and permission enforcement for AI agents at tenant, user, document,
+    and tool level
+  - Protecting retrieval-augmented generation against prompt injection and data leakage
+  - Approval gates and isolation for consequential actions performed by AI systems
+  - Audit and monitoring of agent activity to detect high-risk behavior
+  skills:
+    genai: [LLMs, RAG, AI Agents, MCP]
+    ml: []
+    web: [APIs]
+    databases: [Multi-Tenant Isolation]
+    data: []
+    cloud: [Distributed Services]
+    ops: []
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Threat Modelling, Application Security Testing, Adversarial Testing, Sandboxing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12609641'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:41:50.827969'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

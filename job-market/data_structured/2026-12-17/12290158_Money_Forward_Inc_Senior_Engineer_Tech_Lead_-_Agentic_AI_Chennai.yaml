@@ -1,0 +1,64 @@
+company:
+  name: Money Forward, Inc.
+  stage: null
+  focus: Digital banking and fintech services for SMBs
+position:
+  title: Senior Engineer / Tech Lead - Agentic AI (Chennai/Pune)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent flows, multi-agent orchestration,
+      tool calling, guardrails, and LLM evaluation for a banking
+      AI Agent Platform — core model-behaviour shaping with
+      LLM/agent components, hence ai-first. Leadership duties do
+      not change the technical classification.
+  responsibilities:
+  - Design and implement advanced agent reasoning frameworks (ReAct, Plan-and-Execute,
+    Reflection, Sub-tasking) for multi-step financial workflows
+  - Build secure, deterministic function-calling integrations with core banking APIs,
+    CRM systems, and financial data providers
+  - Architect multi-agent orchestration layers where specialized agents collaborate
+    and hand off tasks
+  - Develop agent memory and context architectures using vector databases for extended
+    sessions
+  - Build agent simulation and sandboxing frameworks to test autonomous behaviors
+    and failure modes
+  - Implement AI guardrails, DLP for PII/NPI redaction, audit logging, and zero-trust
+    RBAC for agent execution
+  - Design scalable event-driven, distributed backend architectures deployed in secure
+    VPCs, writing Python/Java/Go code
+  - Lead, mentor, and grow a team of backend and ML engineers; conduct code reviews,
+    threat modeling, and system design evaluations
+  use_cases:
+  - Autonomous LLM agents executing complex financial workflows in a digital banking
+    ecosystem
+  - Multi-step financial inquiries and problem-solving handled by specialized agents
+  - Secure agent interaction with core banking APIs, CRM, and financial data providers
+  - Compliance-safe agent outputs with PII/NPI protection and auditability for banking
+    regulations
+  - Agent memory and context persistence across extended user sessions
+  skills:
+    genai: [LangGraph, AutoGen, CrewAI, LlamaIndex, RAG, Semantic Search, LLMs, Agentic
+        Workflows, AI Agents, Multi-Agent Systems, Function Calling, Guardrails, Fine-Tuning,
+      LLM Evaluation, Llama, Mistral]
+    ml: []
+    web: [Microservices, APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure, IAM]
+    ops: [Kubernetes, vLLM]
+    languages: [Python, Java, Go]
+    domains: []
+    other: [Code Review, OWASP Top 10 for LLMs]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12290158'
+  location: IND
+  locations:
+  - IND
+  - Chennai, IND
+  remote: true
+  extracted_at: '2026-12-17T17:37:14.942412'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

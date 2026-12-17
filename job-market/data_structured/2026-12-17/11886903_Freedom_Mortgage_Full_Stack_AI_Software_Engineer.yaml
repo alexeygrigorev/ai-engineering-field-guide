@@ -1,0 +1,66 @@
+company:
+  name: Freedom Mortgage
+  stage: null
+  focus: Mortgage lending and financial services
+position:
+  title: Full Stack AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI-enabled capabilities
+      themselves: prompts, RAG, embeddings, agentic workflows,
+      tool calling, model selection, and guardrails for LLM-based
+      systems. This is direct shaping of LLM/agent behavior, so it
+      is ai-first.
+  responsibilities:
+  - Partner with business stakeholders to define problems, outcomes, and technical
+    solutions through rapid prototyping and iterative releases
+  - Design and implement AI-enabled capabilities using LLMs, RAG, embeddings, vector
+    search, structured outputs, tool calling, and agentic workflows
+  - Build AI agents that securely interact with applications, APIs, databases, documents,
+    and enterprise systems
+  - Develop prompts, context-management strategies, tool definitions, and reusable
+    AI skills
+  - Evaluate and select models and implement evals, regression tests, guardrails,
+    observability, and fallback mechanisms
+  - Build and maintain full-stack applications across frontend, backend, API, integration,
+    data, and infrastructure layers
+  - Own software delivery end-to-end including testing, CI/CD, deployment, monitoring,
+    and vulnerability remediation for up to three applications
+  - Mentor engineers and contribute reusable AI engineering patterns, prompts, and
+    standards to the organization
+  use_cases:
+  - AI agents that securely interact with enterprise applications, APIs, databases,
+    and documents
+  - Retrieval-augmented generation and semantic search over enterprise content
+  - Workflow automation and document processing for mortgage servicing and lending
+    operations
+  - AI-enabled enterprise applications improving operational efficiency while maintaining
+    compliance and reducing risk
+  - Modernizing legacy mortgage applications and integrating them with cloud, data,
+    and AI platforms
+  skills:
+    genai: [RAG, Prompt Engineering, LLMs, AI Agents, Agentic Workflows, Structured
+        Outputs, Function Calling, Embeddings, Guardrails, LangGraph, Semantic Kernel,
+      MCP, Cursor, Claude Code, GitHub Copilot, Codex, Generative AI, Semantic Search,
+      Vector Search, LLM Evaluation]
+    ml: [Model Evaluation]
+    web: [React, Angular, Vue, REST APIs, Microservices, APIs, Full-Stack Development,
+      Event-Driven Architecture]
+    databases: [Relational Databases, SQL, Vector Databases, NoSQL, Data Modeling]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, DevOps, Kubernetes, Docker, Terraform, Infrastructure as Code, Monitoring,
+      Observability, Git, Code Review]
+    languages: [Python, Java, C#, Go, TypeScript, Node.js, JavaScript]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11886903'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:25.041612'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,64 @@
+company:
+  name: Merck
+  stage: null
+  focus: Pharmaceuticals; commercial AI agentic products
+position:
+  title: Senior Specialist, Data Science - AI Engineer, Agentic Products
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, RAG retrieval, context
+      engineering, agent orchestration, evaluation systems,
+      guardrails, and model selection for LLM-based agentic
+      products, which is direct shaping of LLM behaviour. No
+      purely classical-ML component; classical ML appears only as
+      a decision option.
+  responsibilities:
+  - Design and build production-grade LLM, RAG and agentic AI pipelines for enterprise
+    use cases
+  - Develop single-agent and multi-agent capabilities involving reasoning, planning,
+    retrieval, tool use, memory and agent collaboration
+  - Design retrieval and grounding strategies including embeddings, chunking, metadata,
+    reranking and context assembly
+  - Build AI evaluation strategies, test datasets, golden-answer sets and prompt-regression
+    suites with automated quality gates
+  - Select and benchmark foundation models; optimise prompts, retrieval, context windows,
+    routing and caching for quality, latency, safety and cost
+  - Develop guardrails, validation and human-review mechanisms, and test for prompt
+    injection, data leakage and unsafe tool execution
+  - 'Implement LLMOps practices: reproducible experimentation workflows, tracing,
+    observability and production monitoring'
+  - Lead and manage a team of engineers, allocating work, coaching performance and
+    mentoring Data Scientists and AI Engineers
+  use_cases:
+  - AgentVerse commercial products including MIC and GAIN
+  - Process optimisation capabilities for enterprise workflows
+  - Enterprise data grounding and retrieval over complex pharmaceutical/commercial
+    data
+  - Conversational analytics over structured data and semantic models
+  - Multi-agent reasoning, planning and tool-use for business workflows
+  - Production AI quality, safety and cost optimisation in a regulated pharma environment
+  skills:
+    genai: [LangChain, LangGraph, Semantic Kernel, Google ADK, Strands, RAG, GraphRAG,
+      Prompt Engineering, Context Engineering, LLMs, Agentic Workflows, Multi-Agent
+        Systems, AI Agents, Intelligent Agents, Embeddings, Function Calling, MCP,
+      A2A, Fine-Tuning, LLM Evaluation, LLMOps, Guardrails, Red Teaming, Structured
+        Outputs, Model Routing]
+    ml: [Machine Learning, Model Evaluation, Multimodal Models, Reranking]
+    web: [APIs]
+    databases: [Knowledge Graphs, Vector Databases, Vector Search]
+    data: [Databricks, Data Engineering, Data Pipelines, Data Modeling, Data Visualization]
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, Observability, Model Monitoring, Experiment Tracking, MLOps]
+    languages: [Python]
+    domains: [NLP]
+    other: [Failure Analysis, Incident Investigations, Business Intelligence, Product
+        Management, People Management]
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '12753342'
+  location: Hitech City, IND
+  extracted_at: '2026-12-17T17:40:12.490255'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

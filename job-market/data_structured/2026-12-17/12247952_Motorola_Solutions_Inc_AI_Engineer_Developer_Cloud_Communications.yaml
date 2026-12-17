@@ -1,0 +1,56 @@
+company:
+  name: Motorola Solutions, Inc.
+  stage: null
+  focus: Public safety and communications technology
+position:
+  title: AI Engineer / Developer (Cloud & Communications)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: writing prompt
+      engineering for dispatch features, building RAG pipelines
+      for knowledge assistants, and fine-tuning/deploying models
+      including GenAI and NLP. It blends classical ML
+      (audio/speech models) with LLM components, so per the rules
+      it is ai-first.
+  responsibilities:
+  - Develop, fine-tune, and deploy machine learning models (audio processing, NLP,
+    GenAI) into production
+  - Implement real-time noise suppression, acoustic anomaly detection, and ASR pipelines
+    for high-noise environments
+  - Build backend logic and prompt engineering for cloud dispatch features such as
+    radio chatter summarization and keyword alerting
+  - Optimize models for resource-constrained Push-to-Talk edge devices using ONNX,
+    TensorRT, or TensorFlow Lite
+  - Integrate AI workloads across cloud providers and write scalable APIs and microservices
+  - Build and maintain secure RAG pipelines for internal knowledge assistants
+  - Design CI/CD pipelines for ML models and automate training, testing, and deployment
+  - Implement model performance, data drift, and latency monitoring in real time
+  use_cases:
+  - Real-time noise suppression and acoustic anomaly detection for push-to-talk communications
+  - Speech-to-text transcription in high-noise environments
+  - Automated radio chatter summarization and intelligent keyword alerting for dispatchers
+  - RAG-powered internal knowledge assistants for IT admins and support dispatchers
+  - Internal AI tooling for code reviews, QA test generation, and predictive cloud
+    infrastructure maintenance
+  skills:
+    genai: [Generative AI, Prompt Engineering, RAG, LangChain, LlamaIndex]
+    ml: [Model Training, Fine-Tuning, Model Deployment, PyTorch, TensorFlow, JAX,
+      TensorFlow Lite, Neural Networks, Quantization, NLP, Hugging Face, Speech Recognition,
+      Digital Signal Processing]
+    web: [Microservices, APIs]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP, SageMaker, Azure ML, Vertex AI]
+    ops: [ONNX, TensorRT, CI/CD, Monitoring, Docker, Kubernetes, MLOps]
+    languages: [Python, C++]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12247952'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:30:17.144543'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

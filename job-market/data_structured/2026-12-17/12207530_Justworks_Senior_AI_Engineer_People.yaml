@@ -1,0 +1,55 @@
+company:
+  name: Justworks
+  stage: null
+  focus: HR and payroll solutions for small businesses
+position:
+  title: Senior AI Engineer, People
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic workflows, RAG pipelines, and
+      evaluation frameworks for LLM tools themselves — directly
+      shaping model behavior and output quality — so it's ai-
+      first. No classical-ML-only focus; LLM/agent components
+      dominate.
+  responsibilities:
+  - Architect, build, and maintain the People team's AI and automation layer for prioritized
+    operational workflows
+  - Build agentic workflows, RAG pipelines, and system integrations to scale workflows
+    to AI-as-a-system maturity
+  - Partner with data teams to understand the Snowflake data model and the Workday-to-Snowflake
+    pipeline for AI reliability
+  - Design evaluation frameworks measuring accuracy, latency, hallucination rates,
+    and retrieval precision of AI tools
+  - Implement data privacy and access controls for sensitive people data, including
+    PII handling and audit trails
+  - Serve as the primary technical thought partner translating People strategy into
+    scoped engineering work
+  - Surface AI risks and failure modes with a lens on fairness, auditability, and
+    responsible deployment
+  use_cases:
+  - Internal People/HR workflow automation with human-AI handoffs scaled to AI-as-a-system
+  - Context-aware internal tools combining structured Snowflake HR data with unstructured
+    text via retrieval
+  - Reliable, privacy-safe AI tools over highly sensitive people data (PII, role-based
+    access, audit trails)
+  - Workforce insights and reduced manual HR work for employees
+  skills:
+    genai: [Agentic Workflows, RAG, AI Agents, LLMs, Embeddings, LLM Evaluation]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: []
+    cloud: []
+    ops: [LangSmith, Datadog]
+    languages: []
+    domains: []
+    other: [Workday, Greenhouse]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12207530'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:29:30.208827'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

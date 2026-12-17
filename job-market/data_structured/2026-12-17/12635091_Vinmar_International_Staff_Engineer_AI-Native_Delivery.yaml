@@ -1,0 +1,58 @@
+company:
+  name: Vinmar International
+  stage: null
+  focus: AI infrastructure platform for the materials industry
+position:
+  title: Staff Engineer (AI-Native Delivery)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role directs fleets of Claude Code coding agents to
+      build and operate a B2B platform — the AI is a delivery
+      mechanism for engineering work, not the product, and the
+      person does not shape any model's behaviour (no
+      prompts/RAG/evals governing a user-facing LLM product). Per
+      the coding-agent rollout edge case, orchestrating AI coding
+      assistants for developer throughput is ai-support.
+  responsibilities:
+  - Own a multi-app B2B platform end to end, from React front ends and FastAPI services
+    to Terraform/IAM/ECS infrastructure
+  - 'Direct fleets of coding agents: decompose cross-repo changes, fan out parallel
+    agents in isolated worktrees, run adversarial review passes, and reconcile results'
+  - Integrate deeply with enterprise systems via SAP RFC/BAPI, including authoring
+    ABAP and reverse-engineering business rules
+  - Architect multi-tenant data with Postgres row-level security, JSONB-backed tenant-extensible
+    platforms, and graph storage
+  - Stand up new services, cloud accounts, tenants, connectors, data syncs, and migrations
+    from scratch
+  - 'Build agent-enablement tooling: codebase navigation maps, documentation indexes,
+    guard hooks, and custom Claude skills'
+  - Ship multiple verified PRs across repos per session with CI green and clean design
+  - Author specs, design docs, discovery question sets, and runbooks for durable handoffs
+  use_cases:
+  - B2B multi-tenant platform serving the materials industry
+  - SAP/ERP enterprise integration for sales-order and customer-master flows
+  - Multi-tenant data management with tenant isolation and per-tenant configuration
+  - Cross-repo software delivery orchestrated via parallel coding agents
+  - Commercial data platform replacing fragmented CRMs, ERPs, and point tools
+  skills:
+    genai: [Claude Code, MCP]
+    ml: []
+    web: [React, FastAPI, Playwright]
+    databases: [PostgreSQL, pgvector, Neo4j]
+    data: []
+    cloud: [Terraform, AWS, IAM, ECS]
+    ops: [Docker]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Vite, TanStack Query, SQLAlchemy, Alembic, Celery, Pydantic, Auth0, SAP,
+      ABAP, pyrfc, GDPR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12635091'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:28.780938'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

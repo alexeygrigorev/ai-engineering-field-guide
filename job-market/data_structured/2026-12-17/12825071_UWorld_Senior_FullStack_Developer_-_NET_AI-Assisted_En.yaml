@@ -1,0 +1,50 @@
+company:
+  name: UWorld
+  stage: null
+  focus: Online test prep for standardized exams
+position:
+  title: Senior FullStack Developer - .NET & AI-Assisted Engineering
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      AI tools (Claude, OpenAI, Copilot) are used only as
+      development assistants to write, debug, and test code
+      faster; the person never shapes model behavior or builds
+      LLM-based products. The deliverable is full-stack .NET
+      applications, so this is ai-support per the AI-coding-
+      assistant edge case.
+  responsibilities:
+  - Integrate AI tools into daily workflow to accelerate code generation, refactoring,
+    and unit test creation
+  - Develop and test web applications and microservices using the Microsoft stack
+  - Build responsive user interface screens that scale across phone, tablet, and computer
+  - Develop new back-end features and infrastructure for the online test delivery
+    platform
+  - Take full ownership of the product lifecycle from prototyping using AI to post-deployment
+    support
+  - Employ modular code-sharing practices and common codebase abstraction across applications
+  use_cases:
+  - Online test delivery platform
+  - Test prep applications for college entrance, graduate, and professional licensing
+    exams
+  skills:
+    genai: [Claude Code, OpenAI API, GitHub Copilot, Prompt Engineering]
+    ml: []
+    web: [Angular, Node.js, React, CSS, HTML, Bootstrap, REST APIs, Microservices,
+      jQuery, APIs]
+    databases: [Redis, Elasticsearch, SQL Server, MySQL, MongoDB, NoSQL, Relational
+        Databases]
+    data: []
+    cloud: [Azure, AWS]
+    ops: []
+    languages: [C#, JavaScript, .NET Core, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12825071'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:44:21.091143'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,60 @@
+company:
+  name: Life360
+  stage: ''
+  focus: Family location sharing and safety mobile app
+position:
+  title: Principal Agentic Engineer, AI Ecosystem
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architecturally shapes agentic systems: designing
+      agent execution frameworks, context/retrieval systems, eval
+      and regression infrastructure, agent authZ, and agent
+      standards — clearly shaping LLM/agent behavior and output
+      quality. LLM/agent components dominate, so it is ai-first.
+  responsibilities:
+  - Hold the system view across AI Platforms, AI DevX, and Agentic PDLC so investments
+    compose instead of collide
+  - Define what an agent is at Life360 — reusable agent units, interfaces, and standards
+    including human-in-the-loop and blast-radius policy, eval standards, and promotion
+    gates
+  - Design non-human identity and agent authZ models for scheduled and unattended
+    agents
+  - Stand up shared eval and regression infrastructure including framework, CI hooks,
+    and result storage
+  - 'Build core components hands-on: agent execution frameworks, context and retrieval
+    systems, and telemetry with token spend as a design constraint'
+  - Prototype and de-risk high-leverage bets such as the on-call investigation agent
+    under real usage and economics
+  - Mentor Agentic Engineers and Staff engineers across teams on agent architecture,
+    context engineering, and evaluation rigor
+  - Write architecture decision records, standards docs, and playbooks that all three
+    teams can build against, and drive build-vs-buy decisions
+  use_cases:
+  - 'Agent-based product development lifecycle automation: on-call investigation,
+    bug triage, code review, and release'
+  - AI-powered developer tooling including coding assistance and agentic testing
+  - Agent deployment and orchestration platform for enterprise-wide agents
+  - MCP connector infrastructure and AI gateways with cost and safety guardrails
+  - Non-human identity and authorization for scheduled and unattended agents
+  skills:
+    genai: [AI Agents, Agentic Workflows, MCP, Function Calling, LLM Evaluation, Context
+        Engineering]
+    ml: []
+    web: [OpenAPI, JSON]
+    databases: [Knowledge Graphs]
+    data: []
+    cloud: []
+    ops: [CI/CD, Observability, Agent Deployment Platform]
+    languages: []
+    domains: []
+    other: [iOS, Android]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12173059'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:20.991119'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

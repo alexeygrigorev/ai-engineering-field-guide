@@ -1,0 +1,56 @@
+company:
+  name: SAIGroup
+  stage: null
+  focus: Clinical-grade multimodal medical AI agents
+position:
+  title: Senior Agentic AI Engineer — Agentic Medical AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects LLM-driven medical agents, designs agent
+      orchestration, tool use, evaluation frameworks, and
+      multimodal alignment — directly shaping model behavior and
+      output quality with LLM/agent components. Classical
+      multimodal work (CLIP/VLM) is secondary to the agentic LLM
+      layer.
+  responsibilities:
+  - Architect LLM-driven medical agents for radiology workflows, treatment planning,
+    and clinical decision support
+  - Integrate clinical agents with a 3D medical foundation model's representations
+    for structured reasoning and contextual memory
+  - Develop evaluation frameworks for trustworthiness, interpretability, calibration,
+    and clinical safety
+  - Collaborate with clinicians and scientists to co-design tasks, datasets, and validation
+    protocols
+  - Benchmark models against open and proprietary medical datasets
+  - Publish research findings at top-tier venues
+  - Work with regulatory and product teams to translate research into medically viable
+    systems
+  use_cases:
+  - Radiology workflow assistance
+  - Treatment planning support
+  - Clinical case summarization
+  - Longitudinal patient analysis
+  - Human-in-the-loop clinical decision support
+  - Explaining findings from 3D medical scans
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Function Calling, LangChain, LlamaIndex,
+      Haystack]
+    ml: [PyTorch, JAX, Contrastive Learning, Multimodal Learning, Vision-Language
+        Models, Model Training, Model Evaluation, Medical Imaging]
+    web: []
+    databases: []
+    data: [MIMIC, CheXpert]
+    cloud: []
+    ops: []
+    languages: []
+    domains: [NLP, Computer Vision]
+    other: [DICOM, SNOMED, RadLex, UMLS, Clinical Ontologies, MedVQA]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13330053'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:49:08.520359'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

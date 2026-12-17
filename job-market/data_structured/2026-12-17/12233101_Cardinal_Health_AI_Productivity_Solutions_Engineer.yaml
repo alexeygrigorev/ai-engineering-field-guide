@@ -1,0 +1,57 @@
+company:
+  name: Cardinal Health
+  stage: null
+  focus: Healthcare services and products distribution
+position:
+  title: AI Productivity Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, configures, tests, and maintains Copilot
+      skills, declarative agents, and prompts, and validates
+      grounded-response output quality - shaping LLM behavior, so
+      it is ai-first. Support/troubleshooting work alone would be
+      ai-support, but agent and prompt design plus output-quality
+      validation are explicit responsibilities.
+  responsibilities:
+  - Serve as advanced SME for Microsoft 365 Copilot, Copilot Chat, Microsoft 365 search,
+    and Microsoft Graph grounding
+  - Troubleshoot complex licensing, identity, permissions, search indexing, grounding,
+    and tenant configuration issues
+  - Develop repeatable diagnostic methods, test plans, health checks, runbooks, and
+    known-issue records
+  - Validate new Copilot capabilities and pilot implementations against architecture,
+    security, and supportability requirements
+  - Perform technical testing of grounded responses and search behavior
+  - Design, configure, test, and maintain approved Copilot skills and declarative
+    agents for internal team operations
+  - Create diagnostic scripts and utilities using PowerShell and Microsoft Graph
+  - Coordinate with Enterprise Automation for enterprise-scale agent deployments and
+    mentor staff on Copilot practices
+  use_cases:
+  - Microsoft 365 Copilot and enterprise search support and diagnostics
+  - Grounded response quality validation and troubleshooting
+  - Internal team productivity automation via Copilot skills and declarative agents
+  - Knowledge retrieval, service reporting, and support triage automation
+  - Pilot-to-production transition of productivity AI capabilities
+  skills:
+    genai: [Copilot Studio, AI Agents, Prompt Engineering, RAG, LLMs]
+    ml: []
+    web: [APIs]
+    databases: [Microsoft Graph]
+    data: [Reporting]
+    cloud: [Microsoft 365, Azure, Entra ID, Microsoft Purview]
+    ops: [ITIL, Monitoring, Power Platform, Troubleshooting]
+    languages: [PowerShell]
+    domains: []
+    other: [Root Cause Analysis, SharePoint Online, Exchange Online, OneDrive, Microsoft
+        Teams]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12233101'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:35:13.276247'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

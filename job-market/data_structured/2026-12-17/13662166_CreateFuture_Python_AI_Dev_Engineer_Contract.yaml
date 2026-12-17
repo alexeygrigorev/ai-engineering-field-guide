@@ -1,0 +1,50 @@
+company:
+  name: CreateFuture
+  stage: null
+  focus: AI-native consulting building digital products and services
+position:
+  title: Python AI Dev Engineer (Contract)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer designs prompt structure, makes model calls,
+      handles long-running generation jobs, and builds quality
+      feedback loops and output evaluation for generative models —
+      directly shaping model behaviour and output quality. The
+      deliverable is a generative AI application, so this is ai-
+      first.
+  responsibilities:
+  - 'Build generation workflow pipeline and application code: orchestration, retries,
+    and APIs for the UI'
+  - 'Integrate Bedrock and other generative models for video: prompt structure, model
+    calls, and long-running asynchronous jobs'
+  - Own the internal front end and the prompting/narrative-setting experience
+  - Test and evaluate generated output quality to build team trust
+  - Deploy to AWS using Terraform
+  - Work directly with non-technical users to turn needs into simple solutions
+  - Migrate a low-code process (e.g. Airtable) onto a proper platform
+  use_cases:
+  - Generative video creation pipeline
+  - Asynchronous long-running model generation jobs
+  - Quality evaluation of AI-generated output
+  - Internal prompting and narrative-setting UI for content generation
+  skills:
+    genai: [Generative AI, Prompt Engineering, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: [Data Pipelines, Airflow, Prefect]
+    cloud: [AWS, AWS Bedrock]
+    ops: [Terraform, Step Functions, Temporal]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13662166'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:51:32.445111'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

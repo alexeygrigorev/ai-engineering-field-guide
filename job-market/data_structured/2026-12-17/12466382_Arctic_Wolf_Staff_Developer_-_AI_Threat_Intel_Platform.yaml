@@ -1,0 +1,60 @@
+company:
+  name: Arctic Wolf
+  stage: null
+  focus: Security operations and threat intelligence services
+position:
+  title: Staff Developer - AI Threat Intel Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architectes production AI agent systems with
+      LangChain, LangGraph, MCP, designs RAG with vector
+      databases, and establishes LLMOps/agent evaluation practices
+      - directly shaping LLM/agent behavior. No classical-ML-only
+      component; the deliverables are agents, retrieval, and
+      prompts.
+  responsibilities:
+  - Lead backend architecture and development of scalable AI agent platforms and distributed
+    microservices
+  - Architect production-grade AI agent systems using LangChain, LangGraph, MCP, and
+    agentic frameworks
+  - Design and implement RAG-based solutions using vector databases, embeddings, semantic
+    search, and knowledge graphs
+  - Build agent orchestration and execution frameworks with tool integration, state
+    management, and human-in-the-loop capabilities
+  - Establish LLMOps and agent evaluation practices using Langfuse for tracing, observability,
+    and prompt management
+  - Design scalable backend and data architectures using PostgreSQL, AWS RDS, DynamoDB,
+    and Elasticsearch/OpenSearch
+  - Build and operate cloud-native services on AWS and Kubernetes (EKS)
+  - Develop event-driven and real-time processing systems using Kafka, AWS Kinesis,
+    and SQS/SNS
+  use_cases:
+  - Threat intelligence analysis
+  - Automated threat investigation
+  - Detection engineering
+  - Security data enrichment
+  - Security workflow automation
+  - Intelligent automation for security research
+  skills:
+    genai: [LangChain, LangGraph, MCP, Agentic Workflows, Multi-Agent Systems, RAG,
+      Embeddings, Semantic Search, LLM Evaluation, Prompt Engineering]
+    ml: []
+    web: [Microservices]
+    databases: [Vector Databases, Knowledge Graphs, PostgreSQL, DynamoDB, Elasticsearch,
+      OpenSearch]
+    data: [Kafka]
+    cloud: [AWS, EKS, AWS Lambda]
+    ops: [LLMOps, Langfuse, Kubernetes, CI/CD, Jenkins, GitHub Actions, Terraform,
+      CloudFormation, DevOps, MLOps, Observability]
+    languages: [Python, Golang]
+    domains: []
+    other: [Cybersecurity, Threat Intelligence]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12466382'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:37:37.468760'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,62 @@
+company:
+  name: Freudenberg Group
+  stage: null
+  focus: |-
+    Global technology conglomerate offering materials and
+    technology solutions
+position:
+  title: Senior Professional Consultant AI, Software  Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds RAG patterns, grounding strategies, prompt
+      engineering, and Copilot orchestration directly with Azure
+      AI Foundry / Azure OpenAI and Copilot Studio, which is
+      shaping LLM behavior. Customer-facing consultant title but
+      core work is LLM solution engineering.
+  responsibilities:
+  - Build AI-enabled application components with Azure AI Foundry / Azure OpenAI including
+    RAG, grounding, and safe prompt designs
+  - Design and implement Microsoft Copilot Studio solutions with conversational flows,
+    orchestration, and plugins/actions
+  - Develop backend services and extensibility components with Microsoft Graph, Dataverse,
+    Microsoft Fabric, and Logic Apps
+  - Apply cloud-native and event-driven patterns on Azure with stateless services
+    and asynchronous messaging
+  - Deliver secure end-to-end solutions with Entra ID authentication, governance,
+    and compliance
+  - Support DevOps and CI/CD for Copilot and AI assets with GitHub Actions pipelines
+  - Implement monitoring, telemetry, and analytics with Azure Application Insights
+    and Power BI
+  - Translate business requirements into AI/Copilot architectures and provide documentation
+    and enablement
+  use_cases:
+  - Enterprise Copilot solutions with conversational flows and plugin actions
+  - RAG-based grounded AI applications on Azure OpenAI
+  - M365 extensibility and integration via Graph, Dataverse, and Teams
+  - Event-driven backend services supporting AI-enabled solutions
+  - Monitoring and continuous improvement of AI experiences with Responsible AI guardrails
+  skills:
+    genai: [RAG, Prompt Engineering, Copilot Studio, Conversational AI, Vector Search,
+      Fine-Tuning]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [Azure AI Foundry, Azure OpenAI, Azure]
+    ops: [CI/CD, GitHub Actions, Monitoring]
+    languages: [JavaScript, TypeScript, C#, Python]
+    domains: []
+    other: [Power BI, Responsible AI, Microsoft Graph, Microsoft Fabric, Logic Apps,
+      Power Apps]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13146156'
+  location: Morinda, IND
+  locations:
+  - Morinda, IND
+  - Noida, IND
+  extracted_at: '2026-12-17T17:47:22.464849'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

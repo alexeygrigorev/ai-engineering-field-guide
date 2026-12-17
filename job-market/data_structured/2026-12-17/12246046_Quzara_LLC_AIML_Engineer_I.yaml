@@ -1,0 +1,53 @@
+company:
+  name: Quzara LLC
+  stage: null
+  focus: AI-enabled applications for federal and defense customers
+position:
+  title: AI/ML Engineer I
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: prompt engineering,
+      response evaluation, model tuning, RAG pipelines, embedding
+      workflows, and evaluating model outputs for hallucination
+      and bias, with LLM integrations at the core.
+  responsibilities:
+  - Develop, integrate, and maintain AI/ML components within secure, production-grade
+    applications
+  - Implement and optimize LLM integrations in secure cloud environments
+  - Assist with prompt engineering, response evaluation, and model tuning
+  - Support RAG pipelines and embedding workflows
+  - Evaluate model outputs for consistency, hallucination risk, bias, and reliability
+  - Diagnose and remediate data quality issues and support data preprocessing and
+    feature engineering pipelines
+  - Troubleshoot issues and resolve defects with customers and internal engineering
+    teams
+  - Participate in LLMOps practices including monitoring, logging, versioning, and
+    performance tracking of deployed models
+  use_cases:
+  - AI-enabled applications for federal and defense-adjacent customers
+  - Secure production AI systems with troubleshooting and defect resolution
+  - LLM-powered services with RAG and embeddings in cloud environments
+  - Data quality improvement across AI-driven workflows
+  - Model output reliability evaluation including hallucination and bias checks
+  skills:
+    genai: [OpenAI API, LLMs, Prompt Engineering, RAG, Embeddings, Fine-Tuning, Tokenization]
+    ml: [Hugging Face, Transformers, Feature Engineering, Model Evaluation, Neural
+        Networks]
+    web: [REST APIs]
+    databases: [Vector Databases, FAISS, Pinecone, Vector Search]
+    data: []
+    cloud: [Azure, Azure AI Search]
+    ops: [LLMOps, Docker, CI/CD, Model Monitoring]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12246046'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:37.874497'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

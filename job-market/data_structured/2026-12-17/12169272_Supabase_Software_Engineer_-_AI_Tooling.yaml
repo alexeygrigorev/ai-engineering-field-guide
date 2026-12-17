@@ -1,0 +1,57 @@
+company:
+  name: Supabase
+  stage: Series F (over $1B raised)
+  focus: Open-source Postgres development platform
+position:
+  title: Software Engineer - AI Tooling
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and owns agent tooling (MCP server, agent
+      skills, agents, assistant) and drives eval-first development
+      with evals, baselines and quality gates that measure whether
+      tools make agents better - designing agent-facing tools and
+      evaluating agent behaviour is shaping LLM output quality, so
+      it is ai-first.
+  responsibilities:
+  - Build and improve AI tooling including the MCP server, agent skills, agents and
+    the dashboard assistant
+  - Make new Supabase products usable by agents from day one with tools, skills and
+    evals
+  - 'Drive an eval-first approach: build evals, instrumentation, feedback loops, quality
+    KPIs and regression gates'
+  - Design how documentation and product knowledge are exposed to agents, and measure
+    whether it works
+  - Build patterns and tools that help customers add AI to their own apps, such as
+    MCP on Edge Functions, embeddings and agents
+  - Enable other teams to contribute to AI tooling through templates, documentation
+    and review practice
+  - Centralise shared AI logic for reuse across teams
+  - Work with AI Tooling Infrastructure engineers on reliability, auth and hosting
+  use_cases:
+  - Agent tooling for a developer platform (MCP server, agent skills, agents)
+  - Dashboard assistant for developers
+  - Exposing product documentation and knowledge to AI agents
+  - Patterns for customers to add AI to their own apps (agents on Edge Functions,
+    embeddings)
+  - Evaluating whether tools improve agent performance
+  skills:
+    genai: [MCP, AI Agents, Embeddings, LLM Evaluation]
+    ml: []
+    web: [npm]
+    databases: [PostgreSQL, pgvector, Vector Databases]
+    data: []
+    cloud: []
+    ops: [Monitoring]
+    languages: [TypeScript, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12169272'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:42.312753'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,50 @@
+company:
+  name: Alignity
+  stage: null
+  focus: IT solutions integrator and consulting firm
+position:
+  title: Identity & Security Engineer (AI/Agent Identity POCs)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role secures AI-agent workloads by configuring identity
+      products (Ping, SPIFFE/SPIRE, gateways) and enforcing
+      token/access controls, but never shapes model behaviour via
+      prompts, retrieval, training, or evals. It builds security
+      POCs around AI agents rather than building or tuning the
+      models themselves.
+  responsibilities:
+  - Independently configure vendor identity and security products and build and execute
+    POCs
+  - Test AI-agent and security use cases and document findings and recommendations
+  - Configure and test SPIFFE/SPIRE for AI-agent identity
+  - Work with Ping and LLM/AI gateways to enforce identity and access controls
+  - Implement and validate token issuance, token exchange, claims, and scoping
+  - Partner with security, IAM, and engineering teams to share results and guide next
+    steps
+  use_cases:
+  - AI-agent identity and access management
+  - Securing AI/ML and agent-based workloads
+  - LLM/AI gateway access control enforcement
+  - Token issuance and exchange for agent authentication
+  - API and gateway security for AI use cases
+  skills:
+    genai: []
+    ml: []
+    web: [API Gateway]
+    databases: []
+    data: []
+    cloud: [GCP, AWS]
+    ops: []
+    languages: []
+    domains: []
+    other: [IAM, PKI, Ping Identity, SPIFFE/SPIRE, LLM/AI Gateway, OAuth 2.0, OIDC,
+      SAML]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12705321'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:42:52.432374'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

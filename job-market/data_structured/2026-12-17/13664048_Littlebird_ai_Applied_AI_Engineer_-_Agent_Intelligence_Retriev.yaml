@@ -1,0 +1,53 @@
+company:
+  name: Littlebird ai
+  stage: Seed-stage ($11M seed funding)
+  focus: Personal AI teammate across digital life
+position:
+  title: Applied AI Engineer - Agent Intelligence & Retrieval
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM/agent behaviour: designing
+      retrieval and RAG (hybrid search, re-ranking, query
+      decomposition, context pruning), and engineering agent
+      reasoning and context/prompt-level structure for a tool-
+      calling agent. This is ai-first.
+  responsibilities:
+  - Own and evolve the hybrid search retrieval pipeline to scale with customer growth
+  - Solve broad-query retrieval via query analysis, decomposition, and multiple retrieval
+    strategies
+  - Experiment with and productionize re-ranking models and blend sparse/dense retrieval
+    signals
+  - Design and test context pruning and summarization to shrink LLM context without
+    losing critical information
+  - Engineer prompt-level context structure to minimize hallucinations and improve
+    agent reasoning
+  - Debug complex multi-step agentic and tool-calling flows to root-cause failures
+  - Run A/B tests and analyze metrics to iterate on AI quality
+  use_cases:
+  - Personal AI teammate for Mac/Android connecting a user's digital life
+  - Surfacing relevant information at the right moment while filtering clutter
+  - Conversational retrieval over personal data via hybrid search and re-ranking
+  - Context-aware answer generation with pruning and summarization
+  - Multi-step agentic problem solving with tool calls
+  skills:
+    genai: [RAG, Context Engineering, LLMs, Agentic Workflows, Function Calling]
+    ml: [Sentiment Analysis]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript, C++]
+    domains: []
+    other: [A/B Testing, Hybrid Search, Re-Ranking Models, Information Retrieval,
+      OOP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13664048'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T18:02:57.894842'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

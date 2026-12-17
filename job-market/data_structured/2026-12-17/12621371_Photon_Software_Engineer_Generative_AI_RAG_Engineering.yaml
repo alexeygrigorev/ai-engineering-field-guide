@@ -1,0 +1,58 @@
+company:
+  name: Photon
+  stage: null
+  focus: Digital IT consulting and enterprise AI services
+position:
+  title: Software Engineer – Generative AI RAG Engineering | Onsite
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds RAG architectures, chunking,
+      embeddings, reranking, retrieval evaluation, and agentic
+      workflows themselves — clearly shaping LLM output quality,
+      so ai-first. It is an individual contributor software
+      engineering role.
+  responsibilities:
+  - Develop enterprise RAG platform capabilities, reusable retrieval services, and
+    self-service knowledge ingestion tools
+  - Design and build end-to-end RAG ingestion pipelines for structured, semi-structured,
+    and unstructured data
+  - Develop retrieval architectures supporting Simple RAG, Hybrid RAG, Graph RAG,
+    Multi-Hop RAG, and Agentic RAG patterns
+  - Build embedding generation pipelines and advanced chunking strategies with metadata
+    enrichment and semantic indexing
+  - Develop retrieval evaluation frameworks and automated benchmarking for quality,
+    relevance, grounding, and latency
+  - Build reranking services and retrieval orchestration frameworks
+  - Create observability, evaluation, and experimentation capabilities for prompt
+    lifecycle and retrieval optimization
+  - Develop APIs, microservices, and platform components supporting AI/ML lifecycle
+    management and inferencing
+  use_cases:
+  - Enterprise knowledge retrieval and search
+  - Knowledge-grounded inferencing for AI assistants
+  - Agentic workflows and multi-agent retrieval
+  - Self-service knowledge ingestion for enterprise data
+  - Retrieval quality benchmarking and evaluation
+  - Prompt lifecycle management and AI observability
+  skills:
+    genai: [RAG, Prompt Engineering, Embeddings, Agentic Workflows, AI Agents, Multi-Agent
+        Systems, LLM Evaluation, Fine-Tuning, LLMs]
+    ml: [Machine Learning, RAGAS, DeepEval]
+    web: [FastAPI, REST APIs, Microservices]
+    databases: [Vector Databases, Knowledge Graphs, GraphRAG, Semantic Search]
+    data: [Data Engineering]
+    cloud: []
+    ops: [LangSmith, Langfuse, MLflow, CI/CD, Git, Kubernetes, Docker, Monitoring]
+    languages: [Python, Bash, SQL]
+    domains: []
+    other: [Graph AI, Hybrid Search, Responsible AI, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12621371'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:39:18.871532'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

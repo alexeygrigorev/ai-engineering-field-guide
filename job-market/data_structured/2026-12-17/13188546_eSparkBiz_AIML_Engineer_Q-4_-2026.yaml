@@ -1,0 +1,63 @@
+company:
+  name: eSparkBiz
+  stage: null
+  focus: IT services and software development
+position:
+  title: AI/ML Engineer (Q-4 -2026)
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds and deploys ML/DL models, covering computer
+      vision and NLP. While LLMs and LangChain are mentioned, the
+      responsibilities are primarily model training and
+      deployment, with LLM training on custom data and API
+      integration. Since LLM work is named in the skill list but
+      the responsibilities center on training ML models, the LLM
+      component present (training LLMs on custom data) tips this
+      toward LLM shaping... Actually, training LLMs on custom data
+      and integrating third-party LLM APIs, with LangChain listed,
+      is substantial LLM work shaping model behavior. However, no
+      prompt engineering, RAG, or agent design is stated; training
+      on custom data is fine-tuning, which is shaping. Given the
+      mixed classical ML and LLM presence, and that a role shaping
+      both LLM and classical ML is ai-first, the LLM fine-tuning
+      plus LangChain involvement makes this ai-first is debatable,
+      but the description's stated responsibilities never include
+      LLM shaping—only training ML models generally. I classify
+      ml-first as classical ML/DL dominates the responsibilities.
+  responsibilities:
+  - Design, build, and deploy machine learning models (supervised, unsupervised, deep
+    learning)
+  - Develop and optimize data pipelines for model training and inference
+  - Implement and maintain production-ready ML systems (MLOps)
+  - 'Work with large datasets: data cleaning, feature engineering, transformation'
+  - Evaluate model performance and continuously improve accuracy and efficiency
+  - Collaborate with cross-functional teams to integrate ML solutions into products
+  - Stay updated with latest advancements in AI/ML and apply them when relevant
+  use_cases:
+  - Custom ML solutions for client projects
+  - Computer vision applications
+  - Natural language processing applications
+  - LLM fine-tuning and third-party LLM API integration
+  - Production ML systems with monitoring and deployment
+  skills:
+    genai: [LangChain, LLMs, Generative AI, OpenAI API, Fine-Tuning]
+    ml: [TensorFlow, PyTorch, scikit-learn, Machine Learning, Deep Learning, Transformers,
+      Spark MLlib, OpenCV, SciPy, NLTK, Model Training, Reinforcement Learning, Feature
+        Engineering, Model Evaluation, Neural Networks]
+    web: [APIs, Microservices]
+    databases: []
+    data: [Pandas, NumPy, Spark, Hadoop, Data Pipelines]
+    cloud: [AWS, GCP, Azure]
+    ops: [MLOps, Docker, Kubernetes, CI/CD, Model Monitoring, Model Deployment]
+    languages: [Python, C++, R, Scala, Java, SQL]
+    domains: [NLP, Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13188546'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:48:55.017988'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

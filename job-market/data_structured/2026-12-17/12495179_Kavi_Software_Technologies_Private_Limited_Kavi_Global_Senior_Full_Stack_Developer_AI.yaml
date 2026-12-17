@@ -1,0 +1,57 @@
+company:
+  name: Kavi Software Technologies Private Limited (Kavi Global)
+  stage: null
+  focus: Game streaming platform technology services
+position:
+  title: Senior Full Stack Developer – AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG architectures, implements prompt
+      engineering strategies, and builds LLM features including
+      response validation and hallucination mitigation, so it
+      directly shapes model behavior and output quality of LLM-
+      based systems. AI coding assistants are used to accelerate
+      development, but the GenAI integration work is the deciding
+      factor.
+  responsibilities:
+  - Design and develop RESTful APIs and event-driven microservices using Java and
+    Dropwizard
+  - Build real-time event stream processing with AWS SQS, SNS, and Apache Kafka
+  - Define data models and schemas for MongoDB and AWS DocumentDB with indexing strategies
+  - Deploy and manage containerized applications with Docker and Kubernetes on AWS
+  - Integrate generative AI APIs (OpenAI, Anthropic, AWS Bedrock) into backend services
+    and implement RAG architectures
+  - Develop responsive web applications using React, Angular, or Vue.js with AI-enhanced
+    user experiences
+  - Own CI/CD pipelines with GitLab CI/CD, conduct code reviews, and monitor performance
+    and AI service costs
+  - Mentor junior engineers on AI tools, ensure AI security, governance, and output
+    validation
+  use_cases:
+  - Game streaming platform with real-time data streams for millions of concurrent
+    users
+  - Intelligent AI-enhanced features powered by generative AI APIs
+  - RAG-based intelligent features in backend services
+  - AI-assisted workflows and interfaces for AI-driven functionality
+  - Real-time event-driven data processing
+  skills:
+    genai: [GitHub Copilot, Claude, ChatGPT, OpenAI API, Anthropic API, RAG, LLMs,
+      Prompt Engineering, Generative AI]
+    ml: []
+    web: [Dropwizard, REST APIs, Microservices, React, Angular, Vue]
+    databases: [MongoDB, DynamoDB, AWS DocumentDB]
+    data: []
+    cloud: [AWS, AWS SQS, AWS SNS, AWS Bedrock]
+    ops: [Kafka, Docker, Kubernetes, GitLab CI, CI/CD]
+    languages: [Java]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12495179'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:49:56.014627'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

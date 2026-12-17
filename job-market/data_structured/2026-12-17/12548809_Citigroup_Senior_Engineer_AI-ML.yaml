@@ -1,0 +1,50 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Senior Engineer AI-ML
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and develops Generative AI models and
+      builds Agentic AI systems with decision-making capabilities,
+      which is shaping LLM/agent behavior. Step 1 is yes, and
+      since agentic/generative LLM components are involved, Step 2
+      yields ai-first.
+  responsibilities:
+  - Design, develop, and deploy Machine Learning and Generative AI models to solve
+    complex business problems
+  - Build and optimize Agentic AI systems with autonomy and decision-making capabilities
+  - Develop scalable Python-based solutions for data preprocessing, model training,
+    and deployment
+  - Integrate AI/ML solutions into existing systems and workflows with cross-functional
+    teams
+  - Research and implement state-of-the-art algorithms in Machine Learning and Generative
+    AI
+  - Monitor and evaluate model performance for continuous improvement and optimization
+  - Document processes, models, and code for transparency and reproducibility
+  use_cases:
+  - Complex business problem solving in financial services
+  - Autonomous and decision-making agentic AI systems
+  - AI/ML integration into existing enterprise systems and workflows
+  skills:
+    genai: [Generative AI, AI Agents]
+    ml: [Machine Learning, scikit-learn, TensorFlow, PyTorch, Feature Engineering,
+      Model Deployment]
+    web: []
+    databases: []
+    data: [Pandas, NumPy, Data Pipelines]
+    cloud: [AWS, Azure, GCP]
+    ops: [Docker, Kubernetes]
+    languages: [Python]
+    domains: [NLP, Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12548809'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:36:40.815480'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

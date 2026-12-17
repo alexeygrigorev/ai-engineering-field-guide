@@ -1,0 +1,50 @@
+company:
+  name: Doctronic
+  stage: null
+  focus: Patient-facing clinical AI for healthcare consults
+position:
+  title: Senior AI Engineer, Applied Research
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: designing agentic
+      reasoning, tool calling, retrieval/grounding for clinical
+      guidelines, safety guardrails, and evals for an LLM-based AI
+      doctor. This is squarely LLM/agent work, so it is ai-first.
+  responsibilities:
+  - 'Build the agentic reasoning behind consultations: planning, tool calls, self-checking,
+    uncertainty handling, and escalation'
+  - 'Design the clinical knowledge layer: structuring, retrieving, and grounding guidelines'
+  - Build real-time safety layers that catch emergencies, unsafe answers, and jailbreak
+    attempts
+  - Build systems that learn from real consultations and physician feedback
+  - Create evals and labeled data proving improvements in patient care
+  use_cases:
+  - AI-led medical consultations and triage
+  - Clinical guideline retrieval and grounded medical answers
+  - Emergency detection and safety escalation in patient consults
+  - Prescription renewals and care gap closure
+  - Continuous improvement of AI doctor from physician feedback
+  skills:
+    genai: [AI Agents, Agentic Workflows, Function Calling, RAG, Guardrails, LLM Evaluation,
+      LLMs]
+    ml: [Machine Learning, Fine-Tuning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [FHIR, EHR, Red-Teaming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13652983'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T18:02:39.110726'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,230 @@
+job_id: 12744292
+title: AI Engineer (Claude)
+company: DataZymes Analytics Pvt. Ltd.
+location: Bengaluru, IND
+work_type: FULL_TIME
+company_size: 104 Employees
+description: |
+  We are looking for passionate and driven professionals to
+  join DataZymes, a next-generation analytics and data science
+  company founded in 2016. At DataZymes, we focus on driving
+  technology-led innovation and helping clients maximize the
+  value of their data and analytics investments through
+  cutting-edge platforms and consulting expertise. If you are
+  excited about working on impactful solutions in the
+  healthcare analytics space and want to be part of a high-
+  performance, fast-growing team, we’d love to hear from you.
+  About the role
+
+  DataZymes is hiring an AI Engineer (Claude) to design, build
+  and run Claude-based systems for pharma clients. DataZymes
+  is a pharma commercial analytics consultancy based in
+  Bengaluru, serving top-10 global pharma and emerging biotech
+  clients, with offshore delivery and onshore client-facing
+  work.
+
+  The first assignment is Claude-based delivery for a pharma
+  client: research synthesis, market briefings, and slide and
+  document generation. The work then extends into multi-step
+  agentic pipelines, Databricks and PySpark work, analytical
+  dataset preparation and general analytics engineering. The
+  person in this role moves between an agentic build and a
+  data or modelling problem without a handoff.
+
+  What you will do
+
+  You will build Claude-based systems from design through
+  production, and keep them measurable once they are live.
+
+  - Build Claude workflows that turn source material into
+    research syntheses, market briefings, and slide and
+    document outputs a client team can use directly.
+  - Design agentic pipelines: tool definitions, orchestration
+    between agents, context and memory handling, and human
+    review points.
+  - Prepare analytical datasets and run the Databricks and
+    PySpark pipelines that feed those workflows.
+  - Take on modelling or analytics engineering tasks when a
+    project needs them, such as forecasting, segmentation or
+    dataset validation.
+  - Write the evaluation harness for each system, report results
+    with metrics and test set sizes, and rerun it when a
+    prompt, tool or model changes.
+  - Monitor systems in production, track token cost, latency and
+    failures, and fix what breaks.
+  - Document designs and decisions so another engineer can pick
+    the work up.
+
+  Claude platform and architecture
+
+  This role designs Claude systems end to end, across the
+  eight technical areas below.
+
+  Area What the role covers Expected level API and model
+  selection Messages API, system prompts, structured outputs,
+  streaming, batch processing, prompt caching, extended
+  thinking. Choosing between Haiku, Sonnet and Opus tier
+  models by task, latency and cost. Design and build Tool use
+  and agent loops Tool schema design, parallel tool calls,
+  error handling and retries, loop termination, token and cost
+  ceilings. Design and build Multi-agent orchestration
+  Orchestrator and subagent patterns, context isolation, state
+  passing, human-in-the-loop approval points, and judging when
+  a single agent is enough. Design and build Context and
+  memory Long-context handling, compaction, context editing,
+  memory stores, and the choice between retrieval and loading
+  a full document. Design and build Retrieval and grounding
+  Ingestion, chunking, embedding choice, hybrid retrieval,
+  reranking, and citations that trace each statement back to
+  its source. Design and build Document generation Producing
+  PPTX, DOCX and XLSX outputs against client templates, using
+  the code execution tool and Skills. Design and build MCP and
+  Skills Building MCP servers that expose client data and
+  tools to Claude, and packaging repeatable procedures as
+  Skills. Build Deployment surfaces Anthropic API, Amazon
+  Bedrock, Google Vertex AI and Databricks model serving,
+  chosen per client environment. Claude Code and the Agent SDK
+  for development and automation. Working knowledge of at
+  least two
+
+  Depth is judged from what a candidate built and measured.
+
+  Data and analytics engineering
+
+  The role includes data engineering and modelling work
+  alongside the Claude builds, and the same person does both.
+
+  - Build and run PySpark pipelines and Delta tables on
+    Databricks, with SQL as the working language for data
+    access.
+  - Prepare analytical datasets from several sources: joins,
+    cleaning, validation checks, and documented lineage from
+    raw input to final table.
+  - Use layered table design (for example Medallion) and
+    catalog-level access control (for example Unity Catalog)
+    so downstream users see only what they are cleared to see.
+  - Apply classical modelling when a project calls for it:
+    regression, classification, clustering or time-series
+    forecasting, validated with metrics suited to the problem.
+  - Write tested, version-controlled Python that another
+    engineer can run and extend.
+
+  Evaluation, governance and production ownership
+
+  Every system this role ships carries an evaluation, a set of
+  governance controls and a named owner for its behaviour in
+  production.
+
+  - Evaluation: build golden test sets, define metrics per task
+    (for example faithfulness, answer relevancy, citation
+    accuracy or task-specific pass rates), calibrate any
+    model-based judge against human review, and report each
+    metric with its value and test set size.
+  - Change testing: rerun the evaluation on every prompt, tool
+    or model version change, including a move to a newer
+    Claude model.
+  - Governance: handle PII and confidential client data
+    correctly, enforce role-based access, keep audit trails of
+    inputs, outputs and tool calls, defend against prompt
+    injection, and define refusal behaviour for out-of-scope
+    requests.
+  - Production ownership: trace requests end to end, track token
+    cost and latency, alert on drift and failure, handle rate
+    limits and provider errors, and record each failure mode
+    found and how it was detected.
+
+  Working with clients and delivery teams
+
+  The role is client-facing in a technical capacity, working
+  with the onshore client lead and the offshore delivery team.
+
+  - Join client working sessions, take requirements from
+    business users, and turn them into a scope that can be
+    built and tested.
+  - Explain what Claude does reliably and where it does not,
+    using evaluation results as the evidence.
+  - Give regular status updates and raise risks early, including
+    model behaviour that does not meet the agreed quality bar.
+  - Hand over each system with its architecture, prompts, tools,
+    evaluation results and an operating runbook.
+
+  Not required, and not a fit
+
+  Pharma experience is not required. DataZymes colleagues
+  supply the domain context, and selection rests on how fast a
+  candidate learns and how well they reason. No specific
+  orchestration framework is required either: LangChain,
+  LangGraph, CrewAI or none are all acceptable if the
+  candidate can explain the design choices.
+
+  The following profiles do not match this role:
+
+  - BI-only or reporting-only profiles with no model or
+    application engineering.
+  - LLM work limited to tutorial-tier projects (a generic RAG
+    chatbot, a resume analyser, a Q&A bot over a public text)
+    with no evaluation.
+  - Low-code workflow tools such as n8n or LangFlow presented as
+    engineering.
+  - Frameworks and platforms that appear in a skills list but in
+    no project or role description.
+  - Purely operational or support roles with no build ownership.
+
+  Level and location
+
+  The role is open at two to four years of experience and is
+  based in Bengaluru, India, on a hybrid work model.
+
+  - Title: AI Engineer (Claude).
+  - Scope: broad-spectrum, covering Claude-based delivery,
+    agentic pipelines and data engineering. The narrower lead-
+    level agentic seat is a separate requisition.
+  - Delivery: offshore from India, with client-facing work
+    alongside onshore colleagues.
+
+  Requirements
+
+  Required qualifications
+
+  The role needs two to four years of hands-on AI, ML or data
+  engineering work, with at least one Claude-based system
+  taken to production.
+
+  - Two to four years in data science, ML engineering, AI
+    engineering or data engineering.
+  - At least one production application built on the Claude API
+    and used by real users, and a clear account of what you
+    personally built.
+  - Working tool-use code: you wrote the tool definitions and
+    the loop that runs them.
+  - Measured results on an LLM or ML system, stated as the
+    metric, its value and the size of the test set.
+  - Python at production standard (tests, typing, version
+    control) and SQL.
+  - Hands-on PySpark or Databricks work.
+  - Written and spoken English suited to client-facing work.
+
+  Preferred qualifications
+
+  These strengthen an application and are listed in rough
+  order of weight.
+
+  - Evaluation tooling used on real work, such as RAGAS,
+    DeepEval, Promptfoo or Langfuse.
+  - Work in a governed environment: PII handling, role-based
+    access, audit trails, guardrails.
+  - An MCP server you built, or Claude Agent SDK use in a
+    delivered system.
+  - Daily use of Claude Code for development.
+  - Consulting or client-delivery experience.
+  - Programmatic generation of PPTX, DOCX or XLSX files.
+  - Anthropic's CCA-F certification.
+  - A Databricks certification.
+industries:
+  - Artificial Intelligence
+  - Analytics
+  - Consulting
+  - Pharmaceutical
+posted_date: 2026-12-02
+url: "https://builtin.com/job/ai-engineer-claude/12744292"
+source: Built In

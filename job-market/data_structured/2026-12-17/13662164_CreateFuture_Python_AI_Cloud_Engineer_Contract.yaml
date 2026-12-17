@@ -1,0 +1,57 @@
+company:
+  name: CreateFuture
+  stage: null
+  focus: AI-native digital product consulting
+position:
+  title: Python AI Cloud Engineer (Contract)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The engineer builds and runs infrastructure (AWS, Terraform,
+      CI/CD, Lambda/ECS, Step Functions) that hosts a platform
+      with Bedrock at its core. There is no prompt engineering,
+      retrieval design, agent design, or model evaluation work -
+      they consume a pre-configured Bedrock setup and use Claude
+      as a coding assistant. The deliverable is reliable pipelines
+      and infrastructure, not model behaviour, so ai-support.
+  responsibilities:
+  - Build robust, shared pipelines that turn prototype workflows into reliable, automated
+    processes
+  - Deploy the platform on AWS with Bedrock at its core, using Terraform to manage
+    infrastructure
+  - Build a simple, purpose-built internal UI for the workflow
+  - Migrate an existing pipeline onto the same UI and platform, working with its current
+    owners
+  - 'Own Infrastructure as Code: Terraform for environments, IAM, secrets, and core
+    services'
+  - Handle CI/CD, deployment and environment promotion for pipelines and the UI
+  - Choose and run appropriate cloud compute (Lambda, ECS/Fargate, Step Functions),
+    queues, and S3 storage for large media files, while managing Bedrock cost and
+    quotas
+  - Ensure reliability through logging, monitoring, alerting, and graceful failure
+    of long-running jobs
+  use_cases:
+  - Automating marketing content workflows end to end
+  - Generative media pipelines for video, image and creative marketing assets
+  - Consolidating a low-code process (Airtable) onto a proper platform
+  - Internal workflow tooling for the marketing team
+  skills:
+    genai: [Claude]
+    ml: []
+    web: []
+    databases: []
+    data: [Data Pipelines, Airflow, Prefect]
+    cloud: [AWS, AWS Bedrock, AWS Lambda, ECS, AWS S3, IAM]
+    ops: [Terraform, CI/CD, Infrastructure as Code, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Step Functions, Airtable]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13662164'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:52:44.415515'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

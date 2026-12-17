@@ -1,0 +1,51 @@
+company:
+  name: Tide
+  stage: Backed by over $300 million in funding
+  focus: Digital business banking and admin services for SMEs
+position:
+  title: Staff Software Engineer, AI Foundations
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM/agent behaviour directly: building
+      agentic applications, designing RAG/retrieval, prompt
+      management, context and tool-calling optimisation, and agent
+      evals on an agentic platform. No ambiguity with Step 1 -
+      this is hands-on shaping of LLM systems.
+  responsibilities:
+  - Evolve Tide's agentic platform (AI Mesh, gateway, inference, guardrails, routing,
+    agent runtime) with product, data, and security teams
+  - Productionise shared AI capabilities for internal and external use
+  - Build and ship new AI applications across finance use cases
+  - Design secure, observable AI tools and services that other teams can adopt
+  - Make firmwide buy-vs-build decisions for key AI infrastructure
+  - Cover both coding and infrastructure sides of deploying AI components
+  use_cases:
+  - Agentic platform powering internal and customer-facing AI capabilities across
+    Tide
+  - AI applications for SME banking and finance use cases
+  - Self-serve tooling so other dev teams can ship and operate their own agents
+  - Secure and observable AI gateway, inference, and routing infrastructure
+  - Agent harnesses, sandboxes, and voice platform services
+  skills:
+    genai: [AI Agents, LangGraph, Google ADK, Pydantic AI, RAG, Embeddings, Langfuse,
+      MCP, A2A, Prompt Engineering, Function Calling, Guardrails, LoRA, LLMs]
+    ml: [Model Evaluation, PyTorch, Quantization, Fine-Tuning]
+    web: []
+    databases: [BigQuery]
+    data: [Databricks, dbt]
+    cloud: [AWS Bedrock, GCP, AWS]
+    ops: [OpenTelemetry, Kubernetes, Terraform, Docker, vLLM, GitHub Actions, GitHub,
+      Model Deployment]
+    languages: [Python, Java, Go, Rust, Scala]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13086546'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:46:24.016646'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

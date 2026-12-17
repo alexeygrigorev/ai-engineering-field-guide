@@ -1,0 +1,54 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location sharing and safety mobile app
+position:
+  title: Senior Software Engineer II, Verticals (AI Native)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The product features (Aging in Place, family safety) show no
+      LLM component the engineer shapes; AI here is Claude
+      Code/Cursor used as a development collaborator and workflow
+      accelerator, with playbooks shared across the org. Per the
+      edge case, rolling out AI coding tools so engineers ship
+      faster is ai-support.
+  responsibilities:
+  - Ship end-to-end features across backend services, APIs, and iOS/Android client
+    surfaces
+  - Orchestrate AI agents (Claude Code) to create specs, generate code, and perform
+    reviews
+  - Define and codify AI-native engineering practices and playbooks for the broader
+    org
+  - Collaborate with product managers and designers on scalable solutions for new
+    member segments
+  - Contribute to architectural decisions, code reviews, and technical standards
+  - Participate in on-call rotation and incident response
+  - Mentor team members and evolve AI-native workflows
+  - Adapt Aging in Place patterns to future verticals like Things and Pets
+  use_cases:
+  - Aging in Place safety and independence for elderly family members
+  - Family location sharing and peace of mind features
+  - Connected trackers for Things (Tile) and Pets verticals
+  - Consumer-scale mobile experiences for tens of millions of members
+  skills:
+    genai: [Prompt Engineering, Agentic Workflows, MCP, Function Calling, LLMs, Claude
+        Code, Cursor, GitHub Copilot, Context Window Management]
+    ml: []
+    web: [Spring Boot, Microservices, APIs]
+    databases: []
+    data: [Kafka, Kafka Streams, Kinesis]
+    cloud: [AWS]
+    ops: [Prometheus, Grafana, OpenTelemetry, Datadog]
+    languages: [Java, Swift, Kotlin]
+    domains: []
+    other: [IoT]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12758669'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:57.310122'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

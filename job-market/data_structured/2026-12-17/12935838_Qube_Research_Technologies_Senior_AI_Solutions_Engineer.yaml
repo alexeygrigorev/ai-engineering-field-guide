@@ -1,0 +1,53 @@
+company:
+  name: Qube Research & Technologies
+  stage: null
+  focus: Quantitative and systematic investment management
+position:
+  title: Senior AI Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent workflows, retrieval, structured
+      outputs, prompt/model evaluations, and MCP
+      integrations—directly shaping LLM behavior and output
+      quality, so it is ai-first. Internal teams are the users,
+      but that does not change the classification.
+  responsibilities:
+  - Own design and delivery of Python services, REST APIs and data integrations connecting
+    LLMs to approved data sources and internal tools
+  - Design agent workflows and runtimes for tool use, retrieval, structured outputs,
+    context and state management, and failure recovery
+  - Build secure API and MCP integrations with least-privilege access, safeguards
+    for confidential research data, auditable tool actions and human approval
+  - Define evaluation and release criteria for prompts, models and workflows, building
+    representative datasets and CI/CD regression tests
+  - Deploy and operate applications with Docker, AWS and Kubernetes, managing safe
+    rollouts and rollbacks and diagnosing failures via logs, metrics and traces
+  - Lead design and code reviews, mentor engineers, and make trade-offs between quality,
+    latency, reliability and cost
+  use_cases:
+  - GenAI applications supporting investment research
+  - GenAI tools for technology and business teams
+  - LLM tool use and retrieval against approved data sources and internal tools
+  - Secure, auditable agent-assisted operations on confidential research data
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Function Calling, Structured Outputs,
+      MCP, Prompt Engineering, LLM Evaluation, LangChain, LangGraph, Claude Code,
+      OpenAI API]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Docker, Kubernetes, CI/CD, AWS, Monitoring, Langfuse, Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: [Automated Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12935838'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:55:48.932068'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

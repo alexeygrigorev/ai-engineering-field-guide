@@ -1,0 +1,60 @@
+company:
+  name: Sellers Dorsey
+  stage: null
+  focus: |-
+    Healthcare impact strategy for Medicaid and underserved
+    populations
+position:
+  title: Senior AI Engineer (Healthcare Consulting)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, RAG retrieval,
+      evaluation gates, guardrails, and model routing, directly
+      shaping LLM behavior. LLM/agent components dominate, so ai-
+      first.
+  responsibilities:
+  - Design and build agents and AI applications in the firm's Azure environment on
+    frontier model APIs and frameworks
+  - Deploy, evaluate, and operate local and open-weight models alongside frontier
+    models, routing by quality, latency, cost, and data sensitivity
+  - Configure memory, context management, tool use, and fallback routing, with tool
+    integrations via MCP servers behind a policy-controlled gateway
+  - Build retrieval-augmented generation over firm documents and data with vector
+    and hybrid search, with source citation enforced
+  - Build evaluation sets, score retrieval and generation, compare models, and define
+    evidence gates for agent autonomy
+  - 'Enforce AI security and guardrails: permissions before model calls, read-only
+    default agents, immutable audit trails, and prompt injection defense'
+  - Extend agent patterns firm-wide and build reusable skills, templates, and reference
+    implementations
+  - Instrument agents to capture adoption, accuracy, time saved, cost, and drift metrics
+  use_cases:
+  - Internal agents that triage, investigate, and draft work for firm staff
+  - Question answering over the firm's own documents and data with permissions and
+    audit enforced
+  - Grounded retrieval with citations over healthcare policy and Medicaid content
+  - Agentic capabilities for HR, Legal, Accounting, and client delivery departments
+  - Secure AI in a HIPAA-regulated healthcare consulting environment
+  skills:
+    genai: [AI Agents, Anthropic API, OpenAI API, MCP, RAG, Embeddings, Function Calling,
+      Agentic Workflows, Structured Outputs, LLM Evaluation, Guardrails, Prompt Engineering,
+      LLMs]
+    ml: [Quantization, Model Evaluation, vLLM]
+    web: [APIs]
+    databases: [pgvector, Vector Search, Vector Databases]
+    data: []
+    cloud: [Azure]
+    ops: [Model Deployment, GitHub Actions, GitHub, Git]
+    languages: [Python, SQL, JSON]
+    domains: []
+    other: [OWASP Top 10, HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13015095'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:15.127249'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

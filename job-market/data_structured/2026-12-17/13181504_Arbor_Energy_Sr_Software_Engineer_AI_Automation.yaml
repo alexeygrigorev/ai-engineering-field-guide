@@ -1,0 +1,53 @@
+company:
+  name: Arbor Energy
+  stage: null
+  focus: Supercritical CO2 clean power systems
+position:
+  title: Sr. Software Engineer, AI & Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds production LLM applications and orchestrates
+      multi-agent systems, MCP servers, tool integrations, and
+      evaluation harnesses, directly shaping agent behaviour and
+      evaluating models for performance and fit. Agentic
+      engineering with AI coding agents is a core responsibility.
+  responsibilities:
+  - Find and rank digital friction across Arbor engineering, then design, test, and
+    ship fixes
+  - Own full-stack architecture, build, and upkeep of engineering tools, data pipelines,
+    dashboards, and AI features
+  - Automate sensor data retrieval and test operations with test engineers
+  - Streamline factory digital workflows with manufacturing engineers and accelerate
+    mechanical design processes
+  - Integrate engineering systems (PLM, CAD, MES, Jira) through APIs, webhooks, and
+    scheduled pipelines
+  - Direct AI coding agents in parallel and set standards for AI-native engineering
+    practices
+  - Evaluate new AI models and tools for performance, cost, and fit
+  use_cases:
+  - Automated review and monitoring of test-stand sensor data
+  - Traceability of assembly inspections and test history in production
+  - Connecting design and manufacturing software so design changes flow to the factory
+    floor
+  - Engineering internal tools, data pipelines, and dashboards
+  - AI-native automation of test, manufacturing, and design workflows
+  skills:
+    genai: [LLMs, Claude Code, Cursor, MCP, Multi-Agent Systems]
+    ml: [Machine Learning, Anomaly Detection]
+    web: [APIs, Webhooks]
+    databases: [QuestDB, InfluxDB]
+    data: [NumPy, Pandas, SciPy, Data Pipelines]
+    cloud: []
+    ops: []
+    languages: [Python, SQL, TypeScript, C#, Java, C++]
+    domains: []
+    other: [MES, PLM, CAD, Jira, Signal Processing, Time-Series Databases]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13181504'
+  location: El Segundo, USA
+  extracted_at: '2026-12-17T17:49:02.852680'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

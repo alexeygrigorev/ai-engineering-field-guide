@@ -1,0 +1,55 @@
+company:
+  name: Rocket Software
+  stage: null
+  focus: Enterprise and mainframe software modernization
+position:
+  title: AI Software Development Engineer in Test (SDET)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds automated evaluation tests for
+      LLM-powered applications, autonomous agents, multi-agent
+      systems, and orchestration workflows, and contributes to AI
+      guardrails and quality monitoring. Building evals and
+      guardrails for LLM/agent systems is shaping model output
+      quality, so this is ai-first.
+  responsibilities:
+  - Build and maintain evaluation tests for autonomous agents, multi-agent systems,
+    orchestration workflows, and LLM-powered applications
+  - Design automated tests for AI agent behavior, task completion accuracy, reasoning
+    quality, and tool use
+  - Develop methods to test agent memory, planning, decision-making, and orchestration
+  - Create benchmark datasets and test environments for continuous AI performance
+    validation
+  - Measure and report hallucination rates, accuracy, robustness, bias, and safety
+    risks
+  - Contribute to AI guardrails, monitoring strategies, and regression testing
+  - Implement automated testing solutions integrated into product CI/CD pipelines
+  - Partner with Engineering, Product Management, and Data Science teams on AI reliability
+    and safety
+  use_cases:
+  - Validating autonomous AI agents and multi-agent systems in enterprise software
+  - Testing LLM integrations and retrieval systems in mainframe environments
+  - Measuring hallucination, accuracy, bias, and safety of agentic AI applications
+  - Continuous regression testing of AI-driven enterprise workflows
+  skills:
+    genai: [LLMs, Generative AI, AI Agents, Multi-Agent Systems, Agentic Workflows,
+      Guardrails]
+    ml: [Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD]
+    languages: []
+    domains: []
+    other: [Test Automation, Distributed Systems, z/OS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12472142'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:48:04.788935'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

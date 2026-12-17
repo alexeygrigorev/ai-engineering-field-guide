@@ -1,0 +1,59 @@
+company:
+  name: Trellix
+  stage: null
+  focus: AI-native cybersecurity and threat intelligence
+position:
+  title: Senior Distinguished Engineer, AI Safety & Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model and agent behavior: building
+      guardrails, evaluation suites models must pass before
+      production, red-teaming (prompt injection, tool abuse), and
+      tool-use controls and kill switches for agentic systems.
+      These are LLM/agent-targeting activities, so ai-first.
+  responsibilities:
+  - 'Set guardrails for AI coding agents: execution boundaries, credential scope,
+    approval gates, and audit trails'
+  - Require evaluation suites that every new model or agent must pass before production
+    use
+  - Govern agentic AI workforce with identity, least privilege, and spending limits
+  - 'Red-team Trellix AI: prompt injection, tool abuse, data and model poisoning,
+    credential theft, agent escape'
+  - Set architecture standards for AI in Trellix products including data handling,
+    model isolation, and kill switches
+  - Make security the default across build systems, pipelines, and software supply
+    chain
+  - Align AI governance with standards such as ISO/IEC 42001 and shape industry and
+    government AI security standards
+  - Explain controls and results to executives, boards, customers, and external assessors;
+    patent and publish
+  use_cases:
+  - Securing AI coding agents against prompt injection and credential theft
+  - Governance and least-privilege control for an agentic AI workforce
+  - Red-teaming and validation of AI models and agents before production
+  - Auditable, air-gapped, swappable-model AI security for government and regulated
+    customers
+  - Protecting customers' own AI agents and models
+  - Security of software build systems and supply chain
+  skills:
+    genai: [Guardrails, LLMs, AI Agents, Prompt Injection, Red-Teaming, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Software Supply Chain Security]
+    languages: []
+    domains: []
+    other: [Cybersecurity, Privacy, Access Control, OWASP Top 10 for LLM Applications,
+      MITRE ATLAS, ISO/IEC 42001]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12525454'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:53.882806'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

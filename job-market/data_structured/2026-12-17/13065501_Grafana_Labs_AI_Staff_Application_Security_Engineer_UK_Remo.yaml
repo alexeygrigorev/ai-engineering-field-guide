@@ -1,0 +1,56 @@
+company:
+  name: Grafana Labs
+  stage: null
+  focus: Managed observability platform (Grafana Cloud)
+position:
+  title: AI Staff Application Security Engineer | UK | Remote
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds guardrails, prompt injection defenses, and
+      agent sandboxes for LLM/agentic products, directly shaping
+      model output quality and safety of LLM components, so it is
+      ai-first. It also writes production code alongside the AI
+      squad rather than merely oversighting.
+  responsibilities:
+  - Lead threat modeling, architecture reviews, and design reviews for AI products,
+    agentic workflows, and tool integrations such as MCP servers
+  - Contribute code to emerging AI application codebases, including reusable security
+    primitives, automated guardrails, prompt injection defenses, agent sandboxes,
+    and security observability tooling
+  - Identify, assess, and mitigate AI/LLM-specific risks including direct and indirect
+    prompt injection, unconstrained agentic actions, data leakage, supply chain risks,
+    and insecure output handling
+  - Make pragmatic risk and security trade offs balancing product velocity with security
+    posture
+  - Build paved roads, automated guardrails, and developer-friendly security tooling
+  - Assist in evaluating AI-related security findings, lead remediations, and develop
+    automated regression testing to prevent security regressions
+  use_cases:
+  - Securing LLM and agentic AI product features in an observability platform
+  - Defending against prompt injection and insecure LLM output handling
+  - Securing agentic workflows and tool integrations including MCP servers
+  - Agent sandboxing and security guardrails for autonomous agents
+  - Security observability and incident response for AI systems
+  skills:
+    genai: [MCP, Agentic Workflows, LLMs, Generative AI, Guardrails, Prompt Injection
+        Defenses, AI Agents, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP]
+    ops: [Kubernetes, Observability]
+    languages: [Go, Python, TypeScript]
+    domains: []
+    other: [Threat Modeling, Application Security, OWASP LLM Top 10, Penetration Testing,
+      NIST AI RMF, Open Source Software]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13065501'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:47:29.409702'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,46 @@
+company:
+  name: Rillet
+  stage: null
+  focus: Agentic ERP for finance and accounting teams
+position:
+  title: Senior Applied AI Engineer, Agent Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent flows, tool calling, and human-in-
+      the-loop orchestration, and builds evals from traces to
+      shape model behaviour. All targets are LLM agents, so it is
+      ai-first.
+  responsibilities:
+  - Build agents that work through unpaid invoice lists, check replies, and draft
+    follow-ups for review
+  - Design the split between model decisions, code logic, and human escalation
+  - Connect agents to tools and financial data with transparency into agent reasoning
+  - Build reusable tools for overnight routines that pause for approval and resume
+    without duplicating work
+  - Analyze traces to diagnose agent errors and turn findings into evals
+  use_cases:
+  - Automated accounts receivable follow-up on unpaid invoices
+  - 'Agentic ERP for accounting: closing books, revenue recognition, consolidation,
+    reporting'
+  - Human-in-the-loop agent workflows with review and approval
+  - Tool-connected agents over financial data
+  skills:
+    genai: [AI Agents, Function Calling, LLM Evaluation, LLMs]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13669586'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:53:25.017157'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

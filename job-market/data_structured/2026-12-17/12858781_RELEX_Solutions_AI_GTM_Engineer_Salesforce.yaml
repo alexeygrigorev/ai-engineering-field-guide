@@ -1,0 +1,63 @@
+company:
+  name: RELEX Solutions
+  stage: null
+  focus: Supply chain and retail planning software
+position:
+  title: AI GTM Engineer, Salesforce
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role writes and hardens prompts, designs AI agent
+      orchestrations and evaluations/guardrails, and defines how
+      AI (Agentforce, Claude) reads and acts on the GTM record.
+      This is directly shaping model behaviour and output quality
+      on LLM/agent components, so it is ai-first.
+  responsibilities:
+  - Design and govern the GTM data model for accounts, leads, contacts, opportunities,
+    competitors, and customers, including AI read/write permissions
+  - Ingest and process emails, transcripts, and seller updates to keep records current
+    in accordance with local regulations
+  - Ensure data quality (deduplication, contact hygiene, ownership, record linkage)
+    where AI depends on it
+  - Build capabilities and actions with clear contracts callable from Salesforce,
+    Claude, and internal applications
+  - Develop event-driven workflows and orchestrations, deterministic and AI-based
+    (e.g. Agentforce, Claude)
+  - Write, review, and harden code, configuration, and prompts; build PoCs, prototypes,
+    and pilots
+  - Define levels of automation, traceability, and human oversight; ensure permissions
+    are respected by integrated systems
+  - Hand over capabilities to the Salesforce Developer team with documentation and
+    tests; guide Salesforce Sales AI technical direction
+  use_cases:
+  - AI-driven sales productivity for GTM sellers using Claude, Salesforce, and the
+    Cortex AI platform
+  - Governed, up-to-date customer and opportunity records that AI agents can read
+    and act on
+  - Automated research, power maps, and competitive insights generated and kept current
+  - Event-driven orchestration of seller workflows with deterministic and AI actions
+  - Data quality and permissioning for trustworthy AI-consumed CRM data
+  skills:
+    genai: [Prompt Engineering, Claude, Agentforce, AI Agents, Guardrails, Semantic
+        Search]
+    ml: []
+    web: [APIs, OAuth]
+    databases: [Snowflake, Knowledge Graphs]
+    data: []
+    cloud: []
+    ops: [DevOps, Salesforce DevOps]
+    languages: [Apex, SQL, Python, TypeScript]
+    domains: []
+    other: [Salesforce, Lightning Web Components, Prompt Builder, Data 360, Sales
+        Cloud, Presales]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12858781'
+  location: Atlanta, USA
+  locations:
+  - Atlanta, USA
+  - London, GBR
+  extracted_at: '2026-12-17T17:43:44.183563'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

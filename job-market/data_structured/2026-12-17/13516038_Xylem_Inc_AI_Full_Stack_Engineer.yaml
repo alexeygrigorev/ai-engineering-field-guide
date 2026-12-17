@@ -1,0 +1,56 @@
+company:
+  name: Xylem Inc.
+  stage: Fortune 500
+  focus: Water technology and solutions
+position:
+  title: AI Full Stack Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role maintains and operates handed-over web,
+      integration, and AI applications under SLA; it does not
+      shape model behaviour itself. LLM patterns (RAG, prompts)
+      are only listed as preferred, and the core work is incident
+      resolution, patching, and minor changes, so it is ai-
+      support.
+  responsibilities:
+  - Triage and resolve application, integration and AI-component incidents against
+    P1-P3 targets and find root causes
+  - Deliver minor changes and enhancements within size-based turnaround of 3 to 10
+    business days
+  - Maintain front ends, APIs, microservices, databases and data pipelines of handed-over
+    applications
+  - Patch dependencies and vulnerabilities; keep authentication, access control and
+    secrets in good order
+  - Keep CI/CD, automated tests, runbooks and documentation current; participate in
+    release planning
+  - Support hypercare for self-served solutions and run knowledge-transfer sessions
+  - Record work in ServiceNow and contribute to problem management and root-cause
+    reviews
+  use_cases:
+  - Maintenance and hypercare of web, integration and AI applications for water solutions
+  - Smart metering, network technologies and analytics for water, electric and gas
+    utilities
+  - Sustainable water usage, conservation and re-use solutions
+  skills:
+    genai: [RAG, Prompt Engineering]
+    ml: []
+    web: [REST APIs, FastAPI, Flask, Django, React, Angular, Vue, Microservices]
+    databases: [PostgreSQL, MongoDB, Redis]
+    data: [Data Pipelines]
+    cloud: [Azure]
+    ops: [Docker, CI/CD, Kubernetes, Terraform]
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: [ITIL, ServiceNow]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13516038'
+  location: Vadodara, IND
+  locations:
+  - Vadodara, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:53:32.779295'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,56 @@
+company:
+  name: SearchApi
+  stage: bootstrapped, profitable
+  focus: Real-time SERP API for structured search engine data
+position:
+  title: AI Search Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer designs retrieval, hybrid search, reranking,
+      and builds search evals (LLM judges, nDCG, recall@k), and
+      may fine-tune embedding and reranking models. This is
+      directly shaping retrieval quality and choosing/ranking
+      models, including LLM rerankers, so ai-first.
+  responsibilities:
+  - 'Design the index architecture: sharding, updates, and tiered storage across RAM,
+    NVMe, SSD, HDD, and object storage'
+  - 'Build the crawler: frontier, prioritization, politeness/robots.txt handling,
+    and recrawl scheduling'
+  - Process raw HTML into clean markdown documents with deduplication, spam and quality
+    filtering
+  - Build hybrid lexical and dense retrieval with reranking for multilingual, conversational
+    agent queries
+  - 'Use link graph signals for ranking: authority, anchor text, host-level quality'
+  - 'Build search quality evals: golden queries, recall@k, nDCG, LLM judges calibrated
+    against human judgment'
+  - Plan versioned embeddings for gradual model migrations
+  - Own cost metrics per million documents and per thousand queries and ship the search,
+    contents, and find-similar API
+  use_cases:
+  - Web search index designed for AI agents
+  - Real-time SERP data delivery via API
+  - Hybrid lexical and dense retrieval for conversational, multilingual agent queries
+  - Serving clean markdown content and highlights for any indexed URL
+  - Find-similar and cost-efficient billion-scale search at scale
+  skills:
+    genai: [Embeddings, RAG, LLMs, Fine-Tuning, Prompt Engineering, LLM Evaluation]
+    ml: [Machine Learning, Quantization, Hugging Face, Model Evaluation]
+    web: [APIs, REST APIs, Ruby on Rails]
+    databases: [Elasticsearch, OpenSearch, Vector Search, Vector Databases, Neo4j]
+    data: [Data Pipelines, Common Crawl]
+    cloud: [AWS]
+    ops: [CI/CD, Docker, Distributed Systems, Monitoring]
+    languages: [Rust, Go, C++, Python]
+    domains: [NLP]
+    other: [Vespa, Tantivy, Lucene, PageRank, MinHash, SimHash, BM25, HNSW, DiskANN,
+      Cross-Encoders, Semantic Search, GitHub, Cursor, ChatGPT, Claude]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12920315'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:22.051664'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

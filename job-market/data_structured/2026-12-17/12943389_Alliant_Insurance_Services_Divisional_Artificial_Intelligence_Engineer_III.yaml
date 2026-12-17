@@ -1,0 +1,56 @@
+company:
+  name: Alliant Insurance Services
+  stage: null
+  focus: Insurance brokerage and employee benefits services
+position:
+  title: Divisional Artificial Intelligence Engineer III
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns model routing and orchestration,
+      tracing/evaluation of LLM behavior, and quality/latency/cost
+      measurements for LLM features — directly shaping LLM system
+      behavior and output quality. LLM components are central, so
+      ai-first.
+  responsibilities:
+  - Own architecture, implementation, and operational health for an AI platform domain
+    such as agent lifecycle and state, sandbox context exchange, model orchestration,
+    or tracing and evaluation
+  - Design services and interfaces supporting long-running tasks across deployments,
+    restarts, retries, inspection, and replay with durability and failure recovery
+  - Establish reusable patterns for context packaging and retrieval across execution
+    environments with clear access, retention, and data movement boundaries
+  - Build and evolve model routing and orchestration capabilities, defining quality,
+    latency, reliability, and cost measurements to guide improvements
+  - Lead technical discovery with product teams, identify common needs, and prioritize
+    platform work
+  - Define domain-level testing, tracing, evaluation, and operational readiness practices;
+    review production signals and lead incident resolution
+  - Produce architecture documentation and migration guidance for platform adoption
+  - Mentor engineers, review designs and code, and contribute to technical planning
+  use_cases:
+  - Internal AI platform powering multiple insurance products
+  - Agent lifecycle and state management with durable long-running task execution
+  - Model routing and orchestration balancing quality, latency, reliability, and cost
+  - Context packaging and retrieval across execution environments
+  - Tracing and evaluation of LLM features in production
+  skills:
+    genai: [LLMs]
+    ml: [Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Observability, Distributed Systems]
+    languages: [TypeScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12943389'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:43:18.804834'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

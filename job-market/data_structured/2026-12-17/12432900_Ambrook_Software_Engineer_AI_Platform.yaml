@@ -1,0 +1,61 @@
+company:
+  name: Ambrook
+  stage: Series B
+  focus: Financial infrastructure for American family-run businesses
+position:
+  title: Software Engineer, AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds platform infrastructure for agentic systems
+      - agent loops, harnesses, sandboxes, evals, tool
+      integrations, agent permissions and observability - which is
+      directly shaping agent behaviour and quality. LLM/agent
+      components are central, so it's ai-first.
+  responsibilities:
+  - Build shared AI platform frameworks, evals, harnesses, sandboxes, tool integrations,
+    and interfaces for building, deploying, and operating agents
+  - Build internal tooling, environments, and workflows for Ambrook's commercial and
+    operational teams
+  - Design safe, auditable tool and data access mechanisms for agents, including permissions
+    and prompt injection defenses
+  - Stand up repeatable agent evaluation systems so teams measure quality before and
+    after changes
+  - 'Add observability to agent runs: tracing, cost, latency, and failure visibility'
+  - Set defaults for how agents get context, permissions, and review, and drive adoption
+    across teams
+  - Own the AI platform and developer experience roadmap and expand shared infrastructure
+    supporting internal workflows and customer-facing agentic features
+  - Enable non-engineering teams to request, deploy, and evaluate agents with minimal
+    help
+  use_cases:
+  - Platform for requesting, deploying, evaluating, and monitoring AI agents
+  - Safe, auditable agent access to tools and data in a financial product
+  - Publishing custom apps or agents shared with customers
+  - Agent tracing, debugging, cost, latency, and reliability management
+  - Coding agents working alongside engineers in the codebase
+  - Internal tooling that removes operational friction for non-engineering teams
+  skills:
+    genai: [LLMs, AI Agents, LLM Evaluation, MCP]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [GCP]
+    ops: []
+    languages: [TypeScript]
+    domains: []
+    other: [Agent Sandboxes]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12432900'
+  location: Denver, USA
+  locations:
+  - Denver, USA
+  - New York, USA
+  - San Francisco, USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:52.092145'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

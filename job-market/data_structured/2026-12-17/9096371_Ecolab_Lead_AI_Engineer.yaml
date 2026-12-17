@@ -1,0 +1,56 @@
+company:
+  name: Ecolab
+  stage: null
+  focus: Water, hygiene, and infection prevention services
+position:
+  title: Lead AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects GenAI systems, designs multi-agent
+      workflows, prompt strategies, and RAG pipelines, directly
+      shaping LLM behavior. It is a hands-on lead designing LLM-
+      powered systems with an explicit LLM/agent component.
+  responsibilities:
+  - Architect enterprise-grade GenAI systems with modular LLM APIs, agent orchestration
+    frameworks, and embedding pipelines
+  - Design and implement autonomous agent workflows with context management, multi-agent
+    coordination, and task delegation
+  - Optimize performance, latency, and accuracy through prompt strategies, retrieval
+    layers, and caching logic
+  - Lead solution reviews, enforce prompt safety and governance, and align with security
+    protocols
+  - Guide engineering pods on GenAI design principles, system reliability, and prompt
+    lifecycle management
+  - Build reusable assets such as SDKs, templates, and shared agent logic
+  - Lead a team of associates with functional and administrative responsibilities
+  use_cases:
+  - Enterprise GenAI applications with LLM APIs, agent orchestration, and embedding
+    retrieval
+  - Autonomous multi-agent workflows with context management and task delegation
+  - Retrieval-augmented generation (RAG) over enterprise data
+  - Production-grade AI services with latency, accuracy, and cost optimization
+  - Reusable AI accelerators, SDKs, and orchestration templates
+  skills:
+    genai: [LLMs, Multi-Agent Systems, Agentic Workflows, Embeddings, Azure OpenAI,
+      Semantic Kernel, LangChain, AutoGen, Function Calling, RAG, MCP, Prompt Engineering,
+      Generative AI, Guardrails]
+    ml: []
+    web: [FastAPI, APIs]
+    databases: [Pinecone, Weaviate, FAISS, Vector Databases]
+    data: []
+    cloud: [Azure, Azure AI Foundry, Azure ML, Copilot Studio, Azure Functions, Azure
+        AI Search]
+    ops: [Docker, Azure DevOps, GitHub, CI/CD, OpenTelemetry, Datadog, Application
+        Insights, Observability, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Azure Container Apps]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '9096371'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:53:55.897385'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

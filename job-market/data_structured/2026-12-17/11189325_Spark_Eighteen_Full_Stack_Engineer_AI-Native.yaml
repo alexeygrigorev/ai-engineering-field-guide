@@ -1,0 +1,50 @@
+company:
+  name: Spark Eighteen
+  stage: null
+  focus: Software services and application development
+position:
+  title: Full Stack Engineer (AI-Native)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The engineer uses AI coding agents (Claude Code, Cursor,
+      Copilot) as tools to build full-stack applications and
+      reviews AI-generated code, but does not shape model
+      behaviour through prompts, retrieval, or agent design - the
+      deliverables are applications, not model output quality. AI
+      is a productivity tool, which is explicitly ai-support.
+  responsibilities:
+  - Build and deliver scalable full-stack applications using AI coding agents
+  - Translate business requirements into technical specifications, data models, and
+    acceptance criteria
+  - Guide AI coding agents and review AI-generated code for correctness, security,
+    and performance
+  - Write test cases, automated tests, and evaluation checks to validate application
+    functionality
+  - Design schemas and optimize SQL queries in relational databases
+  - Deploy applications to the cloud and resolve technical issues across the application
+    lifecycle
+  - Interact with clients, understand business workflows, and demonstrate solutions
+  use_cases:
+  - Scalable full-stack application development
+  - AI-assisted software engineering and code generation
+  - Client solution delivery across global markets
+  skills:
+    genai: [Claude Code, Cursor, GitHub Copilot]
+    ml: []
+    web: [Full-Stack Development, APIs]
+    databases: [Relational Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Distributed Systems, GitHub]
+    languages: [SQL]
+    domains: []
+    other: [Debugging]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11189325'
+  location: New Delhi, IND
+  extracted_at: '2026-12-17T18:05:58.751999'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

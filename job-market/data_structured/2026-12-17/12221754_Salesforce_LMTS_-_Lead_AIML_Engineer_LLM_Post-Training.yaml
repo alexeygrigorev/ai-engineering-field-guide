@@ -1,0 +1,57 @@
+company:
+  name: Salesforce
+  stage: null
+  focus: AI CRM platform with Agentforce enterprise agents
+position:
+  title: LMTS - Lead AI/ML Engineer (LLM Post-Training)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns the complete LLM post-training loop: SFT,
+      LoRA/QLoRA, DPO/RL, evaluation, and data generation for
+      open-weight models, directly shaping model behavior. Since
+      the models shaped are LLMs, this is ai-first.
+  responsibilities:
+  - Train, adapt, and serve open-weight language models for enterprise workflows
+  - 'Own fine-tuning experiments end to end: objectives, SFT and LoRA/QLoRA recipes,
+    checkpoint comparison, failure diagnosis'
+  - Generate high-quality domain training data at scale (synthetic instructions, multi-turn
+    conversations, tool-use trajectories, preference pairs, evaluation cases)
+  - Design and run post-training experiments including DPO, ORPO, GRPO, RLVR, and
+    distillation
+  - 'Design and operate model-quality evaluation: held-out suites, tool-use accuracy,
+    safety regressions, ablations, error analysis'
+  - Build reliable model serving and inference balancing quality, latency, throughput,
+    and reliability
+  - Build integrations between models, tools, and enterprise systems including structured
+    outputs and function calling
+  - Mentor engineers and provide technical guidance across the team
+  use_cases:
+  - Training open-weight LLMs for enterprise workflows (CRM, service, commerce, finance)
+  - Model serving and inference for production enterprise AI
+  - Tool-using and agentic AI applications integrated with enterprise systems
+  - Model quality evaluation and safety for trusted enterprise AI
+  skills:
+    genai: [Fine-Tuning, LoRA, Prompt Engineering, Function Calling, Structured Outputs,
+      RLHF, Distillation]
+    ml: [PyTorch, Transformers, Model Training, Reinforcement Learning, Model Evaluation,
+      Quantization]
+    web: []
+    databases: [pgvector]
+    data: []
+    cloud: []
+    ops: [vLLM, DeepSpeed, FSDP, Monitoring, Observability]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12221754'
+  location: Hyderabad, IND
+  locations:
+  - Hyderabad, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:34:55.551196'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,48 @@
+company:
+  name: mama health
+  stage: null
+  focus: Patient intelligence and conversational AI for healthcare
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships LLM-based systems: a
+      conversational agent harness with an MCP server,
+      retrieval/memory systems, evals for AI applications, and
+      voice agents. This is direct shaping of LLM and agent
+      behaviour, so it is ai-first.
+  responsibilities:
+  - Build long-term patient memory systems
+  - Develop Ask AI, a conversational agent harness on top of analytics data, and its
+    MCP server
+  - Build evals for AI applications and use them to decide what ships
+  - Work on insight extraction from data
+  - Build voice agents that make phone calls for patients, e.g. booking doctor visits
+  - Own entire systems end to end from design to production
+  - Collaborate on cross-team projects with Data Science and Patient App teams
+  use_cases:
+  - Long-term patient memory
+  - Conversational AI over patient analytics data
+  - Voice agents that call to book doctor visits for patients
+  - Insight extraction for life-science treatment development
+  - Turning unstructured patient text into structured data
+  skills:
+    genai: [LLMs, MCP, AI Agents, LLM Evaluation, RAG, Conversational AI]
+    ml: [Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: [NLP]
+    other: [Data Extraction, System Design]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12747219'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:39:56.529223'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

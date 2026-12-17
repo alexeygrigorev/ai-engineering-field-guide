@@ -1,0 +1,47 @@
+company:
+  name: Cyberhaven
+  stage: null
+  focus: Data security and protection for the AI-driven enterprise
+position:
+  title: Senior Software Engineer (AI Security)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds backend infrastructure that secures data
+      flowing to and from LLMs, GenAI apps, and agents, but the
+      engineer does not shape model behavior — no prompt design,
+      retrieval, agent flows, or model training/evaluation. They
+      build scalable backend services and API-level integrations
+      around AI platforms, which is plumbing, not shaping.
+  responsibilities:
+  - Design, extend, and optimize large-scale, fault-tolerant backend systems processing
+    billions of events in real time with sub-second latency
+  - Build security capabilities protecting sensitive customer data flowing into and
+    out of LLMs, GenAI applications, AI tools, and agents
+  - Contribute to the architecture and evolution of Cyberhaven's AI Security platform
+  - Solve scaling and distributed systems problems through performance analysis, profiling,
+    and optimization
+  - Build and ship production backend services using Go
+  - Build API-level integrations and connectors with enterprise SaaS and AI platforms
+  - Write secure-by-design, hardened software processing untrusted data
+  - Collaborate with distributed engineering teams across India, Europe, and the US
+  use_cases: []
+  skills:
+    genai: [LLMs, Generative AI, AI Agents]
+    ml: []
+    web: [Microservices, APIs]
+    databases: [BigQuery, Redis, BigTable, Spanner]
+    data: []
+    cloud: [GCP]
+    ops: [Kubernetes, Docker, Etcd, Distributed Systems]
+    languages: [Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12927936'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:55:38.084566'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

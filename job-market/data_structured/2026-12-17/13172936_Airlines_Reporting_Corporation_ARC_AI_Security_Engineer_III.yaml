@@ -1,0 +1,59 @@
+company:
+  name: Airlines Reporting Corporation (ARC)
+  stage: null
+  focus: |-
+    Travel data, distribution services and travel intelligence
+    for the airline industry
+position:
+  title: AI Security Engineer III
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements security controls
+      (guardrails) directly for LLM applications, RAG pipelines,
+      and agentic workflows, and conducts AI red-teaming and
+      adversarial testing that judges model behavior. Designing
+      guardrails and evaluating model output is shaping model
+      behavior with an LLM component, so it is ai-first.
+  responsibilities:
+  - Design, implement and continuously improve security controls for AI/ML systems
+    including LLM-powered applications, RAG pipelines and agentic workflows
+  - Conduct AI-specific threat modeling and risk assessments using frameworks such
+    as MITRE ATLAS, OWASP LLM guidance, NIST AI RMF and CSA AI Controls Matrix
+  - Evaluate GenAI vendors, plugins, browser extensions and embedded AI features for
+    security and privacy risk prior to approval
+  - Monitor for unauthorized shadow AI tool usage using secure web gateway, CASB and
+    EDR telemetry
+  - Partner with data and engineering teams to secure model training and fine-tuning
+    pipelines, model weights and training data
+  - Track emerging AI threat intelligence and regulatory developments and translate
+    them into actionable controls
+  use_cases:
+  - Securing AI and ML systems across the organization against prompt injection, model
+    and data poisoning, and exfiltration
+  - Protecting LLM applications, RAG pipelines and agentic workflows from jailbreak
+    and evasion attempts
+  - Detecting and managing unauthorized shadow AI usage
+  - Governance and risk management for AI adoption in a travel data company
+  skills:
+    genai: [LLMs, RAG, Agentic Workflows, LangChain, Generative AI]
+    ml: [Machine Learning, Neural Networks, Fine-Tuning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [EDR Telemetry, Secure Web Gateway, CASB]
+    languages: []
+    domains: []
+    other: [Threat Modeling, Risk Assessment, Identity and Access Management, MITRE
+        ATLAS, OWASP Top 10 for LLM Applications, NIST AI Risk Management Framework,
+      CISSP, Vendor Risk Assessment, AI Red-Teaming, n8n]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13172936'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:58:39.838312'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

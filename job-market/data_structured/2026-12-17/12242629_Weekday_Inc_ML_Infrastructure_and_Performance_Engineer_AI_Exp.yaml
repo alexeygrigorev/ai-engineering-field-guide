@@ -1,0 +1,62 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing/recruiting firm placing AI engineers for clients
+position:
+  title: ML Infrastructure and Performance Engineer, AI Expert (Remote)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role creates technical tasks, reference solutions, and
+      evaluation rubrics to assess and improve frontier LLM
+      capabilities, and judges AI-generated solutions' correctness
+      and quality — shaping model output quality via evaluation
+      and training data feedback. Since the targets are
+      LLMs/agents (AI training and evaluation for frontier AI
+      systems), it is ai-first.
+  responsibilities:
+  - Design technical tasks covering accelerator kernel development, performance profiling,
+    distributed workload debugging, and high-throughput inference serving
+  - Develop complex and adversarial engineering problems that test advanced AI model
+    capabilities
+  - Create technically sound reference solutions demonstrating ML systems engineering
+    best practices
+  - Evaluate AI-generated solutions for correctness, efficiency, scalability, and
+    applicability
+  - Develop technical guidelines and assessment rubrics for kernel optimization, profiling,
+    distributed systems, and inference performance
+  - Analyze performance bottlenecks across ML infrastructure, compilers, accelerators,
+    and model-serving systems
+  - Provide structured technical feedback to improve AI model capabilities
+  - Collaborate with researchers to maintain quality of AI training and evaluation
+    data
+  use_cases:
+  - Creating and evaluating technical training and assessment tasks for frontier AI
+    models
+  - Improving AI model performance on ML infrastructure and performance engineering
+    problems
+  - Benchmarking and rubric-based evaluation of AI-generated engineering solutions
+  - Accelerator kernel optimization and performance bottleneck analysis for model
+    training and serving
+  skills:
+    genai: [Fine-Tuning]
+    ml: [JAX, PyTorch, XLA, FSDP, Megatron, MaxText, StableHLO, torch.compile, MLIR,
+      Model Evaluation, Quantization, Custom Operators, Sharding, pjit, shard_map,
+      Performance Profiling]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Monitoring, Distributed Systems, Inference]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12242629'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:22.041440'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

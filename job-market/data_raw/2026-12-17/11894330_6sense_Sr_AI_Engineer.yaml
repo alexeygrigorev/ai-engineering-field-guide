@@ -1,0 +1,248 @@
+job_id: 11894330
+title: Sr. AI Engineer
+company: 6sense
+location: USA
+remote: true
+work_type: FULL_TIME
+description: |
+  Our Mission:
+
+  6sense's mission is to multiply what matters: growth,
+  retention, and efficiency.  We envision a future where
+  companies, teams and people reach their full potential.
+
+  Our People:
+
+  People are the heart and soul of 6sense. We serve with
+  passion and purpose. We live by our Being 6sense values of
+  Win as One Team, Stay Curious, Do The Right Thing, Own the
+  Outcome, and Create Belonging.  Every 6sensor plays a part
+  in deﬁning the future of our industry-leading technology.
+  6sense is a place where difference-makers roll up their
+  sleeves, take risks, act with integrity, and measure success
+  by the value we create for our customers.  We want 6sense to
+  be the best chapter of your career.
+
+  Senior AI Engineer, Agentic Platform Location: United
+  States, PT or ET
+
+  About the Role
+
+  6sense has agents and an MCP server in production today,
+  used by real customers. This role takes them further by
+  building more capable agents, strengthening the API and tool
+  layer, and expanding an ecosystem that external agents,
+  clients, and partners can connect to.
+
+  You'll work across the full path from a customer's agent to
+  6sense data and actions, including APIs, tools, MCP,
+  orchestration, context, evaluation, and security.
+
+  6sense is working to become the default Contextual
+  Intelligence layer for B2B, and agents and MCP are how that
+  context reaches customers, partners, and their AI tools.
+  You'll partner closely with the team building contextual
+  intelligence, write production Python daily, own multi-month
+  projects, support the teams and customers who depend on
+  these systems, and keep the platform current as the agent
+  tooling landscape evolves.
+
+  What You'll OwnAgents and Orchestration
+
+  - Extend LangGraph orchestrators with typed state, conditional
+    routing, subgraphs, checkpointing, durable execution, and
+    human-in-the-loop workflows.
+  - Select and implement routing, orchestrator-worker, plan-and-
+    execute, reflection, and multi-agent handoff patterns
+    based on business needs.
+  - Run agents headless through API-first and MCP-first
+    architectures across in-app, chat, workflow, and partner
+    surfaces from a shared core.
+  - Build and maintain reusable components for state management,
+    memory, tool-calling, and agent-to-agent delegation with
+    scoped permissions.
+
+  APIs, Tools, and MCP
+
+  - Evolve the APIs and tools agents use to access 6sense data
+    and take action for both human and LLM consumers.
+  - Optimize tool design for agent success, including naming,
+    descriptions, schemas, response formats, error handling,
+    and token efficiency.
+  - Re-design and scale the MCP layer for production workloads,
+    including concurrency, per-tenant quotas, latency budgets,
+    caching, graceful degradation, backward compatibility, and
+    adoption of emerging MCP capabilities.
+  - Onboard external MCP clients, AI assistants, agent
+    platforms, and partners. Develop integration guides and
+    reference clients and define trust boundaries for third-
+    party MCP server integrations.
+  - Strengthen platform reliability through idempotency,
+    retries, rate limits, permissions, spend controls, and
+    standards for tool contracts, versioning, and discovery.
+
+  Context and Evaluation
+
+  - Partner with the Contextual Intelligence team to expose
+    context through MCP, APIs, and tools, enabling a unified
+    context layer across all customer touchpoints.
+  - Define and enforce contracts around returned data,
+    freshness, provenance, and tenant and user-level access
+    controls.
+  - Improve permission-aware retrieval and grounding through
+    chunking, hybrid search, reranking, citations, context
+    assembly, and memory management within token and latency
+    constraints.
+  - Expand evaluation frameworks using golden datasets, tool-
+    selection accuracy, tool-call accuracy, end-to-end task
+    success metrics, regression testing, release gates, and
+    context quality measurements.
+  - Enhance tracing and usage analytics while reporting on task
+    success rates, tool-call precision, groundedness, latency,
+    and cost efficiency.
+
+  Security, Privacy, and Trust
+
+  - Make security a first-class consideration across every tool,
+    API, agent, and MCP change.
+  - Review your own and teammates' work for vulnerabilities and
+    security risks.
+  - Enforce tenant isolation and user-level authorization for
+    all requests while maintaining short-lived, scoped
+    credentials.
+  - Protect against prompt injection, tool poisoning, excessive
+    agent autonomy, and data leakage through outputs, traces,
+    and logs.
+  - Establish runtime guardrails around steps, tokens, execution
+    time, and spend.
+
+  Customers and Engineering Excellence
+
+  - Investigate and resolve customer-reported issues across
+    agents, tools, models, and downstream systems.
+  - Participate in customer and partner technical discussions
+    and support enablement teams through guidance,
+    demonstrations, and documentation.
+  - Write design documents, evaluate trade-offs, conduct code
+    reviews, mentor engineers, and participate in on-call and
+    incident response rotations.
+  - Stay current with developments in MCP, agent frameworks, and
+    model capabilities, prototyping promising technologies and
+    sharing evidence-based recommendations.
+
+  What You'll Bring
+
+  - 5+ years of experience building and operating production
+    software systems, with strong distributed systems
+    fundamentals including idempotency, fault tolerance,
+    backpressure, and failure recovery.
+  - 2+ years of experience building production LLM-powered
+    systems, including customer-facing agents.
+  - Strong Python development skills and production experience
+    with LangGraph or a comparable orchestration framework.
+  - Experience designing APIs and tool interfaces for LLM
+    consumers, including schemas, descriptions, error
+    handling, and tool selection optimization. Direct MCP
+    experience is strongly preferred.
+  - Experience scaling customer- or partner-facing platforms,
+    including authentication, rate limiting, versioning, and
+    backward compatibility.
+  - Hands-on experience with retrieval, grounding, and LLM
+    evaluation frameworks.
+  - Experience building multi-tenant, security-sensitive cloud
+    systems (AWS preferred), including authorization
+    boundaries and data leakage prevention.
+  - Proven ability to debug production issues across distributed
+    services and support customers directly or through support
+    and solutions teams.
+  - Demonstrated success leading multi-month, cross-functional
+    initiatives with minimal oversight and strong
+    communication skills across technical and non-technical
+    audiences.
+  - Bachelor's degree in Computer Science, Engineering, or
+    equivalent practical experience.
+
+  Nice to Have
+
+  - Experience building or operating MCP servers in production
+    or contributing to MCP open-source projects.
+  - Experience serving context to agents from signals, entity
+    data, knowledge graphs, or enterprise data platforms.
+  - Experience integrating with external agent platforms, AI
+    assistants, or agent interoperability protocols.
+  - Familiarity with B2B go-to-market platforms, RevTech, CRM
+    systems, or intent-data platforms.
+  - Experience with model routing, caching, cost optimization,
+    and latency optimization.
+  - Experience with Kafka, Snowflake, Databricks, Spark, or
+    similar data platforms.
+
+  What This Role Is Not
+
+  - Not an architect role: You influence technical direction
+    through hands-on engineering, working code, and thoughtful
+    design documentation.
+  - Not an MCP-only role: MCP is one part of a broader platform
+    strategy that includes APIs, tools, orchestration, and
+    agent infrastructure.
+  - Not a greenfield build: These systems already exist in
+    production and support real customers today.
+
+  Base Salary Range: $179,400.00 - $248,120.00. The base
+  salary range represents the anticipated low and high end of
+  the base salary range for this position. Actual salaries may
+  vary and may be above or below the range based on various
+  factors, including but not limited to work location and
+  experience. The base salary is one component of 6sense’s
+  total compensation package for this position. Other
+  compensation may include a bonus program or commission plan,
+  and stock options if approved by 6sense’s board. In
+  addition, 6sense provides a variety of benefits, including
+  generous health insurance coverage, life, and disability
+  insurance, a 401K employer matching program, paid holidays,
+  self-care days, and paid time off (PTO). #Li-remote
+
+  Notice of Collection and Use of Personal Information for
+  California Residents: California Recruitment Privacy Notice
+  and Policy
+
+  Our Benefits:
+
+  Full-time employees can take advantage of health coverage,
+  paid parental leave, generous paid time-off and holidays,
+  quarterly self-care days off, and stock options. We’ll make
+  sure you have the equipment and support you need to work and
+  connect with your teams, at home or in one of our oﬃces.
+
+  We have a growth mindset culture that is represented in all
+  that we do, from onboarding through to numerous learning and
+  development initiatives including access to our LinkedIn
+  Learning platform. Employee well-being is also top of mind
+  for us. We host quarterly wellness education sessions to
+  encourage self care and personal growth. From wellness days
+  to ERG-hosted events, we celebrate and energize all 6sense
+  employees and their backgrounds.
+
+  Equal Opportunity Employer:
+
+  6sense is an Equal Employment Opportunity and Affirmative
+  Action Employers. Qualified applicants will receive
+  consideration for employment without regard to race, color,
+  religion, sex, sexual orientation, gender perception or
+  identity, national origin, age, marital status, protected
+  veteran status, or disability status. If you require
+  reasonable accommodation in completing this application,
+  interviewing, completing any pre-employment testing, or
+  otherwise participating in the employee selection process,
+  please direct your inquiries to jobs@6sense.com.
+
+  We are aware of recruiting impersonation attempts that are
+  not affiliated with 6sense in any way. All email
+  communications from 6sense will originate from the
+  @6sense.com domain. We will not initially contact you via
+  text message and will never request payments. If you are
+  uncertain whether you have been contacted by an official
+  6sense employee, reach out to jobs@6sense.com
+posted_date: 2026-10-26
+url: "https://www.builtinla.com/job/sr-software-engineer/11894330"
+source: Built In

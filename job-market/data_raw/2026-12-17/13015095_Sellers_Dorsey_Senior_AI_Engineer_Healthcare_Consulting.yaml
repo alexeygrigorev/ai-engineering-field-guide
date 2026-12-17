@@ -1,0 +1,235 @@
+job_id: 13015095
+title: Senior AI Engineer (Healthcare Consulting)
+company: Sellers Dorsey
+location: USA
+remote: true
+work_type: FULL_TIME
+description: |
+  About Sellers Dorsey
+
+  Sellers Dorsey is a healthcare impact strategy firm focused
+  on improving care access, quality, and outcomes for our
+  nation’s most vulnerable populations. We work with
+  providers, managed care organizations, state entities, and
+  others, to design, implement, fund, and optimize sustainable
+  programs that deliver maximum impact to underserved
+  communities. Built on decades of experience in Medicaid, our
+  team includes former state Medicaid directors, healthcare
+  policy experts, health plan execs, and hospital leaders who
+  know how to navigate the complexities of the system and find
+  creative, impactful solutions that drive the greatest impact
+  for the individuals and communities that need it most.
+
+  About the Role
+
+  Sellers Dorsey is seeking a Senior AI Engineer who will
+  design, build, and secure the AI agents and AI-powered
+  capabilities that Sellers Dorsey staff use across the firm.
+  As the Senior AI Engineer, you will work across Product and
+  Technology and with business departments to turn agentic AI
+  into dependable tools: agents that triage, investigate, and
+  draft, and capabilities that answer questions from the
+  firm's own work and data with permissions and audit
+  enforced. You will work with both frontier models and
+  locally hosted models, choosing each by task, cost, and data
+  sensitivity, and expands an agent's autonomy only as
+  evaluation evidence supports it. Success is measured by AI
+  capabilities that are secure, accurate, adopted, and trusted
+  by the people who use them.
+
+  Key Responsibilities
+
+  1- Agent and AI Application Architecture:
+
+  - Design and build agents and AI applications in the firm's
+    Azure environment on frontier model APIs (e.g., Claude,
+    OpenAI) and comparable frameworks.
+  - Deploy, evaluate, and operate local and open-weight models
+    alongside frontier models, routing each task by quality,
+    latency, cost, and data sensitivity.
+  - Configure memory, context management, tool use, and fallback
+    routing, and build tool integrations through Model Context
+    Protocol servers behind a policy-controlled gateway.
+  - Favor the simplest architecture that meets the need, and
+    remove moving parts rather than add them.
+
+  2- Retrieval and Knowledge Grounding:
+
+  - Build retrieval-augmented generation over the firm's
+    documents, data, and internal systems, using vector and
+    hybrid search (e.g., Azure AI Search, pgvector).
+  - Require every answer to cite its source, and strip claims a
+    source does not support.
+  - Partner with data engineering on document extraction,
+    metadata, and freshness, and with analytics on certified
+    metric definitions the AI selects rather than writes.
+
+  3- Evaluation and Quality Gates:
+
+  - Build evaluation sets with practitioners: real questions,
+    each with a verified answer and the source it should come
+    from.
+  - Score retrieval and generation separately, compare models on
+    the same evaluation sets, and document failure modes as
+    findings.
+  - Define the evidence gates and structured output contracts
+    that govern when an agent's autonomy expands. 20%
+
+  4- AI Security and Guardrails:
+
+  - Resolve each user's permissions before any model call, so a
+    model never decides what a user may see.
+  - Build agents read-only by default, route every write through
+    explicit human approval, and keep immutable audit trails.
+  - Treat external content as untrusted data, defend against
+    prompt injection and the other OWASP Top 10 for LLM
+    Applications risks, and keep PHI and secrets out of model
+    context, prompts, and logs.
+  - Partner with Security and GRC on system boundaries, tool
+    risk tiers, and approval policy before go-live.
+
+  5- Firm-Wide Agentic Adoption:
+
+  - Extend proven agent patterns from Product and Technology to
+    departments such as HR, Legal, Accounting, and client
+    delivery.
+  - Build reusable skills, templates, and reference
+    implementations that engineers and AI enablement staff
+    apply across the firm.
+  - Track model and agent framework developments, and bring
+    proven practices into the team.
+  - Instrument agents and AI capabilities to capture their own
+    proof points and success metrics, including adoption,
+    accuracy, time saved, cost, and drift.
+  - Partner with AI enablement to assess repetitive, predictable
+    work surfaced in department discovery as agent candidates,
+    and prioritize it with them.
+
+  Key Qualifications
+
+  Education and Certifications:
+
+  - Bachelor's Degree in Computer Science, Software Engineering,
+    Data Science, or a related field.
+  - Microsoft Azure certification (e.g., Azure AI Engineer
+    Associate or Azure Solutions Architect Expert).
+  - Security or identity certification relevant to cloud and
+    secrets management.
+
+  Professional Experience:
+
+  - 6+ years of professional software, data, or machine learning
+    engineering, including 2+ years of recent hands-on work
+    building applications with large language models or
+    agents.
+  - Production experience with retrieval-augmented generation,
+    tool use, and structured outputs on frontier model APIs.
+  - Hands-on experience running and evaluating local or open-
+    weight models alongside frontier models.
+  - Experience designing evaluations for LLM systems and using
+    the results to decide what ships.
+  - Strong secure-engineering practice: secrets management,
+    least-privilege identity, and treating external content as
+    untrusted input.
+  - Hands-on experience with agentic coding tools (e.g., Claude
+    Code, OpenAI Codex, Cursor) strongly preferred.
+  - Experience with Model Context Protocol and agent frameworks
+    (e.g., Claude Agent SDK, OpenAI Agents SDK, LangGraph).
+  - Azure experience: Container Apps, Key Vault, Entra ID
+    managed identities, and Azure Monitor.
+  - Healthcare or another regulated environment (HIPAA, HITRUST,
+    SOC 2) preferred.
+  - Public work preferred: agent projects, open-source
+    contributions, or writing on agentic systems.
+
+  Critical Professional related Technical Skills:
+
+  - Advanced proficiency with frontier models and APIs (e.g.,
+    Claude, OpenAI), applied in line with firm AI governance
+    policies.
+  - Local model serving (e.g., Ollama, vLLM, llama.cpp) and
+    quantization trade-offs.
+  - Python, APIs, JSON schemas, and structured-output
+    validation.
+  - Agent architecture: tool calling, orchestration, memory,
+    context, and model routing.
+  - Retrieval: embeddings, chunking, vector and hybrid search,
+    and reranking.
+  - Git and GitHub, including GitHub Actions; OWASP Top 10 and
+    OWASP Top 10 for LLM Applications.
+
+  Other Requirements:
+
+  - Sound judgment with confidential and sensitive information;
+    strict adherence to HIPAA, data-handling, and firm AI
+    governance policies, including keeping PHI out of
+    unapproved tools.
+  - Prefer simple designs, reason critically about trade-offs,
+    and sequence an agent's capability deliberately.
+  - Explain agent behavior, limits, and risk plainly to any
+    audience.
+
+  Applicants must be authorized to work in the United States.
+  Sellers Dorsey does not sponsor employment visas at this
+  time. Employment with Sellers Dorsey is contingent upon
+  successful completion of a background check.
+
+  Compensation & Benefits
+
+  The anticipated salary range for candidates is $116,000/year
+  in our lowest geographic market range to up to
+  $160,000/year. The final pay offered to a successful
+  candidate will be dependent on several factors that may
+  include but are not limited to the type and years of
+  experience within the job, the type of years and experience
+  within the industry, the candidate’s education, and the
+  candidate’s market location. Typically, candidates are not
+  hired near the top of the range and compensation decisions
+  are made based upon Sellers Dorsey’s Total Compensation
+  Policies & Guidelines. The successful candidate will also be
+  eligible to participate in our annual Corporate Incentive
+  Plan (CIP) that can range to up to 10% of annual salary.
+
+  Provided they meet all eligibility requirements under the
+  applicable plan documents, the successful candidate (and
+  their eligible dependents) will be eligible to enroll in
+  group healthcare plans that offer medical, dental, and
+  vision and for insurance plans offering short term
+  disability, long term disability, and basic life. Employees
+  are also able to enroll in Sellers Dorsey’s 401k plan
+  provided they meet plan requirements. Sellers Dorsey offers
+  a Flexible Time Off that allows employees to use what they
+  need. Additionally, we offer 16 paid holidays throughout the
+  calendar year, paid time off for qualifying medical leave,
+  and up to 12 weeks of combined paid parental and bonding
+  leave. The foregoing benefits and paid time off, including
+  an employee’s eligibility therefore, will be controlled by
+  applicable plan documents and Sellers Dorsey policy.
+
+  This is intended to provide a general description of
+  benefits and other compensation and is not a substitute for
+  applicable plan documents or company policies.
+
+  Sellers Dorsey is an Equal Employment/Affirmative Action
+  employer. We do not discriminate in hiring on the basis of
+  sex, gender identity, sexual orientation, race, color,
+  religious creed, national origin, physical or mental
+  disability, protected Veteran status, or any other
+  characteristic protected by federal, state, or local law.
+
+  If you need a reasonable accommodation for any part of the
+  employment process, please contact us by email at
+  HumanResources@sellersdorsey.com and let us know the nature
+  of your request and your contact information. Requests for
+  accommodation will be considered on a case-by-case basis.
+  Please note that only inquiries concerning a request for
+  reasonable accommodation will be responded to from this
+  e-mail address.
+
+  Sellers Dorsey maintains a Drug-Free workplace.
+industries:
+  - Healthtech
+  - Kids + Family
+posted_date: 2026-12-09
+url: "https://www.builtinla.com/job/senior-ai-engineer-healthcare-consulting/13015095"
+source: Built In

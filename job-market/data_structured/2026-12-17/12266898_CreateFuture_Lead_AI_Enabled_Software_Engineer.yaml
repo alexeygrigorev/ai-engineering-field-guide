@@ -1,0 +1,60 @@
+company:
+  name: CreateFuture
+  stage: null
+  focus: AI-native digital product consulting for enterprise clients
+position:
+  title: Lead AI Enabled Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds generative AI capabilities on
+      Amazon Bedrock, including RAG Knowledge Bases, agent
+      orchestration, guardrails, model selection, and evaluation
+      approach — all directly shaping model behaviour and output
+      quality. It also applies context engineering and agentic
+      workflows hands-on, confirming ai-first.
+  responsibilities:
+  - Lead technical delivery of application features and systems using AI-assisted
+    engineering, owning the technical approach from design through delivery
+  - Build generative AI capabilities on Amazon Bedrock, including foundation model
+    selection and advising clients on platform and model choices
+  - Design AI agent orchestration and workflows, and Knowledge Bases for retrieval-augmented
+    generation using Bedrock Agents or AgentCore
+  - Set the team's approach for AI evaluation, observability and guardrails using
+    tools such as Amazon Bedrock Guardrails and model evaluation
+  - Own application architecture, modular design, data/state/persistence, API and
+    service-integration engineering
+  - Practise context engineering through prompts, skills, tools and harnesses, optimising
+    agentic workflows at team and engagement level
+  - Act as senior technical voice with client stakeholders, advising on architecture,
+    quality, risk and engineering trade-offs
+  - Lead, coach and grow engineers, including Seniors, and contribute to hiring and
+    capability building
+  use_cases:
+  - AI-native products and platforms built for enterprise clients
+  - Client advisory on AI platform and model selection balancing cost, latency, quality
+    and data governance
+  - Retrieval-augmented knowledge systems via Bedrock Knowledge Bases
+  - Agentic application workflows using Bedrock Agents and AgentCore
+  - Production application architecture and delivery across digital products and services
+  skills:
+    genai: [RAG, Guardrails, Agentic Workflows, Prompt Engineering, Context Engineering,
+      LLM Evaluation]
+    ml: []
+    web: [APIs, Microservices]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock, AWS]
+    ops: [CI/CD, Observability]
+    languages: [Java, Kotlin, .NET]
+    domains: []
+    other: [Test-Driven Development, Spec-Driven Development]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12266898'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:30:59.021954'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

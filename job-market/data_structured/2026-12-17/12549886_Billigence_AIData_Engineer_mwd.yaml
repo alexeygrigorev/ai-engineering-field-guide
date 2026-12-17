@@ -1,0 +1,50 @@
+company:
+  name: Billigence
+  stage: null
+  focus: Boutique data and analytics consultancy
+position:
+  title: AI/Data Engineer (m/w/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and runs Gemini-based document extraction,
+      including prompt and context design, structured output, and
+      builds evaluation with ground truth and regression tests as
+      prompts/models change — directly shaping LLM output quality,
+      so ai-first.
+  responsibilities:
+  - Model and secure data in BigQuery, including access controls for sensitive data
+  - Design and run AI-based document extraction for invoices, financial assessment
+    notices and forms
+  - Build evaluation against ground truth and maintain it as prompts and models change
+  - Deliver the application layer and pipelines on Cloud Run, Pub/Sub and Workflows
+  - Provision infrastructure as code, set up CI/CD, and implement security controls
+    for a regulated environment
+  - Set up monitoring and logging for stable operation
+  - Run workshops with the client's tax department and write documentation
+  use_cases:
+  - Automated extraction of invoices, financial assessment notices and forms
+  - AI-driven document processing for a finance/tax department
+  - Secure data foundation for sensitive financial data in a regulated environment
+  skills:
+    genai: [Gemini, Prompt Engineering, Structured Outputs, LLM Evaluation]
+    ml: []
+    web: [Streamlit]
+    databases: [BigQuery]
+    data: [Dataform, Kafka]
+    cloud: [Vertex AI, GCP, Cloud Run, Pub/Sub]
+    ops: [Terraform, CI/CD, Cloud Build, GitHub Actions, GitLab CI, Monitoring]
+    languages: [SQL, Python, English]
+    domains: []
+    other: [Cloud KMS, VPC Service Controls, Identity-Aware Proxy, Workload Identity
+        Federation, Row-Level Security, Policy Tags, Intelligent Document Processing,
+      Workflows]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12549886'
+  location: DEU
+  remote: true
+  extracted_at: '2026-12-17T17:39:09.764040'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

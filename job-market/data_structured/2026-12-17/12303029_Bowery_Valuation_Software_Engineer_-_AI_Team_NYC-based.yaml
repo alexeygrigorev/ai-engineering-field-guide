@@ -1,0 +1,49 @@
+company:
+  name: Bowery Valuation
+  stage: post-Series B, VC-backed
+  focus: Commercial real estate appraisal technology
+position:
+  title: Software Engineer - AI Team (NYC-based)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer builds LLM-backed features themselves: prompt
+      design, RAG, structured outputs, and evals with testing and
+      monitoring for output quality. That is direct shaping of LLM
+      behaviour, so the role is ai-first; AI coding tools are used
+      as accelerators but the deliverable includes AI features
+      they design.
+  responsibilities:
+  - Design, build, and ship features end to end across the appraisal platform and
+    AI-powered workflows, from data extraction to narrative generation
+  - Work directly with appraisers and Ops to understand problems and make product
+    decisions
+  - Use AI coding tools like Claude Code and Codex daily and help shape team usage
+  - Build LLM-backed features with evaluation, testing, and monitoring
+  - Own infrastructure and deployments on AWS, including CI/CD, Terraform, and Docker
+  - Maintain a high bar on system design, code review, testing, and observability
+  use_cases:
+  - Automating commercial real estate appraisal workflows
+  - Data extraction and analysis from fragmented sources
+  - AI-generated narrative report writing for appraisals
+  - Freeing appraisers to focus on judgment, comparables, and compliance
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Structured Outputs, LLM Evaluation, Claude
+        Code, Codex]
+    ml: []
+    web: [React, NestJS]
+    databases: [MongoDB, PostgreSQL]
+    data: []
+    cloud: [AWS]
+    ops: [Docker, Terraform, GitHub Actions, CI/CD, Monitoring]
+    languages: [TypeScript, JavaScript, Node.js]
+    domains: []
+    other: [System Design, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12303029'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:31:51.246079'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

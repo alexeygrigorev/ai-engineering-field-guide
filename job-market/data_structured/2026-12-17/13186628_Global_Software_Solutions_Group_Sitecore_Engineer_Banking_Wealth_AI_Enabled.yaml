@@ -1,0 +1,58 @@
+company:
+  name: Global Software Solutions Group
+  stage: null
+  focus: IT services and digital delivery for banking clients
+position:
+  title: Sitecore Engineer (Banking & Wealth, AI Enabled)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core role is Sitecore web development; AI appears as
+      configuring Sitecore's built-in AI features, integrating
+      Azure OpenAI as a service, and using GitHub Copilot as a
+      coding assistant. The engineer does not write prompts,
+      design retrieval, or otherwise shape model behavior or
+      output quality themselves.
+  responsibilities:
+  - Design, develop and maintain Sitecore websites and components using ASP.NET, C#,
+    MVC and SQL
+  - Define Sitecore templates, layouts, renderings and components following Helix
+    architecture principles
+  - Implement custom rules, personalization and content targeting for retail banking
+    and wealth customer journeys
+  - Customize and extend Sitecore content APIs including GraphQL and Experience Edge
+    for mobile apps and partner platforms
+  - Build and support headless implementations using Sitecore JSS and Next.js
+  - 'Configure and integrate Sitecore AI features: AI-assisted content generation,
+    Brand Kits, and AI-driven personalization via Sitecore Personalize and CDP'
+  - Use AI coding assistants such as GitHub Copilot to improve delivery speed, code
+    quality and test coverage
+  - Deploy and support Sitecore in scaled multi-environment setups on Azure with containers
+    and CI/CD pipelines
+  - Present technical ideas and solution options to senior and executive stakeholders
+  use_cases:
+  - Customer-facing banking and wealth management web platform
+  - Personalized retail banking and wealth customer journeys
+  - Headless content delivery to mobile apps and partner platforms
+  - AI-assisted content generation and optimization for the bank's digital channels
+  skills:
+    genai: [Azure OpenAI]
+    ml: []
+    web: [ASP.NET, MVC, GraphQL, Next.js, Headless Architecture, Sitecore, Sitecore
+        JSS]
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: [CI/CD]
+    languages: [C#, SQL]
+    domains: []
+    other: [Helix Architecture, Personalization, Sitecore Personalize, Sitecore CDP,
+      A/B Testing, GitHub Copilot, Agile, Scrum, Banking, Wealth Management]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13186628'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:59:02.040450'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

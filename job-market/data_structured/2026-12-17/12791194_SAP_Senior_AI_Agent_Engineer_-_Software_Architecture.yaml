@@ -1,0 +1,57 @@
+company:
+  name: SAP
+  stage: null
+  focus: Enterprise software for field service and asset management
+position:
+  title: Senior AI Agent Engineer - Software Architecture & Operations (f/m/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents directly —
+      orchestration, tool use, lifecycle management, agent
+      testing, evaluation, and guardrails (approval boundaries,
+      sandboxing, auditability) — which is shaping model behavior
+      via agent flows. It also builds autonomous engineering
+      agents, an LLM/agent component, so it is ai-first.
+  responsibilities:
+  - Design and build AI agents and integrate them into the SaaS product and engineering
+    workflows
+  - Define secure, scalable cloud deployment patterns including agent lifecycle management,
+    sandboxing, and access control
+  - Build agent-ready APIs, backend microservices, and integrations using Java, Spring,
+    and TypeScript on Kubernetes and Istio
+  - Build and operate autonomous engineering agents that analyze logs, metrics, and
+    APIs within defined approval limits
+  - Validate architectures through proofs of concept and guide adoption with product
+    and engineering teams
+  - Implement agent testing, evaluation, monitoring, and auditable execution; optimize
+    performance, cost, security, and reliability
+  - Provide technical mentorship, lead architecture discussions, and evaluate emerging
+    agent technologies
+  use_cases:
+  - Agent-driven development and operations for engineering workflows
+  - Autonomous engineering agents that analyze logs, metrics, and APIs with approval
+    limits
+  - Scheduling and management of field service jobs and technicians
+  - Agent-enabled services within a cloud-native SaaS platform
+  skills:
+    genai: [AI Agents, Agentic Workflows, Tool Use, MCP, Context Engineering, LLM
+        Evaluation]
+    ml: []
+    web: [Spring Boot, Microservices, REST APIs]
+    databases: [PostgreSQL, Elasticsearch, OpenSearch]
+    data: [Kafka]
+    cloud: [AWS, Azure, GCP]
+    ops: [Docker, Kubernetes, Istio, Linux, Git, Maven, CI/CD, Grafana, Prometheus,
+      MLOps]
+    languages: [Java, TypeScript, Python]
+    domains: []
+    other: [Agile, Distributed Systems, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12791194'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:43:03.814110'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

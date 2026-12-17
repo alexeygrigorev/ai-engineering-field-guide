@@ -1,0 +1,62 @@
+company:
+  name: Lifted, an Upwork Company
+  stage: null
+  focus: Freelance talent platform for enterprise contracts
+position:
+  title: '#143508 - Senior Salesforce AI Integration Engineer / Architect (Agentforce,
+    Apex, Data Cloud)'
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent architectures, prompt templates,
+      MCP/A2A integration patterns, and guardrails for autonomous
+      AI agents interacting with Salesforce Agentforce — directly
+      shaping LLM/agent behavior and orchestration. No model
+      training involved, so ai-first rather than ml-first.
+  responsibilities:
+  - Architect end-to-end integrations connecting an in-house AI co-worker to Salesforce
+    Agentforce environments
+  - Define integration patterns (REST APIs, MCP, Agent-to-Agent) based on volume,
+    latency, and data sensitivity
+  - Design modular agent structures with governance limits and specialized micro-agents
+    instead of monolithic reasoning engines
+  - Establish trust filters, secure authentication boundaries, and data exposure guardrails
+    for agent execution
+  - Build agentic tools by wrapping backend processes in Invocable Apex, Salesforce
+    Flows, and custom prompt templates
+  - Perform hands-on Apex and SOQL refactoring, trigger consolidation, async dispatcher
+    patterns, and Data Cloud data modeling
+  - Troubleshoot performance in high-volume Salesforce orgs, including row-lock contention
+    and governor-limit failures
+  - Author Architectural Decision Records mapping requirements to technical constraints
+    and trade-offs
+  use_cases:
+  - Autonomous AI co-worker operating across the corporate Salesforce ecosystem
+  - Agentforce-driven enterprise automation bridging internal data platforms with
+    Salesforce
+  - Agent orchestration with multi-step tool calls and semantic routing
+  - High-volume enterprise data synchronization across distributed cloud systems
+  - Secure, governed agent execution protecting sensitive corporate data
+  skills:
+    genai: [Prompt Engineering, LLMs, AI Agents, Agentic Workflows, MCP, Agent-to-Agent
+        Integrations]
+    ml: []
+    web: [REST APIs, gRPC, Event-Driven Architecture]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Distributed Systems]
+    languages: []
+    domains: []
+    other: [Salesforce Apex, SOQL, Salesforce Flows, Invocable Apex, Visualforce,
+      Salesforce Agentforce, Salesforce Data Cloud, Salesforce Pub/Sub API, Salesforce
+        Connect, MuleSoft, Architectural Decision Records]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12793801'
+  location: Hyderabad, IND
+  remote: true
+  extracted_at: '2026-12-17T17:41:09.926385'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

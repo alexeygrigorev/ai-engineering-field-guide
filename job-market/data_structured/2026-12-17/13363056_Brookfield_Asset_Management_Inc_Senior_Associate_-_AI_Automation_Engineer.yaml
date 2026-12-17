@@ -1,0 +1,52 @@
+company:
+  name: Brookfield Asset Management Inc.
+  stage: null
+  focus: Alternative asset management and enterprise automation
+position:
+  title: Senior Associate - AI Automation Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent-based systems, RAG pipelines, and
+      function-calling patterns using LangChain/LangGraph etc.,
+      directly shaping LLM behavior, so it is ai-first. It
+      explicitly excludes model training, but design/evaluation of
+      agentic LLM systems is shaping.
+  responsibilities:
+  - Design and implement AI-driven automation workflows leveraging LLMs through Azure
+    AI Foundry and Azure ML model catalog
+  - Build agent-based systems using orchestration frameworks such as LangChain, LangGraph,
+    Semantic Kernel, and AutoGen
+  - Implement tool-using agents, RAG pipelines, and structured function-calling patterns
+  - Design integration layers for enterprise systems including APIs, databases, and
+    workflow platforms
+  - Deploy and manage production LLM-powered applications on Azure with CI/CD and
+    Docker containerization
+  - Implement evaluation and monitoring approaches to ensure quality and consistency
+    of AI outputs
+  - Partner with RPA engineers, AI/Data Science teams, IT, and Security to embed and
+    govern AI automation
+  use_cases:
+  - Enterprise business automation combining RPA and agentic AI
+  - LLM-powered agents integrated into enterprise workflows
+  - Retrieval-augmented and tool-using agents for intelligent decision layers in automation
+  skills:
+    genai: [LLMs, LangChain, LangGraph, Semantic Kernel, AutoGen, AI Agents, RAG,
+      Function Calling, Agentic Workflows]
+    ml: []
+    web: [REST APIs, APIs]
+    databases: []
+    data: []
+    cloud: [Azure, Azure AI Foundry, Azure ML]
+    ops: [CI/CD, Docker, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13363056'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:49:51.236313'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

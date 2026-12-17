@@ -1,0 +1,59 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: |-
+    Legal, tax, accounting, compliance, and media information
+    services
+position:
+  title: Automation and AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs LangGraph agentic workflows, builds end-to-
+      end RAG pipelines, and debugs agent behaviour
+      (hallucination, retrieval degradation), directly shaping LLM
+      model output quality. It also involves guardrails and
+      evaluation of RAG accuracy.
+  responsibilities:
+  - Implement LangGraph agentic workflows on AWS AgentCore including state graphs,
+    tool orchestration, conditional routing, and error recovery
+  - 'Build custom RAG pipelines end-to-end: chunking strategy, embeddings, vector
+    retrieval, and accuracy evaluation'
+  - Contribute to rapid POC delivery alongside the Architect and Lead
+  - Write production-grade Python with FastAPI, Pydantic, testing, and error handling
+  - Build low-code automations with Microsoft Copilot Studio and Power Automate where
+    appropriate
+  - 'Own production components: monitor, debug, optimise, and iterate'
+  - 'Debug agent failures independently: context issues, tool errors, hallucination,
+    and retrieval degradation'
+  - Mentor Associate Developers through code reviews and pair programming
+  use_cases:
+  - Agentic AI workflows with state graphs, tool orchestration, and error recovery
+  - RAG pipelines for document retrieval and answer accuracy
+  - Low-code business automations via Copilot Studio and Power Automate
+  - LLM-powered query and insight patterns such as NL-to-SQL
+  - Document intelligence with OCR and layout-aware chunking
+  skills:
+    genai: [LangGraph, LangChain, RAG, Agentic Workflows, AI Agents, MCP, Embeddings,
+      Guardrails, OpenAI API, Anthropic API, Gemini, Llama, Claude Code, GitHub Copilot,
+      Cursor, Copilot Studio, Fine-Tuning]
+    ml: []
+    web: [FastAPI]
+    databases: [SQL, Snowflake, Pinecone, Chroma, OpenSearch, FAISS, Vector Databases]
+    data: []
+    cloud: [AWS, AWS Bedrock, GCP, Azure]
+    ops: [Power Automate]
+    languages: [Python, Pydantic]
+    domains: []
+    other: [Salesforce, SAP HANA, Cline]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13691396'
+  location: Hyderabad, IND
+  locations:
+  - Hyderabad, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T18:03:33.332510'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

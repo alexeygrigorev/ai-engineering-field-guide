@@ -1,0 +1,63 @@
+company:
+  name: Synthesized
+  stage: null
+  focus: Enterprise test data provisioning for SAP
+position:
+  title: Senior SAP Engineer (AI & Integrations)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly designs prompt and context engineering,
+      retrieval/grounding on structured metadata, agentic
+      workflows, agent tooling (MCP servers), guardrails, and
+      evaluation of AI-driven features — directly shaping LLM
+      behavior for a product. This is a hands-on product
+      engineering IC role.
+  responsibilities:
+  - Build SAP connectivity and metadata-driven logic to discover tables, relationships
+    and dependencies for business processes
+  - Develop SAP test data extraction, subsetting, masking and provisioning preserving
+    business and referential integrity
+  - Build AI-driven SAP features such as plain-language-to-test-data, intelligent
+    data discovery, and agentic provisioning workflows
+  - Combine LLMs with authoritative SAP system metadata and build agent tooling (MCP
+    servers, APIs) with guardrails and auditability
+  - Evaluate SAP's AI stack (BTP, AI Core, Generative AI Hub, Joule) and build evaluation
+    approaches for AI features
+  - Build and maintain integrations with SAP ecosystem platforms and design versioned
+    APIs and connectors for partners
+  - Build comprehensive automated test coverage including unit, integration and end-to-end
+    tests across SAP releases
+  - Turn customer scenarios and PoC learnings into product requirements and support
+    complex technical escalations
+  use_cases:
+  - Provisioning secure, production-realistic SAP test data with business and referential
+    integrity
+  - Turning plain-language business process or test case descriptions into the SAP
+    data they need
+  - Agentic planning and execution of test data provisioning
+  - Intelligent SAP data discovery grounded on customer system metadata
+  - Integrations with SAP test automation and ALM platforms in customer landscapes
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Function Calling, Agentic Workflows, MCP,
+      Guardrails, LLM Evaluation]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: [Data Masking]
+    cloud: [SAP AI Core, Generative AI Hub]
+    ops: [CI/CD, GitHub Actions, Jenkins]
+    languages: [Python, Java, Go, SQL]
+    domains: []
+    other: [ABAP, OData, SAP BTP, Joule, HANA SQL, CDS Views, SAP Integration Suite,
+      Tricentis Tosca, UiPath, Worksoft, CBTA, SAP Cloud ALM, Solution Manager, SuccessFactors,
+      Ariba, ABAP Unit, ABAP Test Cockpit, RFC, IDoc, SAP DDIC, abapGit, SAP TDMS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13066652'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:47:54.886453'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,52 @@
+company:
+  name: F5
+  stage: null
+  focus: Application security and delivery, SaaS app delivery
+position:
+  title: Senior Software Engineer, Salesforce & AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds production agents, designs RAG pipelines,
+      applies prompt engineering, model selection, fine-tuning,
+      and builds evals and guardrails—directly shaping LLM
+      behavior. LLM/agent components dominate the AI work, so it
+      is ai-first.
+  responsibilities:
+  - Build secure, high-performance Salesforce solutions with Apex, LWC, Flow, and
+    Platform Events
+  - Design and orchestrate production AI agents with planning, tool calling, memory,
+    and evaluation
+  - Build RAG pipelines to ground AI in customer, partner, and product data
+  - Build REST and event-driven integrations with Oracle CPQ, ERP, licensing, and
+    data platforms
+  - Build supporting cloud services on AWS and own CI/CD pipelines
+  - Mentor engineers and guide product managers on feasibility and architecture
+  - Deliver AI use cases for deal registration, guided selling, quotes, and case summaries
+  use_cases:
+  - Deal registration and guided selling for sellers and partners
+  - Quotes, renewals, and quote-to-cash with CPQ and ERP
+  - Partner enablement and incentives on PRM and Experience Cloud portals
+  - Case summaries and support workflows in Service Cloud
+  - Data quality and reconciliation across CRM and downstream systems
+  skills:
+    genai: [AI Agents, Agentic Workflows, Prompt Engineering, Structured Outputs,
+      Fine-Tuning, RAG, Embeddings, MCP, LLM Evaluation, Guardrails, LangChain]
+    ml: []
+    web: [LWC, APIs, OAuth]
+    databases: [Vector Search, Snowflake]
+    data: []
+    cloud: [AWS, AWS Lambda, API Gateway, IAM]
+    ops: [LLMOps, CI/CD, GitHub Actions, GitLab CI, Azure DevOps, Monitoring]
+    languages: [Python, TypeScript, Java]
+    domains: []
+    other: [Salesforce, Apex, Salesforce DX, Agentforce, Salesforce Einstein, MuleSoft,
+      Event-Driven Architecture, Salesforce Data Cloud, SOQL]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12340648'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:31:51.987718'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

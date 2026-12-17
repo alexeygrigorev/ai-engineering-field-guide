@@ -1,0 +1,210 @@
+job_id: 13225137
+title: AI Engineer
+company: Synthlane Technologies
+location: Gurugram, IND
+remote: true
+work_type: FULL_TIME
+company_size: 20 Employees
+description: |
+  Gurugram or Remote · Contract-to-hire · 3–5 years
+
+
+
+  AI Engineer  Agent Execution Platform · Digital
+  Manufacturing Agents
+
+
+
+  We are hiring an AI Engineer to build production agents that
+  plan, act inside real systems and check their own results,
+  for a global pharmaceutical manufacturing client.
+
+   Opportunity Snapshot
+
+  - Client: a confidential global life sciences company
+  - Work arrangement: Gurugram or remote
+  - Engagement: Contract-to-hire. You start on a full-time
+    contract, with a path to a permanent role with the client
+  - Contract duration: To be confirmed
+  - Seniority: AI Engineer, 3 to 5 years of experience, in a
+    small, fast team inside a large, regulated enterprise
+
+   About the Role
+
+  The first wave of enterprise AI produced assistants that
+  answer questions. We are building the next one: agents that
+  do the work. They plan, act inside real systems, check their
+  own results, and run as fleets alongside the people who make
+  and supply medicines.
+
+
+
+  We’re looking for an AI Engineer with 3 to 5 years of
+  experience who wants to build at the front edge of this
+  space. You have shipped agents that execute, not just
+  advise. You care about harness design, context budgets and
+  evals, and you learn fast from what breaks. You read the
+  release notes the day they land and have a working prototype
+  by the end of the week.
+
+
+
+  This is a hands-on builder role inside a small, fast team
+  that operates like a startup within a large, regulated
+  enterprise. You will help build a single-loop agent
+  architecture, a shared library of skills and MCP tools, a
+  knowledge graph the agents reason over, and the evaluation
+  and control plane that makes it safe to let them act.
+
+   What You’ll Do
+
+  - Build on a single-loop architecture. Design agents around
+    one model-driven loop (gather context, act, verify,
+    repeat) with tools, skills and subagents, instead of hand-
+    wired orchestration graphs. Know when extra structure
+    earns its place and when it only adds failure modes.
+  - Engineer the harness. Build production agents on the Claude
+    Agent SDK and Claude Code: subagents, hooks, permissions,
+    sessions, memory, context compaction, prompt caching and
+    structured outputs. Treat tokens as a budget and drive
+    cost and latency down without losing quality.
+  - Ship agents that execute. Move agents from recommending to
+    doing: writing to systems of record, running code in
+    sandboxes, operating browsers and applications, and
+    closing out multi-step workflows end to end, with
+    approvals, rollback and audit trails built in.
+  - Run agent fleets. Design for many agents working in parallel
+    and over long horizons: headless and scheduled runs, task
+    hand-offs, shared state, identity and access per agent,
+    spend and concurrency caps, and fleet-level observability.
+  - Design multi-agent systems. Decide how work is split between
+    an orchestrator and specialist subagents, how context is
+    isolated or shared, and how agents verify each other’s
+    output.
+  - Author skills and MCP servers. Package domain know-how as
+    versioned skill files (SKILL.md, scripts, references) with
+    progressive disclosure, and expose enterprise systems
+    through well-designed MCP servers with proper auth,
+    scoping and governance. Build them once so every team can
+    reuse them.
+  - Build the knowledge layer. Model the manufacturing domain as
+    an ontology and knowledge graph (sites, lines, batches,
+    equipment, deviations, procedures and how they relate) so
+    agents ground their reasoning in consistent, trusted
+    meaning instead of raw documents alone.
+  - Make evals the development loop. Build task-based eval
+    suites, trajectory and outcome graders, LLM-as-judge
+    scorers and regression gates in CI. Feed production traces
+    back into the eval set so quality is measured, not
+    asserted.
+  - Choose the right model and hardware for the job. Route work
+    across model tiers by difficulty, cost and latency.
+    Understand the inference stack underneath (cloud model
+    platforms, accelerators, open-weight serving, on-site and
+    edge constraints) well enough to make sound deployment
+    calls.
+  - Engineer for a regulated environment. Work with security,
+    quality and compliance to meet requirements for access
+    control, data governance, validation, human oversight and
+    auditability without slowing delivery to a crawl.
+  - Scout and translate. Track what the frontier labs and the
+    open-source community release, test it quickly, and bring
+    what matters into the platform. Retire what has been
+    superseded, including your own work.
+
+   Core Requirements
+
+  - 3 to 5 years of software engineering experience, with at
+    least 1 to 2 years building LLM or agent applications.
+  - At least one LLM or agent system shipped to production,
+    ideally one where the agent takes actions in live systems,
+    not only generates text.
+  - Hands-on experience with the Claude Agent SDK and Claude
+    Code, or an equivalent harness you can compare it to in
+    detail: the agent loop, tool design, subagents, hooks,
+    permissions, session and context management.
+  - Practical multi-agent experience: orchestration patterns,
+    context isolation, parallelism, failure recovery, and a
+    clear view of when a single agent is the better answer.
+  - Skill authoring and MCP server development, including tool
+    descriptions that models use correctly, authentication,
+    and versioning.
+  - Eval engineering: designing datasets and graders, running
+    offline and online evaluation, tracing with OpenTelemetry-
+    style tooling, and using results to drive decisions.
+  - Context engineering as a discipline: retrieval, memory,
+    compaction, caching and token economics.
+  - Working knowledge of knowledge graphs and ontology design,
+    and of graph-backed retrieval alongside vector and keyword
+    search.
+  - Strong software engineering: Python and TypeScript, testing,
+    CI/CD, code review, containers and cloud. You write code
+    other people are glad to maintain.
+
+   Platform & Data Foundations
+
+  - Knowledge graphs and ontology. Entity and relationship
+    modelling, graph databases, entity resolution, and keeping
+    a semantic layer aligned with how the business actually
+    works.
+  - Data engineering and quality. Pipelines, lakehouse and
+    warehouse platforms, validation, lineage and freshness
+    checks, so agents act on data that can be trusted.
+  - Agent operations. Deployment, sandboxing, secrets, identity,
+    cost tracking, monitoring and incident response for agents
+    running at scale.
+  - Model and inference infrastructure. Enterprise model
+    platforms such as Amazon Bedrock, Azure AI Foundry or
+    Vertex AI; rate limits, throughput and capacity planning;
+    awareness of accelerator and serving trade-offs.
+
+   Nice to Have
+
+  - Experience with other agent frameworks (LangGraph, OpenAI
+    Agents SDK, Google ADK, AutoGen, CrewAI) and a reasoned
+    view of their trade-offs.
+  - Computer-use and browser agents in production.
+  - Fine-tuning, distillation or self-hosted open-weight model
+    serving.
+  - Agent-to-agent protocols and agent identity standards.
+  - Background in manufacturing, supply chain or another GxP-
+    regulated domain.
+  - Open-source contributions, published skills or MCP servers,
+    technical writing or talks.
+  - Time at a startup or in a zero-to-one product team.
+
+   What Makes You a Fit
+
+  - Startup mindset. You bias to shipping, work comfortably with
+    ambiguity, and would rather show a working agent than a
+    slide about one.
+  - Current by habit. You know what shipped last week across the
+    major labs and tooling, and you can separate what matters
+    from the noise.
+  - Proof over promises. You care why an agent behaved the way
+    it did and you build the evals to show it.
+  - Growth mindset. You learn quickly from senior engineers and
+    code review, and you raise your own bar.
+  - Clear communicator. You can explain a design to an engineer,
+    a site lead and a quality reviewer, and turn a vague
+    problem into a shipped system.
+  - Ownership. You take an idea from whiteboard to production
+    and stay with it once it is live.
+
+   Interested?
+
+  If you want to build agents that do real work in regulated
+  manufacturing, we would love to hear from you. Apply to
+  discuss the opportunity.
+
+
+
+  This is a remote position.
+industries:
+  - Artificial Intelligence
+  - Information Technology
+  - Software
+  - Cybersecurity
+posted_date: 2026-12-13
+url: "https://builtin.com/job/ai-engineer/13225137"
+source: Built In

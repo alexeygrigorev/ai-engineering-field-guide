@@ -1,0 +1,48 @@
+company:
+  name: Jade Global
+  stage: null
+  focus: IT services and consulting
+position:
+  title: Crew AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM agent orchestration with
+      CrewAI/LangChain, writes prompts, builds RAG, and implements
+      MCP interfaces — all directly shaping LLM behavior, so it is
+      ai-first.
+  responsibilities:
+  - Design, develop, and maintain multi-agent solutions using CrewAI and other LLM
+    orchestration frameworks
+  - Implement Model Context Protocol (MCP) servers and interfaces for interoperability
+    between AI components
+  - Build production-ready agent-based solutions translating business requirements
+    into technical implementations
+  - Develop RAG pipelines using vector databases and embeddings
+  - Write and refine prompts and integrate LLM APIs (OpenAI, Anthropic, Mistral)
+  - Build Python services with async programming and API integration
+  use_cases:
+  - Production multi-agent automation solutions
+  - Simulation and AI component interoperability via MCP
+  - Retrieval-augmented knowledge retrieval using vector stores
+  - LLM-powered business process automation
+  skills:
+    genai: [CrewAI, LangChain, AutoGen, Semantic Kernel, LLMs, Prompt Engineering,
+      MCP, Embeddings, RAG, OpenAI API, Anthropic API, Mistral]
+    ml: []
+    web: [Node.js, CSS, HTML, React]
+    databases: [Pinecone, FAISS, Chroma, DynamoDB]
+    data: []
+    cloud: [Azure, AWS]
+    ops: [Git]
+    languages: [Python, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12856917'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:43:51.791718'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

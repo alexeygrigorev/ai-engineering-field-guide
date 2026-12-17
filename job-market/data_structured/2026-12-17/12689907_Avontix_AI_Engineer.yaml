@@ -1,0 +1,61 @@
+company:
+  name: Avontix
+  stage: null
+  focus: |-
+    Revenue cycle management solutions for surgical healthcare
+    organizations
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements NLP solutions for claim
+      interpretation and document analysis, and the requirements
+      name LLMs and transformers as experience, so the person
+      shapes model output quality with an LLM/NLP component.
+      Classical ML tasks (claim prediction, anomaly detection) are
+      also present, and roles spanning both LLM and classical ML
+      are classified ai-first.
+  responsibilities:
+  - Design and implement ML models for healthcare revenue cycle applications such
+    as claim prediction, anomaly detection, and outcome forecasting
+  - Develop NLP solutions for healthcare document analysis, claim interpretation,
+    and compliance classification
+  - Engineer production-grade ML pipelines with versioning, retraining, and A/B testing
+    capabilities
+  - Implement MLOps practices including model monitoring, performance tracking, and
+    automated retraining
+  - Work with large healthcare datasets handling preprocessing, feature engineering,
+    and missing/imbalanced data
+  - Implement healthcare-compliant data pipelines maintaining HIPAA privacy and security
+    standards
+  - Monitor model performance in production, diagnose drift, and implement remediation
+    strategies
+  - Document model architecture, training procedures, and deployment runbooks
+  use_cases:
+  - Healthcare claim prediction
+  - Anomaly detection in revenue cycle data
+  - Outcome forecasting for healthcare revenue cycle
+  - Healthcare document analysis and claim interpretation
+  - Compliance classification of healthcare claims
+  - Automated retraining and drift remediation for production models
+  skills:
+    genai: [LLMs]
+    ml: [Anomaly Detection, Feature Engineering, Model Training, Transformers, Model
+        Evaluation]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: [SageMaker, Azure ML, Vertex AI]
+    ops: [MLOps, Model Monitoring, Model Deployment]
+    languages: []
+    domains: [NLP]
+    other: [A/B Testing, Responsible AI, HIPAA Compliance, Model Explainability]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12689907'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:38:30.277133'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

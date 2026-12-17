@@ -1,0 +1,50 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Senior Golang Engineer – Gen AI Platforms
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role involves understanding fine-tuning methodologies,
+      RAG architectures, JIT context retrieval, LLM evaluation at
+      scale, and building enterprise GenAI platforms — clearly
+      shaping LLM behaviour and retrieval. It is an LLM-centric
+      platform engineering role.
+  responsibilities:
+  - Build scaled, robust services and platforms centred around generative AI, including
+    CLIs, SDKs and runtimes
+  - Lead the 0-1 build of foundational enterprise-grade AI platforms and products
+  - Design highly reliable, secure distributed systems with developer and user experience
+    at the center
+  - Define strategic technical direction for Generative AI across the bank
+  - Iterate and scale Generative AI products to handle massive throughput for internal
+    customers
+  - Drive technical alignment across multiple engineering organizations to deliver
+    cohesive AI capabilities
+  use_cases:
+  - Enterprise generative AI platforms and products at global bank scale
+  - Internal developer tooling for GenAI (CLIs, SDKs, runtimes)
+  - AI experimentation infrastructure with control planes and sandboxing
+  - Large-scale vector stores and semantic search for retrieval
+  - AI safety and guardrail implementations
+  skills:
+    genai: [LLMs, Anthropic API, Gemini, Fine-Tuning, RAG, Guardrails]
+    ml: [Machine Learning]
+    web: [Microservices, React, REST APIs, gRPC, WebSockets, OAuth]
+    databases: [MongoDB, Redis, Vector Stores]
+    data: [ETL, Data Pipelines]
+    cloud: [AWS S3, OpenShift]
+    ops: [Kubernetes, GitOps, CI/CD, Prometheus, Grafana, ELK Stack]
+    languages: [Go, TypeScript, Python]
+    domains: []
+    other: [AI Safety]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12327779'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:38:48.199165'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

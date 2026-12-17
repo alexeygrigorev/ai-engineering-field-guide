@@ -1,0 +1,57 @@
+company:
+  name: Hitachi
+  stage: null
+  focus: Energy technology products and services
+position:
+  title: AI Platform Observability & Reliability Engineer - AICC
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role designs and operates observability/monitoring
+      infrastructure for AI platforms (metrics, logs, tracing,
+      SLIs/SLOs, incident management). It monitors model behavior
+      but does not shape model outputs via prompts, retrieval
+      design, or training — the deliverable is reliability and
+      capacity, not model behavior, so it is ai-support.
+  responsibilities:
+  - Define and maintain observability architecture, standards, and monitoring frameworks
+    for AI platforms, agents, APIs, Kubernetes environments, GPU workloads, and data
+    pipelines
+  - Design and implement centralized monitoring covering metrics, logs, traces, dashboards,
+    distributed tracing, and alerting
+  - Establish AI-specific observability for latency, token consumption, model performance,
+    agent execution, GPU consumption, and inference workloads
+  - Define and govern SLIs, SLOs, reliability targets, and alerting frameworks for
+    production AI services
+  - Support incident management, root-cause analysis, and post-incident reviews
+  - Implement observability and reliability controls via Infrastructure-as-Code and
+    CI/CD pipelines
+  - Develop capacity planning and performance optimization strategies
+  - Collaborate with AI Platform Operations, Architecture, Security, FinOps, and Product
+    teams
+  use_cases:
+  - Monitoring availability, performance, and reliability of enterprise AI platforms
+  - Tracking LLM inference, token consumption, and GPU utilization
+  - Observing agent execution and tool utilization
+  - Cost monitoring for AI services and infrastructure
+  - Capacity planning and incident management for production AI services
+  skills:
+    genai: [LLMs, RAG]
+    ml: []
+    web: [APIs]
+    databases: [Vector Search]
+    data: []
+    cloud: [Azure Monitor, Azure, Azure AI Foundry]
+    ops: [OpenTelemetry, Prometheus, Grafana, Monitoring, Kubernetes, Terraform, Infrastructure
+        as Code, CI/CD, Azure DevOps, GitHub Actions]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12625912'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:44.353015'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

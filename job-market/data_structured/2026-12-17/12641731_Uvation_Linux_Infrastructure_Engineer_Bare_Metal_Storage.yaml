@@ -1,0 +1,54 @@
+company:
+  name: Uvation
+  stage: null
+  focus: Data center and AI factory infrastructure services
+position:
+  title: Linux Infrastructure Engineer (Bare Metal, Storage & AI Factory Infrastructure)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role deploys, hosts, and operates GPU, storage, and
+      networking infrastructure for AI workloads, but never shapes
+      model behavior — no prompting, RAG design, training, or
+      evals. It explicitly separates itself from DevOps and
+      focuses on capacity and reliability, which is ai-support.
+  responsibilities:
+  - Design, deploy, operate, and troubleshoot large-scale enterprise Linux infrastructure
+  - Manage bare metal server provisioning, lifecycle, and hardware (BIOS/UEFI, RAID,
+    firmware, IPMI, NICs)
+  - Deploy and operate BMaaS platforms and GPU clusters for AI/ML and HPC workloads
+  - Manage NVIDIA GPU infrastructure including provisioning, monitoring, and performance
+    optimization
+  - Administer enterprise storage systems including Ceph clusters and high-performance
+    AI storage platforms
+  - Design and troubleshoot high-performance data center networking (RDMA, RoCE, spine-leaf)
+  - Support mission-critical production environments with HA, disaster recovery, and
+    incident/capacity management
+  - Automate operations with Bash and Python scripting and maintain runbooks and SOPs
+  use_cases:
+  - GPU-accelerated AI training and HPC clusters
+  - Bare Metal as a Service platforms
+  - AI Factory and AI-ready infrastructure platforms
+  - High-performance enterprise storage for AI data pipelines
+  - Mission-critical production Linux environments
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: [Redis, MongoDB]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Linux, CUDA, Ceph, Kubernetes, Ansible, Prometheus, Grafana, OpenTelemetry,
+      Monitoring, Docker]
+    languages: [Python, Bash]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12641731'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:52:04.366238'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,63 @@
+company:
+  name: PwC
+  stage: null
+  focus: Professional services and risk advisory
+position:
+  title: Fraud Analytics- AI Engineer - Senior Associate
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role applies Python, data science, and BI tooling to
+      fraud detection and reporting, using AI tools as part of the
+      analysis but the description gives no evidence of shaping
+      model behaviour through prompts, retrieval, training, or
+      evals. "Evaluating AI-generated findings" is advisory
+      judgment for clients, not feeding back into model
+      development. This is consulting analytics work that consumes
+      AI outputs, so it is ai-support.
+  responsibilities:
+  - Develop Python-based AI and data science solutions to analyze fraud signals and
+    support detection and monitoring workflows
+  - Design data architectures and analytical pipelines for fraud data, assessing data
+    quality for alert management, BI, and reporting
+  - Build dashboards and visualizations with BIRT and Business Intelligence Development
+    Studio to communicate fraud trends
+  - Evaluate AI-generated findings alongside human judgment, testing analytical approaches
+    and documenting limitations
+  - Interpret business data, industry trends, and macroeconomic indicators to develop
+    client recommendations on fraud patterns
+  - Manage assigned analytics workstreams, translating ambiguous client questions
+    into deliverables and business cases
+  - Engage client stakeholders and fraud operations teams, incorporating feedback
+    into reporting and process improvements
+  - Guide junior colleagues in Python analysis and visualization methods and review
+    their work
+  use_cases:
+  - Fraud detection and monitoring
+  - Alert management and investigation support
+  - Fraud trend reporting and business intelligence
+  - Fraud program performance improvement
+  - Risk and regulatory compliance analytics
+  skills:
+    genai: []
+    ml: [AI Models]
+    web: []
+    databases: []
+    data: [Data Architecture]
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Data Science, Business Intelligence, BIRT, Business Intelligence Development
+        Studio, Data Visualization]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12620976'
+  location: Chicago, USA
+  locations:
+  - Chicago, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:42:09.989180'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

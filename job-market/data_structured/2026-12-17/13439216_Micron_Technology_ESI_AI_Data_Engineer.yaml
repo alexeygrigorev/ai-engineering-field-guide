@@ -1,0 +1,59 @@
+company:
+  name: Micron Technology
+  stage: null
+  focus: Memory and storage semiconductor solutions
+position:
+  title: ESI AI Data Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds data pipelines, platforms, and integrations
+      that feed AI/ML and RAG systems designed by others.
+      Supporting RAG with data integration and vector database
+      plumbing is data foundation work, not shaping model
+      behaviour, so it is ai-support.
+  responsibilities:
+  - Design, develop, and maintain scalable data pipelines and ETL/ELT processes integrating
+    structured, semi-structured, and unstructured data
+  - Build and optimize cloud-based data solutions using AWS Glue, Athena, S3, Snowflake,
+    and Databricks
+  - Develop data architectures, data models, and reusable data assets to support analytics,
+    AI/ML, generative AI, and agent-based workflows
+  - Enable AI-ready data integration supporting RAG, vector databases, knowledge graphs,
+    and semantic data models
+  - Implement data quality, validation, monitoring, security, and governance practices
+  - Develop APIs, data connectors, and integration frameworks for data exchange between
+    enterprise systems and AI applications
+  - Support AI proof-of-concepts and production implementations with the necessary
+    data infrastructure and pipelines
+  - Evaluate emerging data technologies and establish data engineering standards and
+    best practices
+  use_cases:
+  - AI-ready data foundations for analytics and machine learning across engineering
+    labs
+  - Generative AI and agent-based workflow enablement in engineering infrastructure
+  - Data integration for engineering, manufacturing, and laboratory operational data
+  - Retrieval-augmented generation backed by vector databases, knowledge graphs, and
+    semantic models
+  - Enterprise data governance and secure trusted data access
+  skills:
+    genai: [RAG, Generative AI, Agentic Workflows]
+    ml: [Machine Learning]
+    web: [APIs]
+    databases: [Snowflake, Vector Databases, NoSQL, Relational Databases, Amazon Neptune]
+    data: [ETL, Data Pipelines, Databricks, Knowledge Graphs, Apache Iceberg, Delta
+        Lake, Spark, Data Governance, Data Modeling]
+    cloud: [AWS Glue, Amazon Athena, AWS S3, AWS Lambda, AWS, AWS Bedrock, AWS Step
+        Functions, AWS Lake Formation]
+    ops: [CI/CD, Git]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13439216'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:53:21.816025'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

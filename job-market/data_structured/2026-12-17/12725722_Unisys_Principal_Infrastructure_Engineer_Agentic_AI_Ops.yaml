@@ -1,0 +1,61 @@
+company:
+  name: Unisys
+  stage: null
+  focus: IT services and hybrid cloud infrastructure operations
+position:
+  title: Principal Infrastructure Engineer Agentic AI Ops
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships agentic systems into production:
+      designing agent architecture, building agents, prompt and
+      evaluation engineering, and orchestration with tool/function
+      calling. This is directly shaping model behaviour via agents
+      and prompts, with an LLM/agentic component, so it is ai-
+      first.
+  responsibilities:
+  - Own the agent platform and architecture in the client tenant, including Foundry
+    agents, MCP and API connectors, identity, audit, and agent observability
+  - Personally build the Hybrid Cloud and identity agents, including AVD remediation
+    and the Entra ID sync watchdog
+  - 'Design the agent control model with the client: read-only first, pre-approved
+    writes with approval, rollback and evidence'
+  - Build the engineer's assistant in Teams with the squad, starting with CMDB and
+    SolarWinds answers
+  - 'Set the squad''s engineering practice: design reviews, CI/CD for agents, test
+    harnesses, and evaluation of agent accuracy and safety before production'
+  - Report agent effectiveness metrics monthly to the client, including agent-versus-human
+    split, MTTR impact, and incidents closed with no human touch
+  - Reuse existing Unisys agent assets and contribute back to the provider-wide catalogue
+  use_cases:
+  - Automated hybrid cloud and identity incident remediation
+  - Entra ID sync watchdog with detection, pre-approved restart, verification, and
+    incident note generation
+  - Engineer's assistant in Teams for CMDB, SolarWinds, ticket history, and Azure
+    queries
+  - AI-assisted IT operations with read-only and pre-approved write actions
+  - Reducing MTTR and handling incidents with no human touch
+  skills:
+    genai: [Agentic Workflows, MCP, Function Calling, Prompt Engineering, LLM Evaluation,
+      LLMs]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure AI Foundry, Azure OpenAI, Azure, Entra ID]
+    ops: [Windows, Linux, GitHub, CI/CD]
+    languages: [Python]
+    domains: []
+    other: [ServiceNow, SolarWinds, ITSM, Commvault, FortiManager, Zscaler, Microsoft
+        Teams, Hybrid Cloud, AVD]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12725722'
+  location: Park, USA
+  locations:
+  - Park, USA
+  - DLF Cybercity, IND
+  extracted_at: '2026-12-17T17:42:05.037403'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

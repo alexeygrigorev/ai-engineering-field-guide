@@ -1,0 +1,58 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Education, nonprofit, and AI-for-good technology programs
+position:
+  title: Digital Solution Engineer - Cloud & AI Infrastructure
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a technical pre-sales/cloud infrastructure role
+      focused on migration and cloud architecture. AI tooling
+      (GitHub Copilot, Azure Copilot, agentic assessment) is used
+      to accelerate customer transformation, not to shape model
+      behavior, output quality, prompts, retrieval, or evals. The
+      person designs cloud architectures and runs demos/PoCs; no
+      LLM shaping work exists.
+  responsibilities:
+  - Lead Platform Estate modernization and Sovereign Cloud customer engagements for
+    nonprofit customers
+  - Drive technical workshops with live demos, whiteboarding, architecture co-creation,
+    rapid prototyping, and PoCs/pilots
+  - Prove technical solutions and influence solution design to enable customer commitment
+    for deployments
+  - Maintain expertise in cloud migration (Windows, Linux, app workloads), resiliency,
+    security, and compliance
+  - Guide customers through migration and modernization using the 6R strategy, containerization,
+    and Azure-native services
+  - Design secure, scalable, resilient, and sovereign hybrid and cloud-native networking
+    solutions
+  - Apply knowledge of enterprise apps such as SAP, Oracle, and VMware in solution
+    design
+  use_cases:
+  - Cloud migration and modernization of platform estates for nonprofit customers
+  - Sovereign cloud architecture design for compliance and data residency needs
+  - Migration of Windows, Linux, and Oracle workloads to Azure
+  - Hybrid and cloud-native secure networking for business-critical applications
+  - AI-powered infrastructure to accelerate customer transformation
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, AKS, Azure Container Apps, Defender for Cloud, Azure Kubernetes
+        Service]
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12111148'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:02.630636'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

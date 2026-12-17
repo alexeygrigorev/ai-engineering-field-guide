@@ -1,0 +1,56 @@
+company:
+  name: Ultimus Inc.
+  stage: null
+  focus: Fund administration and financial services
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role operationalizes and deploys models that data
+      scientists and AI developers build: pipelines,
+      infrastructure, MLOps, latency and uptime. Nothing indicates
+      the person shapes model behavior through prompts, retrieval,
+      training, or evals, so Step 1 is no -> ai-support.
+  responsibilities:
+  - Architect and scale machine learning pipelines supporting automated workflows
+    across Fund Accounting, Transfer Agency, and Onboarding
+  - Oversee development and deployment of AI infrastructure leveraging enterprise
+    data lakes and cloud platforms
+  - Lead initiatives integrating AI capabilities into legacy systems and financial
+    platforms
+  - Establish MLOps best practices and KPIs tied to system uptime, model latency,
+    and infrastructure efficiency
+  - Mentor junior engineering staff and advise the Managing Director on technical
+    priorities and AI governance
+  use_cases:
+  - Automated fund accounting workflows
+  - Transfer agency process automation
+  - Client onboarding automation
+  - AI integration into legacy financial platforms
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: [Data Pipelines, Data Engineering]
+    cloud: [Cloud Platforms]
+    ops: [MLOps]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12187859'
+  location: Columbus, USA
+  locations:
+  - Columbus, USA
+  - Denver, USA
+  - Cincinnati, USA
+  - New York, USA
+  - Minneapolis, USA
+  - Philadelphia, USA
+  extracted_at: '2026-12-17T17:28:16.055839'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,61 @@
+company:
+  name: Distyl AI
+  stage: null
+  focus: Applied AI technology for enterprise AI-native operations
+position:
+  title: AI Infrastructure Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is cloud/infrastructure delivery: hosting,
+      deploying, and scaling Distyl's AI platform across clouds
+      and on-prem. Agent sandboxing and AI-assisted tooling are
+      infrastructure concerns, not shaping model behaviour via
+      prompts, retrieval, or training. The engineer runs and
+      secures infrastructure that other teams build; no prompt,
+      RAG, or model quality work is done by this person.
+  responsibilities:
+  - Own portable reference architectures across Distyl-hosted, customer VPC, and on-premises
+    deployments with control-plane/data-plane boundaries
+  - Deploy and upgrade the platform with infrastructure as code, Docker, Kubernetes,
+    and CI/CD, supporting private registries, restricted egress, and offline installs
+  - Build provisioning services, controllers, and reusable deployment APIs in Python
+    or Go to automate delivery
+  - Build trust with customers through discovery, production acceptance, and stakeholder
+    communication
+  - Implement network segmentation, data-residency controls, audit trails, SLOs, observability,
+    and disaster recovery; own infrastructure incident resolution
+  - Build and operate tenant isolation, provisioning, quotas, autoscaling, metering,
+    and cost attribution for hosted deployments
+  - Partner with Runtime on agent sandboxing, workload identity, scoped credentials,
+    and resource limits
+  - Set delivery standards, mentor engineers, and build agent-assisted workflows for
+    infrastructure changes
+  use_cases:
+  - Enterprise AI platform deployment across hosted, customer VPC, and on-prem environments
+  - Tenant isolation and multi-tenancy for hosted AI deployments
+  - Agent runtime sandboxing and governance controls
+  - Secure, audited AI operations for regulated enterprise customers
+  - Automated infrastructure provisioning and delivery
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP, IAM]
+    ops: [Docker, Kubernetes, CI/CD, Infrastructure as Code, Monitoring, Observability]
+    languages: [Python, Go]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12885599'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:46:32.445755'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,48 @@
+company:
+  name: Oteemo Inc.
+  stage: null
+  focus: Technology consulting for AI-driven cloud-native DevSecOps
+position:
+  title: Support Engineer II – AI Platform
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a support engineer who triages, reproduces, and
+      fixes issues on an AI platform (LLM routing, RAG quality,
+      agent behavior, MCP). They troubleshoot and debug systems
+      others built rather than shape model behavior via prompts,
+      retrieval design, or training, so it is ai-support.
+  responsibilities:
+  - 'Own Severity 2-4 cases end to end and support Severity 1 incidents: triage, reproduce,
+    find root cause, fix'
+  - Troubleshoot Kubernetes and cloud deployments, LLM routing and provider issues,
+    RAG quality and agent behavior
+  - Debug Admin Portal (FinOps, token allowances, governance, SSO) and MCP integration
+    issues
+  - Help customers with upgrades and patches, file clear bug reports, and write RCAs
+    and KB articles
+  use_cases:
+  - Supporting and maintaining an enterprise AI platform in production
+  - Troubleshooting LLM routing and provider issues
+  - Debugging RAG quality and agent behavior issues
+  - Administering admin portal features like FinOps, token allowances, governance,
+    and SSO
+  skills:
+    genai: [LLMs, RAG, Embeddings, MCP, AI Agents]
+    ml: []
+    web: [REST APIs, OAuth]
+    databases: [MongoDB]
+    data: []
+    cloud: [AWS]
+    ops: [Kubernetes, Linux]
+    languages: [Python, Bash]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12140930'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:28:43.352382'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

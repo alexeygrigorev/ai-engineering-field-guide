@@ -1,0 +1,57 @@
+company:
+  name: Gilead Sciences
+  stage: null
+  focus: |-
+    Biopharmaceutical company developing therapies for HIV,
+    hepatitis, COVID-19 and cancer
+position:
+  title: CRM AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role implements and tunes models for next best action,
+      content recommendation, propensity and engagement scoring -
+      classical ML applied to CRM, with no LLM or agent component
+      anywhere in the description. This is shaping model
+      behaviour/output, so Step 2 applies with only classical ML
+      present.
+  responsibilities:
+  - Build, test and deploy AI and machine-learning features within Veeva Vault CRM
+    for ACE markets
+  - Develop and maintain data flows feeding CRM AI capabilities, ensuring quality,
+    timeliness and traceability of customer and engagement data
+  - Implement and tune models for next best action, content recommendation and field
+    engagement insight in partnership with data scientists
+  - Work within Veeva platform constraints including configuration, validation and
+    release management
+  - Support wider AI tracks of the Next Gen CRM programme, absorbing scope from external
+    consultants
+  - Instrument adoption and performance measurement of CRM AI features
+  - Provide post-implementation support, troubleshooting and root cause analysis for
+    CRM AI capabilities in production
+  - Contribute reusable components and patterns so AI features can be deployed across
+    markets
+  use_cases:
+  - Next best action recommendations for pharmaceutical field teams
+  - Suggested content and content recommendation within CRM
+  - Call planning intelligence and engagement scoring
+  - Customer propensity and segmentation models for commercial pharma
+  skills:
+    genai: []
+    ml: [Machine Learning]
+    web: []
+    databases: []
+    data: [Databricks]
+    cloud: [AWS]
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: [Veeva Vault CRM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12599397'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:50:46.631203'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

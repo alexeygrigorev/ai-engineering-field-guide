@@ -1,0 +1,45 @@
+company:
+  name: FloQast
+  stage: null
+  focus: Accounting close and financial automation software
+position:
+  title: Senior Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/RAG (chunking, embedding,
+      reranking, context engineering) and evaluation for AI agents
+      — clearly shaping LLM output quality. Hence ai-first.
+  responsibilities:
+  - Turn documents into connected, queryable data across FloQast products
+  - Build document processing, retrieval, and context engineering systems powering
+    AI agents and products
+  - Parse, chunk, and embed unstructured documents in production pipelines
+  - Tune retrieval and reranking on real workloads
+  - Build evaluation systems to measure quality of changes
+  - Own and operate systems in production serving 3,000+ tenants
+  - Connect documents, knowledge graphs, and structured data into trusted AI context
+  use_cases:
+  - Document AI for financial data and documents
+  - Turning unstructured documents into connected, queryable data
+  - Retrieval and context supply for AI agents in accounting products
+  - Connecting documents, knowledge graphs, and structured data into trusted AI context
+  skills:
+    genai: [RAG, Embeddings, Context Engineering, AI Agents, LLM Evaluation, Reranking]
+    ml: [Machine Learning]
+    web: []
+    databases: [Knowledge Graphs, Trino, AWS S3]
+    data: [Airflow, Data Pipelines, Iceberg]
+    cloud: [AWS, AWS]
+    ops: [Document AI]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12492065'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:48:30.352289'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

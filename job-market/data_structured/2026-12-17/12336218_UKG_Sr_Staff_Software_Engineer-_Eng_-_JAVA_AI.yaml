@@ -1,0 +1,53 @@
+company:
+  name: UKG
+  stage: null
+  focus: Workforce management and HR/payroll SaaS platform
+position:
+  title: Sr. Staff Software Engineer- Eng - JAVA & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core role is a Java backend engineer building enterprise
+      SaaS. AI appears only as AI-assisted development tools and
+      coding assistants used to improve developer productivity,
+      with no prompt design, RAG, agent product work, or model
+      shaping. Per edge case rules, using AI coding assistants to
+      do engineering work is ai-support.
+  responsibilities:
+  - Design, develop, test, and maintain backend services, APIs, and cloud-native capabilities
+    for the Ready product
+  - Contribute to technology stack evaluation, technical roadmap, and build-versus-buy
+    decisions
+  - Design scalable, resilient software components and contribute to architecture
+    discussions for distributed systems and microservices
+  - Use observability tools to diagnose production issues and drive reliability improvements
+  - Tune application and database performance including query optimization, caching,
+    and concurrency
+  - Apply AI-assisted development tools to improve coding, testing, and developer
+    productivity
+  - Mentor engineers through code reviews, design feedback, and debugging support
+  use_cases:
+  - Enterprise workforce management SaaS (HR, payroll, scheduling)
+  - Backend services and APIs for the Ready product
+  - Production diagnostics and operational excellence
+  - AI-assisted developer workflows and engineering automation
+  skills:
+    genai: [AI Agents, Responsible AI]
+    ml: []
+    web: [REST APIs, Microservices]
+    databases: [Relational Databases]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Kubernetes, Docker, CI/CD, DevOps, Infrastructure as Code, OpenTelemetry,
+      Grafana, Prometheus, Datadog, Observability, Monitoring, Logging]
+    languages: [Java, SQL]
+    domains: []
+    other: [Distributed Systems, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12336218'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:32:00.629085'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

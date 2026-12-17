@@ -1,0 +1,60 @@
+company:
+  name: CloudBees
+  stage: null
+  focus: Enterprise CI/CD and governed software delivery platform
+position:
+  title: Senior Software Engineer - Developer Tool & AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly designs agentic workflows, guardrails,
+      feedback loops and validation for AI agents in software
+      development, and evaluates models/tools based on output
+      quality - that is shaping agent and LLM behaviour, not
+      merely consuming an API. Though it is a developer-tooling
+      role, the deliverable includes making AI-generated work
+      reliable, which is ai-first.
+  responsibilities:
+  - Design, build and operate production software that improves how engineers develop,
+    test, integrate and deliver software
+  - Build developer-facing tools, services, APIs, CLIs and integrations with a focus
+    on usability and useful feedback
+  - Decompose substantial engineering work into problems that humans and AI agents
+    can execute with clear context, constraints and validation
+  - Use higher-order AI automation including agentic workflows, structured planning
+    and automated validation
+  - Review plans, designs and code produced by AI, detecting incorrect implementations,
+    missing edge cases and architectural drift
+  - Improve feedback loops, tools, context and guardrails that make AI-assisted development
+    more reliable and scalable
+  - Evaluate new AI models, tools and techniques based on demonstrated engineering
+    outcomes
+  - Design robust integrations across independently evolving systems including source
+    control, CI/CD, identity and issue tracking
+  use_cases:
+  - Developer tooling and engineering automation for internal CloudBees teams
+  - AI Software Factory automating parts of the software development lifecycle
+  - Human and AI agent collaboration across planning, implementation, testing and
+    review
+  - Reliable AI-assisted software development with guardrails and automated validation
+  - Integrations across CI/CD, source control, identity and build systems
+  skills:
+    genai: [AI Agents, Agentic Workflows, MCP, LangGraph, Function Calling, Context
+        Engineering, LLM Evaluation, Structured Outputs, Guardrails]
+    ml: []
+    web: [APIs, CLI]
+    databases: []
+    data: []
+    cloud: [Cloud Platforms]
+    ops: [CI/CD, Jenkins, Kubernetes, ArgoCD, GitHub, GitLab CI, GitHub Actions]
+    languages: [Go, Python, Java]
+    domains: []
+    other: [Tekton]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13674238'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:52:50.575596'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

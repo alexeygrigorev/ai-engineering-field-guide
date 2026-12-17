@@ -1,0 +1,57 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Cloud and software company; AI infrastructure efficiency
+position:
+  title: Principal Software Engineer, AI Infrastructure - Performance
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role optimizes performance, efficiency, and operations
+      of a GPU fleet and model inference infrastructure, but the
+      person does not shape model behaviour via prompts,
+      retrieval, fine-tuning, or evals. Serving and scaling models
+      built by others is ai-support even though inference engines
+      and GPU clusters are named.
+  responsibilities:
+  - Own design and implementation of complex efficiency improvements for the GPU fleet
+    and model inference, evaluating trade-offs across customer, business, and platform
+    goals
+  - Deliver efficiency initiatives end to end, building hands-on and guiding other
+    engineers through architecture, design, validation, deployment, and operationalization
+  - Build reusable services, tools, and extensible code meeting performance, scalability,
+    resiliency, security, compliance, and cost requirements
+  - Serve as subject-matter expert in full-stack performance analysis and optimization,
+    verification, telemetry, and reliable automation
+  - Partner with engineering teams, customers, and technical leads to align on dependencies
+    and trade-offs and contribute to the long-term technical roadmap
+  - Mentor engineers and contribute to engineering standards and best practices across
+    the team
+  use_cases:
+  - Maximizing efficiency of Microsoft's GPU fleet
+  - End-to-end performance analysis and optimization for inference operations
+  - Fleet operations and product offer design efficiency
+  - Operational data completeness and quality for infrastructure
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Inference, Telemetry]
+    languages: [C, C++, C#, Java, JavaScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12731766'
+  location: Redmond, USA
+  locations:
+  - Redmond, USA
+  - New York, USA
+  - Mountain View, USA
+  extracted_at: '2026-12-17T17:42:15.410043'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,48 @@
+company:
+  name: Linearloop
+  stage: null
+  focus: Custom software development services
+position:
+  title: AI/ML Developer - LL
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role trains, evaluates, and deploys classical ML models
+      (scikit-learn/TensorFlow/PyTorch) with no LLM, prompt, or
+      agent component mentioned. The person shapes model behavior
+      through feature engineering, evaluation, and improvement, so
+      it is ml-first.
+  responsibilities:
+  - Develop and implement machine learning algorithms and models to solve real-world
+    problems
+  - Collaborate with cross-functional teams to gather business requirements and convert
+    them into technical solutions
+  - Perform data collection, preprocessing, feature engineering, and model evaluation
+  - Explore new machine learning techniques and recent AI/ML advancements
+  - Deploy ML models to production and monitor their performance
+  - Continuously improve models based on performance metrics and business needs
+  use_cases:
+  - Solving real-world business problems with machine learning models
+  - Model deployment and production monitoring
+  - Data preprocessing and feature engineering for model training
+  - NLP and Computer Vision use cases
+  skills:
+    genai: []
+    ml: [Machine Learning, scikit-learn, TensorFlow, PyTorch, Feature Engineering,
+      Model Evaluation, Deep Learning, Model Deployment]
+    web: []
+    databases: []
+    data: [Hadoop, Spark, Kafka]
+    cloud: [AWS, Azure, GCP]
+    ops: [Git]
+    languages: [Python]
+    domains: [NLP, Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12952583'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:45:13.660474'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

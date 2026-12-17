@@ -1,0 +1,53 @@
+company:
+  name: The AA
+  stage: null
+  focus: Automotive breakdown and roadside assistance services
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds generative AI and agent-based systems hands-
+      on in production, shaping model outputs and system behaviour
+      end to end, including LLM/agent components. Classical ML
+      (predictive analytics) is also present, but a role spanning
+      both is ai-first.
+  responsibilities:
+  - Design, build, test, deploy and operate scalable AI and ML applications, services
+    and data pipelines using Python
+  - Own technical outcomes from problem definition and evaluation through production
+    deployment, monitoring and continuous improvement
+  - Make pragmatic engineering decisions across model performance, latency, cost,
+    complexity and reliability
+  - Build robust production capability using CI/CD, containerisation, cloud native
+    practices, monitoring and logging
+  - Develop reusable components and engineering patterns, contributing through code
+    reviews and documentation
+  - Embed responsible AI principles including fairness, transparency, privacy, security
+    and human oversight
+  - Collaborate with data scientists, product managers, engineers and business stakeholders
+    on Roadside Operations use cases
+  use_cases:
+  - Predictive analytics for roadside operations
+  - Optimisation and automation of operations
+  - Generative AI applications for business and customer problems
+  - Agent-based systems for roadside support
+  skills:
+    genai: [Generative AI, Agentic Workflows]
+    ml: [Machine Learning, Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [CI/CD, Monitoring, Model Deployment]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13202679'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:49:30.716538'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

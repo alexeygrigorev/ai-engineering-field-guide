@@ -1,0 +1,51 @@
+company:
+  name: Experian
+  stage: null
+  focus: Global data and technology company for credit and analytics
+position:
+  title: Senior Web Engineer (AI Fluent)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The AI involvement is directing and reviewing AI coding
+      agents (Claude Code, Copilot, Cursor) as a development
+      workflow tool — the agents are not the product and no model
+      behavior is shaped by prompts, retrieval, or evals as a
+      deliverable. Per the edge case on rolling out AI coding
+      tools, this is ai-support.
+  responsibilities:
+  - 'Oversee web software end-to-end: develop, deploy, and support it in production'
+  - Direct AI coding agents as the primary implementation method rather than hand-writing
+    code
+  - 'Make architecture decisions: interface and API design, state and service boundaries,
+    versioning, backward compatibility'
+  - Design robust components for uncontrolled environments such as hostile host pages
+    and unfamiliar partner configurations
+  - 'Use AI to generate test suites and regression coverage, then find gaps: adversarial
+    inputs, integration conflicts, edge cases'
+  - Decompose non-trivial features into chunks an agent can complete reliably
+  - Explain what makes prompts produce usable code versus plausible-looking garbage
+  use_cases:
+  - White-labeled embedded components running inside partner applications
+  - Hosted sites carrying a partner's brand
+  - SDKs and component libraries consumed by external teams
+  - Production web software support and maintenance
+  skills:
+    genai: [Claude Code, GitHub Copilot, Cursor]
+    ml: []
+    web: [React, Node.js]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [JavaScript, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12197346'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:29:05.338400'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

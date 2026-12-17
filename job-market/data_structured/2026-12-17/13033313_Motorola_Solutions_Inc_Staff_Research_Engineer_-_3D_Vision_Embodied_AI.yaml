@@ -1,0 +1,53 @@
+company:
+  name: Motorola Solutions, Inc.
+  stage: null
+  focus: Video security and public safety technologies
+position:
+  title: Staff Research Engineer - 3D Vision & Embodied AI
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes classical 3D computer vision and embodied AI
+      models: SLAM, VIO, 3D reconstruction, sensor calibration,
+      and navigation policies trained/evaluated in simulation.
+      There is no LLM or prompt-driven component, so the shaping
+      work is ml-first.
+  responsibilities:
+  - Research and prototype SLAM, Visual-Inertial Odometry, and 3D reconstruction pipelines
+    (3D Gaussian Splatting, neural fields, metric mesh generation)
+  - Develop multi-camera spatial reasoning and cross-view association algorithms to
+    align heterogeneous camera networks in a unified 3D frame, including fisheye distortion
+    modelling
+  - Benchmark embodied perception and autonomous navigation policies in 3D simulation
+    environments and validate sim-to-real on physical hardware rigs
+  - Fuse visual data with onboard telemetry into multimodal spatial perception models
+  - Build reproducible research prototypes and hardware PoCs, and generate patents
+    in 3D vision and embodied AI
+  - Partner with software and edge engineering teams to transition validated prototypes
+    into cloud and edge deployments
+  use_cases:
+  - 3D scene reconstruction and spatial mapping for video security
+  - Distributed multi-camera network alignment and calibration for public safety
+  - Embodied perception and autonomous navigation for robots and sensor rigs
+  - Multi-sensor fusion for unified environmental models
+  skills:
+    genai: []
+    ml: [SLAM, Visual-Inertial Odometry, 3D Reconstruction, 3D Gaussian Splatting,
+      Neural Fields, Multi-View Geometry, Camera Calibration, PyTorch, Deep Learning,
+      Sensor Fusion, Path Planning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [NVIDIA Isaac Sim, Gazebo, Habitat, Unity, Unreal]
+    languages: [Python]
+    domains: [Computer Vision, Robotics, Embodied AI]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13033313'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:45:11.149939'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

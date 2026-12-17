@@ -1,0 +1,52 @@
+company:
+  name: 100ms
+  stage: null
+  focus: |-
+    Real-time voice/video AI infrastructure with healthcare
+    agents
+position:
+  title: AI Engineer – AI Agents (Healthcare)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM agent behaviour through prompting, fine-
+      tuning datasets, retrieval strategies, evaluations, and
+      guardrails for LLM-powered agents. This is clearly ai-first
+      per Steps 1-2.
+  responsibilities:
+  - Build, curate, and maintain agentic workflows and datasets for training and evaluation
+  - Run systematic LLM evaluations, track regressions, and ensure models meet quality
+    bars
+  - Define and implement LLM performance metrics such as correctness, latency, hallucination
+    control, and safety
+  - Experiment with prompting techniques, fine-tuning datasets, retrieval strategies,
+    and model configurations
+  - Develop internal tooling for evaluation, annotation, and iteration cycles
+  - Build automated pipelines for regression checks and model monitoring
+  - Debug complex system behaviours spanning prompts, tools, APIs, and model responses
+  - Tune latency, turn-taking, and conversational naturalness for voice AI systems
+  use_cases:
+  - LLM-powered agents for healthcare patient, provider, and payer interactions
+  - Voice AI agents with latency and turn-taking optimization
+  - Reliable agent behaviour in large-scale production scenarios
+  - Feedback loops that turn real user interactions into model improvements
+  skills:
+    genai: [Agentic Workflows, LLMs, Prompt Engineering, Fine-Tuning, Guardrails,
+      LLM Evaluation, Retrieval]
+    ml: [Model Evaluation, Model Monitoring, Model Training]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [Cloud Environments]
+    ops: []
+    languages: [Python, JavaScript]
+    domains: []
+    other: [Voice AI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12449075'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:36:03.466724'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

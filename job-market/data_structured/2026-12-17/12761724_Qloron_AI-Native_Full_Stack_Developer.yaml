@@ -1,0 +1,45 @@
+company:
+  name: Qloron
+  stage: null
+  focus: Self-service data governance and data quality tools
+position:
+  title: AI-Native Full Stack Developer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role uses AI coding agents (Claude Code, Copilot, Codex)
+      as tools to write full-stack code; the deliverable is
+      software features, not agent/LLM behaviour. Directing and
+      reviewing a coding assistant's output is developer workflow,
+      which is explicitly ai-support.
+  responsibilities:
+  - Build and ship full-stack features using an AI coding agent as the primary coder
+  - Integrate the application with Collibra and Soda through their APIs
+  - Review, test, and correct AI-generated code for reliability and security
+  - Deploy and operate the features you build
+  - Keep the AI agent productive with good instructions, context, and project structure
+  - Show daily incremental working progress to a manager
+  use_cases:
+  - Self-service data quality product taking business users from dataset connection
+    to governance dashboard
+  - Data governance tooling
+  - Third-party integrations with Collibra and Soda
+  skills:
+    genai: [Claude Code, Codex, GitHub Copilot, Agentic Workflows]
+    ml: []
+    web: [FastAPI, React, REST APIs]
+    databases: [SQLAlchemy, Snowflake, PostgreSQL, SQL Server, MySQL]
+    data: [Pandas, Pytest]
+    cloud: []
+    ops: [Docker]
+    languages: [Python, SQL]
+    domains: []
+    other: [Vite, Soda, Collibra, Vitest, Microsoft Entra ID, MSAL]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12761724'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:53:37.668708'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

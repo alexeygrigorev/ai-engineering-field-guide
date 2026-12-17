@@ -1,0 +1,53 @@
+company:
+  name: Major League Soccer, L.L.C.
+  stage: null
+  focus: Professional soccer league operations and fan engagement
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds intelligent agents, multi-step AI workflows,
+      RAG, structured outputs, tool/function calling, and evals
+      for LLM applications - directly shaping model behavior and
+      output quality. LLM/agent components dominate, so it is ai-
+      first.
+  responsibilities:
+  - Design, build, test, and deploy AI-powered applications solving business problems
+  - Develop intelligent agents and multi-step AI workflows using LangGraph, OpenAI
+    Agents SDK, and AWS Strands Agents
+  - Implement RAG, embeddings, and semantic search with pgvector, FAISS, or Pinecone
+  - Build backend services and reusable components for MLS's enterprise AI platform
+  - Build evaluation datasets, automated tests, and feedback loops to measure LLM,
+    agent, retrieval, and tool quality
+  - Implement logging, tracing, and monitoring to diagnose failures and model behavior
+  - Optimize AI applications for quality, latency, and cost
+  - Collaborate with Product, Engineering, and business stakeholders on AI capabilities
+  use_cases:
+  - Intelligent agents for enterprise workflows at a professional sports league
+  - Fan engagement and fan intelligence products
+  - Content and media understanding over soccer video and data
+  - Enterprise AI platform capabilities and reusable tools
+  - AI-assisted software development workflows
+  skills:
+    genai: [Generative AI, LLMs, AI Agents, Agentic Workflows, LangGraph, OpenAI Agents
+        SDK, AWS Strands Agents, MCP, Structured Outputs, Function Calling, OpenAI
+        API, Anthropic API, Gemini, RAG, Embeddings, Semantic Search, Claude Code,
+      Cursor, Codex]
+    ml: []
+    web: [FastAPI]
+    databases: [pgvector, FAISS, Pinecone]
+    data: []
+    cloud: []
+    ops: [Docker]
+    languages: [Python]
+    domains: []
+    other: [Pydantic, APIs]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13175227'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:47:09.886796'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

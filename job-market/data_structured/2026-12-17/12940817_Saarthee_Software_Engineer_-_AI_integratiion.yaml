@@ -1,0 +1,49 @@
+company:
+  name: Saarthee
+  stage: null
+  focus: Strategy, analytics, technology and AI consulting
+position:
+  title: Software Engineer - AI integratiion
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The AI work is integrating existing LLM APIs into backend
+      workflows and handling their outputs with validation,
+      retries, and fallbacks — consuming an API rather than
+      shaping model behaviour through prompts, retrieval, or
+      evals. The core role is backend engineering, with AI
+      exposure explicitly marked as nice-to-have.
+  responsibilities:
+  - Design, build, and scale backend systems and product features used by real customers
+  - Own features end-to-end from requirements through deployment and iteration
+  - Build and maintain REST APIs, microservices, and distributed systems
+  - Ensure systems are scalable, reliable, and performant under high load
+  - Integrate AI/LLM APIs into backend workflows and product features
+  - Build AI-enabled use cases such as automation, recommendations, summarization,
+    or chat flows
+  - Handle AI outputs in production systems with validation, retries, and fallbacks
+  - Debug production issues and contribute to architecture decisions
+  use_cases:
+  - AI-driven automation in product features
+  - Recommendations, summarization, and chat flows
+  - Backend product systems serving real customers
+  - Data pipelines supporting AI features over structured and unstructured data
+  skills:
+    genai: [LLMs, LangChain]
+    ml: []
+    web: [Spring Boot, REST APIs, Microservices]
+    databases: [PostgreSQL, MySQL, MongoDB]
+    data: [Data Pipelines]
+    cloud: [AWS, GCP, Azure]
+    ops: []
+    languages: [Java, Python]
+    domains: []
+    other: [Distributed Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12940817'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:47:26.754222'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

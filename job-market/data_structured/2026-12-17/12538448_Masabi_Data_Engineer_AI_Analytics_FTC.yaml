@@ -1,0 +1,56 @@
+company:
+  name: Masabi
+  stage: null
+  focus: |-
+    Fare payment and mobile ticketing platform for public
+    transport
+position:
+  title: Data Engineer, AI & Analytics (FTC)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role prepares semantic layers, metric definitions and
+      business context for a text-to-SQL AI analytics assistant,
+      and explicitly tests the accuracy of the assistant's answers
+      and validates the queries it generates — that is shaping and
+      evaluating LLM output quality, which makes it ai-first.
+  responsibilities:
+  - Build and own the curated data layer with clearly defined, documented business
+    metrics powering analytics and AI features across Justride
+  - Prepare data for AI products, including semantic layer, metric definitions and
+    business context for the AI analytics assistant
+  - Define metrics that work consistently across transit agencies for like-for-like
+    comparison
+  - Help bring AI-powered analytics into production, validating generated queries
+    so agencies get accurate answers
+  - Work with AI engineers to test the accuracy of the assistant's answers and fix
+    underlying data issues
+  - Build data quality checks, documentation and lineage
+  - Prepare features and datasets for machine learning colleagues
+  - Design clear dashboards and visualisations and improve existing ones
+  use_cases:
+  - Plain-language AI analytics assistant letting transit agencies query their data
+  - Consistent cross-agency performance metrics and insights for transit operators
+  - Curated fare, journey, account and transaction datasets powering AI and analytics
+    products
+  - Machine learning feature and dataset preparation on transit data
+  skills:
+    genai: [Text-to-SQL]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: [dbt, Databricks, Spark, Airflow, Kafka, Data Pipelines, Data Modeling]
+    cloud: [AWS]
+    ops: [Terraform]
+    languages: [SQL, Python, Kotlin, Java]
+    domains: []
+    other: [Data Visualisation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12538448'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:36:30.523441'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

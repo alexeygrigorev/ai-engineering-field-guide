@@ -1,0 +1,62 @@
+company:
+  name: Genesys
+  stage: null
+  focus: AI-powered customer experience orchestration platform
+position:
+  title: AI Platform Engineer (Operations/Governance)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      While the role is operations-heavy, it includes hands-on
+      engineering of AI workflows: building applications on model
+      APIs/SDKs with structured outputs, tool calling, versioned
+      prompts, evaluations, guardrails, and regression tests. This
+      is shaping LLM output quality, so ai-first. Internal teams
+      are not external customers, so not customer-facing.
+  responsibilities:
+  - Monitor availability and health of the enterprise AI tool portfolio, triage degradations
+    using runbooks, and resolve or escalate issues
+  - Execute configuration changes, vendor API updates, and model version changes through
+    documented change procedures with rollback plans
+  - Automate recurring manual work such as health checks, configuration drift checks,
+    license reclamation, and AI skills/plugin publishing pipelines
+  - Administer identity and access (SSO, SCIM, RBAC) for AI tools with least-privilege
+    access, and automate access reviews and audit evidence collection
+  - Turn security and governance requirements into automated checks and alerts for
+    policy violations, inappropriate access, and exposed secrets
+  - Build internal AI-powered applications and workflows using model APIs/SDKs with
+    structured outputs, tool calling, versioned prompts, and human approval steps
+  - Protect AI workflows with evaluations, regression tests, guardrails, fallbacks,
+    rate limits, and cost controls
+  - Build integrations between AI platforms and internal systems (SSO, SCIM, API connectors,
+    webhooks) delivered through Git and CI/CD, and build observability dashboards
+    for health, cost, and audit readiness
+  use_cases:
+  - Enterprise AI tool operations and governance for thousands of employees
+  - Automated identity, access, and compliance auditing for AI platforms
+  - Internal AI-powered workflows and applications built on enterprise model APIs
+  - Platform health, license utilization, token and cost observability dashboards
+  - AI-integrated incident response and change management with rollback procedures
+  skills:
+    genai: [Claude, ChatGPT, Cursor, Amazon Q, Structured Outputs, Function Calling,
+      Prompt Engineering, Guardrails, MCP, LLM Evaluation, Microsoft Copilot]
+    ml: []
+    web: [REST APIs, Webhooks]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Datadog, CloudWatch, Splunk, Grafana, PagerDuty, Git, CI/CD, Code Review,
+      Terraform, CloudFormation, Docker, Monitoring]
+    languages: [Python, Bash, SQL]
+    domains: []
+    other: [SSO, SCIM, Okta, Microsoft Entra ID, ServiceNow, SOC 2, ISO 27001, NIST
+        AI RMF]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13702990'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:52:35.203607'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

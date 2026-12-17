@@ -1,0 +1,59 @@
+company:
+  name: Tyler Technologies
+  stage: null
+  focus: Public sector software and civic technology solutions
+position:
+  title: ML/AI Data and Cloud Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds data platforms, pipelines, and model-serving
+      infrastructure, but also develops classical ML models
+      (regression, gradient boosting, random forests) and
+      implements model validation and monitoring frameworks for
+      bias and drift, which is shaping model output quality. No
+      LLM or agent component shapes behavior (LLMs appear only as
+      optional coding assistants), so the classical-ML work makes
+      it ml-first.
+  responsibilities:
+  - Design and implement cloud-native data platforms integrating structured and unstructured
+    data into scalable data lakes or unified data systems
+  - Build and maintain ingestion pipelines using API-driven, streaming, and batch
+    processing workflows
+  - Architect data processing systems for feature engineering, large-scale computation,
+    and model training support
+  - Develop and operate model-serving infrastructure enabling real-time and batch
+    inference via APIs
+  - Develop predictive models combining statistical methods and machine learning techniques
+  - Implement model validation and monitoring frameworks addressing bias, drift, robustness,
+    and performance
+  - Build and maintain MLOps pipelines for model deployment, versioning, monitoring,
+    and automated retraining
+  - Tune cloud infrastructure for performance, reliability, and cost efficiency
+  use_cases:
+  - Scalable cloud data platforms integrating diverse, high-volume datasets
+  - Foundational predictive models that adapt across markets
+  - Intelligent systems for ranking, matching, scoring, and explaining model outputs
+  - Model serving infrastructure for real-time and batch inference via APIs
+  - Model performance monitoring and evaluation frameworks
+  - API-driven integration of AI capabilities into broader software ecosystems
+  skills:
+    genai: []
+    ml: [Machine Learning, Feature Engineering, Ensemble Learning]
+    web: [APIs, Microservices]
+    databases: []
+    data: [Data Pipelines]
+    cloud: [AWS, AWS S3, AWS Lambda, SageMaker, ECS]
+    ops: [Docker, MLOps, Model Deployment, Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: [Statistics]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12944364'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:36.390146'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,48 @@
+company:
+  name: Guidewire Software
+  stage: null
+  focus: Cloud software platform for property and casualty insurers
+position:
+  title: Senior Software Engineer - Java, microservices, Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly requires hands-on experience with
+      Agentic AI, LLMs, RAG, and MCP as core qualification,
+      including in the title, indicating the engineer builds agent
+      flows and retrieval themselves on the integration platform.
+      This is shaping LLM/agent behavior, so ai-first, despite the
+      platform's general backend nature.
+  responsibilities:
+  - Build features, enhancements, and bug fixes for Guidewire's cloud-native Integration
+    Gateway platform
+  - Design and operate backend microservices and RESTful APIs at scale
+  - Integrate agentic AI, LLM, RAG, and MCP capabilities into the integration platform
+  - Build and orchestrate containerized workloads with Kubernetes and Docker in production
+  - Develop event-driven, resilient systems using messaging and streaming technologies
+  - Design for observability with logging, metrics, tracing, and alerting
+  - Tune service performance under real-world load on AWS cloud infrastructure
+  use_cases:
+  - Cloud-native integration platform connecting insurers' cloud systems
+  - Multi-tenant platform for Guidewire customers to connect cloud systems
+  - Event-driven, resilient integration between core insurance systems and third-party
+    applications
+  skills:
+    genai: [AI Agents, Generative AI, LLMs, RAG, MCP]
+    ml: []
+    web: [Microservices, REST APIs, Spring Boot, React]
+    databases: [DynamoDB, NoSQL]
+    data: [Kafka]
+    cloud: [AWS, AWS S3]
+    ops: [Kubernetes, Docker, AWS SQS, Observability, Distributed Systems]
+    languages: [Java]
+    domains: []
+    other: [Apache Camel, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12932232'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:44:35.731034'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: Auriga IT
+  stage: null
+  focus: Digital solutions, data and insights engineering services
+position:
+  title: Lead Engineer - AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops CV models and integrates LLMs/multimodal
+      AI with RAG workflows (retrieval-augmented search, video
+      summarization), so the person shapes both LLM-based and
+      classical ML systems. Per the edge case, a role shaping both
+      LLM and classical ML systems is ai-first.
+  responsibilities:
+  - Drive end-to-end AI solution delivery from requirements through production deployment
+    and monitoring
+  - Develop computer vision models for object detection, recognition, tracking, OCR,
+    and video analytics
+  - Optimize models for real-time performance on GPU and edge devices such as NVIDIA
+    Jetson
+  - Integrate LLMs and multimodal AI for video summarization, natural language queries,
+    and automated insights
+  - Build workflows combining CV and GenAI such as retrieval-augmented search across
+    video data
+  - Provide architectural guidance for AI pipelines and mentor a team of 8-10 engineers
+  - Drive MLOps practices including CI/CD, model monitoring, drift detection, and
+    retraining strategies
+  use_cases:
+  - Object detection, recognition, tracking, OCR, and video analytics
+  - Video summarization and automated incident reporting
+  - Natural language queries and automated insights over video data
+  - Retrieval-augmented search across video data
+  - Real-time inference on edge devices
+  skills:
+    genai: [LLMs, LangChain, RAG, Generative AI]
+    ml: [PyTorch, TensorFlow, OpenCV, YOLO, Faster R-CNN, OCR, CUDA]
+    web: [FastAPI, Flask, APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Docker, Kubernetes, MLOps, CI/CD, TensorRT, ONNX Runtime, Model Monitoring,
+      Model Registries, NVIDIA Jetson]
+    languages: [Python, C++]
+    domains: [Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12696955'
+  location: Jaipur, IND
+  extracted_at: '2026-12-17T17:41:21.637146'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

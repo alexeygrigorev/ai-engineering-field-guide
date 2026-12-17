@@ -1,0 +1,62 @@
+company:
+  name: Cisco
+  stage: null
+  focus: Networking, security, and industrial IoT infrastructure
+position:
+  title: Software Engineer – Industrial IoT - 8to12yrs - C/C++, Python, Networking,
+    Security, AI/ML
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core deliverable is industrial networking and security
+      software (protocols, control/data plane, VPNs,
+      segmentation). AI appears as an engineering accelerator: the
+      role uses coding agents and agentic workflows to design,
+      build, and troubleshoot that software, and helps other
+      engineers adopt them. The role does not shape the behaviour
+      of an LLM that is the product; validation of agent output is
+      developer workflow, not model shaping.
+  responsibilities:
+  - Develop complex protocol, control-plane, data-plane, security, and platform features
+    for industrial networking products
+  - Resolve integration issues and customer-reported failures, perform root-cause
+    analysis, and improve performance and reliability
+  - Lead design and code reviews, coordinate dependencies across teams, communicate
+    delivery risks, and mentor engineers
+  - Use coding agents and agentic workflows across design, development, testing, and
+    troubleshooting to accelerate delivery
+  - Build reusable AI workflows and tools and guide team adoption
+  - Apply domain judgement to validate AI-generated results for correctness, security,
+    performance, and compatibility
+  - Configure and troubleshoot security features such as firewalls, VPNs, segmentation,
+    and threat prevention
+  - Debug using packet captures, logs, and telemetry, and manage defects and releases
+  use_cases:
+  - Secure connectivity for industrial infrastructure in manufacturing, energy, transportation,
+    and smart cities
+  - Industrial switching, routing, and wireless connectivity
+  - 'Network security enforcement: firewalls, VPNs, segmentation, and threat prevention'
+  - Edge computing and real-time operational visibility for critical infrastructure
+  - AI-assisted software development workflows for engineering teams
+  skills:
+    genai: [Agentic Workflows, AI Agents, Function Calling, MCP, LLMs, LLM Evaluation,
+      Context Engineering]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux, RTOS, Continuous Integration, Static Analysis]
+    languages: [C++, C, Python]
+    domains: []
+    other: [Code Review, TCP/IP, OSPF, BGP, VLANs, VRFs, NAT, IPsec, GRE, VPN, Firewalls,
+      TLS Inspection, IDS/IPS, URL Filtering, Zero Trust, AAA, 802.1X, Device Drivers,
+      Observability, Automated Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12286455'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:36:55.167652'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

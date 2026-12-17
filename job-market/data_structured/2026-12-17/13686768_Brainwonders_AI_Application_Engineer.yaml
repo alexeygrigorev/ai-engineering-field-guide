@@ -1,0 +1,52 @@
+company:
+  name: Brainwonders
+  stage: null
+  focus: |-
+    Network of schools focused on academic excellence and
+    holistic development
+position:
+  title: AI Application Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent flows, multi-agent orchestration, RAG
+      pipelines, function calling, and structured outputs using
+      LLM APIs — all model-behaviour shaping with LLM components,
+      so ai-first. The description explicitly states it is not
+      model training, but that does not change the classification.
+  responsibilities:
+  - Design, develop and deliver end-to-end AI-powered applications
+  - Develop AI agents that execute tasks, interact with tools and automate workflows
+  - Design and implement multi-agent workflows
+  - Build RAG-based applications using embeddings, vector databases and knowledge
+    retrieval
+  - Implement function calling, structured outputs and tool integrations
+  - Develop backend services and REST APIs to support AI-powered applications
+  - Deploy and manage applications on AWS (EC2, Lambda, S3)
+  - Take ownership of projects from architecture through deployment and delivery
+  use_cases:
+  - AI-powered applications for a school network
+  - Task automation via AI agents and multi-agent workflows
+  - Knowledge retrieval over organizational data via RAG
+  - Integration of AI capabilities with business systems and third-party APIs
+  skills:
+    genai: [LangChain, LangGraph, CrewAI, RAG, Embeddings, Vector Databases, Semantic
+        Search, OpenAI API, Anthropic API, Gemini, Function Calling, Structured Outputs,
+      AI Agents, Agentic Workflows, MCP, LLMs]
+    ml: []
+    web: [REST APIs, React, Next.js]
+    databases: [PostgreSQL, MySQL, MongoDB]
+    data: []
+    cloud: [AWS, AWS Lambda, AWS S3]
+    ops: [Git, Docker, CI/CD, Monitoring]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13686768'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:53:31.639097'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

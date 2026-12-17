@@ -1,0 +1,53 @@
+company:
+  name: Marmon Holdings
+  stage: null
+  focus: Industrial conglomerate AI Center of Excellence
+position:
+  title: Software Engineer - AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds RAG pipelines, multi-agent workflows
+      (LangGraph, MCP, tool calling), and intelligent document
+      processing on LLMs, directly shaping model behavior and
+      output quality, so it is ai-first.
+  responsibilities:
+  - Build end-to-end AI solutions for Marmon businesses, from prototype to production
+    on Azure
+  - Design RAG pipelines with vector and graph databases
+  - Orchestrate multi-agent workflows with frameworks such as LangGraph, including
+    tool calling and MCP
+  - Build intelligent document processing pipelines for unstructured manufacturing
+    content (OCR, layout extraction, classification)
+  - Craft user-facing interfaces that bring AI systems to life
+  - Collaborate with pod lead, data teams and domain experts to turn business problems
+    into production AI solutions
+  - Deploy AI services on Azure with CI/CD
+  use_cases:
+  - Intelligent document processing for manufacturing content (drawings, BOMs, specifications)
+  - Document intelligence and engineering drawing review
+  - Pricing, audit and forecasting tools
+  - Multi-agent enterprise workflows with RAG over business data
+  skills:
+    genai: [LLMs, Agentic Workflows, LangGraph, LangChain, MCP, Function Calling,
+      Multi-Agent Systems, RAG, GraphRAG, Copilot Studio, LLM Evaluation, Guardrails]
+    ml: [RAGAS]
+    web: [React, Angular]
+    databases: [Vector Databases, Cosmos DB, Pinecone, Neo4j]
+    data: []
+    cloud: [Azure AI Search, Azure, Azure OpenAI, Azure AI Foundry, Azure Container
+        Apps, Azure App Service, Azure Functions, Bicep]
+    ops: [CI/CD, Azure DevOps, GitHub Actions, LangSmith, Langfuse, Docker, Infrastructure
+        as Code, Terraform]
+    languages: [Python]
+    domains: []
+    other: [OCR, Responsible AI, Agile, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13422934'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:50:12.586976'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

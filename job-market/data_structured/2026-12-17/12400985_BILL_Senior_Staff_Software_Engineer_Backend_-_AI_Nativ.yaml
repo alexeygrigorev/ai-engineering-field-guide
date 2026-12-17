@@ -1,0 +1,61 @@
+company:
+  name: BILL
+  stage: null
+  focus: |-
+    Financial automation (AP/AR) for small and midsize
+    businesses
+position:
+  title: Senior Staff Software Engineer, Backend - AI Native
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a backend rebuild of AP/AR services; the person
+      uses AI coding agents as a work tool and builds API surfaces
+      AI agents can consume, but does not shape any model's
+      behaviour via prompts, retrieval, evals, or training. AI is
+      the workflow and an API consumer, not the product, so this
+      is ai-support.
+  responsibilities:
+  - Rebuild core AP and AR backend capabilities (bills, invoices, payments, approvals,
+    vendors, customers) as well-bounded services with consistent APIs
+  - Expose capabilities once, headless, through a federated GraphQL API and REST,
+    ready for web, mobile, developer APIs and AI agents
+  - Apply and enforce BILL's API standards with contract tests, schema checks and
+    linters in CI
+  - Migrate live, high-volume financial workflows without breaking customers, using
+    parity tests, staged rollouts, dual writes and rollback paths
+  - 'Make APIs usable by AI agents: self-describing schemas, consolidated responses,
+    and AI tools as a thin layer over shared queries and mutations'
+  - Use AI coding agents across the lifecycle from design through production, staying
+    accountable for quality and outcomes
+  - Codify architecture patterns, API standards and migration recipes as reusable
+    agent skills and templates on shared AI infrastructure
+  - 'Own reliability: observability, on-call readiness, performance and data integrity;
+    raise the bar via design reviews and mentoring'
+  use_cases:
+  - Accounts payable and accounts receivable automation for SMBs
+  - Payment approval, scheduling and sending in a correctness-critical financial domain
+  - Headless service layer powering web, mobile, developer APIs and AI agents from
+    one capability
+  - Federated GraphQL and REST APIs for developers, partners and AI agent consumers
+  - Migration of legacy monolith financial workflows to modern bounded services
+  skills:
+    genai: [Claude Code, Cursor, AI Agents, MCP, LLMs]
+    ml: []
+    web: [GraphQL, REST APIs]
+    databases: [Relational Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Distributed Systems, Observability]
+    languages: [Java]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12400985'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:27.405047'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

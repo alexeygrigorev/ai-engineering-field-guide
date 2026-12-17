@@ -1,0 +1,57 @@
+company:
+  name: Logicbroker
+  stage: null
+  focus: |-
+    Agentic commerce orchestration for enterprise retail
+    networks
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly builds LLM-backed features and agents
+      into the product itself, writes prompts, builds evals, and
+      designs MCP tool integrations and agent workflows. This is
+      shaping model/agent behaviour directly, with an LLM/agent
+      component, so it is ai-first.
+  responsibilities:
+  - Deliver product features end to end using coding agents, from requirements through
+    deployment and maintenance
+  - Write specs, acceptance criteria, and task breakdowns that coding agents can execute
+    reliably
+  - Build and maintain tests, evals, and checks that define quality for agent-built
+    work
+  - Build agent context and tooling including repository guidance, prompts, and MCP
+    integrations
+  - Build LLM-backed features and agents acting on commerce workflows, managing cost,
+    latency, and failure modes
+  - Investigate failures in agent-built code and production incidents and fix root
+    causes
+  - Address AI-specific security risks such as prompt injection and insecure generated
+    code
+  - Participate in on-call rotation and incident response
+  use_cases:
+  - Agentic coding for commerce platform feature development
+  - LLM-backed agents that act on order, catalog, inventory, and fulfillment workflows
+  - Agent-driven test and eval verification of generated code
+  - Commerce network automation for retailers, brands, and suppliers
+  skills:
+    genai: [Claude Code, MCP, Prompt Engineering, LLMs, AI Agents, LLM Evaluation,
+      Function Calling]
+    ml: []
+    web: [REST APIs, Webhooks]
+    databases: []
+    data: [Databricks]
+    cloud: [AWS, Azure, EKS]
+    ops: [CI/CD, Kubernetes]
+    languages: [C#/.NET, Python, Go, SQL]
+    domains: []
+    other: [EDI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11967388'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:32:01.862187'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

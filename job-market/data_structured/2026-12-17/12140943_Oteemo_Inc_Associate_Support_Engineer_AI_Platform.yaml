@@ -1,0 +1,47 @@
+company:
+  name: Oteemo Inc.
+  stage: null
+  focus: AI-driven cloud-native DevSecOps technology consulting
+position:
+  title: Associate Support Engineer – AI Platform
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role triages support tickets, follows runbooks, and runs
+      health checks for an AI platform built by others; it never
+      shapes model behavior via prompts, retrieval design, or
+      training. LLMs/GenAI appear only as training exposure and
+      "curiosity", so this is ai-support.
+  responsibilities:
+  - Triage incoming tickets by setting severity, collecting logs and reproduction
+    steps, and routing them correctly
+  - Resolve common issues using runbooks including SSO and access, Microsoft 365/Teams
+    setup, and document upload and basic RAG
+  - Run basic Kubernetes health checks and reproduce issues in the lab, escalating
+    with clear case notes
+  - Keep customers updated within SLA timelines
+  - Help maintain the knowledge base
+  use_cases:
+  - Enterprise AI platform customer support
+  - SSO, access, and Microsoft 365/Teams issue resolution
+  - Document upload and basic RAG troubleshooting
+  - Kubernetes platform health monitoring and escalation
+  skills:
+    genai: [RAG, LLMs, Generative AI]
+    ml: []
+    web: []
+    databases: [MongoDB]
+    data: []
+    cloud: []
+    ops: [Kubernetes, Docker, Linux]
+    languages: [Python, Bash]
+    domains: []
+    other: [Networking, Microsoft 365, SSO]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12140943'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:27:23.256178'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

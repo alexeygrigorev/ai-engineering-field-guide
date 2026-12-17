@@ -1,0 +1,63 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location-sharing and safety mobile app
+position:
+  title: Senior Staff AI Security Engineer, AI Platform (AI Native)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds guardrails and defenses for
+      LLM/agent systems themselves: architecture-level prompt
+      injection defenses, agentic behavioral monitoring, MCP tool-
+      use authorization, and trust boundaries for agent
+      orchestration. Building guardrails and output-quality
+      monitoring for models is shaping, and all targets are
+      LLM/agent systems, so it is ai-first.
+  responsibilities:
+  - Design, build, and iterate access controls, policy enforcement, and authorization
+    patterns governing how systems access frontier AI models
+  - Build and own controls that vet, risk-tier, and govern external tool and service
+    integrations via MCP
+  - Design the identity and authorization model for autonomous agents, including service
+    identities, scoped credentials, and least-privilege trust boundaries
+  - Build agentic observability telemetry pipelines and behavioral monitoring, plus
+    architecture-level defenses against prompt injection and adversarial attacks
+  - Lead design reviews and build access controls, data boundary enforcement, and
+    abuse detection for the shared AI end-user platform
+  - Define access control and data governance for retrieval-augmented and reasoning
+    systems so sensitive data is not surfaced to the wrong users
+  - Develop model provenance, service vetting, and dependency controls for AI supply
+    chain integrity
+  - Partner with Privacy, Legal, and Data Platform to build controls for pipelines
+    handling real-time location and family relationship data
+  use_cases:
+  - Securing access to frontier AI models used across Life360's platform
+  - Authorization and trust boundaries for autonomous agents and MCP tool integrations
+  - Behavioral monitoring and prompt injection defenses for AI systems handling family
+    location data
+  - Access governance for a shared knowledge and retrieval layer used by AI tools
+    and employees
+  - AI supply chain integrity and model provenance for the AI stack
+  skills:
+    genai: [MCP, RAG, Prompt Injection, LLMs, Agentic Workflows, LangGraph, AutoGen,
+      CrewAI]
+    ml: [Model Inversion]
+    web: []
+    databases: [Knowledge Graphs, Vector Databases]
+    data: []
+    cloud: [IAM, AWS]
+    ops: [Observability, Monitoring]
+    languages: []
+    domains: []
+    other: [OAuth, NIST AI RMF, OWASP LLM Top 10, Red Teaming, RBAC, Secrets Management,
+      Application Security, Model Provenance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12328812'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:48.439117'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

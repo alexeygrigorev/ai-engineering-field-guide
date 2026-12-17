@@ -1,0 +1,56 @@
+company:
+  name: Johnson Electric
+  stage: null
+  focus: |-
+    Global motion systems and electric drive components
+    manufacturing
+position:
+  title: Data Engineer - AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents and MCP servers that
+      expose governed data via natural-language access, directly
+      shaping agent behavior and tool calling. The LLM/agentic
+      component is explicit and hands-on, so it is ai-first
+      despite the data engineering title.
+  responsibilities:
+  - Develop, maintain, and optimize Azure data pipelines using ADF, Azure Synapse,
+    PySpark notebooks, SQL Server stored procedures, and Logic Apps
+  - Leverage Generative AI and Agentic AI to automate data engineering tasks such
+    as SQL generation, pipeline development, data validation, reconciliation, testing,
+    and documentation
+  - Build API-based data tools and AI agents that securely interact with enterprise
+    business data
+  - Expose governed data capabilities through MCP servers to enable natural-language
+    access to business data
+  - Support modernization of Synapse workloads to Microsoft Fabric, including migration
+    to Fabric Lakehouse and Fabric Data Warehouse
+  - Collaborate with Data Engineering, BI, AI, and business teams to identify AI and
+    automation opportunities
+  use_cases:
+  - Automating SQL generation, pipeline development, and data validation with GenAI/Agentic
+    AI
+  - Natural-language access to governed enterprise business data via MCP servers
+  - Enterprise data ingestion, transformation, orchestration, and integration on Azure
+  - Migration of Synapse workloads to Microsoft Fabric Lakehouse and Data Warehouse
+  - Reducing manual data engineering effort through AI and automation
+  skills:
+    genai: [Generative AI, AI Agents, MCP, LLMs, Prompt Engineering]
+    ml: []
+    web: [APIs]
+    databases: [SQL Server, Fabric Lakehouse, Fabric Data Warehouse]
+    data: [Data Pipelines, Azure Synapse, PySpark, Spark, Parquet, JSON, CSV]
+    cloud: [Azure, Logic Apps, ADLS Gen2, Microsoft Fabric]
+    ops: []
+    languages: [SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12308507'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:32:14.171831'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

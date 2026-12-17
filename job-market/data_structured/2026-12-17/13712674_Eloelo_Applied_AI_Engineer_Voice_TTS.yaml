@@ -1,0 +1,67 @@
+company:
+  name: Eloelo
+  stage: Raised $130 million from technology, media, and entertainment investors
+  focus: |-
+    Consumer AI and entertainment products for next billion
+    users
+position:
+  title: Applied AI Engineer, Voice & TTS
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds the agent harness around the model:
+      streaming LLM inference, context engineering, agent memory,
+      turn-taking/barge-in logic, per-character prompt
+      configuration, and judge/eval models over call transcripts.
+      This is directly shaping LLM behavior in a voice-agent
+      product, so it is ai-first despite the heavy TTS/speech
+      component.
+  responsibilities:
+  - 'Build the real-time voice engine: a Python asyncio service where an agent joins
+    LiveKit rooms and runs streaming STT, streaming LLM, and streaming TTS for Voxy
+    and Multi-character AI'
+  - Design turn-taking and interruption handling using VAD, a Smart Turn model, audio
+    energy, timing, and transcript signals
+  - Reduce latency (time to first audio) with speculative LLM starts, cached filler
+    audio, shared connection pools, and warm-up; publish latency metrics to Kafka
+  - Implement character voices across ElevenLabs, Google Gemini TTS, and Veena with
+    voice design, cloning, emotion tags, prosody, and pronunciation for Indian languages
+  - Handle multilingual Hinglish and Indian-language calls where the reply language
+    follows the caller
+  - Build Kafka workers that transcribe and synthesize voice notes in Voxy chat
+  - Manage per-character versioned configuration of prompts, voice, turn-taking, and
+    interruption settings with memory loaded at call start
+  - 'Own capacity and reliability: rooms per pod, occupancy-based routing, provider
+    failover, call-time budgets, and Redis-driven provider/model switching; measure
+    voice quality with per-call analytics and judge models'
+  use_cases:
+  - Real-time live voice calls between users and AI companion characters (Voxy)
+  - Multi-character platform where many AI personas with distinct voices and memories
+    hold live voice calls
+  - Natural turn-taking and interruption handling in Hinglish and Indian-language
+    conversations over noisy connections
+  - Voice notes transcription and synthesis in chat
+  - Per-character persona, voice, prompt, and memory configuration across calls
+  - Low-latency conversational speech with minimized time to first audio
+  skills:
+    genai: [Context Engineering, Prompt Engineering, Function Calling, Guardrails,
+      LLM Evaluation, AI Agents, Conversational AI, LLMs, OpenAI API, Embeddings]
+    ml: [PyTorch, ONNX Runtime, Whisper, Silero VAD, Neural TTS, Voice Cloning, Fine-Tuning]
+    web: [FastAPI, WebSockets, LiveKit, WebRTC]
+    databases: [PostgreSQL, Redis, SQLAlchemy, SQL]
+    data: [Kafka]
+    cloud: [AWS, EKS]
+    ops: [Docker, Kubernetes, Monitoring, OpenTelemetry]
+    languages: [Python, Java, asyncio]
+    domains: []
+    other: [Speech-to-Text, Text-to-Speech, Voice Design, SSML, Turn Detection, Barge-In,
+      Smart Turn, ElevenLabs, Gemini TTS, Voice Agents, Agent Memory, Model Routing,
+      LLM-as-Judge, Autoscaling, Gunicorn, Uvicorn, pytest]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13712674'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T18:04:05.892392'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

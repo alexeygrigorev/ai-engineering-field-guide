@@ -1,0 +1,57 @@
+company:
+  name: Interpath
+  stage: null
+  focus: |-
+    Financial advisory: restructuring, corporate finance,
+    forensics
+position:
+  title: AI Data & Platform Engineer | Senior Associate
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly owns the retrieval layer - chunking,
+      embeddings, indexing, and search "tuned for accuracy" -
+      which is designing RAG and shaping model output quality.
+      Step 1 is satisfied, and since the components are LLM
+      retrieval (RAG, embeddings, vector search), it classifies as
+      ai-first.
+  responsibilities:
+  - Build pipelines ingesting documents (PDF, Word, Excel, scanned) and practice-system
+    data, handling OCR, parsing, tables and metadata
+  - 'Design the retrieval layer: chunking, embeddings, indexing and search tuned for
+    accuracy on firm documents'
+  - 'Enforce data protection: access permissions, confidentiality boundaries between
+    clients, retention and audit'
+  - 'Run the shared deployment platform: environments, secrets, model gateway, logging
+    and monitoring'
+  - 'Manage cost and performance: track model and cloud spend via caching, model routing
+    and capacity planning'
+  - Partner with central IT on network, identity and cloud landing-zone requirements
+  - Maintain data quality, lineage and documentation
+  use_cases:
+  - Document ingestion and extraction from professional-services files (PDF, Word,
+    Excel, scanned)
+  - Retrieval over firm documents and practice-system data for AI solutions
+  - Confidentiality-safe data platform for client engagements
+  - Shared model gateway with cost tracking and monitoring for production AI use cases
+  skills:
+    genai: [RAG, Embeddings]
+    ml: [OCR]
+    web: [Microsoft Graph API]
+    databases: [pgvector, Vector Databases, SharePoint]
+    data: [Data Pipelines, Databricks, Microsoft Fabric, Azure Synapse]
+    cloud: [Azure, Azure AI Document Intelligence, Azure AI Search, Azure Data Factory,
+      Azure Functions]
+    ops: [Terraform, Infrastructure as Code, Docker, GitHub Actions, Azure DevOps,
+      CI/CD, Azure Monitor, Application Insights, LLMOps, Observability]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12582776'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:38:46.805490'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

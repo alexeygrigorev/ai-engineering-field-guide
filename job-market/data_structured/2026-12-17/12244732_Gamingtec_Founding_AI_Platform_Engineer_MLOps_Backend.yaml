@@ -1,0 +1,57 @@
+company:
+  name: Gamingtec
+  stage: null
+  focus: Gaming technology and software platform
+position:
+  title: Founding AI Platform Engineer (MLOps / Backend)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates the platform around ML and
+      GenAI systems — CI/CD, serving, observability, deployment,
+      reliability — rather than shaping model behaviour itself.
+      Prompt versioning and agent evaluation are listed only as
+      infrastructure lifecycle practices, not as designing prompts
+      or evals. Per the serving/hosting edge case, this is ai-
+      support.
+  responsibilities:
+  - Build and maintain infrastructure and tooling to train, evaluate, deploy, and
+    monitor ML models and GenAI services
+  - Own production services, APIs, and pipelines powering recommendations, agent workflows,
+    and customer-facing integrations
+  - Improve CI/CD, testing, release workflows, rollback processes, and environment
+    management
+  - Establish observability across service health, model behaviour, latency, cost,
+    and failure modes
+  - Build reproducibility and lifecycle practices for models, prompts, datasets, and
+    releases
+  - Support experimentation and measurement infrastructure for product and ML changes
+  - Improve reliability, scalability, security, performance, and cost efficiency across
+    the stack
+  - Troubleshoot production issues end-to-end and define platform and engineering
+    standards
+  use_cases:
+  - Production infrastructure for ML and GenAI services
+  - Recommendations pipelines
+  - Agent workflows and customer-facing integrations
+  - Experimentation and measurement infrastructure for product and ML changes
+  skills:
+    genai: [LLMs, AI Agents]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Cloud Infrastructure]
+    ops: [CI/CD, MLOps, Monitoring, Observability, Model Deployment]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12244732'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:30:22.140447'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

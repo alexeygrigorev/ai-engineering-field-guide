@@ -1,0 +1,54 @@
+company:
+  name: GitLab
+  stage: null
+  focus: DevSecOps orchestration platform for software development
+position:
+  title: Enterprise Applications Developer, Enterprise AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds internal business applications, not AI model
+      behavior. AI appears as AI coding tools the developer uses
+      to ship faster, and as "Customer Zero" feedback to R&D,
+      neither of which involves shaping LLM behavior, retrieval,
+      or evals themselves. Generic software engineering on an AI
+      product/team is ai-support.
+  responsibilities:
+  - Lead discovery with business owners and stakeholders to understand problems and
+    define outcomes
+  - Turn findings into clear requirements, resolving gaps and contradictions before
+    design
+  - Design solutions covering architecture, data model, integrations, security, and
+    deployment
+  - Rapidly build prototypes and iterate to MVP using AI coding tools
+  - Build robust, maintainable, extensible applications with tested migrations and
+    recovery paths
+  - Run and support owned applications after they go live, including reliability and
+    improvement
+  - Contribute team standards, patterns, documentation, AGENTS.md files, and project
+    Skills
+  use_cases:
+  - Internal enterprise applications used by GitLab teams
+  - Company-wide tools taken from discovery through shipped, maintained services
+  - Customer Zero testing of GitLab's agentic development capabilities with feedback
+    to R&D
+  - System integrations connecting internal business systems
+  skills:
+    genai: []
+    ml: []
+    web: [REST APIs, Webhooks, Full-Stack Development]
+    databases: [Snowflake]
+    data: [Data Modeling]
+    cloud: []
+    ops: [CI/CD]
+    languages: [SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12422205'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:35:02.857509'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

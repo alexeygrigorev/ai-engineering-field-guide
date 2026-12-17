@@ -1,0 +1,55 @@
+company:
+  name: ClanX
+  stage: Early-stage startup
+  focus: |-
+    AI solutions for regulated, document-heavy professional
+    workflows
+position:
+  title: Senior AI Engineer (LLM Inference & Fine-Tuning)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role fine-tunes LLMs (LoRA, QLoRA, PEFT, quantization,
+      dataset prep, training, evaluation) and improves model
+      accuracy and output quality, which is directly shaping model
+      behaviour. The targets include LLMs and open-weight models,
+      so it is ai-first.
+  responsibilities:
+  - Own end-to-end delivery of production AI and ML systems from experimentation to
+    deployment
+  - Train, fine-tune, and optimize machine learning models, including LLMs and open-weight
+    models
+  - Build and maintain training, data processing, and inference pipelines
+  - Improve model performance across accuracy, latency, reliability, and cost
+  - Implement MLOps best practices for deployment, monitoring, CI/CD, and automated
+    retraining
+  - Develop evaluation frameworks, benchmark datasets, and quality checks for production
+    models
+  - Design and maintain scalable APIs and services that expose AI capabilities
+  - Collaborate with Product, Backend, and Frontend teams to integrate AI into customer-facing
+    workflows
+  use_cases:
+  - AI solutions for regulated, document-heavy professional workflows
+  - Privacy, security, and reliability-focused AI products for enterprise users
+  - Production LLM-powered applications for enterprise customers
+  skills:
+    genai: [LoRA, QLoRA, PEFT, RAG, LLMs]
+    ml: [Quantization, Fine-Tuning, PyTorch, TensorFlow, scikit-learn]
+    web: [APIs]
+    databases: [PostgreSQL, Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [vLLM, TensorRT, Hugging Face TGI, Triton, Docker, Kubernetes, CI/CD, MLOps,
+      Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13515760'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:50:12.114779'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

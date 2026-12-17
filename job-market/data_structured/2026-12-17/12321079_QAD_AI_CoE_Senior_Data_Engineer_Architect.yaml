@@ -1,0 +1,65 @@
+company:
+  name: QAD
+  stage: null
+  focus: |-
+    Cloud-based enterprise manufacturing and supply chain
+    software
+position:
+  title: AI CoE Senior Data Engineer &  Architect
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role explicitly states it is not the AI engineer: agent
+      logic, prompts and models sit with the Senior AI Engineer,
+      while this role owns the data layer (pipelines, semantic
+      models, governance) that agents depend on. Moving, cleaning,
+      and governing data for someone else's agents is plumbing, so
+      it is ai-support even though the platform is agentic.
+  responsibilities:
+  - Assess data feasibility and readiness for each new AI use case before build approval,
+    documenting gaps, staleness and permission issues
+  - Build and run data pipelines and connectors feeding the AI platform on AWS and
+    agent-facing warehouses (BigQuery, Redshift), with incremental and event-driven
+    sync
+  - Close data freshness gaps, including handling deletions and permission changes
+    so agents see correct, current data
+  - Model the semantic layer of business entities and metrics so agents query governed
+    definitions instead of raw tables
+  - 'Apply guardrails to structured queries: read-only access, row limits, timeouts
+    and cost limits'
+  - Prepare unstructured sources for retrieval (metadata, access and version tags)
+    and maintain golden datasets used to test retrieval and answer quality
+  - 'Enforce data security and governance: user-scoped agent access, row/column-level
+    security, masking, classification and audit evidence with Security and GRC'
+  - 'Own pipeline health in production: freshness and quality monitoring, alerts,
+    recovery from schema changes, and cost control of processing, storage and embedding
+    spend'
+  use_cases:
+  - Agentic and AI-enabled workflows across enterprise functions (sales, support,
+    engineering, delivery)
+  - Governed semantic data layer that production agents query instead of raw tables
+  - Retrieval-ready knowledge sources for RAG-style agent answering over support and
+    engineering documents
+  - User-scoped, permission-aware data access so agents only show data the user is
+    allowed to see
+  - Reusable data products and connectors shared across AI CoE use cases
+  skills:
+    genai: [RAG, MCP]
+    ml: [Embeddings]
+    web: [Webhooks, REST APIs]
+    databases: [Redshift, BigQuery, OpenSearch, Elasticsearch, pgvector, Vector Search]
+    data: [Airflow, dbt, Change Data Capture, Data Pipelines]
+    cloud: [AWS, AWS S3, Azure, AWS Glue]
+    ops: [Monitoring]
+    languages: [SQL, Python]
+    domains: []
+    other: [dbt Semantic Layer, Cube, LookML, Power BI Semantic Models, Row and Column-Level
+        Security, Progress OpenEdge, Enterprise B2B SaaS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12321079'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:31:33.440858'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

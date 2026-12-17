@@ -1,0 +1,53 @@
+company:
+  name: Optum
+  stage: null
+  focus: Healthcare technology and care delivery services
+position:
+  title: AI/ML Engineer- (Python, LangChain, LangGraph, MCP)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behavior by designing multi-
+      agent systems, RAG pipelines (chunking, embeddings,
+      reranking), prompt orchestration, and memory architectures,
+      with LLM/agent components central to the work. Hence ai-
+      first.
+  responsibilities:
+  - Design and implement multi-agent AI systems using LangChain, LangGraph, MCP, and
+    advanced memory architectures
+  - Build RAG pipelines including text chunking, embedding, indexing, and vector retrieval
+  - Develop and maintain AI agent orchestration frameworks ensuring reliable tool
+    use, memory updates, and agent-to-agent communication
+  - Integrate LLMs with enterprise systems through secure API patterns, prompt orchestration,
+    and contextual memory
+  - Implement and optimize vector database solutions
+  - Architect production AI pipelines on Azure using Azure AI Foundry, Azure AI Search,
+    and Azure Container Apps / AKS
+  - Containerize and deploy AI systems using Docker, Azure Container Registry, and
+    CI/CD with observability and autoscaling
+  - Collaborate with product and data engineering teams to deliver end-to-end AI capabilities
+  use_cases:
+  - Healthcare care delivery and health optimization powered by AI
+  - Enterprise knowledge retrieval and semantic search via RAG
+  - Multi-agent orchestration for AI workflows
+  - LLM integration with enterprise systems
+  skills:
+    genai: [LangChain, LangGraph, MCP, Multi-Agent Systems, RAG, Embeddings, Prompt
+        Engineering, Agentic Workflows]
+    ml: [AI/ML Libraries]
+    web: [API Development]
+    databases: [Vector Databases, Vector Search]
+    data: []
+    cloud: [Azure, Azure AI Foundry, AKS, Azure AI Search]
+    ops: [Docker, CI/CD, Azure Container Registry, Observability]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11725619'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:26:07.600359'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

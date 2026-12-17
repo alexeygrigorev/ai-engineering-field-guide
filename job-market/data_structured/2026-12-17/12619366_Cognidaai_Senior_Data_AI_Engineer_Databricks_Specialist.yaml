@@ -1,0 +1,52 @@
+company:
+  name: Cognida.ai
+  stage: null
+  focus: |-
+    AI and analytics consulting for business decision
+    intelligence
+position:
+  title: Senior Data & AI Engineer (Databricks Specialist)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core role is a data engineer designing Databricks
+      Lakehouse pipelines, governance, and performance tuning — no
+      hands-on shaping of model behaviour. LLM/RAG appears only as
+      prototyping demos and a "experience in AI/ML workloads"
+      line, i.e. peripheral consumption rather than designing
+      retrieval, prompts, or training as the primary deliverable.
+  responsibilities:
+  - Design and implement data pipelines on the Databricks Lakehouse platform
+  - Own data governance, security, and lineage via Unity Catalog
+  - Rapidly build and present end-to-end data and AI demos (dashboards, real-time
+    pipelines, LLM/RAG prototypes) to stakeholders and clients
+  - Build scalable ETL/ELT pipelines with Spark (PySpark/SQL), Delta Lake, and structured
+    streaming
+  - Tune performance, partitioning, and cost of Databricks clusters
+  - Work autonomously across global time zones with cross-functional teams
+  - Integrate Databricks with cloud-native services and enterprise ecosystems
+  use_cases:
+  - Unified data and AI demos for stakeholders and clients
+  - Real-time data pipelines and live dashboards
+  - LLM/RAG prototyping on the Databricks platform
+  - Enterprise data lakehouse architecture with governed, lineage-tracked data
+  skills:
+    genai: [RAG]
+    ml: []
+    web: []
+    databases: []
+    data: [Databricks, Spark, PySpark, Delta Lake, ETL, Data Governance, Data Pipelines,
+      Structured Streaming, Unity Catalog, Data Modeling, Data Warehousing, Data Lakes]
+    cloud: [AWS, Azure, GCP]
+    ops: [MLflow]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12619366'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:39:32.668270'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

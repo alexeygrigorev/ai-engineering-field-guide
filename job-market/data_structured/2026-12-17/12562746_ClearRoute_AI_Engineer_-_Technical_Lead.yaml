@@ -1,0 +1,56 @@
+company:
+  name: ClearRoute
+  stage: null
+  focus: |-
+    Engineering consultancy for quality engineering and cloud
+    platforms
+position:
+  title: AI Engineer - Technical Lead
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic workflows, MCP servers,
+      tool-calling patterns, and multi-agent orchestration for an
+      LLM-driven code modernization platform, which is directly
+      shaping model behavior. LLM/agent components dominate, so it
+      is ai-first.
+  responsibilities:
+  - Own the technical vision for the service and API layer of an AI-driven code modernization
+    platform
+  - Lead the design and build of scalable Python microservices and APIs that orchestrate
+    agentic workflows in production
+  - Build and integrate MCP servers and tools enabling agents to discover, call, and
+    chain external capabilities
+  - Own the full lifecycle of backend services supporting AI agents, ensuring robustness
+    and production readiness
+  - Set agentic architecture decisions including tool-calling patterns, state management,
+    and multi-agent coordination
+  - Provide technical leadership through mentoring, pairing, and code reviews
+  - Work closely with clients and stakeholders to translate requirements into technical
+    plans
+  use_cases:
+  - Automated legacy code modernization
+  - Agentic orchestration of code transformation workflows
+  - Static analysis-driven transformation of legacy systems
+  - Agent tool discovery and chaining via MCP servers
+  skills:
+    genai: [LLMs, LangGraph, CrewAI, Prompt Engineering, MCP, Agentic Workflows, Multi-Agent
+        Systems, Function Calling]
+    ml: []
+    web: [REST APIs, Microservices, React, Vue]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, Docker, Git]
+    languages: [Python]
+    domains: []
+    other: [GitHub, GitLab APIs, Distributed Systems, Event-Driven Architecture, Code
+        Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12562746'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:50:30.371686'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

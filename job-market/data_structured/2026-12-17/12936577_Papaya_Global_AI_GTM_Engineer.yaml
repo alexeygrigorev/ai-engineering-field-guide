@@ -1,0 +1,54 @@
+company:
+  name: Papaya Global
+  stage: unicorn
+  focus: Global payroll and payments workforce management platform
+position:
+  title: AI GTM Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent orchestration, prompt libraries,
+      guardrails, and agent QA/monitoring — directly shaping LLM
+      behavior. This is an LLM/agent stack, so it is ai-first.
+  responsibilities:
+  - Design and build the full AI agent stack for the marketing org — personal, shared
+    service, and orchestration agents
+  - 'Own the technical architecture: trigger design, LLM selection, data integrations,
+    output formatting, and approval routing'
+  - Build and maintain the prompt library, golden datasets, and QA framework for agent
+    testing
+  - 'Define and enforce guardrails: brand voice compliance, hallucination prevention,
+    budget limits, and escalation triggers'
+  - Own monitoring and observability for agent runs — latency, cost, quality, and
+    error rate
+  - Design and maintain data flow architecture connecting marketing systems, AI APIs,
+    and delivery channels
+  - Train the marketing team on their AI agents and act as internal AI tools expert
+  - Collaborate with AI and Security teams on architecture standards, data security,
+    and access controls
+  use_cases:
+  - Marketing automation via personal and shared AI agents
+  - Automated demand generation and ABX workflows
+  - SDR outreach and content generation
+  - Brand-voice-compliant content production with guardrails
+  - Approval routing of AI-generated output to team members
+  skills:
+    genai: [Anthropic API, OpenAI API, AI Agents, Prompt Engineering, Guardrails,
+      LLMs, Agentic Workflows]
+    ml: []
+    web: [REST APIs, Webhooks]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, JavaScript]
+    domains: []
+    other: [n8n, Zapier, Make, Salesforce, HubSpot, Marketing Automation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12936577'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:43:09.909087'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,55 @@
+company:
+  name: Optiv
+  stage: null
+  focus: Cybersecurity solutions and managed security services
+position:
+  title: AI Reliability Engineer | Onsite, Bangalore
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role ensures AI agents are reliable and observable
+      (monitoring, alerting, SLA/SLO, incident response,
+      deployment gates) but does not shape model behavior through
+      prompts, retrieval, agent design, or training. It runs and
+      governs agents that agent architects design, which is ai-
+      support.
+  responsibilities:
+  - Design and implement observability and alerting for new AI agent deployments,
+    defining metrics, alert thresholds, log queries, and dashboards before production
+  - Manage the SLA and SLO program for production agents, tracking compliance and
+    driving remediation before breaches
+  - Lead incident response for AI agent failures, coordinating with agent architects
+    on root cause and post-incident reviews
+  - Develop and maintain the AI agent runbook library for new and recurring failure
+    scenarios
+  - Validate remediation fixes have not introduced reliability regressions before
+    agents return to production
+  - Own the pre-production reliability gate and execute the reliability test suite
+    for new agent deployments
+  - Mentor associates on monitoring discipline, log review, incident response, and
+    failure mode analysis
+  - Lead incident communications to management and client contacts
+  use_cases:
+  - Reliability of AI agents in an Agentic SOC and client environments
+  - Monitoring, alerting, and failure recovery for production AI agents
+  - Incident response and post-incident review for AI agent failures
+  - Production gating and reliability regression testing for agent deployments
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Cloud Infrastructure]
+    ops: [Monitoring, Observability]
+    languages: []
+    domains: []
+    other: [Incident Response, SLA/SLO Management]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12749581'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:44:38.924961'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

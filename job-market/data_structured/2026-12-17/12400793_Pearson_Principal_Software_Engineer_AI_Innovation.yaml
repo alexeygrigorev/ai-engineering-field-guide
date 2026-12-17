@@ -1,0 +1,55 @@
+company:
+  name: Pearson
+  stage: null
+  focus: Education technology and learning products
+position:
+  title: Principal Software Engineer, AI Innovation
+  ai_type:
+    type: unknown
+    reasoning: |-
+      The description is a senior innovation/architecture role
+      that "architects and delivers AI solutions" and lists
+      AI/ML/AutoAI/AI Agents competencies, but it never states the
+      person writes prompts, designs retrieval, trains or
+      evaluates models, or otherwise shapes model behaviour
+      themselves; it is too vague on concrete AI responsibilities
+      to classify beyond ambiguity, though the closest read is
+      shaping AI solutions. Given responsibilities are brief and
+      general rather than absent, the general AI solution-building
+      role leans ai-first, but with no LLM-specific evidence and
+      no clear model-shaping work, it cannot be firmly classified.
+  responsibilities:
+  - Partner with internal and external stakeholders to identify and co-develop AI-driven
+    innovation opportunities
+  - Shape and prototype early-stage ideas from undefined problems
+  - Lead technical feasibility reviews and shape architecture for enterprise-scale
+    AI initiatives
+  - Decide execution approach - internal builds, partner handoffs, or dedicated delivery
+    teams - and drive execution
+  - Build and prototype across the full stack using modern tools and infrastructure
+  - Guide multiple engineering squads to execute the co-innovation strategy
+  - Collaborate closely with UX and Product on cross-functional solutions
+  use_cases:
+  - Early-stage AI innovation initiatives for enterprise problems
+  - Partner co-innovation on AI-driven solutions
+  - Strategic deal support with technical feasibility assessment
+  - Enterprise-scale AI solution prototyping and delivery
+  skills:
+    genai: [AI Agents]
+    ml: [Machine Learning]
+    web: [Full-Stack Development, API Management]
+    databases: []
+    data: []
+    cloud: [Cloud Computing]
+    ops: [DevOps]
+    languages: []
+    domains: []
+    other: [AutoAI, Data Security, Information Security]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12400793'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:40:59.059483'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

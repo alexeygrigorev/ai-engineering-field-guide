@@ -1,0 +1,60 @@
+company:
+  name: Wells Fargo
+  stage: null
+  focus: Large banking and financial services
+position:
+  title: Lead Specialty Software Engineer - SRE, DevOps, Agentic AI, Python
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and operationalizes AI agents, RAG, agent
+      orchestration, and guardrails for Agentic SRE use cases,
+      directly shaping agent behavior and output quality with an
+      LLM component. This is ai-first despite the SRE/DevOps
+      domain framing.
+  responsibilities:
+  - Lead complex technology initiatives from technical discovery through implementation
+    and operational readiness
+  - Define and lead SRE practices including SLIs/SLOs, error budgets, observability,
+    incident management, RCA, and automated remediation
+  - Architect, develop, and operationalize reusable Agentic SRE capabilities that
+    automate operational routines across applications and platforms
+  - Build intelligent agents leveraging LLMs, Generative AI, RAG, and agentic frameworks
+    to automate incident triage, diagnostics, log analysis, knowledge retrieval, and
+    remediation
+  - Design and implement CI/CD, deployment automation, runbooks, health checks, and
+    self-service workflows
+  - Develop Python-based MCPs, integrations, automation, diagnostic utilities, and
+    SRE tooling
+  - Lead major incident response and service restoration across application, platform,
+    cloud, and security teams in a 24x7 on-call model
+  - Mentor engineers and establish reusable SRE and Agentic Operations patterns and
+    engineering standards
+  use_cases:
+  - Automated incident triage and alert correlation
+  - Log analysis and diagnostics automation
+  - Knowledge retrieval and RCA assistance
+  - Runbook execution and automated remediation
+  - Change and deployment validation
+  - Operational reporting and SRE workflow automation
+  skills:
+    genai: [AI Agents, MCP, Generative AI, RAG, Agentic Workflows, Human-in-the-Loop,
+      Guardrails]
+    ml: [LLMs]
+    web: []
+    databases: [Elasticsearch]
+    data: []
+    cloud: [GCP]
+    ops: [SRE, DevOps, MLOps, CI/CD, Observability, Prometheus, Grafana, Kubernetes,
+      Docker, Linux, GitHub Copilot, Splunk, Runbooks, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Devin, AppDynamics, OpenShift]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12913669'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:55:28.840102'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

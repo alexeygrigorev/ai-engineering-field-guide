@@ -1,0 +1,53 @@
+company:
+  name: Wells Fargo
+  stage: null
+  focus: Banking and financial services
+position:
+  title: Lead Software Engineer - Observability, Python, MongoDB, AI Framework
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a lead software engineer focused on
+      observability, DevOps, and ETL pipelines. AI frameworks
+      (Google ADK, AutoGen, LangChain, etc.) are only to be
+      evaluated and recommended for adoption, not used to shape
+      model behavior through prompts, retrieval, or agent design.
+      The deliverable is engineering infrastructure and tooling,
+      so this is ai-support.
+  responsibilities:
+  - Lead complex companywide technology initiatives with broad impact
+  - Develop standards and companywide best practices for large-scale technology engineering
+  - Design, code, test, debug, and document projects and programs
+  - Review and analyze complex, large-scale technology solutions for business and
+    technical objectives
+  - Evaluate and recommend AI frameworks such as Google ADK, AutoGen, LangChain, LlamaIndex,
+    and CrewAI
+  - Build observability and DevOps tooling with Splunk, Grafana, CI/CD pipelines,
+    and automated testing
+  - Contribute to architectural decisions ensuring reliability, security, and scalability
+  - Collaborate with technical experts and industry groups; lead projects, teams,
+    and mentor peers
+  use_cases:
+  - Observability and monitoring for enterprise technology systems
+  - DevOps pipeline automation and deployment
+  - ETL data transformation, validation, and orchestration
+  - Enterprise AI framework evaluation and adoption
+  skills:
+    genai: [Generative AI, Google ADK, AutoGen, LangChain, LlamaIndex, CrewAI]
+    ml: []
+    web: []
+    databases: [MongoDB, SQL]
+    data: [ETL, Data Pipelines]
+    cloud: [GCP]
+    ops: [Splunk, Grafana, CI/CD, Automated Testing, DevOps, Observability]
+    languages: [Python, SQL]
+    domains: []
+    other: [Tableau]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12541361'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:38:17.431600'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

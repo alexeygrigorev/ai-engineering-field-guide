@@ -1,0 +1,63 @@
+company:
+  name: Analog Devices
+  stage: null
+  focus: Semiconductor solutions for Intelligent Edge applications
+position:
+  title: Staff AI Data Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships GenAI solutions directly — RAG,
+      LLM agents/agentic workflows, vector search, prompt/context
+      engineering, plus building LLMOps evals and guardrails — so
+      it shapes LLM behavior and output quality, making it ai-
+      first. Classical ML (anomaly detection) is also present, but
+      the LLM component dominates.
+  responsibilities:
+  - Architect and deliver end-to-end data and AI solutions from ingestion to serving
+    that are scalable, secure, and production-grade
+  - Design and build modern lakehouse and cloud data warehouse platforms with streaming/batch
+    ingestion, medallion architectures, data mesh patterns, and governance
+  - Design, implement, and deploy AI/GenAI solutions including RAG, LLM agents, agentic
+    workflows, vector search, and classical ML such as anomaly detection
+  - Build AI-assisted engineering and agentic DataOps with LLM-agent orchestration
+    to automate pipeline development, code review, and operations
+  - Stand up MLOps/LLMOps foundations including experiment tracking, model/prompt
+    evaluation, serving, monitoring, and guardrails
+  - Lead large-scale data and analytics efforts and provide direction to analysts,
+    data scientists, engineers, product managers, and business stakeholders
+  - Design robust processing frameworks for petabyte-scale structured, semi-structured,
+    and unstructured data
+  - Build dashboards and data products using Power BI and Tableau
+  use_cases:
+  - Retrieval-augmented generation and LLM agents over enterprise semiconductor data
+  - Anomaly and excursion detection on manufacturing time-series data
+  - AI-assisted data pipeline development, code review, and DataOps automation
+  - Petabyte-scale lakehouse analytics for semiconductor design and manufacturing
+    business units
+  - Enterprise dashboards and data products for business insights
+  - Metering, evaluating, and governing enterprise AI/GenAI workloads
+  skills:
+    genai: [RAG, AI Agents, Agentic Workflows, Prompt Engineering, Context Engineering,
+      LLMs, Generative AI, Anthropic API, LLM Evaluation]
+    ml: [Anomaly Detection, Machine Learning, Time Series, Guardrails]
+    web: []
+    databases: [Snowflake, Vector Search, Vector Databases, Unity Catalog]
+    data: [Databricks, Spark, Delta Lake, dbt, Airflow, Dagster, Kafka, Data Engineering,
+      Data Modeling, Data Mesh]
+    cloud: [AWS, Azure]
+    ops: [MLflow, MLOps, LLMOps, Git, CI/CD, Docker, Monitoring, DataOps]
+    languages: [Python, SQL]
+    domains: []
+    other: [Power BI, Tableau, Data Governance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12377424'
+  location: Bengaluru, IND
+  locations:
+  - Bengaluru, IND
+  - Yeshwanthpur, IND
+  extracted_at: '2026-12-17T17:33:45.646671'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: Worldwide Clinical Trials
+  stage: null
+  focus: Global contract research organization for clinical trials
+position:
+  title: Governance, Risk and Compliance (GRC) AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role implements governance, monitoring, and compliance
+      controls around AI systems (Purview configuration, AI
+      inventory, risk monitoring) rather than shaping model
+      behaviour — no prompts, retrieval, agent design, or model
+      training. Oversight of models without building
+      evals/guardrails for model output quality is ai-support.
+  responsibilities:
+  - Design and implement technical controls, workflows, monitoring, and evidence collection
+    supporting the Enterprise AI Governance Framework
+  - Configure, administer, and optimize Microsoft Purview for data classification,
+    information protection, retention, audit, and compliance monitoring
+  - Evaluate and integrate AI governance, security, and compliance technologies
+  - Partner with security, privacy, legal, and data governance teams to develop preventive
+    and detective controls for AI solutions
+  - Maintain AI inventory management, risk assessments, approvals, traceability, and
+    governance lifecycle processes
+  - Establish monitoring, alerting, and reporting for control failures, policy violations,
+    and unauthorized AI use
+  - Automate governance processes and integrate enterprise systems using scripting,
+    APIs, workflow, and low-code tools
+  - Develop dashboards, metrics, and management reporting on AI adoption, risks, and
+    compliance status
+  use_cases:
+  - Enterprise AI governance and compliance monitoring
+  - Data classification, protection, and audit across enterprise systems
+  - AI inventory, risk assessment, and governance lifecycle management
+  - Detection of policy violations and unauthorized AI use
+  - Audit-ready evidence collection and regulatory reporting for clinical research
+  skills:
+    genai: [Generative AI]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: []
+    languages: [PowerShell, Python, KQL]
+    domains: []
+    other: [Microsoft Purview, Microsoft Entra, Microsoft Defender, Microsoft 365,
+      Power Platform, Microsoft Sentinel, NIST AI RMF, ISO/IEC 42001, NIST CSF, ISO
+        27001]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12443073'
+  location: New Delhi, IND
+  extracted_at: '2026-12-17T17:37:11.680717'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

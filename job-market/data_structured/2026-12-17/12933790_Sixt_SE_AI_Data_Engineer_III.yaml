@@ -1,0 +1,51 @@
+company:
+  name: Sixt SE
+  stage: null
+  focus: Global mobility and car rental services platform
+position:
+  title: AI Data Engineer III
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs text-to-SQL agents including retrieval,
+      prompt strategy, and evaluation pipelines for answer
+      accuracy, which is direct shaping of LLM output quality.
+      There is a clear LLM/agent component, so ai-first.
+  responsibilities:
+  - Define and build the semantic layer (metrics, dimensions, entities) on the AWS
+    data warehouse as a single source of truth for BI tools, analysts, and AI agents
+  - Design and implement text-to-SQL agents, covering retrieval, prompt strategy,
+    query generation, validation, and evaluation pipelines
+  - Specify ontologies and business glossaries for the mobility domain and publish
+    them in machine-readable form for agents and services
+  - Integrate semantic context, metadata, and lineage from the data catalogue into
+    agent workflows and define agent-readiness standards
+  - Partner with data engineers, analysts, and AI platform teams, evangelize semantic
+    modeling best practices, and mentor engineers
+  - Evaluate emerging tooling (semantic layer engines, knowledge graphs, LLM frameworks)
+    and drive build-vs-buy decisions
+  use_cases:
+  - Text-to-SQL natural language querying of the data warehouse
+  - Semantic layer and ontology foundation powering AI agents and analysts
+  - Self-service analytics and KPI consistency across the mobility data platform
+  - Agent-ready datasets with integrated semantic context, metadata, and lineage
+  skills:
+    genai: [RAG, LangChain, Anthropic API, Prompt Engineering, Agentic Workflows,
+      LLM Evaluation, MCP, LLMs]
+    ml: []
+    web: []
+    databases: [SQL, Redshift, Snowflake, Knowledge Graphs]
+    data: [dbt, Data Modeling, Databricks]
+    cloud: [AWS, AWS Bedrock]
+    ops: [Git, CI/CD, Code Review]
+    languages: [Python]
+    domains: []
+    other: [Semantic Layer]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12933790'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:43:04.463367'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

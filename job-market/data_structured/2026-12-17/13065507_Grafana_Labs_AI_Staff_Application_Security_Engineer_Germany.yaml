@@ -1,0 +1,57 @@
+company:
+  name: Grafana Labs
+  stage: null
+  focus: Observability platform (Grafana Cloud)
+position:
+  title: AI Staff Application Security Engineer | Germany | Remote
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds guardrails, prompt injection defenses, agent
+      sandboxes, and security observability for LLM/agentic
+      architectures, directly shaping model behavior and output-
+      safety controls. It also threat-models LLM and agentic
+      workflows, so Step 1 is yes with LLM/agent targets.
+  responsibilities:
+  - Partner with AI engineers to shift security left into design and architecture
+    of AI products
+  - Lead threat modeling, architecture reviews, and design reviews for AI products,
+    agentic workflows, and MCP tool integrations
+  - Contribute code to emerging AI application codebases, building reusable security
+    primitives
+  - Develop automated guardrails, prompt injection defenses, agent sandboxes, and
+    security observability tooling
+  - Identify, assess, and mitigate risks specific to LLM/agentic systems including
+    data leakage and supply chain risks
+  - Build paved roads and developer-friendly tools so the secure path is the easiest
+    path
+  - Evaluate AI-related security findings, lead remediations, and develop automated
+    regression testing
+  use_cases:
+  - Securing AI products and agentic workflows in an observability platform
+  - Defending LLM applications against prompt injection and data leakage
+  - Sandboxing and constraining autonomous agent actions
+  - Automated guardrails and security observability for AI systems
+  - Security regression prevention for AI features
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, MCP, Guardrails]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP]
+    ops: [Kubernetes]
+    languages: [Go, Python, TypeScript]
+    domains: []
+    other: [Threat Modeling, OWASP Top 10 for LLMs, Prompt Injection Defenses, Open
+        Source Software, Observability Infrastructure, Red Teaming, NIST AI RMF, Penetration
+        Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13065507'
+  location: DEU
+  remote: true
+  extracted_at: '2026-12-17T17:46:04.918048'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

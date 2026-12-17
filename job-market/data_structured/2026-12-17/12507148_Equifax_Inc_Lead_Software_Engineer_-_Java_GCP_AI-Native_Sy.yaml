@@ -1,0 +1,54 @@
+company:
+  name: Equifax Inc.
+  stage: null
+  focus: Global credit, data, and analytics platforms
+position:
+  title: Lead Software Engineer - (Java, GCP & AI-Native Systems)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly owns prompt engineering, RAG pipeline
+      design, multi-agent workflow architecture, hallucination
+      guardrails, and LLM evaluation harnesses in production - all
+      shaping LLM behaviour directly. This is ai-first despite the
+      backend engineering core.
+  responsibilities:
+  - Design, develop, test, deploy, and operate resilient, high-scale microservices
+    and cloud-native applications end-to-end
+  - Own the full AI integration lifecycle including prompt engineering, RAG pipelines,
+    knowledge base governance, and hallucination prevention
+  - Design multi-agent workflows and human-in-the-loop AI system architecture in production
+  - Author automated unit, integration, contract, and performance test suites with
+    CI/CD quality gates and AI-assisted validation
+  - Build scalable backend services on GCP and integrate with Equifax enterprise data
+    fabric
+  - Drive architectural roadmaps, debug distributed system bottlenecks, and maintain
+    living technical documentation
+  - Mentor engineers across distributed agile teams
+  use_cases:
+  - Credit, data, and analytics platform engineering
+  - Production LLM integration with RAG over governed knowledge bases
+  - Multi-agent and human-in-the-loop AI workflows in regulated financial environments
+  - Hallucination prevention and compliance guardrails for AI systems
+  - High-scale cloud-native microservices on GCP
+  skills:
+    genai: [Prompt Engineering, RAG, LLMs, Agentic Workflows, Guardrails, LLM Evaluation,
+      Context Engineering]
+    ml: []
+    web: [Spring Boot, Microservices, Angular, React, HTML, CSS]
+    databases: [PostgreSQL, MySQL, NoSQL]
+    data: [Apache Beam, BigQuery, Bigtable, Airflow, Pub/Sub]
+    cloud: [GCP, AWS, Azure, GKE]
+    ops: [Kubernetes, Terraform, Helm, CI/CD, Jenkins, GitHub Actions, Docker, Git,
+      Monitoring]
+    languages: [Java, TypeScript, JavaScript, SQL]
+    domains: []
+    other: [JUnit, Mockito, Maven, Gradle]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12507148'
+  location: Thiruvananthapuram, IND
+  extracted_at: '2026-12-17T17:36:10.729339'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

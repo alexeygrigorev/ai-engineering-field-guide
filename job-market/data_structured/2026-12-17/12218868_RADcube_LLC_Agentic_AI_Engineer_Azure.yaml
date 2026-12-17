@@ -1,0 +1,48 @@
+company:
+  name: RADcube LLC
+  stage: null
+  focus: IT services and cloud data platform automation
+position:
+  title: Agentic AI Engineer – Azure
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents with LLM frameworks to automate
+      Azure provisioning, so the person designs agent flows and
+      tool calling themselves - shaping LLM behavior. This makes
+      it ai-first.
+  responsibilities:
+  - Build AI agents and integrations that provision Azure and Microsoft data platforms
+    through APIs
+  - Build agents with LLM frameworks in Python
+  - Deploy Azure resources via ARM/Bicep including VNet/subnet configuration and private
+    endpoints
+  - Manage Entra ID group creation and membership via Microsoft Graph API
+  - Provision Microsoft Fabric workspaces and assign roles via REST APIs
+  - Manage Databricks Unity Catalog and permissions via account-level APIs
+  - Configure managed identity and service principal authentication
+  use_cases:
+  - Automated provisioning of Azure infrastructure via AI agents
+  - Entra ID identity and group management automation
+  - Microsoft Fabric workspace and role assignment automation
+  - Databricks Unity Catalog and permission governance
+  skills:
+    genai: [LLM Frameworks, AI Agents]
+    ml: []
+    web: [Microsoft Graph API, Microsoft Fabric REST APIs]
+    databases: []
+    data: []
+    cloud: [Azure SDKs, Azure Resource Manager, Databricks APIs, Managed Identity,
+      Service Principal Authentication]
+    ops: [Terraform, Azure DevOps, CI/CD, GitHub]
+    languages: [Python]
+    domains: []
+    other: [Bicep, Azure Networking, Unity Catalog]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12218868'
+  location: Bengaluru South, IND
+  extracted_at: '2026-12-17T17:29:27.339775'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

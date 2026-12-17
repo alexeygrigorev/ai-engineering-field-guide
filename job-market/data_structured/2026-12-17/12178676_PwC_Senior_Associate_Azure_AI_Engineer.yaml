@@ -1,0 +1,59 @@
+company:
+  name: PwC
+  stage: null
+  focus: Professional services and consulting advisory
+position:
+  title: Senior Associate, Azure AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, RAG pipelines, agent orchestration
+      with LangGraph, and LLM evaluation/guardrails, directly
+      shaping LLM behavior. Multiple LLM/generative components are
+      involved, so it is ai-first.
+  responsibilities:
+  - Design Azure-based generative AI architectures and analytical models translating
+    client data into actionable insights
+  - Build conversational applications with Azure AI Services, Azure OpenAI, LLM APIs,
+    prompt engineering, and context engineering
+  - Develop RAG pipelines with data modeling, information retrieval, and vector databases
+    to ground responses in source data
+  - Orchestrate AI agents with LangGraph, LangChain, and MCP, coordinating tool access,
+    shared state, and error handling
+  - Create cloud-native microservices in Python, C#, and JavaScript, integrating AI
+    via Azure API Management and enterprise service buses
+  - Evaluate model outputs and application behavior with LLM evaluation, guardrails,
+    and performance monitoring
+  - Deploy and maintain solutions on Azure Kubernetes Service using DevOps and LLMOps
+    practices
+  - Collaborate with clients, manage assigned workstreams, mentor junior team members,
+    and review deliverables
+  use_cases:
+  - Conversational AI applications supporting client decision-making
+  - Grounded generation over client data via RAG and vector databases
+  - Agent workflows coordinating models and tools to solve business challenges
+  - Modernizing client applications with AI-integrated microservices
+  skills:
+    genai: [Prompt Engineering, RAG, LLMs, LangChain, LangGraph, MCP, Context Engineering,
+      LLM Evaluation, Guardrails, Agentic Workflows, AI Agents, Azure OpenAI, Generative
+        AI]
+    ml: []
+    web: [Microservices]
+    databases: [Vector Databases]
+    data: [Data Modeling]
+    cloud: [Azure, Azure AI Services, Azure Kubernetes Service, Azure API Management]
+    ops: [DevOps, LLMOps, GitHub Copilot, Claude Code]
+    languages: [Python, C#, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12178676'
+  location: Irvine, USA
+  locations:
+  - Irvine, USA
+  - Los Angeles, USA
+  extracted_at: '2026-12-17T17:29:27.773655'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

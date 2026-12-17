@@ -1,0 +1,58 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: Direct-to-consumer telehealth platform software
+position:
+  title: Senior Forward Deployed Engineer, AI & Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      This Forward Deployed Engineer role builds AI-powered
+      applications, designs LLM integrations with structured
+      outputs, tool calling, prompt design, evals, and safeguards
+      — directly shaping LLM behavior and output quality, so it's
+      ai-first per Step 2. Mentions of Cursor/Claude Code are dev
+      tools, not the product itself, but the core work is hands-on
+      LLM application engineering.
+  responsibilities:
+  - Design, develop, and deploy AI-powered applications and workflow automation across
+    the platform
+  - Build production-ready integrations with large language models and external AI
+    services
+  - Implement structured outputs, tool calling, and function execution within AI applications
+  - Develop backend services, APIs, and automation tools using TypeScript and Node.js
+  - Build automated workflows connecting applications, APIs, and data sources via
+    REST and webhooks
+  - Develop evaluation, testing, monitoring, and safeguard strategies for AI-powered
+    functionality
+  - Implement validation and human-review steps for sensitive workflows
+  - Collaborate with product, engineering, and operational stakeholders to identify
+    automation opportunities
+  use_cases:
+  - Automating merchant onboarding and operational processes for telehealth businesses
+  - AI-assisted internal tools for repetitive or complex operational tasks
+  - Automated workflow automation connecting platform features, APIs, and data sources
+  - AI-powered integrations with clinical, pharmacy, and commerce workflows
+  - Internal operational efficiency and administrative automation
+  skills:
+    genai: [LLMs, Structured Outputs, Function Calling, Prompt Engineering, AI Agents,
+      RAG, OpenAI API, Anthropic API, LangChain, LangGraph, LLM Evaluation, Cursor,
+      Claude Code]
+    ml: []
+    web: [REST APIs, Webhooks, React, Next.js, tRPC]
+    databases: [Vector Databases, Prisma, Drizzle ORM]
+    data: []
+    cloud: [AWS Lambda, AWS SQS, AWS EventBridge]
+    ops: [Monitoring]
+    languages: [TypeScript, JavaScript, Node.js, SQL]
+    domains: []
+    other: [Event-Driven Architecture, n8n, Zapier, Make]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12235551'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:52.931682'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,56 @@
+company:
+  name: CLOUDSUFI
+  stage: null
+  focus: |-
+    Cloud data digital transformation and data monetization
+    consulting
+position:
+  title: Senior Frontend Developer- AI Native Data
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core work is frontend engineering: React/TypeScript UI,
+      D3 visualizations, and consuming Flask/Mixer APIs. LLM
+      components appear as UI surfaces — streaming answers,
+      generative UI, agent workflow displays — with prompt design
+      and AI evaluation only as nice-to-haves. The engineer shapes
+      interfaces over model outputs, not the model behavior
+      itself.
+  responsibilities:
+  - Build React and TypeScript features across data explorers, topic pages, and natural-language
+    search
+  - Create interactive D3.js/SVG visualizations such as maps, timelines, scatter plots,
+    and ranking tables
+  - Design AI-native interfaces including conversational query UIs, streaming LLM
+    answers, and agent workflow views with plan steps, tool calls, progress, and cited
+    sources
+  - Build generative UI where model output selects and fills chart and table components,
+    with fallbacks and error states
+  - Integrate with Flask and Mixer APIs and keep chart and query state in the URL
+    for shareable links
+  - Ship responsive, accessible (WCAG), fast, and tested UI through GitHub pull requests
+  use_cases:
+  - Natural-language search over data
+  - Conversational query UI with streaming LLM answers
+  - Agent workflow visualization showing plan steps, tool calls, and cited sources
+  - Generative UI where model output fills chart and table components
+  - Interactive data exploration and visualization for enterprise data platforms
+  skills:
+    genai: [LLMs, Agentic Workflows, Prompt Engineering, Gemini, Google ADK, MCP]
+    ml: []
+    web: [React, CSS, SVG, Flask, REST APIs, JSON, gRPC, Protobuf]
+    databases: [Knowledge Graphs]
+    data: []
+    cloud: [GCP, GKE]
+    ops: [Webpack, npm, Bazel, Percy, Docker, Jest, React Testing Library, Git, GitHub]
+    languages: [TypeScript, JavaScript, Python]
+    domains: []
+    other: [D3.js, Schema.org, JSON-LD, RDF]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13177434'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:47:49.291848'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

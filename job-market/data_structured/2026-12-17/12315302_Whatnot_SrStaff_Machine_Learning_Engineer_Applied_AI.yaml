@@ -1,0 +1,54 @@
+company:
+  name: Whatnot
+  stage: null
+  focus: |-
+    Live shopping marketplace for buying and selling
+    collectibles
+position:
+  title: Sr/Staff Machine Learning Engineer, Applied AI
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes model behavior via recommendation systems,
+      RL/bandits, off-policy evaluation, simulators, and
+      auction/mechanism design - all classical ML with no LLM or
+      agent component mentioned, so Step 2 yields ml-first.
+  responsibilities:
+  - 'Lead research projects across marketplace dynamics: simulation, auction and allocation
+    mechanics, long-term objective modeling, and experimentation methods'
+  - Take ideas from hypothesis to production including literature review, prototyping,
+    offline validation, shadow testing, and online experiments
+  - Build learned simulators predicting segment-level effects of ranking and policy
+    changes, and surrogate models of long-term marketplace outcomes
+  - Model auction and bidding dynamics and discovery exposure allocation as a portfolio
+    problem
+  - Advance marketplace evaluation via off-policy evaluation, switchback and interference-robust
+    experiment designs, and variance reduction
+  - Contribute to external technical presence through publications, open-source work,
+    and public benchmarks
+  use_cases:
+  - Marketplace dynamics simulation and forecasting
+  - Auction and bidding mechanics modeling
+  - Discovery exposure and allocation optimization for sellers
+  - Long-term marketplace outcome modeling
+  - Marketplace experimentation and off-policy evaluation
+  skills:
+    genai: []
+    ml: [PyTorch, XGBoost, Model Evaluation, Reinforcement Learning, Recommendation
+        Systems]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, SQL]
+    domains: [Causal Inference]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12315302'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:31:05.763143'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

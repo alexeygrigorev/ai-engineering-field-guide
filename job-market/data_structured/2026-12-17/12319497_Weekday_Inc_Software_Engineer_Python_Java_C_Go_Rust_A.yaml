@@ -1,0 +1,50 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing agency placing engineers with AI research clients
+position:
+  title: Software Engineer (Python, Java, C++, Go, Rust), AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role evaluates AI-generated code, builds evaluation
+      rubrics and benchmarks, and provides technical feedback that
+      improves LLM model performance — judging model output
+      quality and building evals is shaping, and the target is a
+      generative AI/LLM system.
+  responsibilities:
+  - Evaluate AI-generated code for correctness, efficiency, readability, and adherence
+    to engineering standards
+  - Design challenging programming tasks and develop accurate reference solutions
+  - Create realistic multi-file coding assignments reflecting production scenarios
+  - Develop evaluation rubrics, benchmarks, and test cases to assess AI model output
+  - Provide expert technical feedback to improve AI model performance on software
+    engineering tasks
+  - Collaborate with AI researchers and engineers on AI training and evaluation processes
+  - Write, review, and debug code across Python, Java, C++, Go, and Rust
+  use_cases:
+  - Training and evaluating next-generation generative AI models on software engineering
+    tasks
+  - Improving AI-generated code accuracy, reliability, and problem-solving
+  - Building benchmarks and rubrics for AI coding evaluation
+  - Creating coding challenges and reference solutions for AI training datasets
+  skills:
+    genai: [Generative AI, LLM Evaluation]
+    ml: [Machine Learning]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Git, CI/CD]
+    languages: [Python, Java, C++, Go, Rust]
+    domains: []
+    other: [Data Structures and Algorithms, Code Review, Microservices, System Design]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12319497'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:38:36.320689'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

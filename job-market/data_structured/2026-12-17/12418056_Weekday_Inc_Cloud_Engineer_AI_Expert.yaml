@@ -1,0 +1,61 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: |-
+    Staffing agency placing contractors for AI research
+    initiatives
+position:
+  title: Cloud Engineer, AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role evaluates the quality, correctness, and
+      architectural soundness of AI-generated AWS serverless
+      solutions and provides rubric-based feedback to improve AI
+      model performance. Judging model output quality and refining
+      evaluation standards is shaping model behaviour, and the
+      target is frontier AI systems (LLM-generated cloud
+      engineering tasks).
+  responsibilities:
+  - Evaluate multi-service AWS serverless applications and architecture designs for
+    correctness and soundness
+  - Review infrastructure-as-code implementations using AWS CDK, CloudFormation, or
+    AWS SAM
+  - Assess IAM policies, security configurations, and permission boundaries for least-privilege
+    compliance
+  - Evaluate event-driven processing logic including retries, failure handling, and
+    dead-letter queues
+  - Validate local testing and cloud emulation environments such as LocalStack against
+    real AWS behaviour
+  - Provide structured, rubric-based written feedback to improve AI model performance
+    on cloud engineering tasks
+  - Collaborate with AI researchers and engineers to refine benchmark tasks and evaluation
+    methodologies
+  use_cases:
+  - Evaluating AI-generated AWS serverless applications and infrastructure code for
+    training and assessing frontier AI models
+  - Establishing reliable rubric-based evaluation standards for AI cloud engineering
+    tasks
+  - Improving AI model performance on complex cloud architecture and infrastructure
+    problems
+  skills:
+    genai: []
+    ml: []
+    web: [REST APIs]
+    databases: [DynamoDB]
+    data: []
+    cloud: [AWS, AWS Lambda, API Gateway, AWS S3, AWS CDK, CloudFormation, AWS SAM,
+      IAM]
+    ops: [Infrastructure as Code, Docker, Monitoring, Observability]
+    languages: [Python]
+    domains: []
+    other: [EventBridge, SNS, SQS, Step Functions, LocalStack, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12418056'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:48.248773'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,56 @@
+company:
+  name: WEKA
+  stage: null
+  focus: AI-native data platform and storage software
+position:
+  title: Staff Software Engineer - AI Inference
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and scales LLM serving infrastructure (vLLM,
+      LMCache, KV cache, Kubernetes, GPU memory tiers), but the
+      deliverable is capacity and throughput of systems someone
+      else's models run on - the engineer does not shape model
+      behavior via prompts, retrieval, or training. Per the edge
+      case, serving/hosting/scaling models without shaping is ai-
+      support even with vLLM/KV-cache/GPU-cluster work.
+  responsibilities:
+  - Own the architecture, design, and production delivery of core inference infrastructure,
+    including NVMe Token Warehouse and GDS data paths
+  - Drive technical direction and production execution of high-throughput, low-latency
+    LLM inference serving stacks (vLLM, LMCache)
+  - Build hands-on across the stack in Python, C++, CUDA, vLLM, NIXL/Dynamo, and Kubernetes
+  - Deploy and manage inference stacks on Kubernetes
+  - Maintain and troubleshoot adoption of upstream vLLM releases, including Python
+    issues and merge conflicts
+  - 'Solve frontier inference engineering problems: disaggregated prefill/decode,
+    persistent off-HBM KV caching, RDMA transport, and multi-tier GPU memory hierarchies'
+  - Track the inference ecosystem and benchmark new tools (SGLang, TRT-LLM, NVIDIA
+    Dynamo) to guide adopt/build/pivot decisions
+  use_cases:
+  - High-throughput low-latency LLM inference serving
+  - Persistent off-HBM KV cache reuse across requests
+  - Disaggregated prefill/decode inference at scale
+  - RDMA-based transport and multi-tier GPU memory hierarchies (HBM to NVMe)
+  - GPU inference workload deployment on Kubernetes
+  skills:
+    genai: []
+    ml: [CUDA]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [vLLM, LMCache, Kubernetes, RDMA, GPUDirect Storage, SGLang, TensorRT, NVIDIA
+        Dynamo, NIXL, Observability]
+    languages: [Python, C++, Rust]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '9867690'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:52:59.284461'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

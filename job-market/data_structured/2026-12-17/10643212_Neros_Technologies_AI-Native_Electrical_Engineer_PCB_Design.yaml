@@ -1,0 +1,52 @@
+company:
+  name: Neros Technologies
+  stage: null
+  focus: Defense technology, unmanned drone systems manufacturing
+position:
+  title: AI-Native Electrical Engineer, PCB Design
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agents that design PCBs via ECAD tool APIs
+      and MCP servers, plus automated design-review evals and
+      guardrails that judge output quality (catch rate against
+      known bugs), so the person shapes agent behavior and builds
+      evals on LLM-driven flows. This is ai-first despite being an
+      EE role.
+  responsibilities:
+  - Build agents that draft schematics, place, and route boards from library parts
+    via ECAD tool APIs and MCP servers
+  - Build automated design reviews with SPICE, PDN, and SI checks running on every
+    commit, measured against past buggy designs
+  - Build agents and framework that generate symbols, footprints, and 3D models from
+    datasheets and release versioned packages in Git
+  - Build tooling that proposes second sources and flags EOL/PCN notices on active
+    BOMs using SiliconExpert data
+  - Build the release pipeline producing fabrication/assembly packages and BOMs in
+    Siemens Teamcenter
+  use_cases:
+  - Automated PCB schematic capture, placement, and routing from specifications
+  - Automated design review with SPICE, PDN, and signal integrity checks
+  - Component library generation from datasheets with versioned releases
+  - 'BOM lifecycle management: second sourcing, EOL, and PCN flagging'
+  - Automated release of fabrication and assembly packages to PLM
+  skills:
+    genai: [AI Agents, MCP, Function Calling, LLMs, LLM Evaluation, Claude Code, Cursor]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Git, Code Review, GitHub Actions, CI/CD]
+    languages: [Python, SQL, JSON]
+    domains: []
+    other: [Altium Designer, KiCad, Cadence, SPICE Simulation, Siemens Teamcenter,
+      SiliconExpert, PCB Design, atopile, SKiDL, JITX, Zener, Semantic Versioning]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '10643212'
+  location: Torrance, USA
+  extracted_at: '2026-12-17T17:25:29.204424'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

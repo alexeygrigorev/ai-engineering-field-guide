@@ -1,0 +1,52 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: AI research benchmark evaluation and talent staffing
+position:
+  title: Open Source Software Engineer, AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role evaluates repository-level coding benchmarks used
+      to train and grade frontier AI models, detecting reward
+      hacking, answer leakage, and grading weaknesses, and
+      refining evaluation rubrics. Judging model output quality
+      and building/validating evals is shaping, and the target is
+      LLM/code-generation models, so this is ai-first.
+  responsibilities:
+  - Review repository-level software engineering tasks used for AI model training
+    and evaluation
+  - Assess benchmark task quality, technical accuracy, completeness, and reproducibility
+  - Audit reference patches, test harnesses, and grading mechanisms for correctness
+  - Assess Docker-based execution environments for consistency and reproducibility
+  - Detect answer leakage, test contamination, and reward-hacking vulnerabilities
+    in benchmarks
+  - Provide structured rubric-based feedback to researchers and evaluation specialists
+  - Refine benchmark tasks, reference implementations, and evaluation methodologies
+  use_cases:
+  - Evaluating software engineering benchmarks used to train and evaluate frontier
+    AI models
+  - Detecting reward hacking, answer leakage, and benchmark contamination in AI coding
+    tasks
+  - Validating reference patches and test harnesses for AI model evaluation
+  - Improving reliability and reproducibility of AI evaluation datasets
+  skills:
+    genai: []
+    ml: [scikit-learn]
+    web: [Django, Flask]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Docker, CI/CD, Code Review]
+    languages: [Python, Java, Go, TypeScript, C++]
+    domains: []
+    other: [pytest, SymPy, Software Testing, Open Source Development]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12418092'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:44.012255'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

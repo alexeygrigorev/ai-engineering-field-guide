@@ -1,0 +1,61 @@
+company:
+  name: Capital One
+  stage: null
+  focus: |-
+    Banking and financial services with AI-powered customer
+    experiences
+position:
+  title: AI Engineer 5 (AI Foundations, Agentic Systems and Personalization)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM components directly: agents
+      and multi-agent workflows, guardrails, model evaluation,
+      foundation model training, and LLM inference optimization.
+      LLMs and agentic systems are central, so it is ai-first.
+  responsibilities:
+  - Partner with cross-functional teams to deliver AI-powered products for associates
+    and customers
+  - Design, develop, test, deploy, and support AI software components including foundation
+    model training, LLM inference, agents, multi-agent workflows, similarity search,
+    guardrails, and model evaluation
+  - Invent and apply foundation model optimization techniques to improve scalability,
+    cost, latency, and throughput of production AI systems
+  - Design, implement, and optimize multi-model orchestration pipelines integrating
+    LLMs, vector search, and domain-specific models
+  - Lead cost-performance governance reviews tracking GPU utilization, model throughput,
+    and inference cost efficiency
+  - Contribute to the technical vision and long-term roadmap of foundational AI systems
+  - Lead design councils and design review boards for AI engineering standards
+  - Mentor Principal and Manager-level AI engineers
+  use_cases:
+  - Personalized real-time banking customer experiences
+  - Real-time customer support and question answering
+  - Fraud detection and alerts for unusual charges
+  - Agentic systems for how associates work and customers interact with the bank
+  - Scalable, high-performance AI infrastructure serving millions of customers
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Guardrails, LLM Inference, RAG]
+    ml: [PyTorch, Hugging Face, Foundation Model Training, Model Training, Model Evaluation,
+      Quantization, CUDA, Machine Learning]
+    web: []
+    databases: [Vector Databases, Vector Search, Similarity Search]
+    data: []
+    cloud: [AWS, GCP, Azure, AWS Ultraclusters]
+    ops: []
+    languages: [Python, Go, Scala, Java, C++, C#]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12995042'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - Cambridge, USA
+  extracted_at: '2026-12-17T17:44:03.577389'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

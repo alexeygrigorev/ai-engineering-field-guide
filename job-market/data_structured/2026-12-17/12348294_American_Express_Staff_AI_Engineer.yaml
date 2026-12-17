@@ -1,0 +1,58 @@
+company:
+  name: American Express
+  stage: null
+  focus: Financial services and commercial payments
+position:
+  title: Staff AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI systems: agent
+      orchestration, planning, tool use, memory, RAG pipelines,
+      and evaluation/safety tooling for autonomous systems. This
+      is direct LLM/agent shaping, making it ai-first.
+  responsibilities:
+  - Drive technical direction for agentic AI initiatives, influencing architecture
+    patterns, autonomy boundaries, and system design
+  - Design, build, and operate production-grade agentic AI systems used across multiple
+    products
+  - Own and evolve shared agentic AI capabilities including agent frameworks, orchestration
+    layers, planning, tool use, memory strategies, RAG pipelines, LLM infrastructure,
+    and evaluation and safety tooling
+  - Lead technical design reviews and help teams navigate tradeoffs involving autonomy,
+    safety, reliability, scalability, and cost
+  - Partner across teams to deliver complex, cross-cutting agentic AI initiatives
+    from concept to production
+  - Evaluate emerging models, techniques, and agentic patterns and translate them
+    into enterprise-ready improvements
+  - Mentor senior engineers and raise the technical bar for agentic AI development
+  use_cases:
+  - Autonomous agentic workflows for commercial payment and financial services operations
+  - Decision support systems for business customers
+  - Customer-facing AI experiences for card members
+  - Retrieval-grounded enterprise AI systems
+  - Evaluation, observability, and safety tooling for autonomous AI in a regulated
+    environment
+  skills:
+    genai: [LLMs, Agentic Workflows, LangChain, LlamaIndex, Semantic Kernel, CrewAI,
+      Embeddings, Fine-Tuning, RAG]
+    ml: [PyTorch, Hugging Face, TensorFlow]
+    web: [REST APIs, gRPC, tRPC]
+    databases: []
+    data: [Kafka, Data Pipelines]
+    cloud: [AWS, GCP]
+    ops: [Kubernetes, Model Monitoring, Model Deployment]
+    languages: [Python, JavaScript, Java, Go, Pydantic, TypeScript, Zod]
+    domains: []
+    other: [Event-Driven Architecture, Distributed Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12348294'
+  location: Phoenix, USA
+  locations:
+  - Phoenix, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:33:33.519851'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: Advantest
+  stage: null
+  focus: Automatic test equipment for the semiconductor industry
+position:
+  title: Test Automation Engineer - AI Solutions
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops automated tests for GenAI applications, AI
+      agents, and MCP-based solutions, including validating LLM
+      behaviour and security testing of LLM applications (prompt
+      injection, insecure tool use) - this is building
+      evals/guardrails and judging model output quality, which is
+      shaping LLM behaviour. The primary targets are LLMs and
+      agents, so the classification is ai-first.
+  responsibilities:
+  - Design, develop, and maintain automated test frameworks and reusable test components
+    for functional, interface, integration, regression, and system-level testing
+  - Develop automated tests for GenAI applications, AI agents, and MCP-based solutions
+  - Translate product requirements into test scenarios and test cases; maintain test
+    plans and strategies and execute manual and automated tests
+  - Test GenAI-based functionality, MCP servers and clients, tool integrations, APIs,
+    and interfaces between distributed software components
+  - Work with Linux-based development and test environments, application configurations,
+    deployment environments, and test infrastructure
+  - Develop automation using Python and Shell scripting and support Docker-based workflows
+  - Consolidate test results, generate test reports and quality metrics, and improve
+    test coverage and release quality
+  - Collaborate closely with developers, architects, DevOps engineers, and product
+    teams to support release validation
+  use_cases:
+  - Quality assurance and automated testing of GenAI applications and AI agents
+  - Testing MCP servers, clients, and tool integrations with external systems
+  - Interface, API, and integration testing of distributed software components
+  - Security testing of LLM applications including prompt injection and data leakage
+  - Release validation and quality reporting for large-scale software applications
+  skills:
+    genai: [Generative AI, AI Agents, MCP, LLMs]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux, Docker, CI/CD, Jenkins, Git]
+    languages: [Python, Shell Scripting]
+    domains: []
+    other: [Bazel, Bitbucket, Agile, OWASP Top 10 for LLM Applications, Advantest
+        V93000, SmarTest 8, Test Automation, Software Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12260650'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:29:57.991696'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: Gusto
+  stage: null
+  focus: Payroll, benefits, and HR platform for small businesses
+position:
+  title: Senior Software Engineer, AI Security (Enterprise Security)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-powered AI agents with tool calling and
+      MCP integrations, designs agent workflows, and builds
+      guardrails for prompt injection — directly shaping agent and
+      model behavior. This makes it ai-first.
+  responsibilities:
+  - Build and maintain AI agents with tool integrations for alert triage, incident
+    response, security reviews, remediation PR automation, and Slack bots
+  - Design and ship internal dashboards, web applications and APIs for Security
+  - Create shared frameworks, templates and guardrails so teammates can build with
+    AI quickly and safely
+  - Secure the agents built and govern agents and MCP use across the company (prompt
+    injection, access controls, supply chain)
+  - Partner with Security Operations and Security Engineering to turn their workflows
+    into durable automation
+  - Write, test and operate production-quality code with strong reliability and observability
+  use_cases:
+  - Alert triage and classification for security operations
+  - Incident response support and automation
+  - Automated security reviews and remediation PRs
+  - Slack bots for security workflows
+  - Internal security dashboards and tools
+  - Governance of AI agent and MCP usage
+  skills:
+    genai: [LLMs, AI Agents, Function Calling, MCP, Guardrails]
+    ml: []
+    web: [APIs, Web Applications]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Observability]
+    languages: [Python, TypeScript, Ruby]
+    domains: []
+    other: [Prompt Injection, Incident Response, Slack App Development]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13615021'
+  location: Denver, USA
+  locations:
+  - Denver, USA
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:51:51.147351'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

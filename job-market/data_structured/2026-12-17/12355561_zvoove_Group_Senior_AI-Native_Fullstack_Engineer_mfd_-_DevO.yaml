@@ -1,0 +1,56 @@
+company:
+  name: zvoove Group
+  stage: null
+  focus: SaaS software for staffing and workforce services
+position:
+  title: Senior AI-Native Fullstack Engineer (m/f/d) - DevOps
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role uses AI tools (Claude Code, Codex, agents) as a
+      development and infrastructure workflow accelerator,
+      explicitly not as the product. The person shapes
+      applications, cloud infrastructure, and operations, not
+      model behaviour, prompts, retrieval, or agent product flows.
+  responsibilities:
+  - Build production services, APIs, scripts, automation, and internal tools mainly
+    in TypeScript
+  - Use IaC (ideally AWS CDK) to build cloud patterns across containers, databases,
+    queues, storage, networking, DNS, and secrets
+  - Deploy and troubleshoot ECS Fargate workloads including task definitions, services,
+    load balancers, IAM roles, and scaling
+  - 'Handle security, observability, and troubleshooting: IAM, least privilege, logs,
+    metrics, alarms, and runtime incidents'
+  - Use AI-native workflows (agents, Claude Code, Codex) for development, debugging,
+    and infrastructure changes while validating AI-generated output
+  - Own outcomes across the full delivery chain from problem clarification to production
+    rollout
+  - Build lightweight frontend functionality where useful
+  use_cases:
+  - AI-powered SaaS applications
+  - Cloud-native platform infrastructure and operations
+  - Automation and internal developer tooling
+  - Reliable production deployments and observability
+  skills:
+    genai: [Claude Code, Codex, GitHub Copilot, LLMs, AI Agents]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS, AWS CDK, ECS, AWS Lambda, IAM]
+    ops: [Infrastructure as Code, Docker, Monitoring, Observability]
+    languages: [TypeScript]
+    domains: []
+    other: [Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12355561'
+  location: DEU
+  locations:
+  - DEU
+  - Munich, DEU
+  remote: true
+  extracted_at: '2026-12-17T17:33:40.187001'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

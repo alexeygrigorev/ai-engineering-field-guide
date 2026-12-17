@@ -1,0 +1,63 @@
+company:
+  name: DNV
+  stage: null
+  focus: Energy systems assurance, verification, and certification
+position:
+  title: Senior AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: designing prompts,
+      RAG architectures, agentic workflows, model selection, and
+      LLM evaluation. All shaping targets are LLMs/agents, so it's
+      ai-first.
+  responsibilities:
+  - Design, develop, and maintain production-grade AI engines exposing LLM orchestration,
+    prompts, retrieval, and extraction logic via APIs
+  - Build LLM-powered architectures using LangChain, LangGraph, and comparable orchestration
+    frameworks with multiple models, agents, and workflows
+  - Design and implement agentic workflows with multi-step reasoning, tool calling,
+    and task orchestration
+  - Build RAG architectures using vector databases and embeddings for semantic search
+    and knowledge-based applications
+  - Build intelligent document processing pipelines covering ingestion, classification,
+    extraction, validation, and structured output generation
+  - Develop backend services, APIs, and microservices primarily in Python, FastAPI,
+    and Pydantic
+  - Develop evaluation strategies and testing frameworks to measure AI output quality,
+    extraction accuracy, and model performance
+  - Mentor other engineers on AI engine architecture, prompt engineering, and integration
+    patterns
+  use_cases:
+  - Intelligent document processing and structured extraction from complex unstructured
+    documents (PDF, DOCX, spreadsheets)
+  - LLM-powered workflows for Due Diligence, Verification & Assurance, and Renewables
+    Certification
+  - RAG-based document query, semantic search, chatbot, and intelligent reporting
+    capabilities
+  - Agentic AI for multi-step reasoning and task orchestration across platform workflows
+  - Reusable AI engines powering multiple products and customer implementations
+  skills:
+    genai: [LangChain, LangGraph, RAG, Prompt Engineering, LLMs, Agentic Workflows,
+      OpenAI API, Azure OpenAI, Anthropic API, Function Calling, Embeddings, AI Agents,
+      Structured Outputs, LLM Evaluation, Fine-Tuning, Tokenization]
+    ml: [Model Evaluation, Embedding Models, Vision-Language Models, Multimodal AI,
+      OCR]
+    web: [FastAPI, REST APIs, APIs, Microservices, React]
+    databases: [Vector Databases, Vector Search, Pinecone, MongoDB, NoSQL, Relational
+        Databases]
+    data: [Data Extraction, Document Parsing]
+    cloud: [Azure, Cloud Storage]
+    ops: [CI/CD, Docker, Kubernetes, Monitoring, Observability]
+    languages: [Python, JavaScript, Node.js, Pydantic]
+    domains: []
+    other: [Intelligent Document Processing, Serverless Architectures, SOC 2 Type
+        II, ISO 27001, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12367853'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:33:16.208170'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

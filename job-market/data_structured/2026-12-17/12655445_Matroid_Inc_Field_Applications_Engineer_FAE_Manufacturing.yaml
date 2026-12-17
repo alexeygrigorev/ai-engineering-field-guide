@@ -1,0 +1,57 @@
+company:
+  name: Matroid, Inc.
+  stage: null
+  focus: Computer vision platform for automated visual inspection
+position:
+  title: Field Applications Engineer (FAE) – Manufacturing (Machine Vision & AI/ML)
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role deploys, validates, and tunes machine vision / deep
+      learning models for industrial inspection, and tunes model
+      accuracy and false positive/negative rates — that is shaping
+      model output quality (Step 1 yes). All shaped components are
+      classical CV (classification, object detection,
+      segmentation) with no LLM or agent component, so Step 2
+      gives ml-first.
+  responsibilities:
+  - Travel to customer manufacturing facilities for system installation, commissioning,
+    and support
+  - Deploy and configure vision systems (cameras, optics, lighting, edge devices)
+    in production environments
+  - Design and optimize vision solutions for inspection, defect detection, measurement,
+    and guidance
+  - Deploy and validate AI/ML models for real-world production use
+  - Collect, label, and manage image datasets and tune models for accuracy, latency,
+    and robustness
+  - Integrate solutions with PLCs, HMIs, robotics, MES, and SCADA systems
+  - Execute POCs, pilot programs, and full production rollouts
+  - Train operators, engineers, and quality teams and develop documentation and SOPs
+  use_cases:
+  - Automated visual inspection of imagery (EO, IR, X-Ray, CT, OCT) in manufacturing
+  - Defect detection, classification, object detection, and segmentation in production
+  - Measurement and guidance for industrial automation and quality control
+  - Improving throughput, yield, and first-pass quality on factory floors
+  - Reducing defects, scrap, and manual inspection
+  skills:
+    genai: []
+    ml: [Deep Learning, Machine Learning, Model Deployment, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Edge Computing]
+    languages: []
+    domains: [Computer Vision]
+    other: [OpenCV, Image Acquisition Systems, PLCs, Industrial Networks, Allen-Bradley,
+      Siemens, Ethernet/IP, PROFINET, Modbus, Data Annotation Tools, Six Sigma, Lean
+        Manufacturing, SCADA, MES]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12655445'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:39:44.713995'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

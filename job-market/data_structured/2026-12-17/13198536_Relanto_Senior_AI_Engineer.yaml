@@ -1,0 +1,58 @@
+company:
+  name: Relanto
+  stage: null
+  focus: AI and machine learning consulting services
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role centers on designing, training, and validating deep
+      learning and computer vision models (segmentation,
+      detection, classification) with no LLM or agent component.
+      The person shapes model output quality directly, so Step 2
+      applies with classical ML/DL only.
+  responsibilities:
+  - Design, develop, train, and optimize machine learning and deep learning models
+    for diverse use cases
+  - Develop computer vision algorithms for object detection, classification, segmentation,
+    prediction, and anomaly detection
+  - Develop multimodal AI models combining image, text, signal, and tabular data
+  - Collaborate on AI-ready data curation, cleaning, annotation, and feature engineering
+  - Evaluate model performance with technical and application-specific metrics including
+    ROC-AUC, sensitivity/specificity, and bias assessments
+  - Deploy AI models to cloud or on-premise environments and establish monitoring,
+    retraining, and governance processes
+  - Engage with domain experts, product teams, researchers, and customers to translate
+    problems into AI solutions
+  - Support research collaborations, publications, and grant proposals
+  use_cases:
+  - Object detection, classification, and segmentation
+  - Prediction and risk stratification
+  - Anomaly detection
+  - Data and image quality assessment
+  - Multimodal AI combining image, text, signal, and tabular data
+  - Medical imaging and healthcare applications such as radiology, oncology, and pathology
+  skills:
+    genai: []
+    ml: [Machine Learning, Deep Learning, Supervised and Unsupervised Learning, Ensemble
+        Methods, Explainable AI, PyTorch, TensorFlow, Keras, CNNs, U-Net, Vision Transformers,
+      Segmentation Models, Anomaly Detection, Feature Engineering, Model Evaluation,
+      scikit-learn, OpenCV, MONAI, SimpleITK, Multimodal AI, 3D Deep Learning, Model
+        Training]
+    web: []
+    databases: []
+    data: [Pandas, NumPy]
+    cloud: []
+    ops: [MLOps, Model Deployment]
+    languages: [Python, SQL, R]
+    domains: [Computer Vision]
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13198536'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:51:18.615373'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

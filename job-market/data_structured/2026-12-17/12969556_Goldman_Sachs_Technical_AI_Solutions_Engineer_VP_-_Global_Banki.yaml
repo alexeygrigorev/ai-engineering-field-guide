@@ -1,0 +1,60 @@
+company:
+  name: Goldman Sachs
+  stage: null
+  focus: Custody and securities-based lending solutions for RIAs
+position:
+  title: Technical AI Solutions Engineer, VP - Global Banking & Markets, RIA Engineering
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and ships end-to-end LLM applications:
+      prompt engineering, retrieval with vector stores, tool-
+      calling/agentic frameworks, evaluation datasets for AI
+      output quality, and designing agent behaviours and
+      guardrails. That is directly shaping model behaviour, with
+      LLMs as the target, so it is ai-first.
+  responsibilities:
+  - Lead discovery and rapid prototyping of applications integrating AI/ML models,
+    developing initial architectures, data schemas, and data pipelines using cloud-native
+    services
+  - Partner with business and engineering stakeholders to translate requirements into
+    cloud-optimized architectures, scalable data models, and technical specifications
+  - Build and deliver production-grade cloud-native AI applications integrating with
+    Goldman Sachs systems, with evaluation datasets, automated tests, and monitoring
+  - 'Own production operations: reliability, performance, cost, service levels, incident
+    response, and lifecycle management of models, prompts, and integrations'
+  - Design safe agents with least-privilege access, human approval for consequential
+    actions, auditable tool execution, and fallback/recovery mechanisms
+  - Ensure governance and risk alignment with Model Risk, Compliance, Legal, and Technology
+    Risk for model validation and regulatory requirements
+  - Set architecture and engineering standards and mentor engineers on AI application
+    development best practices
+  - Evaluate emerging AI tools, frameworks, and architectural patterns and recommend
+    adoption
+  use_cases:
+  - AI applications supporting custody and securities-based lending for registered
+    investment advisers
+  - Advisor-facing digital platform enhancement for the RIA business
+  - Agentic automation for enterprise tool integration, observability, and incident
+    management
+  - AI-driven discovery and prototyping to address business and customer needs
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Function Calling, AI Agents, MCP, LLM Evaluation]
+    ml: [Machine Learning]
+    web: [Spring Boot, APIs]
+    databases: [Vector Databases, SQL, Relational Databases, NoSQL, Graph Databases,
+      JPA, Sybase, Amazon Aurora]
+    data: [Kafka, RabbitMQ]
+    cloud: [AWS, Azure, GCP, AWS Lambda, SageMaker]
+    ops: [Maven, Gradle, CI/CD, Monitoring, MLOps, Model Deployment]
+    languages: [Java]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12969556'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:45:20.760523'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,420 @@
+job_id: 12803702
+title: Senior Full Stack Generative AI Developer
+company: Zensar Technologies
+location: IND
+locations:
+  - IND
+  - Pune, IND
+remote: true
+work_type: FULL_TIME
+company_size: 10,000 Employees
+description: |
+  this role, you will have the opportunity to:1. Microsoft
+  Copilot Studio & Enterprise Agents
+
+  - Design, build, test, deploy, and maintain enterprise
+    Microsoft Copilot Studio agents.
+  - Develop agent instructions, topics, variables, knowledge
+    sources, actions, connectors and generative orchestration.
+  - Build intelligent workflows integrating Copilot Studio with
+    Power Automate, SharePoint, Microsoft 365, REST APIs and
+    enterprise systems.
+  - Implement multi-turn conversations, dynamic actions,
+    contextual experiences, and human-in-the-loop workflows.
+  - Build multi-agent patterns where specialized agents
+    collaborate to complete enterprise tasks.
+  - Create reusable Copilot Studio components, development
+    standards, templates, and governance patterns.
+  - Develop agent experiences distributed through channels such
+    as Microsoft Teams and Microsoft 365.
+
+  Cepheid's existing agent architecture uses Copilot Studio
+  orchestration with knowledge retrieval, Power Platform
+  connectors, Power Automate, custom REST/API actions, Teams
+  and Microsoft 365 experiences. [Cepheid DB...chitecture |
+  PowerPoint]
+
+  2. Full Stack GenAI Application Development
+
+  - Build modern AI-enabled web applications using React.js,
+    Next.js, TypeScript/JavaScript, Streamlit, and
+    contemporary UI frameworks.
+  - Develop scalable backend services using Python, FastAPI,
+    Node.js and REST/GraphQL APIs.
+  - Integrate AI applications with enterprise data platforms and
+    business applications.
+  - Build conversational analytics, copilots, intelligent search
+    interfaces, workflow applications, and AI-assisted
+    decision experiences.
+  - Develop reusable APIs and services enabling multiple
+    applications and agents to securely consume common AI
+    capabilities.
+  - Design responsive, accessible and production-quality user
+    experiences for enterprise AI applications.
+
+  Cepheid's current technology architecture identifies React
+  19, Next.js 16, Vite, MUI and Streamlit for application
+  interfaces, with FastAPI/Flask for backend services. [AI
+  Data An...chitecture | PowerPoint]
+
+  3. Generative AI, LLM & RAG Engineering
+
+  - Design and implement Retrieval-Augmented Generation (RAG)
+    solutions grounded in trusted enterprise information.
+  - Integrate approved foundation models and enterprise AI
+    services.
+  - Implement prompt engineering, prompt templates, structured
+    outputs, context management, grounding and tool calling.
+  - Build document ingestion, chunking, embedding, indexing and
+    retrieval pipelines.
+  - Develop semantic and hybrid search using Azure AI Search,
+    vector databases, Snowflake and other governed data
+    platforms.
+  - Implement conversation memory and contextual retrieval
+    patterns where appropriate.
+  - Optimize AI systems for response quality, accuracy, latency,
+    token consumption and cost.
+
+  The internal stack includes Azure AI Search, pgvector,
+  Weaviate and ChromaDB for retrieval/vector capabilities,
+  alongside Azure OpenAI, AWS Bedrock and other model
+  services. [AI Data An...chitecture | PowerPoint]
+
+  4. AI Agent Orchestration & MCP
+
+  - Develop agentic applications using LangGraph, LangChain and
+    similar agent frameworks.
+  - Design tools and functions that allow agents to safely
+    execute business operations.
+  - Develop and integrate Model Context Protocol (MCP) servers
+    and clients.
+  - Define reusable tool contracts, APIs and function interfaces
+    for enterprise AI agents.
+  - Integrate agents with Snowflake, SharePoint, Microsoft 365,
+    Power BI, Salesforce and other approved enterprise
+    systems.
+  - Implement agent routing, planning, specialized agent
+    collaboration and controlled tool execution.
+
+  MCP and LangGraph are already explicit elements of Cepheid's
+  AI stack, and the existing GenAI developer JD calls for MCP
+  servers/clients and tool contracts. [Sr_Generat...veloper_JD
+  | Word], [AI Data An...chitecture | PowerPoint]
+
+  5. Specification-Driven Development
+
+  - Apply Specification-Driven Development (SDD) practices to
+    GenAI applications, agents, APIs and integrations.
+  - Translate product requirements into version-controlled
+    technical specifications covering:
+    - Agent behavior
+    - User journeys
+    - Prompt/response contracts
+    - API and MCP tool contracts
+    - Data schemas
+    - Security requirements
+    - Acceptance criteria
+    - Evaluation criteria
+    - Test scenarios
+  - Use specifications to guide both developer-led and AI-
+    assisted implementation.
+  - Maintain traceability from business requirements through
+    specifications, code, automated tests and production
+    releases.
+  - Develop reusable specification templates for agents, APIs,
+    RAG applications and AI-enabled workflows.
+
+
+
+  6. AI Evaluation, Testing & Responsible AI
+
+  - Develop automated evaluation frameworks for Copilot agents
+    and GenAI applications.
+  - Establish golden datasets/golden query suites for regression
+    testing.
+  - Evaluate:
+    - Groundedness
+    - Answer relevance
+    - Retrieval quality
+    - Tool selection
+    - Tool execution accuracy
+    - Hallucination risk
+    - Latency
+    - Token usage
+    - Cost
+    - End-user experience
+  - Implement human-in-the-loop evaluation for higher-impact
+    workflows.
+  - Perform functional, integration, security, performance and
+    regression testing.
+  - Apply Responsible AI, privacy, information security, data
+    governance and architecture controls throughout the
+    development lifecycle.
+
+  These evaluation and control responsibilities are already
+  present in Sr_Generative_AI_Developer_JD.docx, including
+  golden query suites, automated regression tests,
+  prompt/agent evaluation, hallucination monitoring, model
+  drift and human-in-the-loop validation.
+  [Sr_Generat...veloper_JD | Word]
+
+
+
+  7. Enterprise Security & Identity
+
+  - Implement application and agent authentication using
+    Microsoft Entra ID.
+  - Implement OAuth 2.0, MSAL, service principals, managed
+    identities and delegated access as appropriate.
+  - Apply authorization using RBAC and least-privilege access
+    principles.
+  - Protect sensitive enterprise information using appropriate
+    row-level, column-level and application-level security
+    controls.
+  - Implement secrets and configuration management using
+    approved enterprise patterns.
+  - Design AI solutions to respect the requesting user's
+    identity and data permissions.
+  - Apply secure coding practices and safeguards against prompt
+    injection, inappropriate tool execution and data leakage.
+
+  Cepheid's Copilot architecture specifically uses Entra ID
+  for authentication and Microsoft Purview for governance/DLP,
+  with identity-aware access to enterprise information.
+  [Cepheid DB...chitecture | PowerPoint]
+
+
+
+  8. DevOps, LLMOps & Observability
+
+  - Build Git-based CI/CD pipelines for AI applications, backend
+    services and agents.
+  - Implement automated build, test, security scanning and
+    deployment workflows.
+  - Containerize services using Docker and deploy to approved
+    cloud/runtime environments.
+  - Implement observability using appropriate logging, tracing
+    and monitoring technologies.
+  - Monitor agent/application:
+    - Availability and errors
+    - Response latency
+    - Retrieval performance
+    - Tool calls
+    - LLM traces
+    - Token consumption
+    - Model/application cost
+    - User adoption
+    - Response quality
+  - Troubleshoot production issues and perform root-cause
+    analysis.
+  - Maintain architecture documentation, deployment
+    documentation and operational runbooks.
+
+  Cepheid's internal technology architecture currently
+  includes MLflow, Langfuse, OpenTelemetry, Prometheus and
+  structured logging for LLMOps/observability and GitHub
+  Actions, Docker, ECR/ECS/EKS and GitLab CI within
+  delivery/runtime capabilities. [AI Data An...chitecture |
+  PowerPoint]
+
+
+
+  Essential Requirements
+
+  - Bachelor's degree in Computer Science, Software Engineering,
+    Information Systems, AI/ML, or a related technical
+    discipline.
+  - 5+ years of professional software/full-stack development
+    experience, with hands-on experience building production
+    applications.
+  - Strong Python development skills, preferably including
+    FastAPI.
+  - Strong experience with JavaScript/TypeScript and
+    React.js/Next.js.
+  - Hands-on experience building Generative AI or conversational
+    AI applications.
+  - Practical experience developing Microsoft Copilot Studio
+    agents, including knowledge sources, instructions/topics,
+    actions and integrations.
+  - Experience integrating applications through REST APIs, OAuth
+    and enterprise authentication.
+  - Understanding of LLMs, prompt engineering, RAG, embeddings,
+    vector search and tool/function calling.
+  - Experience with Git and CI/CD development practices.
+  - Strong understanding of software architecture, API design,
+    application security, testing and production deployment.
+  - Ability to translate business requirements into technical
+    specifications and production solutions.
+  - Experience working in Agile/Scrum development environments.
+  - Strong problem-solving and communication skills with the
+    ability to collaborate across engineering, business, data
+    and architecture teams.
+
+
+
+  ResponsibilitiesEssential Requirements
+
+  - Bachelor's degree in Computer Science, Software Engineering,
+    Information Systems, AI/ML, or a related technical
+    discipline.
+  - 5+ years of professional software/full-stack development
+    experience, with hands-on experience building production
+    applications.
+  - Strong Python development skills, preferably including
+    FastAPI.
+  - Strong experience with JavaScript/TypeScript and
+    React.js/Next.js.
+  - Hands-on experience building Generative AI or conversational
+    AI applications.
+  - Practical experience developing Microsoft Copilot Studio
+    agents, including knowledge sources, instructions/topics,
+    actions and integrations.
+  - Experience integrating applications through REST APIs, OAuth
+    and enterprise authentication.
+  - Understanding of LLMs, prompt engineering, RAG, embeddings,
+    vector search and tool/function calling.
+  - Experience with Git and CI/CD development practices.
+  - Strong understanding of software architecture, API design,
+    application security, testing and production deployment.
+  - Ability to translate business requirements into technical
+    specifications and production solutions.
+  - Experience working in Agile/Scrum development environments.
+  - Strong problem-solving and communication skills with the
+    ability to collaborate across engineering, business, data
+    and architecture teams.
+
+  QualificationsPreferred Qualifications
+
+  It would be a plus if you also possess experience in:
+
+  - Microsoft Copilot Studio advanced agent development
+  - Power Automate and Power Platform connectors
+  - Microsoft Foundry / Azure AI services
+  - Azure OpenAI
+  - AWS Bedrock
+  - LangChain / LangGraph
+  - Model Context Protocol (MCP)
+  - Agent-to-agent and multi-agent architectures
+  - Snowflake and Snowflake Cortex
+  - Azure AI Search
+  - Vector databases such as pgvector, Weaviate or similar
+    technologies
+  - Graph databases such as Neo4j
+  - Microsoft Graph API
+  - Microsoft 365 and SharePoint integration
+  - Power BI / Microsoft Fabric
+  - Streamlit
+  - Docker and containerized application development
+  - Kubernetes/ECS or other container orchestration platforms
+  - Terraform or Infrastructure as Code
+  - LLMOps / GenAIOps, evaluation and AI observability
+  - Experience in life sciences, diagnostics or another
+    regulated enterprise environment
+
+
+
+  Recommended Skill Profile
+
+  Capability
+
+  Primary Technologies / Skills
+
+  Copilot Agents
+
+  Copilot Studio, Topics, Instructions, Knowledge, Actions
+
+  Frontend
+
+  React.js, Next.js, TypeScript, JavaScript, MUI
+
+  Backend
+
+  Python, FastAPI, Node.js, REST APIs, GraphQL
+
+  GenAI
+
+  LLMs, Prompt Engineering, RAG, Tool Calling
+
+  Agent Frameworks
+
+  LangGraph, LangChain, multi-agent orchestration
+
+  Agent Integration
+
+  MCP servers/clients, APIs, function/tool contracts
+
+  Microsoft Ecosystem
+
+  Power Automate, SharePoint, Microsoft 365, Graph API
+
+  AI Platforms
+
+  Microsoft Foundry/Azure AI, Azure OpenAI, AWS Bedrock
+
+  Retrieval
+
+  Azure AI Search, embeddings, vector search, hybrid search
+
+  Data
+
+  Snowflake, PostgreSQL, MongoDB, APIs
+
+  Security
+
+  Entra ID, OAuth 2.0, MSAL, RBAC, secrets management
+
+  Engineering
+
+  Specification-Driven Development, Git, automated testing
+
+  DevOps
+
+  CI/CD, GitHub Actions/GitLab CI, Docker
+
+  LLMOps
+
+  Langfuse, MLflow, OpenTelemetry, evaluation, tracing
+
+  Governance
+
+  Responsible AI, security, privacy, data governance
+
+  For this position, I would make Copilot Studio + Full Stack
+  + GenAI application engineering the mandatory combination
+  rather than hiring a traditional front-end developer who has
+  only experimented with LLM APIs.
+
+  A strong candidate should be able to independently take an
+  enterprise use case through:
+
+  Business Requirement → Specification → UX → Copilot/Agent
+  Design → RAG → MCP/API Integration → Full Stack Development
+  → Security → Evaluation → CI/CD → Production Monitoring
+
+  About UsAt Zensar, we’re “experience-led everything”. We are
+  committed to conceptualizing, designing, engineering,
+  marketing, and managing digital solutions and experiences
+  for over 130 leading enterprises. We are a company driven by
+  a bold purpose: Together, we shape experiences for better
+  futures. Whether for our clients, our people, or the world
+  around us, this belief powers everything we do. At the heart
+  of our culture is ONE with Client - a set of four core
+  values that reflect who we are and how we work: One Zensar,
+  Nurturing, Empowering, and Client Focus. Part of the $4.8
+  billion RPG Group, we’re a community of 10,000+ innovators
+  across 30+ global locations, including Milpitas, Seattle,
+  Princeton, Cape Town, London, Zurich, Singapore, and Mexico
+  City. Explore Life at Zensar and join us to Grow. Own.
+  Achieve. Learn. to be the best version of yourself. We
+  believe the best work happens when individuality is
+  celebrated, growth is encouraged, and well-being is
+  prioritized. We are an equal employment opportunity (EEO)
+  and affirmative action employer, committed to creating an
+  inclusive workplace. All qualified applicants will be
+  considered without regard to race, creed, color, ancestry,
+  religion, sex, national origin, citizenship, age, sexual
+  orientation, gender identity, disability, marital status,
+  family medical leave status, or protected veteran status.
+posted_date: 2026-12-03
+url: "https://builtin.com/job/senior-full-stack-generative-ai-developer/12803702"
+source: Built In

@@ -1,0 +1,49 @@
+company:
+  name: Duolingo
+  stage: null
+  focus: Language-learning education app
+position:
+  title: Principal AI Research Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains custom models including LLMs with SFT, RL
+      (PPO, GRPO, RLVR), and DPO, which directly shapes model
+      behaviour; LLM/generative components are involved, so it is
+      ai-first.
+  responsibilities:
+  - Lead company-wide modeling efforts and define technical strategy for ML infrastructure,
+    training, serving, and product use cases
+  - Develop and train large-scale machine learning models for learning experiences
+  - Curate training data, run benchmarks and evaluations, and oversee deployment and
+    monitoring
+  - Collaborate with cross-functional teams to align model outputs with company objectives
+  - Partner with senior leadership on strategic product and business decisions
+  - Mentor team members and foster a collaborative engineering environment
+  use_cases:
+  - AI tutoring for language learners
+  - Speech recognition in language learning
+  - Personalized learning experiences
+  skills:
+    genai: [LLMs]
+    ml: [NLP, Deep Learning, Fine-Tuning, Reinforcement Learning, DPO, Feature Engineering,
+      Model Training, Model Evaluation, Model Deployment, Model Monitoring]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: [Speech Recognition]
+    other: [Machine Learning]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12485901'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - Pittsburgh, USA
+  extracted_at: '2026-12-17T17:38:14.656939'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

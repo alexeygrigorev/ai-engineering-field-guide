@@ -1,0 +1,55 @@
+company:
+  name: Relanto
+  stage: null
+  focus: IT consulting and QA services
+position:
+  title: Sr QA Engineer- Salesforce & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a QA role that validates AI applications and agents
+      built by others; it does not shape model behaviour through
+      prompts, retrieval, or training. Testing and validating AI
+      output quality here is QA oversight, not building evals or
+      guardrails, so it is ai-support.
+  responsibilities:
+  - Perform Salesforce functional, regression, integration, UAT, and production validation
+    testing across Sales, Service, and Revenue Clouds
+  - Test and validate AI-powered applications, AI agents, and AI-driven workflows
+    using frameworks such as Sierra AI, CrewAI, or Arize AI
+  - Own end-to-end QA including test planning, test case design, test data preparation,
+    execution, and risk identification
+  - Validate role-based access, permissions, and data visibility for users
+  - Perform Salesforce integration testing with external systems and validate data
+    flow
+  - Identify, log, track, and retest defects in JIRA and support SIT, UAT, and release
+    cycles
+  - Perform UI/UX and cross-browser testing for Salesforce applications and workflows
+  - Communicate with clients, business stakeholders, product, and technical teams
+  use_cases:
+  - Salesforce Sales, Service, and Revenue Cloud quality assurance
+  - AI application and AI agent validation
+  - Salesforce workflow and business process testing
+  - Salesforce integration testing with external systems
+  - Role-based access and data visibility validation
+  - Release and post-deployment validation for Salesforce releases
+  skills:
+    genai: [CrewAI]
+    ml: []
+    web: [REST APIs, API Testing]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Arize AI, CI/CD, DevOps]
+    languages: [SOQL]
+    domains: []
+    other: [Salesforce, Sales Cloud, Service Cloud, Revenue Cloud, Sierra AI, Automation
+        Testing, AI Agents, Security Testing, JIRA, QA Testing]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12295426'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:30:49.992596'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

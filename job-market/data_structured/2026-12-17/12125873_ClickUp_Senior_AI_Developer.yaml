@@ -1,0 +1,56 @@
+company:
+  name: ClickUp
+  stage: null
+  focus: AI-powered productivity workspace platform
+position:
+  title: Senior AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM evaluation systems (LLM-as-judge, golden
+      datasets), agent harnesses, prompt self-improvement loops,
+      and model selection/routing - all directly shaping model
+      behaviour and output quality for LLM-based systems.
+  responsibilities:
+  - Design, build, and own the AI evaluation system including golden datasets, LLM-as-judge,
+    automated scorers, regression detection, and quality tracking
+  - Build and evolve the core agent harness and the AI that performs well on evals
+  - Build self-improvement loops where agents modify other agents or prompts and rerun
+    evals automatically
+  - Benchmark new models and own model selection, routing, and fallback strategies
+    across providers
+  - Architect and implement scalable AI platform services for deployment, orchestration,
+    and lifecycle management of LLMs
+  - Build and maintain robust APIs and backend systems integrating AI features into
+    the platform
+  - Develop infrastructure for model serving, monitoring, logging, and automated evaluation
+    in production
+  - Drive best practices in AI privacy, security, and compliance
+  use_cases:
+  - AI workspace unifying tasks, docs, chat, calendar, and enterprise search
+  - Quality measurement and improvement of AI features across the product
+  - Automated agent and prompt improvement via eval loops
+  - Model benchmarking and routing across LLM providers
+  - Scalable, reliable, secure AI-powered backend platform services
+  skills:
+    genai: [LLMs, Prompt Engineering, LLM Evaluation, Agentic Workflows, AI Agents,
+      LangGraph, OpenAI API, Anthropic API, Gemini, RAG]
+    ml: [Machine Learning]
+    web: [APIs]
+    databases: []
+    data: [Airflow, Ray]
+    cloud: [AWS, GCP, Azure]
+    ops: [Kubernetes, Docker, LangSmith, Arize, Model Deployment, Monitoring, Distributed
+        Systems]
+    languages: [Python, Go, TypeScript]
+    domains: []
+    other: [A/B Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12125873'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:28:18.706506'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

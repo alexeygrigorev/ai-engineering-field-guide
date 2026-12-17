@@ -1,0 +1,54 @@
+company:
+  name: Barclays
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Software Engineer - AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a generic software engineer on Adobe Experience
+      Manager (AEM) content management, with "AI" only in the
+      title. There is no work shaping model behavior, prompts,
+      retrieval, or agent flows — the requirements are Java, OSGi,
+      AEM Sites, and CI/CD.
+  responsibilities:
+  - Design, develop and deliver high-quality software solutions using aligned programming
+    languages, frameworks and tools
+  - Build and manage robust, scalable and secure infrastructure and deployment pipelines
+    for digital solutions
+  - Develop AEM Sites solutions using Adobe Core Components, editable templates, HTL,
+    dialogs, client libraries and reusable components
+  - Collaborate cross-functionally with product managers, designers and engineers
+    to define requirements and solution strategies
+  - Participate in code reviews and promote code quality and knowledge sharing
+  - Adhere to secure coding practices to mitigate vulnerabilities and protect sensitive
+    data
+  - Implement effective unit testing practices to ensure code design, readability
+    and reliability
+  - Advise on complex issues, manage risk and strengthen controls in relation to work
+    done
+  use_cases:
+  - Content management and delivery for customer-facing digital banking experiences
+    via Adobe Experience Manager
+  - Scalable, secure infrastructure and deployment pipelines for digital solutions
+  - Headless or hybrid content delivery using Content Fragments and APIs
+  skills:
+    genai: []
+    ml: []
+    web: [OSGi, Apache Sling, HTL, GraphQL, REST APIs, JSON]
+    databases: []
+    data: []
+    cloud: [Adobe Cloud Manager]
+    ops: [Maven, Git, CI/CD]
+    languages: [Java]
+    domains: []
+    other: [Adobe Experience Manager, JCR/Oak, SonarQube, JUnit, Mockito]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13708223'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:54:08.371451'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

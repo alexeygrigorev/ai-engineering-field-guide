@@ -1,0 +1,60 @@
+company:
+  name: Eloelo
+  stage: null
+  focus: |-
+    Consumer AI and entertainment products for next billion
+    users
+position:
+  title: Applied AI Engineer, Agent Systems
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior end-to-end: designing
+      prompts, memory/RAG, agent loops, tool calling, model
+      routing, guardrails, and LLM evals for AI companion
+      characters. All shaped components are LLMs (Gemini, Gemma,
+      Llama, Bedrock), so it is ai-first.
+  responsibilities:
+  - Build the Voxy reply engine routing replies across Gemini, fine-tuned Gemma, Sarvam,
+    Llama, and Bedrock with per-model prompts, sampling, timeouts, and fallbacks
+  - Build memory systems for Voxy and Multi-character AI, including Kafka-driven summarisation
+    into short- and long-term memory in Qdrant and user facts in Postgres
+  - Design persona and prompt systems stored as versioned configuration per mood,
+    edited through a CMS
+  - Build reply choreography pacing typing indicators and multi-bubble replies with
+    cancellation and push fallbacks
+  - Build proactive re-engagement agents and the logic deciding when they send messages
+  - Implement output quality controls using a smaller model to detect bad output and
+    trigger regeneration
+  - 'Build evaluation and experimentation tooling: judge models, side-by-side model
+    comparison, A/B experiments on models and prompts'
+  use_cases:
+  - AI companion chat with moods, memory, voice notes, images, and live voice calls
+  - Multi-character AI platform with personas, voices, and per-user memory on live
+    voice calls
+  - Proactive re-engagement messages from AI companions
+  - Hindi/Hinglish conversational AI for next billion users
+  skills:
+    genai: [LangChain, LangGraph, LlamaIndex, RAG, Prompt Engineering, LLMs, Gemini,
+      Llama, Agentic Workflows, Multi-Agent Systems, Function Calling, MCP, Context
+        Engineering, Structured Outputs, Guardrails, Embeddings, Fine-Tuning, LoRA,
+      Semantic Search, LLM Evaluation, Amazon Bedrock, Generative AI]
+    ml: [Fine-Tuning, Model Training]
+    web: [Spring Boot, FastAPI, Microservices, REST APIs, WebSockets]
+    databases: [PostgreSQL, Redis, MongoDB, Qdrant, Vector Databases, pgvector, Milvus,
+      Pinecone]
+    data: [Kafka, Data Pipelines]
+    cloud: [AWS, Vertex AI]
+    ops: [Kubernetes, Docker, CI/CD, vLLM, OpenTelemetry, Helm, ArgoCD, Monitoring,
+      Model Deployment]
+    languages: [Java, Python, SQL]
+    domains: []
+    other: [Distributed Systems, A/B Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13712675'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:53:49.402743'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

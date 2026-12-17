@@ -1,0 +1,57 @@
+company:
+  name: Oligo
+  stage: null
+  focus: AI-driven automated spacecraft design and manufacturing
+position:
+  title: AI Space Systems Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and fine-tunes LLMs/VLMs, constructs multi-
+      agent AI systems, and develops RAG-based document
+      parsing—directly shaping model behavior with LLM components,
+      so it is ai-first.
+  responsibilities:
+  - Construct multi-agent AI systems that simulate, evaluate, and iteratively redesign
+    spacecraft configurations using embedded physics models
+  - Build and fine-tune LLMs and VLMs that parse technical documents into formal subsystem
+    constraints and architectural schemas
+  - Contribute to automated, high-context model training infrastructure using flight
+    data, past simulations, and test results
+  - Develop models that detect contradictions or gaps in requirement sets and suggest
+    valid configurations or mitigations
+  - Help construct a multimodal training dataset by collecting, aligning, and annotating
+    text, diagrams, system specs, and config trees
+  - Design formal representations of system architecture knowledge (JSON schemas,
+    graph-based topologies) for model supervision
+  - Integrate models into Zenith's payload ingestion and system decomposition pipelines
+  - Collaborate with spacecraft engineers, systems architects, and test leads to align
+    model outputs with real-world engineering practices
+  use_cases:
+  - Automated spacecraft design and generative design of satellite configurations
+  - Model-based systems engineering automation for satellite programs
+  - Parsing RFPs, datasheets, ICDs, and requirements trees into formal constraints
+  - 'Requirement validation: detecting contradictions, inconsistencies, and gaps'
+  - Automated generation of interface tables, block diagrams, FMEAs, and verification
+    specs
+  - Hardware-in-the-loop validation of spacecraft designs that fly on orbit
+  skills:
+    genai: [LangChain, RAG, Multi-Agent Systems, AI Agents, Fine-Tuning, LLMs]
+    ml: [PyTorch, JAX, TensorFlow, Transformers, Deep Learning, Reinforcement Learning,
+      Machine Learning, Physics-Informed ML, Surrogate Modeling, Vision-Language Models]
+    web: [FastAPI]
+    databases: [Knowledge Graphs]
+    data: [Ray, DVC, Data Pipelines]
+    cloud: []
+    ops: [Docker]
+    languages: [Python]
+    domains: [Astrodynamics]
+    other: [MBSE]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13403296'
+  location: Hawthorne, USA
+  extracted_at: '2026-12-17T18:01:34.301945'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

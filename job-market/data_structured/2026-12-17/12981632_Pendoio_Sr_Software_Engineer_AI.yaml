@@ -1,0 +1,53 @@
+company:
+  name: Pendo.io
+  stage: null
+  focus: |-
+    Product experience and product analytics platform for
+    software teams
+position:
+  title: Sr. Software Engineer, AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships RAG pipelines, agentic workflows,
+      and LLM-powered features, decides when to prompt vs fine-
+      tune, and builds evaluation frameworks and guardrails for
+      LLM outputs. This directly shapes model behavior, so it is
+      ai-first.
+  responsibilities:
+  - Design and build AI systems including RAG pipelines, agentic workflows, and LLM-powered
+    features from prototype through production
+  - Make principled technical decisions on when to prompt, fine-tune, or use different
+    tools, and explain tradeoffs to the team
+  - Define evaluation frameworks to rigorously assess model outputs and catch hallucinations
+    early
+  - Implement guardrails that withstand real-world production load
+  - Own model deployment, monitoring, latency optimization, cost management, and reliability
+    at scale
+  - Contribute across backend and frontend to ship complete user-facing AI products
+  - Partner with product and design to frame problems and push back on wrong framing
+  use_cases:
+  - Product intelligence features for a product experience (PX) platform
+  - AI-native experiences helping software teams understand and serve their users
+  - LLM-powered user-facing product features
+  - Agentic multi-step reasoning workflows
+  skills:
+    genai: [RAG, Agentic Workflows, LLMs, Prompt Engineering, Fine-Tuning, Function
+        Calling, LLM Evaluation, Guardrails, LangChain, LlamaIndex, AI Agents]
+    ml: [Transformers, Model Evaluation, Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Deployment, Monitoring]
+    languages: []
+    domains: [Diffusion Models]
+    other: [System Design, Full-Stack Development, Product Analytics]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12981632'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:45:33.249071'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

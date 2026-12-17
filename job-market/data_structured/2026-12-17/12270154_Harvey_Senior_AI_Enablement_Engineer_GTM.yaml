@@ -1,0 +1,55 @@
+company:
+  name: Harvey
+  stage: null
+  focus: AI platform for legal and professional services
+position:
+  title: Senior AI Enablement Engineer, GTM
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model behavior: designing prompts,
+      agent workflows, retrieval, and evaluation for GTM AI tools,
+      plus owning MCP/connector integrations and guardrails.
+      LLM/agent components are central, so it's ai-first.
+  responsibilities:
+  - Audit, consolidate, and retire GTM-built skills, plugins, and agents based on
+    usage
+  - Ship new AI-powered workflows for Sales, CS, SDR, and Partnerships teams
+  - Own intake process for new AI features and experiments with clear adopt/wait/pass
+    decisions
+  - Define technical governance, publishing standards, and usage/spend monitoring
+    for the GTM plugin and skill marketplace
+  - Own the MCP and connector roadmap for GTM systems including Salesforce, Gong,
+    Gmail, Slack, and internal knowledge sources
+  - Build reference patterns and templates so GTM builders can create workflows within
+    guardrails
+  - Run AI vendor reviews with Privacy, Security, and Legal, giving build/buy/pilot/pass
+    recommendations
+  use_cases:
+  - Prospecting and call prep automation for sellers and SDRs
+  - Account planning, pricing, and renewal workflow automation
+  - Salesforce, Gong, Gmail/Calendar, and Slack integrations for revenue workflows
+  - Internal knowledge retrieval for GTM teams
+  - Governed marketplace of AI skills, plugins, and agents for GTM adoption
+  skills:
+    genai: [LLMs, Prompt Engineering, Agentic Workflows, MCP, Retrieval, Guardrails,
+      LLM Evaluation]
+    ml: []
+    web: [APIs, REST APIs, Webhooks, OAuth, gRPC]
+    databases: [Salesforce]
+    data: []
+    cloud: []
+    ops: [CI/CD, Infrastructure as Code, Observability, Monitoring, Model Deployment,
+      Secrets Management]
+    languages: []
+    domains: []
+    other: [Data Governance, Gong, iPaaS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12270154'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:11.149122'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

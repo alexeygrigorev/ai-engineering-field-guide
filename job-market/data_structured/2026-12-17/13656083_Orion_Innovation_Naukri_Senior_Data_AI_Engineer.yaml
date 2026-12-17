@@ -1,0 +1,62 @@
+company:
+  name: Orion Innovation Naukri
+  stage: null
+  focus: IT services and digital product engineering
+position:
+  title: Senior Data & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/RAG architectures, agent flows
+      (LangGraph/LangChain), prompt templates, context assembly,
+      and LLM evaluation pipelines - directly shaping LLM
+      behavior, so ai-first. Data engineering components are
+      secondary to the LLM-shaping responsibilities.
+  responsibilities:
+  - Build scalable pipelines processing PDFs, documents, tables, logs, and APIs into
+    metadata-enriched chunks for LLM applications
+  - Design hybrid retrieval architectures with dense/sparse vector search, knowledge
+    graphs, and reranking
+  - Build stateful, tool-calling multi-agent systems using Python, LangGraph, and
+    LangChain with memory and human-in-the-loop workflows
+  - Evaluate and benchmark embedding models and vector databases including Azure AI
+    Search, pgvector, and Pinecone
+  - Implement dynamic context assembly, semantic caching, metadata filtering, and
+    token-budget optimization
+  - Build continuous evaluation pipelines using RAGAS, TruLens, and MLflow measuring
+    faithfulness, hallucination rates, and safety
+  - Integrate GenAI solutions with Microsoft Fabric, Databricks Mosaic AI, Snowflake
+    Cortex, and Azure AI Foundry
+  - Implement prompt/dataset versioning, model gateway routing, token-usage monitoring,
+    CI/CD, and deployment templates
+  use_cases:
+  - Enterprise context engines transforming structured, semi-structured, and multimodal
+    data into governed retrieval systems
+  - Document and multimodal data ingestion for LLM applications
+  - Hybrid retrieval and Graph RAG over enterprise knowledge
+  - Autonomous multi-agent workflows with approval checkpoints
+  - Cross-platform GenAI accelerators for Microsoft Fabric, Databricks, and Snowflake
+  - LLM evaluation and safety monitoring including hallucination and PII compliance
+  skills:
+    genai: [RAG, LLMs, LangChain, LangGraph, LlamaIndex, Embeddings, Prompt Engineering,
+      MCP, Function Calling, Agentic Workflows, Fine-Tuning, Guardrails, Context Engineering,
+      Generative AI, Graph RAG, Semantic Search, Azure OpenAI, Anthropic API, Multi-Agent
+        Systems, RAGAS]
+    ml: [NLP, Model Evaluation]
+    web: [FastAPI, APIs]
+    databases: [Vector Databases, pgvector, Pinecone, Snowflake, Knowledge Graphs]
+    data: [PySpark, Databricks, Data Pipelines]
+    cloud: [Azure, Azure AI Foundry]
+    ops: [Docker, CI/CD, MLflow, Observability, Git]
+    languages: [Python, SQL]
+    domains: []
+    other: [Microsoft Fabric, Databricks Mosaic AI, Snowflake Cortex, Azure Copilot,
+      TruLens, Azure AI Search]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13656083'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:53:09.207903'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

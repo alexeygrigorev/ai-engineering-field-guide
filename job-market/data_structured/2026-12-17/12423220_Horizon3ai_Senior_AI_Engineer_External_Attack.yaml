@@ -1,0 +1,64 @@
+company:
+  name: Horizon3.ai
+  stage: null
+  focus: |-
+    Autonomous penetration testing and attack surface management
+    cybersecurity
+position:
+  title: Senior AI Engineer, External Attack
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI systems: LLM tool
+      use, planning, context engineering, retrieval, guardrails,
+      evals, and fine-tuning to shape reasoning over external
+      attack surface data. LLM/agent components are central, so it
+      is ai-first.
+  responsibilities:
+  - Design and build production-grade agentic AI systems that reason over external
+    attack surface data and orchestrate offensive security tools
+  - Architect the reasoning and orchestration layer including LLM tool use, planning,
+    context engineering, retrieval, memory, and state management
+  - Develop information extraction, entity resolution, relationship discovery, and
+    evidence correlation across heterogeneous external data sources
+  - Build graph-based reasoning and knowledge retrieval over assets, identities, credentials,
+    and infrastructure relationships
+  - Design evaluation systems including benchmarks, test environments, regression
+    suites, and production feedback loops
+  - Evaluate and integrate frontier and open-weight models, experimenting with prompting,
+    RAG, fine-tuning, and model adaptation
+  - Design safeguards including constrained tool permissions, output validation, auditability,
+    and guardrails
+  - Own AI capabilities end-to-end from experimentation through production deployment,
+    monitoring, and improvement
+  use_cases:
+  - Autonomous external attack surface discovery and reasoning
+  - Correlating exposed credentials, assets, identities, and code repositories into
+    attack paths
+  - Graph-based reasoning to prioritize security investigations
+  - Autonomous penetration testing that goes beyond deterministic attacks
+  - Agent-driven reconnaissance and orchestration of offensive security tools
+  - Validated security outcomes in production customer environments
+  skills:
+    genai: [Agentic Workflows, AI Agents, Function Calling, Prompt Engineering, RAG,
+      Context Engineering, Fine-Tuning, Guardrails, LLMs, Embeddings, Multi-Agent
+        Systems, LangGraph, LlamaIndex]
+    ml: [PyTorch, Hugging Face, Transformers, Machine Learning, Model Evaluation,
+      Distillation, Reinforcement Learning, Model Training]
+    web: [APIs]
+    databases: [Vector Databases, Neo4j, Knowledge Graphs]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [Model Deployment, Observability, Distributed Systems, Model Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Semantic Search, Entity Resolution, Offensive Security, Penetration Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12423220'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:16.116947'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

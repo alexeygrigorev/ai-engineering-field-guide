@@ -1,0 +1,62 @@
+company:
+  name: GlobalFoundries
+  stage: null
+  focus: Semiconductor manufacturing and chip fabrication
+position:
+  title: Staff Engineer – AI in Embedded Software Development Lifecycle (SDLC)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and deploys RAG systems, builds and fine-
+      tunes SLMs/LLMs for code generation, and establishes model
+      evaluation and quality metrics - directly shaping LLM output
+      quality. LLM/GenAI components are central, so ai-first.
+  responsibilities:
+  - Define technical strategy for AI adoption across the embedded software development
+    lifecycle
+  - Develop AI-powered solutions that generate embedded software components such as
+    drivers, HALs, and BSP integrations from specifications
+  - Design and deploy RAG systems utilizing source code, technical documentation,
+    silicon specifications, and validation data
+  - Build and fine-tune SLMs and LLM-based solutions for embedded software generation,
+    test automation, and defect triage
+  - Develop automated pipelines converting requirements and design specifications
+    into executable embedded test cases and validation frameworks
+  - Create AI-based solutions for post-silicon validation including log analysis,
+    anomaly detection, and failure clustering
+  - Integrate AI-enabled tooling into engineering workflows, IDEs, code review processes,
+    and CI/CD environments
+  - Establish model evaluation methodologies and quality metrics for AI-generated
+    software artifacts
+  use_cases:
+  - AI generation of embedded software components such as low-level drivers, HALs,
+    and BSP integrations
+  - Automated conversion of requirements and design specifications into executable
+    test cases and validation frameworks
+  - Post-silicon validation support including log analysis, anomaly detection, and
+    root-cause assistance
+  - Defect triage and engineering productivity enhancement for embedded development
+    teams
+  - Knowledge retrieval from code, documentation, and silicon specifications via RAG
+  skills:
+    genai: [LLMs, RAG, LangChain, LlamaIndex, Haystack, Embeddings, Semantic Search,
+      Fine-Tuning, LoRA, QLoRA]
+    ml: [PyTorch, Hugging Face, Quantization, Anomaly Detection]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: []
+    ops: [CI/CD, MLOps, Model Deployment]
+    languages: [C++, Python]
+    domains: [NLP]
+    other: [RTOS, Embedded Software Development, Hardware Abstraction Layers, HIL
+        Validation, RISC-V, AUTOSAR, ISO 26262, Static Code Analysis, Responsible
+        AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12416256'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:36:18.344516'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

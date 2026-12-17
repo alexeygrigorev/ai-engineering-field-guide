@@ -1,0 +1,58 @@
+company:
+  name: brightwheel
+  stage: null
+  focus: Early childhood education software platform
+position:
+  title: Principal AI Software Engineer, Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds the agent platform itself: agent
+      infrastructure, access controls, traceability, and
+      safeguards governing what agents are allowed to do and where
+      humans stay in the loop. Building guardrails and agent
+      orchestration is shaping model behavior, and the agents are
+      LLM-based, making this ai-first rather than ai-support.
+  responsibilities:
+  - Set technical direction for assigned areas of the agent platform foundation and
+    own them as internal products
+  - Decide what AI agents are allowed to access, make agent actions traceable, and
+    determine where human involvement is required
+  - Maintain quality, security, and reliability as the volume of agent-driven work
+    grows
+  - Identify limits on how much work can be delegated to agents and build infrastructure
+    to remove those limits
+  - Shorten the path from idea to customer-facing change by removing manual steps
+    and waits
+  - Adopt existing working tools and turn them into shared standards
+  - Teach engineers across the company to direct agents and review their output
+  - Extend this way of working beyond engineering to product, design, and other functions
+  use_cases:
+  - Platform enabling humans to direct AI agents to do engineering, product, and design
+    work
+  - Agent infrastructure with access controls, traceability, and human-in-the-loop
+    safeguards
+  - Increasing per-person delivery throughput and speed to production for teacher
+    and family-facing features
+  - Developer platform and shared standards for agent-driven workflows across the
+    company
+  skills:
+    genai: [LLMs, Claude Code, Codex, Cursor]
+    ml: []
+    web: [Ruby on Rails, React]
+    databases: [PostgreSQL, Redis]
+    data: []
+    cloud: [AWS]
+    ops: [Kubernetes, Observability]
+    languages: [Ruby, Python, TypeScript, Swift, Kotlin]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12333190'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:57.100801'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

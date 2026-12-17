@@ -1,0 +1,58 @@
+company:
+  name: CLOUDESIGN TECHNOLOGY SERVICE PRIVATE LIMITED (Cloudesign)
+  stage: null
+  focus: AI-powered e-commerce shopping assistants
+position:
+  title: AI Engineer - AI Ecommerce Shopping Assistance - Python & Typescript
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and shapes LLM behavior directly: agent
+      runtimes with tool calling, structured outputs, RAG, prompt
+      work, and LLM evaluation frameworks. LLM/agent components
+      are central, so it is ai-first.
+  responsibilities:
+  - Build and maintain Python-based agent runtimes using LLMs, tool calling, structured
+    outputs, RAG, multi-turn state, and human escalation workflows
+  - Develop asynchronous Python APIs and TypeScript web components including SSE,
+    streaming interfaces, and interactive product cards
+  - Build LLM evaluation datasets, automated test harnesses, regression gates, and
+    ablation studies
+  - Optimize response latency, token consumption, caching, context management, and
+    cost per conversation
+  - Run production operations with distributed tracing, structured logging, LLM observability,
+    monitoring, and controlled rollouts
+  - Deploy containerised services, manage CI/CD pipelines, infrastructure as code,
+    and cloud workloads
+  - Integrate e-commerce search, catalogue data, and commerce event tracking into
+    AI shopping experiences
+  - Contribute to image-based generative AI applications including virtual try-on
+    widgets
+  use_cases:
+  - Agentic AI shopping assistants for e-commerce
+  - Virtual try-on with image-based generative AI
+  - Grounded product recommendations from catalogue data
+  - Multilingual, localized conversational commerce experiences
+  - Production LLM evaluation and quality monitoring for shopping agents
+  skills:
+    genai: [LLMs, Function Calling, Structured Outputs, RAG, AI Agents, Google ADK,
+      LangGraph, MCP, Sub-Agents, Gemini, Generative AI, LLM Evaluation]
+    ml: [Model Evaluation]
+    web: [FastAPI, REST APIs, Server-Sent Events, Next.js, Lit, esbuild, Vitest]
+    databases: [PostgreSQL, BigQuery]
+    data: []
+    cloud: [GCP, Vertex AI, Cloud Run]
+    ops: [CI/CD, Infrastructure as Code, OpenTelemetry, Opik, Distributed Tracing,
+      Monitoring, Feature Flags]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Virtual Try-On, Multimodal AI, Prompt Injection Mitigation, E-commerce
+        Search]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12564689'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:36:48.400083'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

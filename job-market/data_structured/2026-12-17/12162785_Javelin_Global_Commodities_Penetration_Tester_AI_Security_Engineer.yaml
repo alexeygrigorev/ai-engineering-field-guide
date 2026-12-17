@@ -1,0 +1,56 @@
+company:
+  name: Javelin Global Commodities
+  stage: null
+  focus: Global commodities marketing, trading and logistics services
+position:
+  title: Penetration Tester & AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role conducts AI red-team exercises, tests prompt
+      injection, data leakage, and attempts to bypass AI
+      guardrails, which is judging model behaviour and building
+      guardrails/testing output quality. LLM/agent components are
+      explicitly named (AI agents, Copilot Studio), so it is ai-
+      first.
+  responsibilities:
+  - Conduct penetration testing across infrastructure, applications, networks, Active
+    Directory and cloud environments
+  - Identify vulnerabilities, demonstrate impact and support remediation and retesting
+  - Perform authorised security testing of new client-facing platforms, applications
+    and integrations before go-live
+  - Support secure development of in-house AI solutions including AI agents, automation
+    and integrations using Microsoft Copilot Studio and Azure AI services
+  - Test AI security controls including prompt injection, data leakage, excessive
+    permissions and guardrail bypass attempts
+  - Conduct controlled AI red-team testing of AI applications and agents
+  - Review AI identities, API permissions and access to Microsoft 365, Azure and corporate
+    data
+  - Develop standards for secure AI development and produce technical findings and
+    management-level reporting
+  use_cases:
+  - AI red-teaming to find weaknesses in AI applications and agents
+  - Prompt injection, data leakage and guardrail bypass testing for AI systems
+  - Verifying AI systems respect user permissions and cannot expose confidential data
+  - Penetration testing of infrastructure, applications and cloud environments
+  - Security assessment of client-facing platforms and integrations before launch
+  - Secure development of in-house AI agents, automation and integrations
+  skills:
+    genai: [Prompt Injection, AI Red Teaming, LLMs, Copilot Studio, AI Agents, Guardrails]
+    ml: [Model Evaluation]
+    web: [OAuth, REST APIs]
+    databases: []
+    data: []
+    cloud: [Microsoft Entra ID, Microsoft 365, Azure, AWS, Azure AI]
+    ops: [Active Directory, Linux]
+    languages: [PowerShell, Python]
+    domains: []
+    other: [Burp Suite, OWASP AI Security Guidance, Penetration Testing]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12162785'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:29:06.187610'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

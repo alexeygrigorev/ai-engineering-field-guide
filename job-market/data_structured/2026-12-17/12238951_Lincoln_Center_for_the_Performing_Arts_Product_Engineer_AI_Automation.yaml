@@ -1,0 +1,55 @@
+company:
+  name: Lincoln Center for the Performing Arts
+  stage: null
+  focus: Performing arts presenting, education, and campus management
+position:
+  title: Product Engineer, AI & Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and tests prompts for LLM components,
+      evaluates output quality against required accuracy, and
+      designs human-in-the-loop routing with confidence
+      thresholds, all of which shape model behavior in the
+      automations. LLMs are explicitly involved, so ai-first
+      applies.
+  responsibilities:
+  - Design and build automations across operational workflows including data movement,
+    document handling, reporting, intake and routing, and notifications
+  - Connect existing systems using REST APIs, webhooks, scheduled jobs, and integration
+    platforms
+  - Build LLM-powered components for extraction, classification, routing, summarization,
+    and drafting, including prompt design and accuracy testing
+  - Define human review steps, confidence thresholds, and exception handling for AI-assisted
+    outputs
+  - Own automations through their full lifecycle including monitoring, alerting, maintenance,
+    and retirement
+  - Work with department leads to scope automation candidates and set stakeholder
+    expectations on accuracy and scope
+  - Train and support staff building their own simple automations and contribute to
+    team standards and data governance guidelines
+  use_cases:
+  - Extraction from unstructured documents
+  - Classification and routing of operational requests
+  - Summarization and drafting of content
+  - Automated intake, notifications, and reporting across business operations
+  - Data movement and system-to-system integration
+  skills:
+    genai: [LLMs, Prompt Engineering, Structured Outputs, LLM Evaluation]
+    ml: []
+    web: [REST APIs, Webhooks]
+    databases: []
+    data: [Airflow]
+    cloud: []
+    ops: [Monitoring]
+    languages: [Python, JavaScript, TypeScript, SQL]
+    domains: []
+    other: [n8n, Zapier, Power Automate, OCR, Workato, Make, Temporal, Data Governance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12238951'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:29:14.658980'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

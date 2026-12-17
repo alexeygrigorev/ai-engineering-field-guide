@@ -1,0 +1,235 @@
+job_id: 13066652
+title: "Senior SAP Engineer (AI & Integrations)"
+company: Synthesized
+location: IND
+remote: true
+work_type: FULL_TIME
+company_size: 45000 Employees
+description: |
+  👋 About Us
+
+  Synthesized helps enterprise teams provision secure,
+  production-realistic test data so they can test and release
+  software with greater confidence. We work with customers and
+  partners on complex data and quality-engineering challenges
+  across enterprise systems, especially SAP.
+
+  🔍 The Role
+
+  We're looking for an experienced, hands-on SAP Engineer to
+  join our SAP Feature Engineering team. You'll help build the
+  next generation of SAP capabilities on the Synthesized
+  platform.
+
+  You'll work on three connected areas:
+
+  - Core SAP capability. You'll build the components that
+    connect to SAP, understand its data, and extract,
+    transform and provision test data.
+  - AI-driven SAP capability. You'll use LLMs and agentic
+    approaches so customers need less manual SAP expertise to
+    find, prepare and deliver the right test data.
+  - SAP ecosystem integrations. You'll connect Synthesized with
+    the platforms our customers and partners already use
+    around SAP.
+
+  Our customers rely on us to make their testing more
+  reliable, so our own engineering bar is high. Everything you
+  build ships with comprehensive, automated test coverage.
+
+  You'll work closely with Engineering, Product and Solutions
+  Architects. This is a product engineering role. It isn't an
+  implementation or support role: the work is building
+  capability that many customers will use, not configuring one
+  system.
+
+  📋 What You'll Be Doing
+
+  Core SAP capability
+
+  - Design and build SAP connectivity using OData, ABAP and SAP-
+    supported APIs.
+  - Build metadata-driven logic that reads SAP data dictionary
+    and system information to discover tables, relationships
+    and dependencies for business processes such as Order-to-
+    Cash and Procure-to-Pay.
+  - Develop SAP test data extraction, subsetting, masking and
+    provisioning that keep business and referential integrity
+    across modules.
+  - Build ABAP components where in-system execution is needed,
+    to SAP development and transport standards.
+
+  AI-driven SAP capability
+
+  - Design and build AI features for SAP. Examples include:
+    - turning a business process or test case described in plain
+      language into the SAP data it needs
+    - intelligent data discovery
+    - agentic workflows that plan and run test data provisioning
+  - Combine LLMs with authoritative SAP system metadata, so AI
+    outputs rest on the customer's actual system rather than
+    generic SAP knowledge.
+  - Build tools and interfaces that let AI agents work with SAP
+    and Synthesized safely, such as MCP servers, APIs and
+    agent tooling, with the right guardrails, authorisation
+    and auditability.
+  - Evaluate and use SAP's own AI stack where it fits: SAP BTP,
+    SAP AI Core, the Generative AI Hub and Joule.
+  - Build evaluation and testing approaches so AI-driven
+    features are accurate, explainable and reliable enough for
+    enterprise use.
+
+  SAP ecosystem integrations
+
+  - Build and maintain integrations with platforms in the SAP
+    ecosystem:
+    - test automation tools such as Tricentis Tosca, UiPath,
+      Worksoft and CBTA
+    - SAP Cloud ALM and Solution Manager
+    - SAP BTP and Integration Suite
+    - SAP cloud applications such as SuccessFactors and Ariba
+  - Design clean, versioned APIs and connectors that partners
+    and system integrators can use to embed Synthesized in
+    their delivery pipelines.
+  - Support SAP partner certification and SAP Store requirements
+    for our integrations.
+  - Make sure integrations work across SAP ECC, S/4HANA (on-
+    premise, RISE/Private Cloud) and SAP cloud offerings.
+
+  Automated testing and quality
+
+  - Build automated test coverage into everything you deliver:
+    - unit tests (ABAP Unit, plus the test frameworks for our non-
+      SAP code)
+    - integration tests against real SAP systems
+    - end-to-end tests of complete provisioning workflows
+  - Run static checks and quality gates, such as the ABAP Test
+    Cockpit (ATC), in CI so problems are caught before
+    release.
+  - Build reusable test fixtures, test doubles and reference SAP
+    datasets so tests are repeatable and independent of any
+    one system's state.
+  - Design regression suites that cover multiple SAP releases
+    (ECC and S/4HANA versions), so customer upgrades don't
+    break our capabilities.
+  - Help define and raise engineering quality standards across
+    the team.
+
+  Across all areas
+
+  - Turn customer SAP scenarios and PoC learnings into product
+    requirements and features, working with Product and
+    Solutions Architects.
+  - Write technical designs, and help improve performance,
+    security and reliability.
+  - Support complex customer and partner escalations that need
+    deep SAP technical knowledge.
+
+  🌱 About You
+
+  - 8+ years of hands-on SAP technical development experience.
+  - Strong ABAP skills, including:
+    - the data dictionary (DDIC)
+    - function modules, BAPIs and RFC
+    - object-oriented ABAP
+  - A deep understanding of SAP data models and table
+    relationships across core modules such as SD, MM and
+    FI/CO, including document flow and master/transactional
+    data dependencies.
+  - Hands-on experience with S/4HANA and HANA, including CDS
+    views and AMDP or HANA SQL.
+  - Experience building SAP integrations with OData/SAP Gateway,
+    RFC, IDoc, REST APIs or SAP Integration Suite.
+  - A strong track record of writing automated tests as a normal
+    part of development, including ABAP Unit, test doubles and
+    integration testing against SAP systems.
+  - Hands-on experience building with LLMs or AI in a real
+    product or project. Examples include:
+    - prompt and context design
+    - retrieval or grounding on structured data
+    - tool or function calling
+    - agent frameworks
+  - Confidence with SQL and at least one general-purpose
+    language. Python is preferred; Java or Go also work.
+  - Good understanding of SAP Basis concepts relevant to data
+    movement: clients, transports, authorisations, system
+    copies and refreshes.
+  - A product mindset: you like building reusable, well-tested
+    capabilities rather than one-off custom code.
+  - Clear written and verbal communication, and comfort working
+    in a distributed team.
+
+  Nice to Have
+
+  SAP AI and cloud
+
+  - Experience with SAP BTP, SAP AI Core, the Generative AI Hub,
+    Joule, or ABAP Cloud / RAP.
+  - Experience building MCP servers or agent tooling for
+    enterprise systems.
+
+  SAP test automation
+
+  - Experience with Tricentis Tosca, UiPath Test Suite, Worksoft
+    or CBTA, including building integrations with them.
+
+  SAP ALM and change management
+
+  - Experience with SAP Cloud ALM or Solution Manager (including
+    ChaRM).
+  - Experience with SAP transport and change management tools
+    such as Rev-Trac or Basis Technologies ActiveControl.
+  - Experience with SAP CI/CD and DevOps: gCTS, abapGit, ATC-
+    gated pipelines, or the SAP Continuous Integration and
+    Delivery service on BTP.
+
+  SAP test data
+
+  - Experience with SAP test data management tools such as SAP
+    TDMS, client copy or third-party SAP data tools.
+  - Experience with data masking, scrambling, subsetting or
+    synthetic data in SAP.
+
+  General
+
+  - Experience with SAP partner certification or building SAP
+    Store-listed solutions.
+  - Prior experience at a software product company or an SAP
+    ISV.
+  - Experience with cloud, containers or general CI/CD tooling
+    such as GitHub Actions or Jenkins.
+
+  🚀 What Success Looks Like
+
+  - You deliver SAP capabilities that work reliably across
+    customer landscapes.
+  - Everything you ship has high, automated test coverage, and
+    regressions are caught in CI rather than by customers.
+  - AI-driven features cut the manual SAP expertise needed to
+    identify and provision test data, with results customers
+    can trust.
+  - Synthesized connects smoothly with key platforms in
+    customers' SAP landscapes, and partners can embed it in
+    their delivery.
+  - Product, Engineering and Solutions Architects see you as the
+    go-to expert on SAP internals and SAP + AI.
+  - SAP technical risks and product gaps are found early and
+    communicated clearly.
+
+  ✨ What We Offer
+
+  India-specific salary and benefits.
+
+  🌍 Equal Opportunities
+
+  Synthesized is committed to an inclusive and diverse
+  workplace. We welcome applications from people with
+  different backgrounds and experiences.
+industries:
+  - Artificial Intelligence
+  - Big Data
+  - Software
+  - Data Privacy
+posted_date: 2026-12-09
+url: "https://builtin.com/job/senior-sap-engineer-ai-integrations/13066652"
+source: Built In

@@ -1,0 +1,52 @@
+company:
+  name: 100ms
+  stage: null
+  focus: |-
+    AI agents automating U.S. healthcare patient access
+    workflows
+position:
+  title: Senior Product Engineer - AI Agents (Healthcare)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a full-stack product engineer building APIs and
+      React/Python applications that power an AI agents platform,
+      but the responsibilities never include writing prompts,
+      designing retrieval, agent flows, or evaluating model
+      output. The person consumes/infrastructure-supports the LLM
+      agents another side designs. Generic engineering on an AI
+      product is ai-support.
+  responsibilities:
+  - Design, develop, and maintain scalable full-stack applications powering user experiences
+  - Build and extend RESTful APIs with monitoring, fault tolerance, and performance
+    metrics
+  - Work across the stack from Python/Django/FastAPI backend services to React.js
+    frontend
+  - Collaborate cross-functionally with product, design, and platform teams
+  - Take ownership of complex, ambiguous problems and drive them to resolution
+  - Write clean, maintainable code and conduct code reviews
+  use_cases:
+  - Automating patient access workflows in U.S. healthcare
+  - Benefits verification
+  - Prior authorization
+  - Referral intake in specialty pharmacy
+  - Reducing administrative burden for care teams so patients start treatment faster
+  skills:
+    genai: [LLMs]
+    ml: []
+    web: [Django, FastAPI, React, Angular, Vue, REST APIs]
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Kubernetes, Distributed Systems]
+    languages: [Python, Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12449078'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:42:49.089128'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

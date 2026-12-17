@@ -1,0 +1,53 @@
+company:
+  name: Nebius
+  stage: publicly traded
+  focus: Full-stack AI cloud infrastructure platform
+position:
+  title: Senior Customer AI Engineer - Token Factory
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role runs, monitors, and optimizes customer AI workloads
+      on Nebius infrastructure (latency, throughput, cost,
+      reliability) but does not shape model behavior through
+      prompts, retrieval, training, or evals. Per the edge case
+      rules, serving and scaling models others build is ai-
+      support. The role is explicitly customer-facing, which does
+      not change the classification.
+  responsibilities:
+  - Lead customer transitions from proof-of-concept to production on Nebius infrastructure
+  - Ensure customer AI workloads are deployed, stable, and scalable
+  - Monitor and improve performance, cost efficiency, and reliability of production
+    workloads
+  - Work directly with customer engineering teams as a trusted technical partner
+  - Act as primary technical contact for production incidents and coordinate resolution
+    with internal teams
+  - Provide guidance on best practices and optimization
+  - Provide structured feedback to Product and Infrastructure teams based on real
+    customer needs
+  use_cases:
+  - Production deployment and scaling of customer AI/LLM inference workloads on AI
+    cloud infrastructure
+  - PoC-to-production transitions for AI workloads
+  - Performance, cost, and reliability optimization of high-load inference deployments
+  - Production incident management for AI workloads
+  skills:
+    genai: [LLMs]
+    ml: [Inference]
+    web: []
+    databases: []
+    data: []
+    cloud: [Cloud]
+    ops: [vLLM, TensorRT, Distributed Systems, System Performance, GPU Workloads]
+    languages: []
+    domains: []
+    other: [Site Reliability Engineering, Solutions Engineering]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12927248'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:03.659142'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

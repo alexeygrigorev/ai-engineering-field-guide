@@ -1,0 +1,61 @@
+company:
+  name: Photon
+  stage: null
+  focus: Enterprise AI and agentic AI solutions (PHTN.ai platform)
+position:
+  title: Forward Deployed Engineer - Agentic AI - Dallas, TX
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      FDE designing and building agentic AI solutions: defining
+      agent configurations, prompt assets, retrieval approaches,
+      orchestration flows, and building RAG pipelines and
+      evaluation harnesses. This is direct LLM/agent shaping,
+      making it ai-first. Customer-facing deployment at client
+      sites.
+  responsibilities:
+  - Conduct technical and business discovery workshops, map workflows, and define
+    success criteria for customer engagements
+  - Design end-to-end solution architecture for AI and agentic workflows including
+    agent configurations, prompts, retrieval, and orchestration flows
+  - Build production-quality code including APIs, microservices, connectors, data
+    pipelines, RAG pipelines, agent workflows, and evaluation harnesses
+  - Deploy models, inference services, and AI workflows; automate environments with
+    CI/CD, Docker, Kubernetes, and Terraform
+  - Support pilot rollout, validate outcomes against success metrics, and tune prompts,
+    retrieval, and agent behavior
+  - Ensure reliability, observability, security, and compliance of deployed solutions
+    in regulated environments
+  - Manage customer and stakeholder expectations, lead demos and technical sessions,
+    and communicate trade-offs
+  - Convert field learnings into reusable deployment templates, playbooks, and product
+    feedback; mentor other FDEs
+  use_cases:
+  - Customer-embedded deployment of agentic AI platform solutions
+  - Enterprise workflow automation using AI agents and RAG
+  - Integration of AI workflows with customer data sources and systems of record
+  - Pilot validation and tuning of agentic systems in regulated enterprise environments
+  - Converting field deployment patterns into reusable delivery and product assets
+  skills:
+    genai: [Prompt Engineering, RAG, Function Calling, Agentic Workflows, Guardrails,
+      LLMs, LangChain, LangGraph, CrewAI, OpenAI API, Embeddings, LLM Evaluation]
+    ml: []
+    web: [APIs, Microservices, Event-Driven Architecture, OAuth]
+    databases: [Vector Databases]
+    data: [Data Pipelines, Spark, PySpark, Kafka, Airflow, dbt]
+    cloud: [Vertex AI, AWS, Azure, GCP]
+    ops: [Distributed Systems, Docker, Kubernetes, Helm, Terraform, Ansible, Infrastructure
+        as Code, CI/CD, Prometheus, Grafana, ELK Stack, Datadog, OpenTelemetry, Code
+        Review]
+    languages: [Python, TypeScript, JavaScript, Java, Go, C++, SQL]
+    domains: []
+    other: [SSO, RBAC, SOC2, HIPAA Compliance, GDPR]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12758834'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:30.404639'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

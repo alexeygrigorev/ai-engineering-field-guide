@@ -1,0 +1,47 @@
+company:
+  name: Databricks
+  stage: null
+  focus: Data and AI platform infrastructure
+position:
+  title: Staff Software Engineer - AI Gateway
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer builds the routing layer that chooses which
+      model serves each request based on quality, cost, latency,
+      and budget, and applies guardrails inline in the AI Gateway.
+      Choosing between models on quality and building guardrails
+      directly shapes LLM output delivery, so this is ai-first.
+  responsibilities:
+  - Build the routing layer that selects the right model for each request across quality,
+    cost, latency, availability, and budget
+  - Improve reliability, latency, and efficiency of distributed AI workloads
+  - Build the control plane that all AI requests at Databricks pass through, including
+    models, agents, coding assistants, and MCP servers
+  - Collaborate with research, platform, infra, and AI/ML teams on end-to-end experiences
+  - Shape how developers and data scientists build and interact with AI on Databricks
+  use_cases:
+  - AI gateway control plane routing requests across partner and self-hosted models,
+    agents, coding assistants, and MCP servers
+  - Budget enforcement, model routing, and inline guardrails for every AI request
+  - High-throughput token serving moving trillions of tokens per week for thousands
+    of customers
+  skills:
+    genai: [MCP]
+    ml: []
+    web: [APIs, Microservices]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock, Vertex AI, Azure ML]
+    ops: [Distributed Systems, Observability, Deployment Pipelines, Real-Time Serving]
+    languages: [Scala, Go]
+    domains: []
+    other: [GPU Orchestration]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '8797259'
+  location: New York, USA
+  extracted_at: '2026-12-17T18:04:15.493590'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

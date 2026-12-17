@@ -1,0 +1,57 @@
+company:
+  name: Hewlett Packard Enterprise
+  stage: null
+  focus: Enterprise edge-to-cloud and private cloud AI platforms
+position:
+  title: Platform AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core work is designing and building Kubernetes platform
+      components and Golang backend services for a private cloud
+      AI platform. The person builds and serves the infrastructure
+      that hosts AI workloads rather than shaping any model's
+      behavior via prompts, retrieval, evals, or fine-tuning. The
+      AI references (GitHub Copilot, AI agent creation as skills)
+      are supporting qualifications, so the role is ai-support.
+  responsibilities:
+  - Design, develop, and own core platform components of a Kubernetes-based private
+    cloud AI platform
+  - Translate feature specifications into robust designs, implementation plans, and
+    production-ready code
+  - Build and evolve backend services and controllers in Golang focused on scalability,
+    reliability, and security
+  - Lead debugging and resolution of complex cross-layer issues involving applications,
+    Kubernetes, CNI, CSI drivers, and external storage
+  - Drive CI/CD best practices for deploying and managing cloud-native services
+  - Act as a technical reference point for less experienced team members; provide
+    code reviews and guidance
+  - Contribute to architectural discussions and evaluate and integrate new technologies
+    into the platform
+  - Work closely with product managers and engineers to ensure efficient delivery
+    in a hybrid team setup
+  use_cases:
+  - Private cloud AI platform hosting and operations
+  - AI productivity software for enterprise customers
+  - Scalable cloud-native infrastructure for AI workloads
+  - Kubernetes-based platform services with storage, networking, and security
+  skills:
+    genai: [GitHub Copilot, AI Agents]
+    ml: []
+    web: [REST APIs]
+    databases: [PostgreSQL, Redis, Object Storage]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Kubernetes, Docker, CI/CD, Linux, Git, Prometheus, Monitoring, Istio, KVM,
+      Velero, Kyverno, Cert-Manager, MetalLB]
+    languages: [Go, Python]
+    domains: []
+    other: [CNI, CSI, Shell Scripting]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13324128'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:52:15.634993'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

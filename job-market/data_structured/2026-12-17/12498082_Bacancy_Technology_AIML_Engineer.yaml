@@ -1,0 +1,55 @@
+company:
+  name: Bacancy Technology
+  stage: null
+  focus: Software development and IT services company
+position:
+  title: AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM output quality directly: building RAG
+      architectures, prompt engineering, fine-tuning and
+      evaluating transformer models, and building AI chatbot
+      solutions. LLM/agentic components are involved, so it is ai-
+      first despite also covering classical ML and computer
+      vision.
+  responsibilities:
+  - Design, develop, and deploy machine learning and deep learning models for real-world
+    business applications
+  - Build and optimize AI-powered solutions using LLMs, RAG, and chatbot frameworks
+  - Develop NLP-based conversational AI applications, virtual assistants, and intelligent
+    automation solutions
+  - Build computer vision solutions for image classification, object detection, and
+    OCR
+  - Fine-tune, evaluate, and optimize transformer-based models for performance and
+    accuracy
+  - Develop and deploy APIs using FastAPI, Flask, or similar frameworks
+  - Integrate AI/ML models into production environments ensuring scalability and reliability
+  - Work with cloud platforms for model training, deployment, and monitoring
+  use_cases:
+  - AI-powered chatbots and virtual assistants
+  - NLP-based conversational AI and intelligent automation
+  - Computer vision for image classification, object detection, and OCR
+  - RAG-based retrieval and knowledge applications
+  - Fine-tuned transformer models for business applications
+  skills:
+    genai: [LLMs, RAG, Prompt Engineering, OpenAI API, LangChain, LlamaIndex, LangGraph,
+      Conversational AI, Fine-Tuning, Generative AI]
+    ml: [PyTorch, TensorFlow, scikit-learn, Transformers, Hugging Face, OpenCV, YOLO,
+      Model Evaluation, Machine Learning, Deep Learning]
+    web: [FastAPI, Flask, REST APIs]
+    databases: [FAISS, Pinecone, Weaviate, Chroma]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [MLOps, Model Deployment, Monitoring, Docker, Kubernetes, CI/CD, DevOps]
+    languages: [Python]
+    domains: [NLP, Computer Vision]
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12498082'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:38:18.903964'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

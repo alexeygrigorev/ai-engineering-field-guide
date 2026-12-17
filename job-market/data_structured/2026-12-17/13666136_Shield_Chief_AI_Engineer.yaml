@@ -1,0 +1,61 @@
+company:
+  name: Shield
+  stage: null
+  focus: Defence autonomy and AI pilot software for uncrewed systems
+position:
+  title: Chief AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role owns the full model lifecycle (training,
+      retraining, quantization, evaluation, model registry) for
+      deployed autonomy systems, which is clearly shaping model
+      behaviour. However, the models are classical
+      ML/RL/perception for uncrewed systems, with no LLM, agent,
+      or text/code generation component, so it is ml-first. Field-
+      deployment and infrastructure duties reinforce classical ML
+      edge work.
+  responsibilities:
+  - Lead field deployments from site survey and commissioning through customer acceptance,
+    agreeing requirements with users and verifying fixes
+  - Set technical direction for compute, accelerators, storage and networking across
+    training and inference within site power, cooling and bandwidth limits
+  - Build pipelines for data processing, curation of synthetic and real datasets,
+    and reproducible training and retraining across reinforcement learning, machine
+    learning and perception
+  - Define model acceptance criteria, link evaluation results to tested versions in
+    the model registry, and own the inference service
+  - Lead model quantisation and validate release builds on edge hardware based on
+    measured behaviour, latency and resource use
+  - Lead engineers across machine learning, software, hardware and field teams, setting
+    technical priorities and resolving design trade-offs
+  - Integrate the in-service toolchain and product suite with customer models, data
+    and pipelines
+  use_cases:
+  - Autonomy for uncrewed defence systems, from raw data to models running on edge
+    hardware in the field
+  - Reinforcement learning, machine learning and perception models for deployed AI
+    Pilot and third-party models
+  - On-site field deployments of AI compute infrastructure for training and inference
+  - Synthetic and real dataset curation and reproducible retraining for deployed autonomy
+    models
+  skills:
+    genai: []
+    ml: [Reinforcement Learning, Machine Learning, Model Training, Model Evaluation,
+      Quantization]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [Model Registry, Model Deployment]
+    languages: []
+    domains: [Robotics, Computer Vision]
+    other: [Perception, Controls, System Design, Requirements Management]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13666136'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:53:11.664735'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

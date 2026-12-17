@@ -1,0 +1,66 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Banking and financial services with applied AI
+position:
+  title: 'AI Engineer 4 (AI Foundations: World Model, RL, Causal Inference, Sequential
+    Data)'
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and optimizes AI components
+      including agents, multi-agent workflows, guardrails, model
+      evaluation, and foundation model training/inference
+      optimization, directly shaping model behavior and output
+      quality with LLM and agent components involved. Optimization
+      of model internals (inference, training hardware
+      utilization) is shaping, and the LLM/agent involvement makes
+      it ai-first.
+  responsibilities:
+  - Design, develop, deploy, and support AI software components including foundation
+    model training, LLM inference, agents, multi-agent workflows, guardrails, and
+    model evaluation
+  - Invent and apply state-of-the-art foundation model optimization techniques to
+    improve scalability, cost, latency, and throughput of production AI systems
+  - Own end-to-end architecture for complex AI systems ensuring maintainability, observability,
+    and ethical alignment
+  - Define and maintain service-level objectives for AI reliability including latency,
+    uptime, and model performance drift
+  - Collaborate with infrastructure engineering to optimize GPU/TPU utilization and
+    accelerate model inference pipelines
+  - Contribute to the technical vision and long-term roadmap of foundational AI systems
+  - Lead cross-functional technical reviews for new AI deployments ensuring security,
+    governance, and compliance
+  - Mentor Principal and Senior Associates on scalable design, performance tuning,
+    and research-to-production translation
+  use_cases:
+  - Real-time personalized banking customer experiences
+  - Fraud detection by informing customers about unusual charges
+  - AI-powered assistants answering customer questions in real time
+  - Proprietary AI models and platforms empowering product teams across Capital One
+  - Internal AI systems that change how associates work
+  skills:
+    genai: [LLMs, Agentic Workflows, Guardrails, AI Agents]
+    ml: [PyTorch, Hugging Face, Model Training, LLM Inference, Model Evaluation, CUDA,
+      Deep Learning, Reinforcement Learning]
+    web: []
+    databases: [Vector Databases, Similarity Search]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [MLOps, Distributed Systems, Observability]
+    languages: [Python, Go, Scala, Java, C++, C#]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12135062'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - Cambridge, USA
+  extracted_at: '2026-12-17T17:27:43.437898'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

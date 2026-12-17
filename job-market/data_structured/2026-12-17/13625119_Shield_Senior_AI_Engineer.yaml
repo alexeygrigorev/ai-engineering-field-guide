@@ -1,0 +1,51 @@
+company:
+  name: Shield
+  stage: null
+  focus: Defense autonomy software and AI pilots
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role develops RL agents, world models, surrogate models,
+      and sim-to-real validation for defense autonomy — shaping
+      classical ML/DL with no LLM, prompt, or agent-orchestration
+      component. Though customer-facing Forward Deployed, the
+      model work is purely ML, so it is ml-first.
+  responsibilities:
+  - Commission compute, accelerators, storage and networking for training and inference
+  - Develop reinforcement learning methods for autonomous agents in large-scale simulations
+  - Contribute to pre-training and post-training of foundation models, including world
+    models, for defense
+  - Use surrogate models to accelerate simulation and detect sim-to-real divergence
+  - Build data curation and reproducibility pipelines for real and synthetic data
+  - Compare candidate models against deployed versions and verify inference integration
+  - Quantize models and test release builds on edge hardware against acceptance criteria
+  - Diagnose and fix issues on site with users; document and automate deployments
+  use_cases:
+  - Autonomous agents trained in large-scale simulation for defense
+  - Foundation models and world models generalizing across platforms, missions and
+    adversaries
+  - Sim-to-real validation of model behaviour for uncrewed systems
+  - Edge deployment of quantized models on hardware in the field
+  - Model comparison and reproducible retraining for deployed autonomy
+  skills:
+    genai: []
+    ml: [Reinforcement Learning, Model Training, Fine-Tuning, Quantization, Model
+        Evaluation]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [Model Deployment]
+    languages: []
+    domains: [Robotics]
+    other: [World Models, Surrogate Modeling, Simulation Validation, Edge Hardware]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13625119'
+  location: London, GBR
+  extracted_at: '2026-12-17T18:02:31.012634'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

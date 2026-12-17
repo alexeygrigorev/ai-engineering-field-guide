@@ -1,0 +1,57 @@
+company:
+  name: Concurrence
+  stage: null
+  focus: |-
+    Platform for healthcare organizations to build clinical AI
+    agents
+position:
+  title: Research Engineer, Voice AI [NYC or SF]
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role trains, fine-tunes, and evaluates speech/audio
+      models (full-duplex speech-to-speech, turn-taking,
+      interruption handling), which is shaping model behavior. The
+      generative target is audio/speech, not a prompt-driven LLM
+      producing text, so per the edge cases it is ml-first.
+  responsibilities:
+  - Train and fine-tune speech and audio models for patient calls and clinical encounters
+  - Own data preparation, training experiments, and evaluation code
+  - Improve model behavior for streaming conversations including turn-taking and interruption
+    handling
+  - Partner with runtime engineers on inference performance and deployment
+  - Define clinical failure cases with clinicians, product, and evaluation engineers
+    and measure patient-impacting errors
+  - Evaluate changes on held-out examples, investigate regressions, and carry improvements
+    into production
+  - Use evidence from real conversations to choose experiments and shape the modeling
+    approach
+  use_cases:
+  - Full-duplex speech-to-speech voice agents for patient phone conversations
+  - Ambient clinical audio capture during care encounters
+  - Turn-taking and interruption handling in real-time conversations
+  - Preserving clinical details in patient interactions
+  - Clinical decision support and medication management via voice agents
+  skills:
+    genai: []
+    ml: [Model Training, Fine-Tuning, Model Evaluation, Speech-to-Speech Models, Neural
+        Audio Codecs]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12273331'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:32:07.328082'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

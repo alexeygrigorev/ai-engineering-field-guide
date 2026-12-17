@@ -1,0 +1,60 @@
+company:
+  name: CVS Health
+  stage: null
+  focus: Retail pharmacy and integrated healthcare services
+position:
+  title: Principal Search AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs LLM orchestration, RAG, agentic
+      architectures, context engineering, and AI quality
+      evaluation — directly shaping model behaviour of LLM/agent
+      systems — so it is ai-first. It also spans classical search
+      ML, but LLM involvement makes ai-first per the rules.
+  responsibilities:
+  - Define technical vision and reference architecture for Search AI including search,
+    retrieval, ranking, relevance, and intelligent query processing
+  - Architect scalable distributed search and retrieval systems for high-volume, low-latency
+    mission-critical applications
+  - Establish engineering patterns for Generative AI and agentic systems including
+    LLM orchestration, RAG, tool integration, and multi-agent systems
+  - Design search relevance and ranking architectures spanning lexical, semantic/vector,
+    hybrid search, and learning-to-rank
+  - Lead architectural decisions for agentic search including tool discovery, context
+    management, and workflow orchestration
+  - Define evaluation strategy for Search AI including offline evaluation, online
+    experimentation, and AI quality evaluation
+  - Establish operational standards covering availability, latency, observability,
+    and cost efficiency
+  - Provide technical direction for data ingestion, indexing, embeddings, retrieval,
+    and serving architectures
+  - Lead architectural reviews and design authority on major Search AI initiatives
+    while remaining hands-on with prototypes and production issues
+  use_cases:
+  - Intelligent enterprise search for healthcare experiences
+  - AI-assisted retrieval and intelligent query processing
+  - Agentic search with tool use and workflow orchestration
+  - Search relevance, ranking, and personalization
+  - AI quality evaluation and production monitoring for search platforms
+  skills:
+    genai: [Generative AI, LLMs, RAG, Embeddings, Agentic Workflows, Multi-Agent Systems,
+      Context Engineering, Guardrails, AI Agents]
+    ml: [Machine Learning, Learning to Rank, Reranking, Model Evaluation]
+    web: [Microservices, APIs, Event-Driven Architecture]
+    databases: [Semantic Search, Vector Search, Databases]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Distributed Systems, CI/CD, DevSecOps, Observability]
+    languages: [Java, Python]
+    domains: [Information Retrieval]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12345484'
+  location: Home Junction, USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:22.466858'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

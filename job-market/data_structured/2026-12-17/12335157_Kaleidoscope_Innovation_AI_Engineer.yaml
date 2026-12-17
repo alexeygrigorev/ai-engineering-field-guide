@@ -1,0 +1,60 @@
+company:
+  name: Kaleidoscope Innovation
+  stage: null
+  focus: Innovation and engineering services, Infosys company
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG pipelines (chunking, embeddings,
+      reranking, evaluation), builds agentic workflows with
+      LangGraph/LangChain, and applies structured outputs,
+      function calling, and MCP — all directly shaping LLM
+      behavior.
+  responsibilities:
+  - Design and implement production-grade AI applications, copilots and agentic workflows
+  - Build Python services exposed through secure, versioned FastAPI interfaces
+  - Design RAG pipelines covering ingestion, chunking, embeddings, retrieval, reranking,
+    citation and evaluation
+  - Integrate LLMs via provider SDKs and model gateways with structured outputs, function
+    calling, retries and fallbacks
+  - Implement stateful workflows with LangGraph and use LangChain for model, tool,
+    retriever and prompt integrations
+  - Build and integrate MCP servers and clients exposing enterprise capabilities
+  - Create and operate Apache Airflow DAGs for ingestion, embedding refresh, evaluation
+    and batch processing
+  - Design MongoDB document models, indexes and access patterns; implement testing,
+    CI/CD, monitoring and runbooks
+  use_cases:
+  - AI copilots for measurable business outcomes
+  - Enterprise knowledge retrieval and search via RAG
+  - Stateful agentic workflows with tool calling
+  - Enterprise capability exposure via MCP tools and prompts
+  - Scheduled data ingestion, embedding refresh and batch processing
+  - Production AI services with evaluation, monitoring and security controls
+  skills:
+    genai: [RAG, LLMs, OpenAI API, LangGraph, LangChain, Agentic Workflows, Structured
+        Outputs, Function Calling, MCP, Embeddings, Prompt Engineering, Anthropic
+        API, Fine-Tuning, AI Agents]
+    ml: []
+    web: [FastAPI, APIs]
+    databases: [MongoDB, MongoDB Vector Search, Elasticsearch, OpenSearch, Milvus,
+      Vector Search, Knowledge Graphs]
+    data: [Apache Airflow]
+    cloud: [Azure OpenAI, AWS Bedrock, RedHat OpenShift]
+    ops: [MLOps, LLMOps, Galileo, CI/CD, Infrastructure as Code]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12335157'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - Charlotte, USA
+  extracted_at: '2026-12-17T17:32:32.823739'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

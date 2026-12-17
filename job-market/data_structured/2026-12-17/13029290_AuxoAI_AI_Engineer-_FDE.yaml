@@ -1,0 +1,61 @@
+company:
+  name: AuxoAI
+  stage: null
+  focus: AI agent systems for regulated enterprise workflows
+position:
+  title: AI Engineer- FDE
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agent systems with tool-
+      use/function-calling, memory layers, orchestration, and
+      evaluation frameworks for LLM behavior - direct model-
+      behavior shaping. As a Forward Deployed Engineer adapting AI
+      solutions at client sites, this is squarely ai-first.
+  responsibilities:
+  - Write design documents and ADRs covering data models, API contracts, and failure
+    modes, breaking features into tasks coding agents can execute
+  - Run coding agents on parallel tasks, maintain agent context, and review agent-authored
+    code
+  - Build agents with tool-use and function-calling architectures including validation,
+    retries, and failure recovery
+  - Develop decision-making loops balancing cost, accuracy, latency, and reasoning
+    depth
+  - Implement agent memory with summarisation and durable storage, plus vector-based
+    memory layers
+  - Build multi-step agent workflows with AWS Step Functions and ETL pipelines using
+    AWS Glue and dbt
+  - Contribute to evaluation frameworks measuring agent performance with task success
+    metrics and rollout simulations
+  - Integrate agents with enterprise systems including human-in-the-loop review and
+    deploy to AWS with IaC, CI/CD, and monitoring
+  use_cases:
+  - Autonomous enterprise workflows and decision engines
+  - Healthcare and regulated enterprise operations
+  - Document extraction and reasoning over enterprise data
+  - Human-in-the-loop decision approval workflows
+  - Agent memory and relationship-based reasoning for decisions
+  skills:
+    genai: [AI Agents, Agentic Workflows, Function Calling, Prompt Engineering, Context
+        Engineering, RAG, LangGraph, LangChain, Multi-Agent Systems, Embeddings, LLMs,
+      Claude Code]
+    ml: [LLM Evaluation]
+    web: [REST APIs, Event-Driven Architecture]
+    databases: [Aurora PostgreSQL, Vector Databases, Graph Databases]
+    data: [AWS Glue, dbt, Data Pipelines]
+    cloud: [AWS, AWS Bedrock, AWS Lambda, AWS S3, ECS, IAM, Amazon Neptune, Amazon
+        Textract]
+    ops: [Docker, CI/CD, Infrastructure as Code, AWS CDK, CloudFormation, Terraform,
+      CloudWatch, AWS X-Ray, OpenTelemetry, AWS Step Functions, LangSmith, Langfuse,
+      Distributed Systems]
+    languages: [Python, SQL]
+    domains: []
+    other: [HIPAA Compliance]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13029290'
+  location: Yelahanka, IND
+  extracted_at: '2026-12-17T17:48:26.230084'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

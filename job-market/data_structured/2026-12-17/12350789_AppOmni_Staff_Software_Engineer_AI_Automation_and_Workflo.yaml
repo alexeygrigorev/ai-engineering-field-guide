@@ -1,0 +1,58 @@
+company:
+  name: AppOmni
+  stage: null
+  focus: |-
+    SaaS Security Posture Management and agentic security
+    operations
+position:
+  title: Staff Software Engineer, AI Automation and Workflows
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and operates LLM workflows themselves -
+      prompting, model selection, routing, structured output, and
+      evaluation using researcher feedback - which is shaping
+      model behavior. LLM components are central, so ai-first.
+  responsibilities:
+  - Build and maintain ETL pipelines pulling from the SaaS data lake, intel feeds,
+    rule telemetry and feedback signals
+  - Build AI workflows in which LLMs triage incoming signals and route issues to researchers
+    with attached reasoning
+  - Choose models per step, balancing cost, latency and accuracy, and improve routing
+    and caching
+  - Build self-serve tools letting researchers and agents query data without hand-written
+    queries
+  - Build evaluation into every AI workflow using accept/reject decisions to improve
+    prompts, models and routing
+  - Operate pipelines with monitoring, alerting, cost tracking, tenant isolation and
+    access controls
+  - Build CI, testing, performance and false-positive tooling for posture and detection
+    rules
+  - Set standards for automation and agent workflows across engineering
+  use_cases:
+  - Automated triage of vendor change announcements, security feeds, rule health and
+    customer feedback
+  - Ranked, explained work queues for security researchers
+  - Self-serve data exploration for researchers and agents
+  - Testing and validation tooling for posture and detection rules
+  skills:
+    genai: [LLMs, Prompt Engineering, Function Calling, Structured Outputs, LLM Evaluation,
+      MCP]
+    ml: [Fine-Tuning]
+    web: [gRPC]
+    databases: [pgx]
+    data: [ETL, Data Pipelines, Apache Airflow, Pub/Sub]
+    cloud: [GCP, Dataflow, Dataproc]
+    ops: [Kubernetes, OpenTelemetry, Monitoring, CI/CD, LangSmith, Arize]
+    languages: [Python, Go]
+    domains: []
+    other: [Salesforce, ServiceNow]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12350789'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:57.668345'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

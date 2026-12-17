@@ -1,0 +1,59 @@
+company:
+  name: CLOUDESIGN TECHNOLOGY SERVICE PRIVATE LIMITED (Cloudesign)
+  stage: null
+  focus: Cloud technology and software engineering services
+position:
+  title: Full-Stack Software Engineer - AI&ML integration
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a full-stack engineering role where AI is an
+      exposure area: the person "supports integration of AI
+      services" designed by AI teams and uses AI coding tools for
+      productivity. There is no evidence the person writes
+      prompts, designs RAG or agent flows, or shapes model output
+      quality themselves.
+  responsibilities:
+  - Design, develop, and deliver full-stack features from technical specifications
+    through deployment and production support
+  - Build backend services using Python and FastAPI, plus transactional services in
+    TypeScript with Node.js frameworks such as NestJS
+  - Develop responsive user interfaces using React and Next.js
+  - Design and maintain PostgreSQL schemas, migrations, and query optimization
+  - Build asynchronous, message-driven workflows with retries, idempotency, and failure
+    handling
+  - Deploy and manage applications on GCP using Cloud Run, Cloud SQL, Cloud Storage,
+    and Pub/Sub, with Docker and CI/CD pipelines
+  - Support integration of AI services, tools, and long-running workflows into production
+    applications
+  - Collaborate with product, design, engineering, and AI teams to translate business
+    requirements into technical solutions
+  use_cases:
+  - Scalable full-stack web applications with end-to-end feature ownership
+  - Transactional backend services and REST APIs for application functionality
+  - Asynchronous and message-driven processing workflows
+  - Multi-tenant SaaS applications with tenant isolation and role-based access control
+  - Integration of AI services and long-running processing workflows into production
+    applications
+  - Large-scale e-commerce and digital product platforms
+  skills:
+    genai: [LLMs, LangChain, LangGraph, LlamaIndex, AutoGen, Function Calling, Guardrails,
+      Structured Outputs, AI Agents]
+    ml: []
+    web: [FastAPI, Node.js, NestJS, Express, Fastify, React, Next.js, REST APIs, OAuth]
+    databases: [PostgreSQL]
+    data: [Kafka]
+    cloud: [GCP, Cloud Run, Cloud SQL, Cloud Storage]
+    ops: [Docker, CI/CD, OpenTelemetry]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [SQLAlchemy, TypeORM, Prisma, Drizzle, SQL, JWT, RBAC, ACLs, Firebase Auth,
+      Pub/Sub, SQS, Sentry, Event-Driven Architecture, Multi-Tenant SaaS, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12564768'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:50:38.246696'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

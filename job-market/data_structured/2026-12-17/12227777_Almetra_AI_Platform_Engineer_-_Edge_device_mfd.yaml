@@ -1,0 +1,52 @@
+company:
+  name: Almetra
+  stage: null
+  focus: AI vision analytics for manufacturing production lines
+position:
+  title: AI Platform Engineer - Edge device (m/f/d)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role owns edge device software, OS/driver updates,
+      release infrastructure, monitoring, and cloud
+      infrastructure. It runs and maintains systems that serve AI
+      models but does not shape model behavior - no prompt work,
+      retrieval design, training, or evals. Serving/hosting models
+      others build is ai-support.
+  responsibilities:
+  - Own edge device fleet software including components, configuration, and OS/kernel/GPU
+    driver updates
+  - Build release pipeline to devices with CI/CD, canary, staged rollouts and rollback
+    over unreliable factory networks
+  - Run fleet monitoring and alerting to catch failing devices and cameras and diagnose
+    software vs hardware faults
+  - Debug problems across the stack including processes, memory, disk, network and
+    GPU
+  - Own cloud infrastructure in Terraform including central edge fleet management
+    systems on AWS
+  - Work closely with the Installations team for on-site device and network setup
+  use_cases:
+  - AI analysis of real production lines via cameras and edge devices in customer
+    factories
+  - Edge device fleet management and software deployment over factory networks
+  - Fleet monitoring and fault detection for devices and cameras
+  skills:
+    genai: []
+    ml: [CUDA]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, AWS IoT Greengrass]
+    ops: [Terraform, CI/CD, Docker, Kubernetes, Monitoring, Ansible, Linux, PXE, Cloud-Init,
+      Infrastructure as Code]
+    languages: []
+    domains: []
+    other: [TCP/IP, DNS, VPN, Firewalls, NVIDIA Jetson, ML Inference]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12227777'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:28:50.776975'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

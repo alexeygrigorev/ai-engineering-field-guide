@@ -1,0 +1,65 @@
+company:
+  name: EQT Corp.
+  stage: null
+  focus: Natural gas producer running AI agents on Azure
+position:
+  title: Azure AI Platform Engineer III/Senior
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly builds and operates the evaluation
+      infrastructure that gates releases and scores agents, plus
+      guardrails (spend limits, content filtering, PII handling,
+      human-in-the-loop) and tuning of agent behavior via token
+      and latency settings. This is building guardrails and evals
+      themselves, which is shaping. LLM/agent components are
+      central (Microsoft Foundry, AI agents), so ai-first.
+  responsibilities:
+  - Author, review, and deploy Azure infrastructure as code (modular Bicep/ARM/Terraform
+    templates) across dev and production
+  - Operate Microsoft Foundry environments, model deployments, and the private Azure
+    subscription, including onboarding, upgrading, and retiring models
+  - 'Own the AI gateway on Azure API Management: routing and transformation policies,
+    per-consumer keys, rate limits, and new model/consumer onboarding'
+  - Run the centralized tool registry with identity, versioning, and reuse standards
+  - 'Build fleet-wide observability: logging, compliance log collection, monitoring,
+    alerting, and usage telemetry by agent and user'
+  - Build and operate evaluation infrastructure that gates releases and continuously
+    scores agents in production
+  - Own identity and access with least-privilege RBAC, managed identities, just-in-time
+    elevation, and drift detection; manage cost and performance budgets and token/latency
+    tuning
+  - Set guardrails and paved roads (spend limits, build patterns, templates) and own
+    platform production support partnering with Cyber, Infrastructure, Salesforce,
+    and data teams
+  use_cases:
+  - Production platform for AI agents running on Microsoft Foundry inside Salesforce
+    and enterprise systems
+  - AI gateway for routing, rate limiting, and onboarding LLM models and consumers
+  - Centralized tool registry so tools built once serve every agent
+  - Fleet-wide observability, usage telemetry, and compliance logging for agents
+  - Release-gating and continuous evaluation of agents in production
+  - Cost, performance, and identity governance across an agent fleet
+  skills:
+    genai: [AI Agents, Function Calling, LLM Evaluation, Guardrails, MCP]
+    ml: []
+    web: []
+    databases: []
+    data: [Databricks]
+    cloud: [Azure, Azure AI Foundry, Azure OpenAI, IAM, Azure API Management, Azure
+        Key Vault, Azure Policy, Azure Container Apps]
+    ops: [Terraform, Infrastructure as Code, CI/CD, GitHub Actions, Azure DevOps,
+      Monitoring, Git, Code Review]
+    languages: [Bash, PowerShell, Python]
+    domains: []
+    other: [Bicep, ARM Templates, Log Analytics, Application Insights, KQL, Responsible
+        AI, FinOps, Salesforce, Privileged Identity Management]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12326323'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:43.940179'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

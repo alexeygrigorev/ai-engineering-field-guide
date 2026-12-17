@@ -1,0 +1,56 @@
+company:
+  name: JPMorganChase
+  stage: null
+  focus: Commercial & Investment Bank payments technology
+position:
+  title: Lead Software Engineer - Java, Observability, AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and owns LLM products including RAG, agent
+      workflows, prompt/model routing, guardrails, and evals -
+      directly shaping model behaviour. LLM components are
+      central, so it is ai-first despite the AI-tool-adoption
+      duties.
+  responsibilities:
+  - Identify, prioritize, and deliver AI/automation use cases from prototype to production
+  - Lead architecture and delivery of scalable AI products (LLM apps, RAG, agent workflows,
+    ML services)
+  - 'Build and own production services: APIs, orchestration layers, prompt/model routing,
+    caching, and guardrails'
+  - Design data and retrieval systems (embedding pipelines, vector stores, hybrid
+    search, document ingestion)
+  - Establish evaluation and quality frameworks including offline/online metrics,
+    red-teaming, and monitoring
+  - 'Drive MLOps/LLMOps: CI/CD for AI systems, model/prompt versioning, observability,
+    incident response'
+  - Partner with Security/Privacy on responsible AI controls (PII handling, access
+    controls, auditability)
+  - Mentor engineers, set coding standards, and drive team adoption of AI-assisted
+    engineering practices
+  use_cases:
+  - AI/automation for payments technology efficiency and reliability
+  - LLM applications with retrieval-augmented generation
+  - Agent workflows for enterprise workflows
+  - ML services supporting Commercial & Investment Bank functions
+  - AI-assisted code review, testing, and incident analysis
+  skills:
+    genai: [LLMs, RAG, Function Calling, AI Agents, Prompt Engineering, Fine-Tuning,
+      LLM Evaluation, Embeddings, Guardrails, Agentic Workflows]
+    ml: [Machine Learning]
+    web: [APIs, Microservices]
+    databases: [Vector Databases, Vector Search, SQL, NoSQL]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [Distributed Systems, CI/CD, Docker, MLOps, LLMOps, Monitoring, Code Review]
+    languages: [Java, Python]
+    domains: []
+    other: [Splunk, DynaTrace, Geneos, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12748028'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:53:18.335061'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

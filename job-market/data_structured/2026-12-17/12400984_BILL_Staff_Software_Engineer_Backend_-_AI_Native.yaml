@@ -1,0 +1,55 @@
+company:
+  name: BILL
+  stage: null
+  focus: 'Fintech: financial automation, AP/AR, and payments'
+position:
+  title: Staff Software Engineer, Backend - AI Native
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role rebuilds AP/AR backend services; AI coding agents
+      (Claude Code, Cursor) are used as tools to ship code faster,
+      which is explicitly ai-support. Making APIs readable by AI
+      agents and exposing them via MCP is API design, not shaping
+      model behavior. No prompt writing, RAG design, or model
+      training is done by this person.
+  responsibilities:
+  - Rebuild core AP and AR backend capabilities (bills, invoices, payments, approvals,
+    vendors, customers) as well-bounded services with consistent APIs
+  - Move business rules out of UI and legacy code into the service layer, exposing
+    them via federated GraphQL and REST
+  - Apply and enforce BILL's API standards through contract tests, schema checks,
+    and linters in CI
+  - Use AI coding agents across the software lifecycle from design through production
+    monitoring
+  - Migrate live high-volume financial workflows without breaking customers using
+    parity tests, staged rollouts, dual writes, and rollback paths
+  - Make APIs usable by AI agents with self-describing schemas and consolidated responses
+  - 'Own reliability: observability, on-call readiness, performance, and data integrity'
+  - Raise the bar through design reviews, code reviews, and mentoring
+  use_cases:
+  - Accounts payable and accounts receivable automation for small and midsize businesses
+  - Money movement and payment approval, scheduling, and sending
+  - Headless backend capabilities served to web, mobile, developer APIs, and AI agents
+  - APIs exposed as tools for AI agents over the same queries and mutations as other
+    clients
+  skills:
+    genai: [Claude Code, Cursor, MCP]
+    ml: []
+    web: [GraphQL, REST APIs]
+    databases: [Relational Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Distributed Systems, Observability]
+    languages: [Java, SQL]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12400984'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:46.002702'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

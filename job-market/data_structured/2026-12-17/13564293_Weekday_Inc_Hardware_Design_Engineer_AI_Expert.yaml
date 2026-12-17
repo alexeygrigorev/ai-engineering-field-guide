@@ -1,0 +1,53 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing and contractor placement for AI research projects
+position:
+  title: Hardware Design Engineer, AI Expert
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role completes and narrates engineering tasks to
+      generate training data for an AI lab. The person does not
+      design prompts, retrieval, evals, or training themselves;
+      they produce data and feedback consumed by others. Building
+      datasets and providing feedback that feeds someone else's
+      training runs is ai-support.
+  responsibilities:
+  - Complete and narrate practical hardware design and engineering tasks on a Mac
+  - Develop mechanical components, 3D models, assemblies, and engineering designs
+    using CAD tools
+  - Perform engineering simulations, analysis, and design validation using CAE software
+  - Prepare technical drawings, design specifications, and engineering documentation
+  - Support BIM coordination and architectural or structural design workflows
+  - Perform electronic schematic capture, circuit design, and PCB layout
+  - Review engineering models and identify design inconsistencies, errors, and improvements
+  - Contribute structured engineering examples and feedback to support AI model training
+    and evaluation
+  use_cases:
+  - Generating high-quality training data to improve AI understanding of engineering
+    workflows
+  - Benchmarking and evaluating advanced AI models on hardware design tasks
+  - Improving AI systems' ability to execute CAD modeling, simulation, and PCB design
+    work
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Hardware Design, CAD, Engineering Design, Mechanical CAD, CAE, BIM, PCB
+        Design, Fusion 360, Onshape, Shapr3D, Archicad, KiCad]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13564293'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:41.196763'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

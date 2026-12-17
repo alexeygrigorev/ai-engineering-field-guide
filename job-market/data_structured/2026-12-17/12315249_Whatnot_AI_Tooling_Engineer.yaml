@@ -1,0 +1,53 @@
+company:
+  name: Whatnot
+  stage: null
+  focus: Live shopping marketplace for buying and selling
+position:
+  title: AI Tooling Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly shapes model behaviour and output
+      quality: designing prompts, RAG, MCP, agents, and evals, and
+      evaluating/choosing models and agent frameworks. These are
+      LLM/agent components, so it is ai-first; the description
+      explicitly rules out model training.
+  responsibilities:
+  - Own ambiguous cross-org AI bets end-to-end from prototype to durable production
+    tool
+  - Build and ship internal apps, prototypes, and automations quickly with real user
+    iteration
+  - Define reusable patterns including reference architectures, internal libraries,
+    MCPs, and skills/plugins
+  - Embed with CX, Trust & Safety, Ops, and GTM teams to find and build high-leverage
+    solutions
+  - Integrate AI tools with internal systems and data sources via APIs, connectors,
+    and event-driven workflows
+  - Package successful builds into reusable skills and playbooks and enable the company
+    through training and mentorship
+  - Evaluate and adopt new models, tools, and patterns, and make build-vs-buy calls
+  use_cases:
+  - Internal AI tools and automations for every team at Whatnot
+  - Workflow automation for CX, Trust & Safety, Ops, and GTM
+  - Integrating off-the-shelf AI into internal systems and business processes
+  - Reusable AI patterns, libraries, and skills for company-wide adoption
+  skills:
+    genai: [Prompt Engineering, RAG, MCP, AI Agents, LLM Evaluation, Anthropic API,
+      OpenAI API, Gemini, Agentic Workflows, Generative AI]
+    ml: []
+    web: [Webhooks, APIs]
+    databases: []
+    data: [Event-Driven Architecture]
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12315249'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:32:19.119290'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

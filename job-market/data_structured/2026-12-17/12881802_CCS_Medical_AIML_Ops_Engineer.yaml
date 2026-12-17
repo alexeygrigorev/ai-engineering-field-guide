@@ -1,0 +1,51 @@
+company:
+  name: CCS Medical
+  stage: null
+  focus: Chronic care management and home-delivered medical supplies
+position:
+  title: AI/ML Ops Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role deploys, scales, and monitors models built by data
+      scientists, and orchestrates CI/CD, deployment, and
+      monitoring pipelines. It consumes Azure AI services (Bot
+      Services, Cognitive Services) rather than shaping model
+      behavior through prompts, retrieval, or training. This is
+      MLOps/serving work, which is ai-support.
+  responsibilities:
+  - Design, create, and deploy AI/ML applications using Azure technologies
+  - Integrate AI components into data workflows with data scientists and engineers
+  - Implement NLP and machine learning models using Azure AI services
+  - Automate deployment and monitoring of AI models with DevOps teams
+  - Deploy and scale ML models in production environments
+  - Automate CI/CD pipelines for data, code, and model changes
+  - Monitor model performance and apply updates as needed
+  - Ensure security and compliance of ML systems under healthcare regulations
+  use_cases:
+  - Sentiment analysis automation
+  - Image identification
+  - Recommendation systems
+  - Chatbots
+  - Predictive analytics for chronic care management
+  skills:
+    genai: [Azure OpenAI]
+    ml: [TensorFlow, PyTorch, scikit-learn, Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, Azure ML, Azure Cognitive Services, Azure Bot Services]
+    ops: [MLOps, CI/CD, Docker, Kubernetes, MLflow, Kubeflow, Model Deployment, Model
+        Monitoring]
+    languages: [Python, Java, Scala]
+    domains: [NLP]
+    other: [HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12881802'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:02.417874'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

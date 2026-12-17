@@ -1,0 +1,88 @@
+company:
+  name: Turner & Townsend
+  stage: null
+  focus: Construction and program management consultancy
+position:
+  title: AI and Data Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and evaluates AI agents with MCP
+      connectors, RAG pipelines, prompt design, function calling,
+      structured outputs, and agent evaluation — directly shaping
+      LLM behavior, so it is ai-first. The data platform work is
+      supporting, but the AI agent responsibilities clearly
+      satisfy Step 1.
+  responsibilities:
+  - Design and implement a data platform ingesting internal systems, project and cost
+    management tools, and structured documents
+  - Build data pipelines with ELT/ETL patterns, orchestration, data quality controls
+    and reconciliation logic
+  - Develop and govern master and reference data to support dimensional modelling
+    and reporting quality
+  - Design and deliver Power BI semantic models, dashboards and reports with row-level
+    security
+  - Design, build, test and deploy AI agents, extending them with connectors and MCP
+    integrations
+  - Prepare AI-ready data using RAG, APIs and tool integrations over SharePoint and
+    internal knowledge platforms
+  - 'Evaluate AI agent quality: build test sets, measure accuracy, design human-in-the-loop
+    review and monitor production performance'
+  - Apply security, privacy and responsible AI by design including GDPR and EU AI
+    Act compliance
+  use_cases:
+  - Cost reports, change control, tender analysis and risk registers automation
+  - AI-powered task accelerators for project and cost management teams
+  - Trusted business reporting and dashboards for project delivery
+  - AI agents answering questions over company knowledge via RAG
+  - Document review and progress reporting acceleration
+  skills:
+    genai: [RAG, Prompt Engineering, Function Calling, Structured Outputs, MCP, AI
+        Agents, LLMs, LLM Evaluation, OpenAI API]
+    ml: [Pandas]
+    web: [APIs, FastAPI]
+    databases: [SQL, Azure SQL, Azure Synapse Analytics, Databricks, Dataverse]
+    data: [Data Pipelines, PySpark, Data Modeling, Data Governance, Spark]
+    cloud: [Azure, Azure Data Factory, Microsoft Fabric, Azure Functions, Azure AI
+        Search]
+    ops: [CI/CD, Azure DevOps, GitHub, Git, Power Automate]
+    languages: [Python, SQL]
+    domains: []
+    other: [Power BI, GDPR, Responsible AI, SharePoint, Microsoft Entra ID]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12317441'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:38:30.891775'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

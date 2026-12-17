@@ -1,0 +1,54 @@
+company:
+  name: ServiceNow
+  stage: null
+  focus: |-
+    Cloud-based workflow automation platform with AI-enhanced
+    technology
+position:
+  title: Staff Voice AI Engineer - Core Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-based applications and agents with
+      prompt engineering (2+ years building agents via prompt
+      engineering), integrating LLMs into a Voice AI platform
+      including conversation management. Prompt engineering and
+      agent design is shaping model behaviour, and LLMs are
+      involved, so ai-first despite the voice/STT/TTS components.
+  responsibilities:
+  - Design, develop and implement the core Voice Platform (audio acquisition, conversation
+    management, speech generation, integration with API and self-hosted Voice AI models,
+    voice harness)
+  - Partner with product managers to work with customers, understand their use cases
+    and technology challenges, and build for their success
+  - Build and deploy large Voice AI distributed systems at scale across multiple regions
+    and datacenters
+  - Build high-quality, clean, scalable and reusable code following software engineering
+    best practices including code reviews and unit testing
+  - Improve the SRE practice by turning operational use cases into requirements for
+    software tooling
+  - Mentor colleagues and promote knowledge-sharing across Voice AI engineering disciplines
+  use_cases:
+  - Real-time voice AI conversations (audio acquisition, speech generation)
+  - Voice AI platform conversation management
+  - Telephony and WebRTC-based voice interactions
+  - Customer-facing voice automation on the ServiceNow platform
+  skills:
+    genai: [LLMs, Prompt Engineering, AI Agents, Claude Code, Cursor]
+    ml: []
+    web: [REST APIs, WebSockets]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, DevOps, Code Review]
+    languages: [Python, Go, Java]
+    domains: []
+    other: [STT/TTS, WebRTC, Telephony, Windsurf]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12978864'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:56:23.465521'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

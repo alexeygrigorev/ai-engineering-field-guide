@@ -1,0 +1,56 @@
+company:
+  name: Kinaxis
+  stage: null
+  focus: End-to-end supply chain management software
+position:
+  title: AI Solutions Engineer, Professional Services
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents, agentic workflows,
+      retrieval/grounding, and evaluation frameworks
+      directly—clearly shaping LLM behavior. Multiple LLM-based
+      components (Azure OpenAI, Claude, RAG, function calling)
+      make it ai-first.
+  responsibilities:
+  - Design, prototype and productionize AI agents, automations and reusable components
+    for Professional Services delivery
+  - Encode practitioner expertise into governed AI workflows with human judgment in
+    the loop
+  - Prototype with field delivery teams in short observe-prototype-pilot-measure-scale
+    cycles
+  - Engineer production-quality applications including agent orchestration, retrieval,
+    integrations, evaluation and observability
+  - Create reusable patterns and a common PS AI development foundation including CI/CD
+    and development standards
+  - Measure business impact including time to value, PS hours per deployment, adoption
+    and AI operating cost
+  use_cases:
+  - Implementation quality and knowledge automation for supply chain software deployments
+  - Blueprinting and configuration assistance
+  - Risk identification and UAT planning
+  - Data readiness and validation
+  - Solution performance diagnostics
+  - Documentation and integration automation
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, Function Calling, Context Engineering, Structured
+        Outputs, Guardrails, Azure OpenAI, Azure AI Foundry, Claude Code, Retrieval,
+      Human-in-the-Loop Workflows]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: [Git, CI/CD, Model Evaluation]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13136055'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:29.126563'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,64 @@
+company:
+  name: Reveal
+  stage: null
+  focus: Legal tech and eDiscovery software
+position:
+  title: Application Security Engineer (AI Governance & Cloud Security)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is security and governance oversight of AI systems:
+      it administers the Onyx Security platform to enforce
+      policies, monitor AI usage, and triage alerts, and secures
+      cloud/code via Wiz. While it writes natural-language
+      policies and tunes platform guardrails, it does not itself
+      engineer prompts, retrieval, training, or custom guardrail
+      logic — it operates governance tooling over AI assets, which
+      is ai-support.
+  responsibilities:
+  - Run threat modeling and secure design reviews for new features, services and integrations
+  - Perform manual code review and triage findings from SAST, DAST, SCA and secrets
+    scanning
+  - Embed security checks into CI/CD pipelines and lead remediation with engineering
+    teams against SLAs
+  - Own the Onyx Security platform as the control plane for AI agents and models across
+    SaaS, cloud, endpoints and code
+  - Discover sanctioned and shadow AI, review prompts, responses and agent actions,
+    and write and enforce governance policies and guardrails in Onyx
+  - Manage agent permissions and secure MCP server connections; detect and respond
+    to prompt injection, data exfiltration and AI misuse
+  - Maintain the AI acceptable-use policy, AI inventory and risk assessments mapped
+    to NIST AI RMF and ISO/IEC 42001, and report AI risk metrics to leadership
+  - Own Wiz configuration, policies and alert routing across cloud accounts; triage
+    issues, IaC scanning and AI-SPM findings, and build cloud risk dashboards
+  use_cases:
+  - Governance and security monitoring of AI agents and models in production
+  - Detection and response to prompt injection, data exfiltration and AI misuse
+  - Shadow AI discovery and sanctioned AI inventory across SaaS, cloud, endpoints
+    and code
+  - Application security for legal tech software handling sensitive client data
+  - Cloud security posture management and misconfiguration remediation
+  - Compliance reporting mapped to NIST AI RMF, ISO/IEC 42001 and audit frameworks
+  skills:
+    genai: [MCP, Guardrails, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, Kubernetes, GitHub Actions, GitLab CI, Azure DevOps, Terraform, Infrastructure
+        as Code]
+    languages: [Python, JavaScript, TypeScript, Java, C#, Bash, Ruby]
+    domains: []
+    other: [Wiz, Onyx Security, SAST, DAST, Threat Modeling, Penetration Testing,
+      NIST AI RMF, ISO/IEC 42001, EU AI Act, SOC 2, ISO 27001, FedRAMP, OWASP Top
+        10, OWASP Top 10 for LLM Applications, Jira, Slack, Docker]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12494300'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:39:08.451752'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

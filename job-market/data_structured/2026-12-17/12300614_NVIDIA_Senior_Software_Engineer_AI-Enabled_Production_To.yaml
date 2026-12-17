@@ -1,0 +1,61 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU and accelerated computing technology
+position:
+  title: Senior Software Engineer, AI-Enabled Production Tools
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds multi-step agentic workflows
+      with state management, tool calling, agent evaluation, and
+      failure recovery — directly shaping agent behavior and
+      output quality, so Step 1 is yes. The target is LLM/agent-
+      based tooling (LLM APIs, tool calling, structured outputs,
+      agent evaluations), making it ai-first.
+  responsibilities:
+  - Own tools and pipeline systems from workflow discovery and architecture through
+    implementation, rollout, maintenance, and production support
+  - Build agentic workflows that coordinate models, tools, APIs, and services, with
+    context management, state tracking, validation, retries, and failure recovery
+  - Develop AI-enabled engineering tools for coding, testing, debugging, codebase
+    analysis, code review, and workflow automation
+  - Create DCC integrations, plugins, panels, desktop applications, and services for
+    artists and technical artists
+  - Build and maintain content pipelines covering authoring, validation, publishing,
+    versioning, asset management, and delivery
+  - Design software architecture, APIs, and data contracts supporting maintainability,
+    performance, and integration
+  - Establish automated testing, agent evaluations, tracing, monitoring, and access
+    controls for reliable operation
+  - Manage packaging, dependencies, compatibility, and releases across supported applications
+    and environments
+  use_cases:
+  - AI-enabled creative production workflows for artists and technical artists
+  - Agentic workflow orchestration with state tracking and failure recovery
+  - AI-powered coding, testing, debugging, and code review tools
+  - DCC application integrations and plugins for production pipelines
+  - Content pipelines for authoring, validation, publishing, and asset management
+  - Delivery to rendering and real-time systems
+  skills:
+    genai: [Agentic Workflows, Function Calling, Structured Outputs, LLMs, Agent Evaluation,
+      RAG]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Monitoring, Git]
+    languages: [Python, C++, Java]
+    domains: []
+    other: [DCC Applications, Perforce, PySide, Qt, Unreal Engine, Unity, Asset Management,
+      Code Review, Automated Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12300614'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:07.374252'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

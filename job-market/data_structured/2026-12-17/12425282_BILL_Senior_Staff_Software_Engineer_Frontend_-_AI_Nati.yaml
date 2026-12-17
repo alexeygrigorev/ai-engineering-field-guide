@@ -1,0 +1,58 @@
+company:
+  name: BILL
+  stage: null
+  focus: Financial automation for SMBs (AP/AR/accounting)
+position:
+  title: Senior Staff Software Engineer, Frontend - AI Native
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The AI in this role is coding agents (Claude Code, Cursor)
+      used to design, build, and review frontend work faster, plus
+      codifying reusable agent skills for other engineers. The
+      deliverable is frontend product engineering and developer
+      workflow, not shaping an LLM product's behaviour; MCP and
+      agent tool exposure are only nice-to-haves. Per the edge
+      cases, rolling out AI coding tools for engineering velocity
+      is ai-support.
+  responsibilities:
+  - Rebuild core AP and AR web flows (bills, invoices, payments, approvals, vendor
+    and customer management) in TypeScript and React
+  - 'Own frontend architecture: host application vs micro-frontends, state management,
+    typed data access over federated GraphQL, performance, accessibility, testing'
+  - Co-design GraphQL queries and mutations with backend engineers as shared product
+    surfaces consumed by UI, mobile, APIs and AI agents
+  - Move business rules out of the UI into shared APIs so all client surfaces behave
+    consistently
+  - 'Use AI coding agents across the software lifecycle: design exploration, build,
+    code review, deployment, and production monitoring'
+  - Codify architecture patterns, migration recipes and review standards as reusable
+    skills, agents and templates on the shared AI platform
+  - Plan incremental migrations with feature flags, staged rollouts and parity checks
+  - Raise engineering quality through design reviews, code reviews and mentoring
+  use_cases:
+  - Accounts payable and accounts receivable workflows for small and midsize businesses
+  - Payments, invoicing, approvals and vendor/customer management
+  - Migration of legacy financial product screens to a modern component-driven web
+    architecture
+  skills:
+    genai: [Claude Code, Cursor, MCP]
+    ml: []
+    web: [React, Angular, GraphQL, CSS, HTML]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [TypeScript]
+    domains: []
+    other: [Micro-Frontends, Module Federation, Design Systems, Feature Flags, Visual
+        Regression Testing, Monorepos]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12425282'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:10.280239'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

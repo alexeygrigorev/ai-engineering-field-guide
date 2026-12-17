@@ -1,0 +1,54 @@
+company:
+  name: Empire State Realty Trust
+  stage: null
+  focus: NYC office, retail, and multifamily real estate ownership
+position:
+  title: Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI applications with LLMs, supporting RAG
+      workflows (chunking, embeddings, indexing) and designing AI
+      agent tool-calling workflows — these shape model behavior
+      via retrieval and agent flows, so it is ai-first.
+  responsibilities:
+  - Support design, development, tests, and deployment of applications incorporating
+    large language models and other AI capabilities
+  - Support RAG workflows including document ingestion, chunking, embeddings, indexing,
+    and retrieval
+  - Help develop AI agents, agent tools, and tool-calling workflows, converting approved
+    prototypes into production features
+  - Write unit and integration tests and help develop automated tests and application
+    monitoring
+  - Build APIs, backend services, and data processing workflows including ETL to connect
+    AI solutions with internal systems
+  - Write clean, well-documented code, use Git, participate in code reviews, and follow
+    CI/CD practices
+  - Learn and apply safeguards for data privacy, access control, and responsible AI
+    practices
+  - Maintain technical documentation and collaborate with internal teams, vendors,
+    and business stakeholders
+  use_cases:
+  - AI-enabled enterprise applications for a real estate portfolio
+  - Document ingestion and retrieval workflows for enterprise search
+  - AI agents and intelligent automation connected to internal systems
+  skills:
+    genai: [LLMs, RAG, AI Agents, Embeddings, Azure OpenAI, Vector Search, Responsible
+        AI]
+    ml: [Machine Learning]
+    web: [APIs]
+    databases: [Databases]
+    data: [ETL]
+    cloud: [Azure, AWS, GCP]
+    ops: [Git, CI/CD]
+    languages: [Python, C#, Java, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12240877'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:29:58.151045'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

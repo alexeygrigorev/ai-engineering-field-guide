@@ -1,0 +1,65 @@
+company:
+  name: Singapore Economic Development Board (EDB)
+  stage: null
+  focus: |-
+    Government agency driving Singapore's digital economy and
+    emerging tech adoption
+position:
+  title: Manager, Embodied AI & Robotics Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role conducts hands-on evaluation of emerging robotics
+      foundation models, including Vision-Language-Action and
+      World Models, and builds evaluation and benchmark assets
+      that judge model output quality against baselines. This is
+      shaping model behaviour/evaluation with LLM-driven
+      generative model components involved, so it is ai-first.
+  responsibilities:
+  - Support development of IMDA's EAI Data Commons including robotics data collection,
+    processing, validation and reusable assets such as datasets, simulation assets
+    and evaluation/benchmark assets
+  - Work with external technology partners and EAIC to internalize methodologies,
+    tools and know-how and support downstream research and model development
+  - Conduct Embodied AI research and technology assessment including landscape scans,
+    literature review, model unboxing and hands-on evaluation of emerging models such
+    as World Models and Vision-Language-Action models
+  - Run hands-on experimental trials with robots, simulation environments and emerging
+    EAI technologies including system setup, software development, integration and
+    structured evaluation
+  - Collaborate with internal teams, EAIC, research institutes and technology partners
+    on technical studies, Proofs-of-Concept and capability building
+  - Translate business and operational requirements into technical experiment designs,
+    system requirements and evaluation criteria
+  - Document and communicate technical findings and experiment results through reports,
+    presentations and knowledge sharing
+  use_cases:
+  - Robotics data commons with datasets, simulation and evaluation assets for embodied
+    AI research
+  - Evaluation and benchmarking of robotics foundation models including World Models
+    and Vision-Language-Action models
+  - Embodied AI experimentation with robots and simulation environments for perception,
+    planning and manipulation
+  - Technology assessment of emerging embodied AI and robotics capabilities
+  - Proofs-of-Concept and technical studies with research institutes and industry
+    partners
+  skills:
+    genai: [Vision-Language-Action Models]
+    ml: [NVIDIA Isaac Sim, MuJoCo, Imitation Learning, World Models, Robot Learning,
+      Vision-Language Models]
+    web: []
+    databases: []
+    data: [Data Pipelines, Teleoperation]
+    cloud: []
+    ops: [Linux]
+    languages: [Python, C++]
+    domains: [Robotics, Computer Vision, Reinforcement Learning]
+    other: [ROS, Gazebo]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12467704'
+  location: Central Delhi, IND
+  extracted_at: '2026-12-17T17:36:37.662034'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

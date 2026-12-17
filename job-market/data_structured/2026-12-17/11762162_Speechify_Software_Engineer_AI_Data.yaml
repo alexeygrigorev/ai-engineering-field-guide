@@ -1,0 +1,47 @@
+company:
+  name: Speechify
+  stage: null
+  focus: Text-to-speech reading and listening products
+position:
+  title: Software Engineer, AI Data
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds data pipelines and large-scale data
+      processing systems that feed model training run by AI
+      Scientists; it does not shape model behaviour itself. This
+      matches the edge case where building datasets/pipelines that
+      feed someone else's training runs is ai-support.
+  responsibilities:
+  - Discover new sources of audio data and build reliable pipelines to bring them
+    into training datasets
+  - Build and improve large-scale data-processing systems optimizing for data quality,
+    throughput, and cost
+  - Collaborate with AI Scientists to improve training datasets and support next-generation
+    model development
+  - Own engineering projects from problem discovery through implementation and continuous
+    improvement
+  use_cases:
+  - High-quality audio datasets at petabyte scale for TTS model training
+  - Turning written content (PDFs, books, articles, websites) into speech audio
+  - Reading assistance for people with learning differences like dyslexia and ADD
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: [Data Pipelines, Data Engineering]
+    cloud: [GCP]
+    ops: [Linux, Terraform, Infrastructure as Code, Distributed Systems]
+    languages: [Python, Bash]
+    domains: []
+    other: [Web Crawlers]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11762162'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:09.430347'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

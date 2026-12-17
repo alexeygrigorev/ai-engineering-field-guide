@@ -1,0 +1,62 @@
+company:
+  name: CVS Health
+  stage: null
+  focus: Healthcare services and pharmacy benefits
+position:
+  title: Principal Software Engineer - AI Healthcare Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-based experiences, retrieval, agent-
+      assisted workflows, and establishes evaluation, guardrails,
+      and human-oversight patterns directly — classic model-
+      behaviour shaping with LLM targets. Even though much of the
+      job is full-stack engineering, the description explicitly
+      requires hands-on building of RAG, agent workflows, and LLM
+      safeguards in production.
+  responsibilities:
+  - Work AI-native daily, coding with AI agents and coding assistants and setting
+    standards for prompting, reviewing, and validating AI-generated work
+  - Lead architecture and hands-on delivery of new digital product capabilities from
+    prototypes through secure production releases
+  - Build LLM-based experiences, retrieval, and agent-assisted workflows with evaluation,
+    monitoring, fallback, guardrails, and human-oversight patterns
+  - Design scalable API-first services, microservices, and event-driven integrations
+    supporting healthcare workflows such as claims, eligibility, formulary, prior
+    authorization, and rebate management
+  - Contribute across web frontends, backend services, APIs, and data layers including
+    debugging and difficult implementations
+  - 'Own quality end to end: write and run automated and exploratory tests and perform
+    own QA'
+  - Build cloud-native delivery foundations including CI/CD, observability, security,
+    privacy, and operational resilience
+  - Mentor engineers, lead design reviews, and document key technical decisions
+  use_cases:
+  - AI-enabled healthcare platform for claims, eligibility, and pricing workflows
+  - Prior authorization and rebate management automation
+  - LLM-based user experiences with retrieval and agent-assisted workflows
+  - Enterprise platform integration between cloud-native services and legacy healthcare
+    systems
+  - Automated developer workflows using AI coding agents and velocity-management agents
+  skills:
+    genai: [LLMs, RAG, AI Agents, Agentic Workflows, Prompt Engineering, Guardrails,
+      LLM Evaluation, LLM Orchestration, LLM Observability, LLM Gateways, Prompt-Injection
+        Defenses, OpenAI API]
+    ml: []
+    web: [React, Next.js, FastAPI, Spring Boot, GraphQL, APIs, Microservices]
+    databases: [NoSQL]
+    data: [Kafka, Data Pipelines]
+    cloud: [GCP, AWS, Azure]
+    ops: [Docker, Kubernetes, CI/CD, Infrastructure as Code, Observability, Distributed
+        Systems]
+    languages: [Java, Python, Go, TypeScript, Node.js, SQL]
+    domains: []
+    other: [Event-Driven Architecture, Healthcare Domain, NCPDP Standards]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13655117'
+  location: Home Junction, USA
+  extracted_at: '2026-12-17T17:51:18.671527'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

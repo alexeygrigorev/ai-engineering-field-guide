@@ -1,0 +1,51 @@
+company:
+  name: ABC Fitness Solutions
+  stage: null
+  focus: Fitness business software and club management solutions
+position:
+  title: Junior AI Engineer-1
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds MCP/ACP tools and schemas that shape how AI
+      agents interact with services, and implements multi-step
+      agent workflows with retries and state handling. This is
+      designing agent interfaces and orchestration, which is
+      shaping LLM/agent behavior, so it is ai-first.
+  responsibilities:
+  - Build and maintain MCP/ACP tools exposing ABC Fitness capabilities to AI agents
+  - Implement tool definitions, input/output schemas, and validation for clean agent
+    interfaces
+  - Integrate existing ABC APIs and services into the connectivity layer, handling
+    data mapping and edge cases
+  - Implement multi-step AI workflows including retries, fallbacks, and state handling
+  - Apply permission checks, rate limits, and audit logging to tools
+  - Add logging, metrics, and tracing to services and fix failures and schema friction
+  - Write documentation, examples, and reference implementations for other teams
+  - Deploy, monitor, and support services in production with platform and SRE partners
+  use_cases:
+  - Agentic experiences that act on fitness platform data and models
+  - Intelligent workflow automation for club and member operations
+  - AI agent access to fitness club management capabilities via MCP/ACP tools
+  - AI-powered product experiences for member acquisition, service, and retention
+  - Recommendation systems and embedded intelligence in fitness products
+  skills:
+    genai: [MCP, Function Calling, Structured Outputs, LLMs, LangChain, LangGraph,
+      Prompt Engineering]
+    ml: []
+    web: [REST APIs, APIs, OAuth]
+    databases: []
+    data: [Data Pipelines, Airflow]
+    cloud: []
+    ops: [CI/CD, Docker, Observability, OpenTelemetry, Datadog, Monitoring]
+    languages: [Python, TypeScript, Node.js, Java, Go, JSON]
+    domains: []
+    other: [RBAC, Temporal, Step Functions]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13700740'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:55:50.409341'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

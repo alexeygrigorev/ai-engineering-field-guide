@@ -1,0 +1,51 @@
+company:
+  name: Boundless Networks, Inc.
+  stage: null
+  focus: Coordinating GPU compute at scale for AI inference
+position:
+  title: Applied AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM model behavior and output quality:
+      building RL/post-training pipelines (GRPO, PPO, DPO, SFT),
+      reward and verifier design, quantization, speculative
+      decoding, and building eval harnesses. The models targeted
+      are LLMs served via vLLM/SGLang, so it is ai-first.
+  responsibilities:
+  - Own AI features and products end-to-end from prototype to production, including
+    model selection, serving, and evaluation
+  - Deploy and optimize LLM inference across the GPU fleet using vLLM and SGLang,
+    tuning batching, KV-cache, and quantization
+  - Build and operate reinforcement-learning and post-training pipelines including
+    reward and verifier design and rollout orchestration
+  - Keep long-running training stable including weight synchronization
+  - Build eval harnesses and benchmarks measuring quality, throughput, and cost to
+    drive iteration
+  - Partner with Infrastructure on GPU scheduling and fleet utilization and with Product
+    on roadmap
+  use_cases:
+  - Low-latency, cost-optimized LLM inference serving on a GPU fleet
+  - Reinforcement-learning post-training of LLMs at scale
+  - Evaluation and benchmarking of model quality, throughput, and cost
+  - GPU compute coordination and fleet orchestration
+  skills:
+    genai: [Fine-Tuning]
+    ml: [PyTorch, Reinforcement Learning, CUDA, Quantization, Distributed Training]
+    web: []
+    databases: []
+    data: [Ray]
+    cloud: []
+    ops: [vLLM, SGLang, TensorRT-LLM, Kubernetes, Megatron-LM]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13040020'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:45.764889'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

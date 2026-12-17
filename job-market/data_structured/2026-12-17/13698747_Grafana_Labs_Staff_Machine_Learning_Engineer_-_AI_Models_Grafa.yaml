@@ -1,0 +1,54 @@
+company:
+  name: Grafana Labs
+  stage: backed by Sequoia, Lightspeed, and other investors
+  focus: Managed observability platform (Grafana Cloud)
+position:
+  title: Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains and fine-tunes LLMs (Grafana O11y Qwen,
+      Gavel) for observability tasks and agent evaluation,
+      including SFT, LoRA, and building evals, directly shaping
+      model behavior. This is shaping LLMs, so ai-first.
+  responsibilities:
+  - Train and fine-tune specialized models for observability tasks and agent evaluation,
+    selecting base models and running training experiments
+  - Build pipelines to generate, curate, and validate synthetic training datasets
+    including multi-step agent sessions with tool calls
+  - Design reproducible evaluations with held-out data, investigating regressions
+    and measuring task reliability alongside latency and cost
+  - Own models end to end from training to production and shape supporting infrastructure
+    and tooling
+  - Partner with product managers, engineers, and observability experts to identify
+    valuable problems and iterate
+  - Provide technical guidance and code review support to other engineers while shaping
+    the modeling approach
+  use_cases:
+  - Specialized models for telemetry querying and observability tasks
+  - Evaluating whether AI agents did what users asked (agent evaluation)
+  - Improving agent capabilities such as tool use, dashboard creation, and incident
+    investigation
+  - Synthetic multi-step agent session data with tool calls and results
+  - Open-weight model releases for the observability community
+  skills:
+    genai: [LoRA, AI Agents, Function Calling, Structured Outputs]
+    ml: [PyTorch, Hugging Face, Fine-Tuning, Model Training, Model Evaluation, Quantization,
+      Knowledge Distillation, Reinforcement Learning, Distributed Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [vLLM, Code Review]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13698747'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:55:43.660970'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

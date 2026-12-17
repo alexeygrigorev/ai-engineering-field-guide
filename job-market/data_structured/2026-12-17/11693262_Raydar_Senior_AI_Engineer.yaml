@@ -1,0 +1,52 @@
+company:
+  name: Raydar
+  stage: null
+  focus: AI-driven conversational product with browser automation
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: building reasoning,
+      tool-calling, and memory layers of an AI agent, creating
+      evaluation pipelines, choosing models, and fine-tuning where
+      valuable. This is LLM/agent work, so ai-first. It is also
+      customer-facing given partnering with early customers,
+      though classification is driven by the shaping
+      responsibilities.
+  responsibilities:
+  - Build the reasoning, tool-calling and memory layers of an AI agent with graceful
+    recovery under strict latency budgets
+  - Create evaluation pipelines and data workflows converting real conversation logs
+    into measurable improvements, including fine-tuning
+  - Strengthen dependability of browser-based automation during live sessions
+  - Deliver full-stack production features using TypeScript and Node.js
+  - Partner with early customers to refine the product based on feedback
+  - Choose models and techniques, weigh build-versus-buy decisions, and plan next
+    capabilities
+  - Own the agent lifecycle including quality evaluation, monitoring and cost control
+  use_cases:
+  - AI-driven conversational product with reasoning, tool-calling and memory
+  - Live low-latency conversations with graceful off-script recovery
+  - Browser-based automation running during live sessions
+  - Continuous quality improvement from real conversation logs
+  skills:
+    genai: [AI Agents, Function Calling, Fine-Tuning, LLM Evaluation, Conversational
+        AI, Prompt Engineering]
+    ml: []
+    web: [Node.js]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Monitoring]
+    languages: [TypeScript]
+    domains: []
+    other: [Browser Automation, Streaming Systems]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11693262'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:26:05.505717'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

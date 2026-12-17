@@ -1,0 +1,62 @@
+company:
+  name: UFORCE
+  stage: null
+  focus: |-
+    Defence technology: uncrewed vessels, ground robotics,
+    autonomy software
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model output quality directly: it builds
+      foundation-model-assisted labeling with LLM steering,
+      designs evaluation and promotion gates, and owns
+      training/eval pipelines for customer-adapted models. Because
+      LLM steering is explicitly part of the core labeling
+      workflow alongside classical CV work, the mixed
+      LLM+classical rule makes it ai-first.
+  responsibilities:
+  - Own the ML adaptation pipeline from raw customer data to trained, evaluated, deployable
+    models
+  - Build foundation-model-assisted labeling workflows using SAM-2, Grounding DINO,
+    open-vocabulary models, LLM steering, and human review
+  - Design self-serve operator workflows using yes/no/maybe feedback and natural-language
+    corrections
+  - Create versioned datasets with lineage, data cards, label provenance, and class
+    distributions
+  - Build QA methods to catch pseudo-label errors, missing annotations, and long-tail
+    data gaps
+  - Develop active-learning loops prioritizing high-value frames for operator review
+  - Build reproducible train/eval pipelines with experiment tracking, model packaging,
+    and promotion gates
+  - Package the toolchain for on-prem, air-gapped, or regulated environments and lead
+    a small specialist team
+  use_cases:
+  - Customer-adapted vision models trained on private data for uncrewed defence platforms
+  - Foundation-model-assisted labeling and human-in-the-loop QA for detection and
+    segmentation datasets
+  - Active learning to prioritize operator review on high-value frames
+  - Model evaluation and promotion gating with anchor sets and slice metrics
+  - Self-serve ML toolchain for on-prem, air-gapped, and regulated environments
+  - Field-failure feedback loop to drive continuous model retraining
+  skills:
+    genai: [LLMs, Context Engineering, Structured Outputs, LLM Evaluation]
+    ml: [PyTorch, SAM-2, Grounding DINO, Machine Learning, Model Evaluation, Active
+        Learning, Federated Learning, Synthetic Data]
+    web: []
+    databases: []
+    data: [Dagster, Airflow]
+    cloud: []
+    ops: [MLflow, Weights & Biases, Kubernetes, Kubeflow, Flyte, Argo]
+    languages: [Python]
+    domains: [Computer Vision]
+    other: [FiftyOne, LakeFS, DVC]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12231395'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:30:00.901312'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

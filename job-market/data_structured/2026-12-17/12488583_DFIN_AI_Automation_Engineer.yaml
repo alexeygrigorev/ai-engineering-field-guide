@@ -1,0 +1,54 @@
+company:
+  name: DFIN
+  stage: null
+  focus: Financial reporting and capital markets compliance software
+position:
+  title: AI Automation Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role conceptualizes and governs AI use cases (framing,
+      feasibility, approvals, portfolio management) but explicitly
+      does not build prompts, retrieval, agents, or evals
+      themselves - coding and model development are not required
+      and the primary AI engineering is owned by IT. It does not
+      shape model behavior directly, so it is ai-support.
+  responsibilities:
+  - Facilitate CX use-case discussions to identify where LLMs, RAG, AI agents, classification,
+    summarization, or workflow automation may fit
+  - Challenge feasibility assumptions on data quality, hallucinations, privacy, cost,
+    and evaluation; define measurable success criteria with IT partners
+  - Own the CX AI portfolio operating rhythm including intake pipeline, delivery plans,
+    RAID logs, and executive status reporting
+  - Translate enterprise IT/Security/Legal AI requirements into use-case records,
+    risk and approval checklists, and documentation
+  - Maintain the CX AI roadmap, assess emerging approved capabilities, and support
+    change management and training
+  - Track adoption, hours saved, service quality, case deflection, and ROI outcomes
+  use_cases:
+  - Customer support and service operations automation for the CX organization
+  - Summarization and classification of customer support cases
+  - Case deflection and service quality improvement through AI
+  - Documented AI use cases within financial reporting and capital markets client
+    experience
+  skills:
+    genai: [LLMs, Generative AI, RAG, AI Agents, Prompt Engineering, Copilot Studio,
+      Microsoft Copilot, Function Calling, LLM Evaluation]
+    ml: [Workflow Automation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Zendesk AI, NIST AI RMF, ISO/IEC 42001, Agile, PMP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12488583'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:17.544281'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

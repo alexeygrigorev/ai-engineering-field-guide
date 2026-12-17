@@ -1,0 +1,57 @@
+company:
+  name: Hitachi
+  stage: null
+  focus: Energy technology solutions and services
+position:
+  title: AI Platform Security and Compliance Engineer - AICC
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role secures and governs an enterprise AI platform:
+      policy-as-code, compliance automation, and cloud security
+      controls. It does not shape model behavior via prompts,
+      retrieval, training, or evals - it embeds security
+      guardrails around AI services, which per the edge cases is
+      ai-support.
+  responsibilities:
+  - Design and implement security, compliance, and governance controls across enterprise
+    AI platforms, cloud environments, APIs, and AI/ML deployment pipelines
+  - Develop and maintain Policy-as-Code frameworks automating security guardrails
+    and compliance enforcement
+  - Conduct security, risk, and compliance assessments for AI applications, agents,
+    models, and AI-powered business solutions
+  - Define and implement controls for identity and access management, secrets management,
+    network security, and data protection
+  - Integrate security capabilities into Azure AI Foundry, Azure OpenAI, AKS, API
+    gateways, and cloud-native AI workloads
+  - Automate compliance validation and policy enforcement using OPA, Rego, Azure Policy,
+    Terraform, and CI/CD pipelines
+  - Implement continuous compliance monitoring, policy validation, exception management,
+    and audit evidence collection
+  - Support secure deployment through Infrastructure-as-Code, DevSecOps automation,
+    and security-by-design
+  use_cases:
+  - Securing enterprise AI platform infrastructure and services
+  - Automated compliance and governance enforcement for AI workloads
+  - Security assessment of AI applications, agents, and models
+  - Responsible AI and regulatory readiness for AI solutions
+  skills:
+    genai: [Generative AI]
+    ml: []
+    web: [APIs, API Gateway]
+    databases: []
+    data: []
+    cloud: [Azure, Azure AI Foundry, Azure OpenAI, AKS, IAM, SageMaker, Entra ID]
+    ops: [DevSecOps, Terraform, CI/CD, GitHub Actions, Azure DevOps, Kubernetes, Infrastructure
+        as Code, Monitoring, Observability, MLOps]
+    languages: []
+    domains: []
+    other: [Open Policy Agent, Azure Policy, Policy-as-Code, RBAC, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12625882'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:51:55.633339'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

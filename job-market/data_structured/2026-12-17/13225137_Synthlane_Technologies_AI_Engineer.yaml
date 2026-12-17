@@ -1,0 +1,64 @@
+company:
+  name: Synthlane Technologies
+  stage: null
+  focus: Digital agents for pharmaceutical manufacturing
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes agent behavior: designing single-
+      loop agent architectures, harness engineering with Claude
+      Agent SDK, MCP servers, evals with LLM-as-judge, and multi-
+      agent orchestration. LLM/agent components are central, so it
+      is ai-first.
+  responsibilities:
+  - Build agents on a single-loop architecture with tools, skills and subagents
+  - 'Engineer the production harness on Claude Agent SDK and Claude Code: subagents,
+    hooks, permissions, sessions, memory, context compaction, prompt caching and structured
+    outputs'
+  - 'Ship agents that execute in live systems: writing to systems of record, running
+    sandboxed code, operating browsers and closing multi-step workflows with approvals
+    and audit trails'
+  - Run agent fleets with headless and scheduled runs, task hand-offs, shared state,
+    spend and concurrency caps, and fleet-level observability
+  - 'Design multi-agent systems: orchestrator/subagent work split, context isolation,
+    cross-agent verification'
+  - Author versioned skill files and build MCP servers exposing enterprise systems
+    with auth, scoping and governance
+  - Build a manufacturing knowledge graph and ontology so agents ground reasoning
+    in consistent meaning
+  - 'Make evals the development loop: task-based eval suites, graders, LLM-as-judge
+    scorers and regression gates in CI fed by production traces'
+  - Route work across model tiers and make deployment calls across the inference stack
+  - 'Engineer for a regulated environment: access control, data governance, validation,
+    human oversight and auditability'
+  use_cases:
+  - Production agents that execute multi-step work in pharmaceutical manufacturing
+    systems
+  - Agent fleets running in parallel over long horizons in digital manufacturing
+  - Grounding agent reasoning in a manufacturing knowledge graph of sites, lines,
+    batches and equipment
+  - Safe, audited, GxP-regulated automation of systems of record and workflows
+  skills:
+    genai: [Claude Code, MCP, Agentic Workflows, Multi-Agent Systems, Structured Outputs,
+      Prompt Engineering, LLM Evaluation, Context Engineering, LLMs, Fine-Tuning,
+      Semantic Search, RAG, Embeddings]
+    ml: [Distillation]
+    web: []
+    databases: [Knowledge Graphs, Graph Databases, Vector Search, Vector Databases]
+    data: [Data Pipelines, Data Engineering]
+    cloud: [AWS Bedrock, Azure AI Foundry, Vertex AI, AWS]
+    ops: [CI/CD, OpenTelemetry, Docker, Monitoring, Model Deployment]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13225137'
+  location: Gurugram, IND
+  remote: true
+  extracted_at: '2026-12-17T17:52:00.527368'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

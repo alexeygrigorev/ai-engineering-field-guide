@@ -1,0 +1,53 @@
+company:
+  name: HERE Technologies
+  stage: null
+  focus: Location data and technology platform
+position:
+  title: Lead ML & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/embedding components, agent-based
+      solutions, and core AI building blocks including LLM agents,
+      directly shaping model behaviour and output quality. LLM and
+      agent components are explicitly involved, so it is ai-first.
+  responsibilities:
+  - Own end-to-end delivery of core AI building blocks, e.g. the representation-retrieval
+    critical path (embeddings, similarity search, semantics)
+  - Turn architectural direction from the Principal/Lead Engineer into production-ready
+    components
+  - Provide day-to-day technical leadership for AI/ML and Geo AI engineers without
+    full architectural ownership
+  - Translate architectural decisions into concrete technical specs for the team
+  - Make implementation-level technical decisions independently and escalate architectural
+    questions
+  - Flag early when building blocks will not generalize across domain teams
+  - Architect agent-based and multimodal AI solutions
+  - Mentor senior engineers and lead cross-functional agile teams
+  use_cases:
+  - Representation-retrieval building blocks consumed by domain teams
+  - Agent-based AI solutions on the AI infrastructure and analytics vertical
+  - Multimodal encoding of imagery with text or structured data
+  - Scalable cross-team AI/ML infrastructure and workflows
+  - Location-based AI for maps, infrastructure, and asset optimization
+  skills:
+    genai: [Embeddings, RAG, LLMs, Agentic Workflows, LangGraph, CrewAI, AutoGen,
+      Claude Code, Mistral, Semantic Search]
+    ml: [PyTorch, TensorFlow, scikit-learn, Machine Learning, Deep Learning, Transformers,
+      CNNs, Machine Learning, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: [Python, C++, Java]
+    domains: []
+    other: [Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11613389'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:26:45.692548'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

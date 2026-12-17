@@ -1,0 +1,60 @@
+company:
+  name: Fortinet
+  stage: null
+  focus: Network and AI cybersecurity solutions
+position:
+  title: Specialised Systems Engineer - AI Security
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a pre-sales systems engineer role that demonstrates,
+      deploys, and evangelizes Fortinet's AI security products
+      (guardrails, firewalls, DLP) but does not itself shape model
+      behaviour or output quality. The person runs POCs, demos,
+      and training on products that others built. No prompt
+      design, RAG construction, or model training of their own is
+      required.
+  responsibilities:
+  - Partner with the AI Sales Specialist to shape and execute the GTM strategy for
+    AI Security solutions across the region
+  - Enable and train regional Sales Engineers on product capabilities, roadmap, and
+    demo delivery
+  - Support technical discovery, architecture deep dives, and proof of concepts throughout
+    the sales cycle
+  - Assist customers with deployment of AI Security solutions in self-hosted environments
+  - Maintain and manage demo environments, demo certifications, training materials,
+    and benchmarking
+  - Engage channel and reseller partners to equip them to close AI Security opportunities
+  - Lead customer-facing engagements including architecture reviews, demos, and technical
+    training
+  - Serve as AI thought leader and evangelist, producing enablement content and competitive
+    insights
+  use_cases:
+  - Securing the full AI lifecycle from AI data centre to agentic application
+  - Runtime guardrails for LLMs, agents and MCP tools against prompt injection and
+    data leakage
+  - Shadow-AI discovery and AI data-loss prevention
+  - Agent red-teaming, MCP tool scanning and continuous AI assurance
+  - Token-spend governance and agent visibility for enterprise customers
+  skills:
+    genai: [MCP, AI Agents, Guardrails, RAG, Red-Teaming]
+    ml: []
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, Azure, GCP, AWS Bedrock, Vertex AI]
+    ops: [Docker, Kubernetes, MLOps, LLMOps, vLLM, Triton]
+    languages: []
+    domains: []
+    other: [NGFW, SASE/SSE, Zero Trust, AI Data-Loss Prevention, OWASP Top 10 for
+        LLM Applications, MITRE ATLAS, NIST AI RMF, EU AI Act, CISSP, InfiniBand,
+      GPU Compute]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12442608'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:36:56.985254'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

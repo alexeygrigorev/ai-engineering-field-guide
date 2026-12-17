@@ -1,0 +1,55 @@
+company:
+  name: Berkeley Research Group
+  stage: ''
+  focus: Global consulting in economics, disputes, finance
+position:
+  title: Lead Cloud & Agentic AI Infrastructure Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a cloud/infrastructure engineering role: the person
+      builds Azure architecture, deployment, monitoring, and
+      security for AI services but does not shape model behavior,
+      prompts, retrieval, or training. AI is the platform being
+      hosted and secured, which is ai-support. Client technical
+      collaboration during deployments makes it customer-facing.
+  responsibilities:
+  - Design and implement core Azure architecture supporting AI-driven products and
+    services
+  - Establish production-grade environments, deployment standards, and infrastructure
+    frameworks
+  - Drive platform scalability, resiliency, and disaster recovery planning
+  - Build monitoring, logging, alerting, and telemetry capabilities for full platform
+    visibility
+  - Implement identity, access management, isolation, and security controls across
+    cloud environments
+  - Develop infrastructure controls for safe and governed AI execution, including
+    workload containment and auditability
+  - Develop repeatable deployment frameworks across company-managed, client-managed,
+    and shared-service environments
+  - Collaborate with client technical teams during deployment planning and integration
+  use_cases:
+  - Enterprise-scale production infrastructure for AI-powered solutions
+  - Safe and governed execution of agentic AI workloads with containment and auditability
+  - Client and enterprise deployments of AI offerings across multiple hosting models
+  - Cloud platform scalability, resiliency, and disaster recovery for AI services
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, Microsoft Azure, Cloud Security, Multi-Tenant SaaS]
+    ops: [Monitoring, Observability, Infrastructure as Code, Security]
+    languages: []
+    domains: []
+    other: [Disaster Recovery]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13171940'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:03.634578'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

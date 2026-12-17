@@ -1,0 +1,51 @@
+company:
+  name: American Express
+  stage: null
+  focus: Financial services and payment card company
+position:
+  title: Sr AI Engineer II - Enterprise Architecture
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships LLM-powered and agentic systems,
+      builds RAG pipelines, and contributes agent orchestration
+      and evaluation tooling - directly shaping model behavior and
+      output quality. LLM/agent components are central, so it is
+      ai-first.
+  responsibilities:
+  - Design, build, and ship LLM-powered and agentic product features for customer
+    financial management
+  - Build agentic AI systems that reason over context, invoke tools, take actions,
+    and recover from failure
+  - Architect and implement production-grade RAG pipelines over sensitive financial
+    data with correctness, auditability, and safety requirements
+  - Contribute to shared AI infrastructure including LLM services, agent orchestration
+    frameworks, and evaluation and monitoring tooling
+  - Own production systems including reliability, latency, cost, and failure modes
+  - Partner with product and design teams to shape solutions end to end
+  - Build internal AI capabilities enabling other engineers to build with AI safely
+  use_cases:
+  - Customer-facing LLM-powered financial management features
+  - Agentic automation of financial workflows
+  - Autonomous workflows and decision support in financial services
+  - Internal AI capabilities for safe AI development across engineering
+  - RAG over sensitive financial data with auditability and compliance
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, Agent Orchestration]
+    ml: []
+    web: [REST, gRPC]
+    databases: [Vector Databases]
+    data: [Kafka]
+    cloud: [AWS, GCP]
+    ops: [Kubernetes]
+    languages: [Python, Go, TypeScript]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13153954'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:48:15.337607'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

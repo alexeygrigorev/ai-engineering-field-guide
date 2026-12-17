@@ -1,0 +1,62 @@
+company:
+  name: Optum
+  stage: null
+  focus: Healthcare technology and care delivery services
+position:
+  title: Software Engineering Lead- Salesforce Developer, AI Enabled
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly designs and builds LLM capabilities into
+      Salesforce applications: prompt engineering, RAG,
+      embeddings/vector search, structured outputs, and evaluating
+      AI output quality (groundedness, accuracy, latency). This is
+      shaping model behavior via prompts and retrieval, so it is
+      ai-first.
+  responsibilities:
+  - Design, develop, and maintain secure, scalable Salesforce applications and AI-enabled
+    features for healthcare data and workflow platforms
+  - Build Salesforce solutions using Apex, Lightning Web Components, Flows, and SOQL/SOSL
+    with attention to governor limits and bulkification
+  - Build and consume REST/SOAP APIs and event-driven integrations between Salesforce
+    and external platforms, telephony/CTI, and data warehouses
+  - Integrate AI/LLM capabilities including document classification, summarization,
+    extraction, intelligent routing, and exception handling with human review
+  - Develop AI-enabled services using LLM/model APIs, prompt engineering, RAG, embeddings/vector
+    search, and structured outputs
+  - Write high-quality Apex and automated tests and integrate validation into CI/CD
+    pipelines
+  - Implement secure data-handling practices for PHI/PII including least-privilege
+    access, Salesforce CRUD/FLS enforcement, and responsible-AI controls
+  - Instrument applications and AI features with logging, tracing, metrics, and AI-quality
+    signals; support production incidents and root-cause analysis
+  use_cases:
+  - Document-heavy, high-volume healthcare operational workflow automation
+  - Document understanding, classification, summarization, and entity extraction
+  - Intelligent routing and exception handling with human review for risk-bearing
+    decisions
+  - Salesforce-to-external-platform integrations including telephony/CTI and data
+    warehouses
+  - Medical-record/document retrieval and regulated sensitive-data workflows
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Embeddings, Structured Outputs, Generative
+        AI]
+    ml: [NLP, Machine Learning]
+    web: [Lightning Web Components, REST APIs, SOAP APIs, OAuth]
+    databases: [Snowflake, Vector Search]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, Git, GitHub Copilot]
+    languages: [SOQL/SOSL, Python]
+    domains: []
+    other: [Salesforce, Apex, Salesforce Flows, PHI/PII Data Handling, Agile, SAFe,
+      MLOps, LLMOps, Amazon Connect, Salesforce Field Service Lightning, OCR, Document
+        AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12794383'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:45:40.757358'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

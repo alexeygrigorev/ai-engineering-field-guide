@@ -1,0 +1,55 @@
+company:
+  name: Rapid7
+  stage: null
+  focus: |-
+    Cybersecurity platform with AI-powered detection and
+    remediation
+position:
+  title: Staff AI Engineer (Lead)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, fine-tunes, distills, post-trains,
+      and evaluates LLM and agentic AI systems, directly shaping
+      model behavior and output quality. LLM/agent components are
+      central, so it is ai-first.
+  responsibilities:
+  - Lead design and architecture of LLM and agentic AI systems across Detection and
+    Response and Exposure and Remediation products
+  - Recommend model strategy including frontier vs open-source models and fine-tuning,
+    distillation, or post-training
+  - Fine-tune, distill and post-train open-source LLMs on security data from curation
+    through deployment
+  - Apply and improve context engineering, inference optimization, and evaluation
+    practices balancing quality, latency and cost
+  - Establish evals as the release gate for shipped AI systems
+  - Lead design reviews and work through complex technical trade-offs
+  - Prototype and build critical model, training and inference code hands-on
+  - Mentor engineers and partner with Product and platform teams to align solutions
+    with customer needs
+  use_cases:
+  - Alert triage for security operations
+  - Threat investigation automation
+  - Automated incident response
+  - Vulnerability prioritization and guided remediation
+  - Attack surface risk assessment
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Context Engineering, Fine-Tuning,
+      LoRA, Quantization]
+    ml: [PyTorch, DeepSpeed, Machine Learning, Model Evaluation, Transformers]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [vLLM, SGLang, TensorRT, Distributed Systems]
+    languages: [Python]
+    domains: [NLP]
+    other: [Distributed Training, RLHF, DPO, GRPO]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12267684'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:36:27.190654'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

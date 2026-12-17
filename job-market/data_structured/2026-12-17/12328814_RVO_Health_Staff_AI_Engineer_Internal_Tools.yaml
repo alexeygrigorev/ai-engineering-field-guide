@@ -1,0 +1,53 @@
+company:
+  name: RVO Health
+  stage: null
+  focus: Health technology and consumer health information services
+position:
+  title: Staff AI Engineer, Internal Tools
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI applications with Bedrock/AgentCore, MCP
+      servers, agentic harnesses, and production prompt
+      engineering, so the engineer directly shapes LLM/agent
+      behavior. It's an LLM/agent role despite being software-
+      engineering-first.
+  responsibilities:
+  - Build and maintain AI applications on AWS using Bedrock and AgentCore, including
+    APIs, MCP servers, and backend services
+  - Run product discovery with internal stakeholders to define scope, success metrics,
+    and right-sized iterations
+  - Deliver software meeting production standards for security, observability, and
+    maintainability
+  - Apply healthcare security and data-privacy practices (PII, PHI) and review code
+    for vulnerabilities and risky AI behavior
+  - Share best practices through code reviews, mentorship, and tech talks
+  - Identify and mitigate risks related to AI outputs, data handling, and responsible
+    use
+  - Write and maintain documentation, runbooks, and onboarding material
+  use_cases:
+  - Internal AI-powered tools that save time and reduce costs for Content Operations,
+    Editorial, Sales, and other departments
+  - Integrations connecting internal teams to tools and data they already use
+  - Building tools on top of internal data
+  - Enabling new revenue opportunities through AI automation
+  skills:
+    genai: [MCP, LLMs, Prompt Engineering, AI Agents, Claude Code]
+    ml: []
+    web: [APIs, REST APIs]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock, AWS]
+    ops: [CI/CD]
+    languages: []
+    domains: []
+    other: [Code Review, HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12328814'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:28.957087'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

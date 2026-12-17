@@ -1,0 +1,67 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Banking and financial services with AI/ML
+position:
+  title: AI Engineer 5 (GenAI Platform Services)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agents and multi-agent workflows,
+      guardrails, model evaluation, and foundation model
+      optimization techniques for LLM-based systems, which is
+      directly shaping model behavior and output quality. LLMs and
+      agentic components are central, so it is ai-first.
+  responsibilities:
+  - Partner with cross-functional teams to deliver AI-powered products that change
+    how associates work and customers interact with Capital One
+  - Design, develop, test, deploy, and support AI software components including foundation
+    model training, LLM inference, agents, multi-agent workflows, similarity search,
+    guardrails, model evaluation, governance, and observability
+  - Leverate Open Source and SaaS AI technologies such as AWS Ultraclusters, Hugging
+    Face, VectorDBs, and PyTorch
+  - Invent state-of-the-art foundation model optimization techniques to improve scalability,
+    cost, latency, and throughput of production AI systems
+  - Design and optimize multi-model orchestration pipelines integrating LLMs, vector
+    search, and domain-specific models
+  - Lead cost-performance governance reviews tracking GPU utilization, model throughput,
+    and inference cost efficiency
+  - Lead design councils and review boards to ensure technical consistency and compliance
+    with AI engineering standards
+  - Mentor Principal and Manager-level AI engineers to elevate organizational technical
+    maturity
+  use_cases:
+  - AI-powered products that change how associates work and how customers interact
+    with the bank
+  - Real-time personalized customer experiences in banking
+  - Multi-agent orchestration pipelines combining LLMs, vector search, and domain-specific
+    models
+  - Cost and performance governance for large-scale production AI systems
+  - Responsible and explainable AI deployment in financial services
+  skills:
+    genai: [LLM Inference, Agentic Workflows, AI Agents, Similarity Search, Guardrails,
+      LLM Evaluation, Embeddings, RAG, LLMs]
+    ml: [Foundation Model Training, Hugging Face, PyTorch, Quantization, Model Compression,
+      Fine-Tuning, Machine Learning, CUDA, Model Deployment]
+    web: []
+    databases: [Vector Databases, Vector Search]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Observability]
+    languages: [Python, Go, Scala, Java, C++, C#]
+    domains: []
+    other: [Responsible AI, Explainability, Human-in-the-Loop Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12480614'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - Cambridge, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:37:05.636791'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

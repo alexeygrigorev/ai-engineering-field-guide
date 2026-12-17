@@ -1,0 +1,57 @@
+company:
+  name: Studio Graphene
+  stage: null
+  focus: Digital product design and development agency
+position:
+  title: Senior Software Engineer - AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI systems, RAG
+      pipelines, and owns prompt/context engineering, directly
+      shaping LLM behavior, so it is ai-first. Serving models on
+      SageMaker is secondary to the shaping work.
+  responsibilities:
+  - Design and build agentic AI systems with tool use, multi-agent orchestration,
+    and ReAct/chain-of-thought pipelines
+  - Develop and deploy LLM-powered features including RAG pipelines and autonomous
+    workflow automation
+  - Own prompt engineering and context engineering, managing context windows, token
+    budgets, and output structuring
+  - Build and maintain backend services using Python and FastAPI with SQLAlchemy and
+    Alembic migrations
+  - Host and serve custom models on AWS SageMaker, managing endpoints, scaling, and
+    inference pipelines
+  - Work with open-source models via Hugging Face for model selection, inference,
+    and lightweight customisation
+  - Set up and maintain ML/AI-Ops workflows including CI/CD pipelines for model deployment
+    and automated testing
+  - Monitor models in production, tracking drift, performance degradation, hallucination
+    rates, token usage, and latency
+  use_cases:
+  - Agentic AI systems with tool use and multi-agent orchestration
+  - RAG pipelines for LLM-powered features
+  - Autonomous workflow automation
+  - NLP classification and regression pipelines
+  - Serving and scaling custom models in production
+  skills:
+    genai: [Agentic Workflows, Multi-Agent Systems, RAG, Prompt Engineering, Context
+        Engineering, LLMs, Embeddings, MCP, A2A Protocol, LoRA, PEFT, Guardrails]
+    ml: [Hugging Face, Model Evaluation, NLP, Machine Learning, Fine-Tuning, BERT,
+      Bag of Words]
+    web: [FastAPI]
+    databases: [SQLAlchemy, Alembic]
+    data: []
+    cloud: [SageMaker]
+    ops: [CI/CD, Model Monitoring, MLOps]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI, Async Patterns]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12623712'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:40:53.760057'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

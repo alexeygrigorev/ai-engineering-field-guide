@@ -1,0 +1,55 @@
+company:
+  name: Peregrine Technologies, Inc.
+  stage: Backed by leading Silicon Valley investors
+  focus: |-
+    AI-enabled data and operational intelligence platform for
+    public safety
+position:
+  title: Staff Applied AI Engineer, AI Infrastructure
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs the tool-calling and agent-action layer for
+      LLM-based Custom Agents (tool definitions, MCP, connectors,
+      audit of agent actions), which shapes how an LLM agent
+      behaves. LLM/agent component present, so ai-first.
+  responsibilities:
+  - Design the agent action layer with tool definitions, authentication, permissions,
+    rate limits, retries, and audit records
+  - Build ready-made connectors for systems like Salesforce, RMS, case management,
+    and ticketing, plus builder-defined connectors via APIs and MCP servers
+  - 'Build safety mechanisms for agent actions: approval steps, dry runs, scoped credentials,
+    and audit trails'
+  - Turn one-off customer integrations into reusable product features
+  - Partner with engineers on agent evals and monitoring to keep actions reliable
+    and safely pausable
+  - Plan agent version rollouts and rollbacks across customer organizations; mentor
+    engineers and lead design reviews
+  use_cases:
+  - Custom Agents for public safety agencies and businesses that automate work like
+    daily briefings and alerts on new records
+  - Agents acting in customer systems (Salesforce, RMS, case management, ticketing)
+    with human approval and audit trails
+  - Connector platform letting non-engineer builders add their own integrations via
+    APIs or MCP servers
+  - Turning siloed data into operational intelligence for governments and enterprises
+  skills:
+    genai: [MCP, AI Agents, LLMs, Function Calling, Guardrails, Generative AI, LLM
+        Evaluation]
+    ml: [Pydantic, Celery, Redux]
+    web: [Django, React, OAuth, Webhooks, APIs]
+    databases: []
+    data: [Kafka]
+    cloud: [AWS Bedrock, Vertex AI, SageMaker]
+    ops: []
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Salesforce, ServiceNow, CJIS Compliance]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13348524'
+  location: New York, USA
+  extracted_at: '2026-12-17T18:01:13.127390'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

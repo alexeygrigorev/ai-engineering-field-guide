@@ -1,0 +1,62 @@
+company:
+  name: Citizens
+  stage: null
+  focus: Banking and financial services
+position:
+  title: Distinguished Engineer - AI Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds guardrails and security controls for AI
+      systems themselves — safeguards against prompt injection,
+      adversarial testing, monitoring of AI outputs and behaviors.
+      Per the edge case rules, building guardrails and output-
+      quality monitoring for models is shaping, and LLMs/agents
+      are the targets, so it is ai-first.
+  responsibilities:
+  - Lead design, development, and implementation of software solutions, platforms,
+    and tools supporting enterprise AI initiatives
+  - Build and operationalize security controls protecting AI applications, models,
+    agents, prompts, and outputs from misuse and abuse
+  - Secure the full AI/ML lifecycle including data ingestion, model development, training,
+    deployment, monitoring, and runtime operations
+  - Design safeguards against prompt injection, data poisoning, model inversion, adversarial
+    attacks, and unauthorized data exposure
+  - Develop monitoring, logging, detection, and alerting capabilities for anomalous
+    AI behaviors and security threats
+  - Integrate automated security validation, adversarial testing, and model robustness
+    assessments into deployment pipelines
+  - Strengthen identity, authentication, authorization, and access management controls
+    for AI systems and cloud environments
+  - Lead technical investigations and response for AI security incidents and model
+    misuse
+  use_cases:
+  - Secure operation of enterprise AI platforms and applications in a regulated bank
+  - Protection of AI agents, prompts, and model outputs from prompt injection and
+    adversarial attacks
+  - Monitoring and detection of anomalous AI behavior and policy violations
+  - Securing integrations between AI platforms and enterprise applications, databases,
+    and SaaS to prevent data exfiltration
+  - AI security incident response and model misuse investigation
+  skills:
+    genai: [Generative AI, AI Agents]
+    ml: [Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Linux, CI/CD, Jenkins, GitHub Actions, CircleCI, Kubernetes, Infrastructure
+        as Code, Distributed Systems]
+    languages: [Python, Bash]
+    domains: []
+    other: [Application Security, Identity and Access Management, API Security, Threat
+        Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13216724'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:52.258591'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

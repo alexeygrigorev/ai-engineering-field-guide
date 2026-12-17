@@ -1,0 +1,62 @@
+company:
+  name: Versaterm, Inc.
+  stage: null
+  focus: |-
+    Public safety SaaS platform for dispatch, law enforcement
+    and courts
+position:
+  title: AI Native Senior Software Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core deliverable is reliable, secure SaaS software; AI-
+      native practices (coding agents, AI-assisted code review,
+      automated testing) are the developer workflow, which per the
+      rules is ai-support. Building agent configurations and MCP
+      servers appear only as asset qualifications, not core
+      shaping of model behaviour.
+  responsibilities:
+  - Lead design and architecture of complex, scalable, secure, fault-tolerant software
+    solutions across the public safety portfolio
+  - Own high-impact projects end to end from problem understanding through design,
+    implementation, deployment, and production support
+  - Lead adoption of AI-native development practices (coding agents, AI-assisted design
+    and review, automated test generation, agent workflows in CI/CD) and turn them
+    into shared team practices
+  - Review AI-generated code with the same rigor as hand-written code and set review,
+    testing, and data handling practices
+  - Mentor associate engineers, including how they work with AI tools
+  - Set SLOs with monitoring and alerting; participate in on-call, incident response,
+    and post-incident reviews
+  - Build security into development with secure coding, threat modeling, dependency
+    scanning, and CJIS/PII protection
+  - Collaborate with product managers, designers, customers, and other teams to deliver
+    incremental business value
+  use_cases:
+  - Public safety dispatch, law enforcement, forensics, and courts software workflows
+  - 911 call handling and investigative case management
+  - Reliable, secure SaaS delivery protecting CJI and PII data under CJIS policy
+  - AI-assisted software development workflows including agent-driven testing and
+    review
+  - Real-time media transcription and translation
+  skills:
+    genai: [Coding Agents, Spec-Driven Development, Context Engineering, Prompt Engineering,
+      MCP, Multi-Agent Systems, Knowledge Graphs, Agentic Workflows]
+    ml: [Machine Learning]
+    web: [REST, Microservices, SaaS]
+    databases: [SQL, NoSQL]
+    data: []
+    cloud: []
+    ops: [Kubernetes, ArgoCD, Terraform, CI/CD, DevOps, Monitoring, Terraform]
+    languages: [C#, Python, JavaScript]
+    domains: []
+    other: [TDD, OWASP, Threat Modeling, CJIS, SOC 2, StateRAMP/FedRAMP, NG911]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12155551'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:28:59.756429'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

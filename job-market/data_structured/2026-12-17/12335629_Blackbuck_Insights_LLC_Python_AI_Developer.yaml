@@ -1,0 +1,53 @@
+company:
+  name: Blackbuck Insights LLC
+  stage: null
+  focus: AI development and data insights services
+position:
+  title: Python AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs AI agents, multi-agent systems, RAG
+      pipelines, and prompt engineering, and builds evals and
+      guardrails for LLM output quality. This is direct shaping of
+      LLM/agent behavior, so it is ai-first.
+  responsibilities:
+  - Design, develop, and test autonomous AI agents and multi-agent systems to solve
+    complex business problems
+  - Write clean, scalable, production-grade code using Python
+  - Deploy, manage, and scale AI architectures and agentic workflows securely on GCP
+  - Integrate LLMs with external APIs, cloud databases, and enterprise software toolchains
+  - Build and optimize advanced RAG pipelines and manage vector databases
+  - Implement evaluation frameworks, grounding techniques, and anti-hallucination
+    guardrails
+  - Monitor agent performance, debug AI reasoning loops, and optimize for latency
+    and cost
+  - Collaborate with product managers, data engineers, and stakeholders to translate
+    requirements into AI solutions
+  use_cases:
+  - Autonomous AI agents solving complex business problems
+  - Multi-agent collaboration for enterprise task solving
+  - Enterprise-grade RAG retrieval with grounding and anti-hallucination safeguards
+  - LLM integration with external APIs, cloud databases, and enterprise software
+  - Agent performance monitoring and optimization for latency and cost
+  skills:
+    genai: [Agentic Workflows, Multi-Agent Systems, LLMs, RAG, Prompt Engineering,
+      Guardrails, LLM Evaluation, Generative AI, LangChain, LlamaIndex, AutoGen, CrewAI,
+      Embeddings, Semantic Search]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases, BigQuery, Vector Search]
+    data: []
+    cloud: [GCP, Vertex AI, Google ADK]
+    ops: [MLOps, CI/CD, Model Evaluation, Docker, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12335629'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:14.670689'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

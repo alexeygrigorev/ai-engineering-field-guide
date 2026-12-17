@@ -1,0 +1,58 @@
+company:
+  name: Multiverse
+  stage: Series-stage with $2.1bn valuation ("Europe's first EdTech double unicorn",
+    backed by Index Ventures, General Catalyst, Lightspeed)
+  focus: AI and tech workforce upskilling platform
+position:
+  title: AI Engineer (Security/Infrastructure)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs security controls and guardrails for AI
+      agents (threat modeling prompt injection, tool misuse,
+      scoped tool permissions, sandboxing), builds review agents
+      that check changes, and builds security eval pipelines and
+      red-teaming for agents. This is shaping agent behavior and
+      output quality, with LLM/agent components, so ai-first.
+  responsibilities:
+  - Build security into the path to production via policy as code, review agents that
+    check every change against baseline standards, and risk-based gates
+  - Threat-model agent systems end to end (prompt injection, tool misuse, data leakage
+    via context and retrieval) and design controls such as scoped tool permissions,
+    permission-aware retrieval, sandboxing, and human approval
+  - Build the identity and access layer for agents with named owners, least-privilege
+    access, revocation, and audit records
+  - Write detections and automated responses on SIEM/SOAR and build agents that triage
+    alerts and carry out bounded, reversible responses
+  - Secure workplace devices, tools, and accounts with automated controls and lifecycle-based
+    access management
+  - Build security eval pipelines and red-team exercises to prove agents and controls
+    stand up to attack, producing compliance evidence as a by-product
+  - Influence technical direction and contribute to architectural decisions
+  use_cases:
+  - Automated security review of code changes before production
+  - Securing AI agent systems against prompt injection, tool misuse, and data leakage
+  - Identity and access management for AI agents in the workplace
+  - Automated alert triage and incident response
+  - Security evaluation and red-teaming of agents and controls
+  - Workplace device, tool, and account security automation
+  skills:
+    genai: [Agentic Workflows, AI Agents, Prompt Engineering, Guardrails, LLMs, Red-Teaming,
+      LLM Evaluation, Model Selection and Routing, Tool Use]
+    ml: [Model Evaluation]
+    web: [Backend Services, Frontend Development]
+    databases: []
+    data: [Data Pipelines]
+    cloud: [IAM, Application Security]
+    ops: [SIEM, SOAR, Policy as Code, Threat Modeling, Detection and Response]
+    languages: []
+    domains: []
+    other: [Full-Stack Delivery, Security Engineering]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12407735'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:35:29.731833'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

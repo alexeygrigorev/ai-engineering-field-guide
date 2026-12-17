@@ -1,0 +1,54 @@
+company:
+  name: Advantest
+  stage: null
+  focus: Automatic test equipment for the semiconductor industry
+position:
+  title: Senior AI Software Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements LLM, MCP, agentic, and RAG
+      capabilities directly in SmarTest 8, building agents, tool
+      calling, and evaluating AI workflows. This is hands-on
+      shaping of LLM behavior and outputs, making it ai-first.
+  responsibilities:
+  - Design and implement AI capabilities in SmarTest 8 using LLMs, MCP, agentic architectures,
+    RAG, and related AI frameworks
+  - Develop MCP servers, tools, agents, APIs, and integration components exposing
+    SmarTest 8 functionality and data to AI applications
+  - Integrate SmarTest 8 with AI infrastructure, model APIs, vector databases, and
+    enterprise knowledge sources
+  - Build and evaluate AI workflows for semiconductor test use cases, including tool
+    calling, context retrieval, and multi-step agentic execution
+  - Develop production-quality software, primarily in Python, working with existing
+    C++ and Java components where required
+  - Define technical solutions with SmarTest architects and development teams, covering
+    testing, reliability, security, and maintainability of AI integrations
+  use_cases:
+  - AI-based semiconductor test automation via SmarTest 8
+  - LLM and agentic assistant access to semiconductor test equipment functionality
+    and data
+  - Tool calling and context retrieval for semiconductor test workflows
+  - Enterprise knowledge integration for test data via RAG and semantic search
+  skills:
+    genai: [LLMs, MCP, Agentic Workflows, RAG, Generative AI, Semantic Kernel, LangChain,
+      LlamaIndex, AutoGen, CrewAI, Embeddings, Semantic Search, GraphRAG, Knowledge
+        Graphs, AI Agents, Function Calling]
+    ml: [Model Evaluation]
+    web: [REST APIs, OAuth]
+    databases: [Vector Databases, SQL, NoSQL]
+    data: []
+    cloud: [Azure OpenAI, Azure AI Foundry]
+    ops: [Git, CI/CD, Docker, Code Review, Linux]
+    languages: [Python, C++, Java, Cython]
+    domains: []
+    other: [Bazel, TLS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12269876'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:30:24.304578'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

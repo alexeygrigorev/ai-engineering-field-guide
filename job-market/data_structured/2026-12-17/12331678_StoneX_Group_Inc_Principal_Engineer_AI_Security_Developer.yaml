@@ -1,0 +1,61 @@
+company:
+  name: StoneX Group Inc.
+  stage: Nasdaq-listed, Fortune 100
+  focus: Global financial services and market access provider
+position:
+  title: Principal Engineer – AI Security Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role personally designs and builds LLM orchestration,
+      RAG pipelines, agent runtimes, prompt/context engineering,
+      guardrails, and LLM evaluation infrastructure, directly
+      shaping model behaviour. Explicitly a senior individual
+      contributor, not a manager.
+  responsibilities:
+  - Define and own the multi-year technical strategy and roadmap for AI-powered security
+    capabilities
+  - Design and govern the reference architecture for the AI security platform including
+    LLM orchestration, agent frameworks, RAG and knowledge pipelines, and evaluation
+    infrastructure
+  - Architect and build shared platform capabilities including secure LLM services,
+    agent runtimes, retrieval services, prompt and model management, and observability
+  - Lead evaluation of models, frameworks, vendors, and open-source technologies for
+    security, performance, cost, and maintainability
+  - Establish patterns for integrating AI services and agentic workflows with security
+    technologies such as SIEM, SOAR, IAM, and vulnerability management
+  - Serve as technical authority on securing AI systems against prompt injection,
+    data leakage, model and supply-chain risk, and agent tool misuse
+  - Establish LLM and agent evaluation through benchmark datasets, automated evaluation
+    pipelines, red teaming, and regression testing
+  - Mentor senior and staff engineers and advise the CISO and executive stakeholders
+    on AI strategy
+  use_cases:
+  - AI-powered cybersecurity detection and response
+  - Vulnerability management enhanced with AI capabilities
+  - AI integration with security tooling (SIEM, SOAR, IAM, CMDB)
+  - Secure GenAI applications, agents, and RAG platforms for enterprise use
+  - Threat modeling and securing AI systems against prompt injection and data leakage
+  - Automated LLM and agent evaluation and red teaming for reliability and trust
+  skills:
+    genai: [DSPy, LiteLLM, RAG, AI Agents, Prompt Engineering, Context Engineering,
+      Embeddings, Function Calling, LLM Evaluation, Generative AI, LLMs, Agentic Workflows]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases]
+    data: [Data Pipelines]
+    cloud: [AWS, Azure, GCP]
+    ops: [Datadog, CI/CD, Infrastructure as Code, Monitoring, Observability, Distributed
+        Systems]
+    languages: [Python, TypeScript, JavaScript, Go, Java, C#]
+    domains: []
+    other: [SIEM, SOAR, IAM, OWASP Top 10 for LLM Applications, MITRE ATT&CK, NIST
+        AI Risk Management Framework, Red Teaming, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12331678'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:09.222090'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

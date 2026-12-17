@@ -1,0 +1,60 @@
+company:
+  name: MGM Resorts International
+  stage: null
+  focus: Hospitality and entertainment resorts
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic systems, RAG workflows, guardrails,
+      and evaluates agent architectures themselves, directly
+      shaping model behavior. LLM/agent components dominate, so it
+      is ai-first.
+  responsibilities:
+  - Evaluate and select architectures among autonomous agents, deterministic workflows,
+    or hybrid designs balancing reliability, latency, and cost
+  - Build Python prototypes using frameworks like the Google Agent Development Kit
+  - Critically inspect AI-generated outputs to eliminate over-mocking, hallucinated
+    APIs, and unhandled edge cases
+  - Prototype proofs-of-concept establishing reusable agentic patterns like multi-agent
+    systems, dynamic routing, and RAG workflows
+  - Implement logging, tracing, online evaluations, and safety guardrails for guest-facing
+    and internal agents
+  - Dogfood internal AIOps platform tools and contribute reusable modules back to
+    the platform team
+  - Leverage AI coding assistants to accelerate development while owning architectural
+    decisions
+  - Collaborate with application and service owners to harden validated agent prototypes
+    for production
+  use_cases:
+  - Enterprise operations optimization
+  - Guest experience enhancement across hospitality portfolio
+  - Guest-facing and internal business agents
+  - Automated multi-step workflows invoking external APIs
+  skills:
+    genai: [AI Agents, Multi-Agent Systems, Agentic Workflows, RAG, Google ADK, CrewAI,
+      OpenAI API, LangChain, Function Calling]
+    ml: []
+    web: [APIs]
+    databases: [BigQuery]
+    data: []
+    cloud: [GCP]
+    ops: [MLOps]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13702838'
+  location: Home, USA
+  locations:
+  - Home, USA
+  - MOZ
+  - Fort Lauderdale, USA
+  - Hayaghat, IND
+  remote: true
+  extracted_at: '2026-12-17T17:54:03.247908'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

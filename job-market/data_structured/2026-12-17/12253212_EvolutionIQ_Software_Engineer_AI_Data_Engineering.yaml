@@ -1,0 +1,58 @@
+company:
+  name: EvolutionIQ
+  stage: null
+  focus: AI technology for insurance claims handling
+position:
+  title: Software Engineer (AI Data Engineering)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role uses agentic coding tools (Cursor, Claude) as
+      engineering leverage but does not shape LLM behavior,
+      prompts, retrieval, or model training itself; the
+      deliverables are data pipelines, backend architecture, and
+      code quality. The AI agents are developer tools, not the
+      product, so this is ai-support.
+  responsibilities:
+  - Use advanced agentic coding tools (Cursor, multi-agent environments) to accelerate
+    feature prototyping, code generation, and test coverage
+  - 'Act as ultimate reviewer and architect: define specifications, establish repo-context
+    guardrails, and review AI-accelerated output for security risks, scale bottlenecks,
+    and architectural alignment'
+  - Design, build, and maintain scalable application and data pipeline layers serving
+    hundreds of users
+  - Partner with product, client services, and data science teams to transform raw
+    pipeline outputs into meaning
+  - 'Own greenfield engineering: design, build, and launch enterprise-grade applications
+    from prototype to production'
+  - Write technical design documents and perform code reviews
+  - Understand client business problems and demonstrate business impact of technical
+    solutions through data
+  use_cases:
+  - Insurance claims handling automation and decision support
+  - AI-accelerated engineering velocity for feature development
+  - Scalable multi-tenant data and application platforms
+  - Transforming raw data pipeline outputs into business insights for claims teams
+  skills:
+    genai: [Cursor, Claude Code, Agentic Workflows, Multi-Agent Systems]
+    ml: []
+    web: []
+    databases: []
+    data: [Data Pipelines, Data Modeling]
+    cloud: []
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12253212'
+  location: USA
+  locations:
+  - USA
+  - New York, USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:38.568523'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

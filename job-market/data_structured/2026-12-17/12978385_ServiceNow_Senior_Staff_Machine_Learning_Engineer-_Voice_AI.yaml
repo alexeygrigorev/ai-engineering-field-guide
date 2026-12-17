@@ -1,0 +1,58 @@
+company:
+  name: ServiceNow
+  stage: null
+  focus: Cloud-based enterprise workflow automation platform with AI
+position:
+  title: Senior Staff Machine Learning Engineer- Voice AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic systems - agent orchestration,
+      routing, tool calling, and multi-agent workflows - which
+      directly shapes LLM behavior, so it is ai-first per Step 2.
+      Voice components (STT/TTS, telephony) exist, but the
+      LLM/agent orchestration component dominates the
+      responsibilities. Leadership is technical, not people
+      management.
+  responsibilities:
+  - Lead architecture and technical direction of the core Voice Platform, covering
+    audio acquisition, conversation management, speech generation, API integration,
+    and self-hosted Voice AI models
+  - Design and drive large-scale agentic systems including agent orchestration, routing,
+    tool calling, and multi-agent workflows with strict latency and reliability targets
+  - Partner with product managers, customers, and senior leadership to shape the platform
+    roadmap
+  - Own the design and delivery of distributed Voice systems across multiple regions
+    and data centers
+  - Set engineering standards for architecture, code quality, and processes across
+    teams
+  - Drive evolution of the SRE practice by turning operational learnings into platform
+    capabilities and tooling
+  - Mentor Staff and Senior engineers and grow technical leaders across Voice AI engineering
+    disciplines
+  use_cases:
+  - Enterprise voice AI platform with real-time audio, STT/TTS, and telephony integration
+  - Agentic voice assistants with multi-agent orchestration and tool calling
+  - Hands-free operation of enterprise services by non-technical users
+  - Scalable, multi-region voice experiences for 5k+ enterprise customers
+  - Compliant and secure voice software for regulated environments
+  skills:
+    genai: [Agentic Workflows, Function Calling, LLMs, Multi-Agent Systems]
+    ml: [STT/TTS]
+    web: [WebRTC, APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, DevOps, Model Deployment, Distributed Systems, Claude Code,
+      Cursor]
+    languages: [Python, Go, Java]
+    domains: []
+    other: [Windsurf]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12978385'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:46:06.758533'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

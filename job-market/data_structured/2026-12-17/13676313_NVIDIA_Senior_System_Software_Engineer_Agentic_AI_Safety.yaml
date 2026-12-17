@@ -1,0 +1,53 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: Accelerated computing, GPUs, and AI hardware and software
+position:
+  title: Senior System Software Engineer, Agentic AI Safety - NeMo Guardrails
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds guardrails, evaluations, and safety
+      mechanisms for LLM agents themselves — detecting unsafe
+      behavior, validating tool calls, and building evals for
+      model output quality — which is directly shaping model
+      behaviour. LLM/agent targets make it ai-first.
+  responsibilities:
+  - Build production-grade guardrails for agent workflows, validating tool-call arguments,
+    tool results, and model-generated responses
+  - Develop protections against prompt injection, unsafe tool use, and sensitive-data
+    exposure while balancing safety, latency, and agent utility
+  - Develop evaluation methodology for multi-step agents including adversarial scenarios
+    and safety metrics
+  - Own integrations with agent frameworks and strengthen reliability through automated
+    tests for streaming, async execution, and error handling
+  - Collaborate with software and ML engineers and researchers on safety analysis,
+    diagnostics, code reviews, and documentation
+  - Mentor interns and junior engineers
+  use_cases:
+  - Safety guardrails for AI agents that use tools and complete multi-step workflows
+  - Detection of prompt injection and unsafe tool invocation
+  - Validation of tool-call arguments and model-generated responses
+  - Prevention of sensitive-data exposure in agent outputs
+  - Reliability and evaluation of multi-step agentic workflows
+  skills:
+    genai: [AI Agents, Function Calling, RAG, LangGraph, LangChain, Guardrails, Agentic
+        Workflows, Prompt Engineering]
+    ml: [LLMs, Model Evaluation]
+    web: [Streaming APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Git, Observability]
+    languages: [Rust, Python, asyncio]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13676313'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:50.114527'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

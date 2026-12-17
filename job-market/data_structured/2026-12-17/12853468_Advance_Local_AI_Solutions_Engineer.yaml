@@ -1,0 +1,59 @@
+company:
+  name: Advance Local
+  stage: null
+  focus: Digital marketing and local media
+position:
+  title: AI Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly builds AI-powered workflows, designs
+      prompts, parses structured outputs, and builds RAG systems
+      with LLM APIs, so they shape model behavior and output
+      quality (Step 1 yes, LLM involved -> ai-first). They also
+      build evals for agentic workflows and metadata supporting AI
+      retrieval.
+  responsibilities:
+  - Identify where AI and automation can reduce manual work across the digital marketing
+    campaign lifecycle
+  - Architect and build integrations connecting MVD's core platforms so data flows
+    without manual re-entry
+  - Build and maintain AI-powered workflows embedded in existing tools and processes
+  - Design prompts, structured output parsing, and RAG-based AI tools integrated into
+    production workflows
+  - Clean and structure data with metadata supporting AI use, and build evaluation
+    methods for AI and agentic workflows
+  - Collaborate with data engineering on data models and naming conventions across
+    NinjaCat, Snowflake, and DCM
+  - Establish internal standards for AI usage, governance, and client-facing output
+    safety
+  - Evaluate build vs. buy decisions and lead proof of concept work for new tooling
+  use_cases:
+  - Automated client onboarding documentation generation
+  - Automated QA checks and optimization recommendations for ad campaigns
+  - AI-generated reporting narratives for digital marketing performance
+  - Intelligent automation of repeatable agency operational workflows
+  - Context-aware AI tools over marketing data using RAG and metadata
+  - Cross-platform data integration to eliminate manual re-entry in the campaign lifecycle
+  skills:
+    genai: [OpenAI API, Anthropic API, Prompt Engineering, Structured Outputs, RAG,
+      Vector Databases, Agentic Workflows, LLMs]
+    ml: []
+    web: [APIs, Webhooks]
+    databases: [Snowflake]
+    data: [dbt, Data Pipelines]
+    cloud: []
+    ops: []
+    languages: [Python, JavaScript, SQL]
+    domains: []
+    other: [Zapier, Make, Workato, Google Apps Script, NinjaCat, Freshdesk, Asana,
+      Slack, DCM, Zapier]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12853468'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:36.118742'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,51 @@
+company:
+  name: New York Life
+  stage: null
+  focus: Mutual life insurance and financial services
+position:
+  title: Associate - Workforce Data & AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and maintains data integrations, pipelines,
+      and reporting for HR systems. GenAI and SAP Joule are only
+      "supported" as emerging capabilities; the person does not
+      design prompts, retrieval, or model behavior. Core work is
+      data engineering, so ai-support.
+  responsibilities:
+  - Develop and support data integrations across SAP SuccessFactors EC, ECP, SAP Cloud
+    Integration (CPI), and other enterprise platforms
+  - Build and maintain data pipelines to extract, transform, validate, and deliver
+    HR data for downstream applications, reporting, and analytics
+  - Develop and support dashboards and reporting solutions providing insights into
+    HR operations and employee experience
+  - Support SAP Joule, Generative AI, and other emerging AI capabilities for HR processes
+  - Monitor integrations and pipelines, troubleshoot issues, and maintain data quality
+    and reliability
+  - Collaborate with cross-functional teams on solutions aligned with enterprise architecture
+    and engineering standards
+  - Participate in code reviews, design discussions, testing, and continuous improvement
+  use_cases:
+  - HR data integration and reporting
+  - Employee experience analytics
+  - HR operations dashboards
+  - GenAI support for HR processes and employee productivity
+  skills:
+    genai: [Generative AI, AI Agents]
+    ml: []
+    web: [APIs]
+    databases: [Databases]
+    data: [Data Pipelines, ETL, Data Quality]
+    cloud: []
+    ops: [Code Review]
+    languages: [Python, SQL]
+    domains: []
+    other: [SAP SuccessFactors, SAP Cloud Integration, SAP Joule]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13350067'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:49:39.943661'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

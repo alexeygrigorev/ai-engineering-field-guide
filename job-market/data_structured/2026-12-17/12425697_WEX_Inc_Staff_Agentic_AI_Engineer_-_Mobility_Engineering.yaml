@@ -1,0 +1,56 @@
+company:
+  name: WEX Inc.
+  stage: null
+  focus: Fleet management and mobility payments solutions
+position:
+  title: Staff Agentic AI Engineer - Mobility Engineering
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI systems, develops AI
+      agents with orchestration, tool usage, and multi-step
+      decision-making, and builds LLM-powered services with RAG,
+      MCP, guardrails, and evaluation frameworks. This is direct
+      shaping of LLM/agent behaviour, so it is ai-first.
+  responsibilities:
+  - Design, develop, and maintain scalable, high-performance object-oriented backend
+    services
+  - Develop public REST APIs in Java and internal gRPC APIs for inter-service communication
+  - Design and build agentic AI systems enabling autonomous workflows, reasoning,
+    and task execution within Mobility platforms
+  - Develop AI agents with orchestration, tool usage, memory, and multi-step decision-making
+    capabilities
+  - Implement and scale multi-agent architectures for distributed payments and fleet
+    use cases
+  - Integrate systems using MCP to enable secure interaction between AI agents, APIs,
+    and enterprise data sources
+  - Build and optimize LLM-powered services (OpenAI APIs, LangChain) for production-grade
+    performance and reliability
+  - Implement evaluation frameworks, observability, and guardrails to ensure correctness,
+    safety, and compliance of AI-driven systems
+  use_cases:
+  - Automation, decision-making, and orchestration across fleet mobility platforms
+  - Autonomous agent workflows for payments and fleet management ecosystems
+  - LLM-powered services with RAG and context management for agent effectiveness
+  - Credit issuance and spend controls for fleet companies via SaaS and API solutions
+  skills:
+    genai: [Agentic Workflows, AI Agents, Multi-Agent Systems, MCP, OpenAI API, LangChain,
+      Guardrails, LLMs, Prompt Engineering, Embeddings, RAG, Vector Databases]
+    ml: []
+    web: [REST APIs, gRPC, Spring Boot, ODATA]
+    databases: [Pinecone, Weaviate, OpenSearch]
+    data: [Kafka, Event-Driven Architecture]
+    cloud: [Docker, Kubernetes]
+    ops: [Monitoring, Observability]
+    languages: [Java, C#, Python, SQL]
+    domains: []
+    other: [Responsible AI, PCI DSS Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12425697'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:42.132547'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

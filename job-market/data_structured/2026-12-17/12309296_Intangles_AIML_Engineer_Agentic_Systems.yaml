@@ -1,0 +1,50 @@
+company:
+  name: Intangles
+  stage: null
+  focus: Agentic AI systems for multi-step task automation
+position:
+  title: AI/ML Engineer (Agentic Systems)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and shapes LLM-powered agents: prompts, tool
+      calling, RAG pipelines, evals, and guardrails. This is
+      squarely model-behavior shaping with LLMs, so ai-first.
+  responsibilities:
+  - Build and extend LLM-powered agents including tool/function calling, memory, and
+    multi-step workflows
+  - Implement agent workflows using frameworks such as LangGraph or LlamaIndex
+  - Write, test, and refine prompts, system instructions, and tool schemas
+  - Help build RAG pipelines including chunking, embeddings, and retrieval
+  - Run experiments comparing models and prompts on quality, latency, and cost
+  - Create and maintain evaluation datasets and automated tests to track agent quality
+  - Implement guardrails such as output validation, fallbacks, and human-in-the-loop
+    checkpoints
+  - Add tracing and logging to debug agent failures step by step
+  use_cases:
+  - Agentic AI system that plans, uses tools, and completes multi-step tasks
+  - Tool/function calling with memory for autonomous agents
+  - RAG-based retrieval for agent knowledge
+  - Agent quality evaluation and guardrails including human-in-the-loop checkpoints
+  - Connecting agents to internal systems and APIs
+  skills:
+    genai: [AI Agents, Function Calling, LangGraph, LlamaIndex, Prompt Engineering,
+      RAG, Embeddings, OpenAI API, Anthropic API, LLMs, Structured Outputs, Guardrails,
+      MCP, LLM Evaluation]
+    ml: []
+    web: [REST APIs]
+    databases: [Vector Databases, pgvector, Pinecone, FAISS]
+    data: []
+    cloud: [Cloud]
+    ops: [Git, LangSmith, Langfuse, Docker, CI/CD]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12309296'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:31:00.185729'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

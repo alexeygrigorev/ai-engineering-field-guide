@@ -1,0 +1,55 @@
+company:
+  name: Félix (felixpago)
+  stage: Series C
+  focus: |-
+    AI-powered cross-border remittances and financial services
+    for Latinos
+position:
+  title: Senior AI Engineer (Agentic Systems)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships production agentic systems: agent
+      architecture, state management, evals, RAG optimization, and
+      prompt/model routing. This is directly shaping LLM behavior,
+      so it's ai-first.
+  responsibilities:
+  - Architect, develop, and maintain scalable, stateful production AI agents using
+    Python and frameworks like Google ADK and LangGraph
+  - Establish production monitoring, tracing, and observability for agentic workflows
+    (LangFuse, LangSmith, Arize Phoenix, Weights & Biases)
+  - Lead end-to-end integration of AI agents into core product infrastructure (payments,
+    fraud), from containerization to CI/CD deployment
+  - Design automated evaluation pipelines using LLM-as-a-judge, semantic similarity
+    testing, and adversarial benchmarking
+  - Optimize RAG pipelines and agent loops for performance and cost, including caching,
+    prompt compression, and model routing
+  - Mentor junior engineers on best practices for code around non-deterministic outputs
+  use_cases:
+  - Conversational money movement and remittance assistance via AI agents
+  - AI agents supporting payments and fraud operations
+  - Cross-border financial services including credit, savings, and wallets
+  - Automated agent safety and groundedness evaluation before release
+  - Production monitoring of agent reasoning paths and tool-calling reliability
+  skills:
+    genai: [Google ADK, LangGraph, LangChain, LLMs, RAG, Agentic Workflows, AI Agents,
+      Generative AI, OpenAI API, Prompt Engineering, LLM Evaluation]
+    ml: []
+    web: [FastAPI, Flask, REST APIs]
+    databases: [Vector Databases, Redis, SQL]
+    data: []
+    cloud: [GCP, Firestore, Cloud Storage, Pub/Sub]
+    ops: [Kubernetes, Docker, Terraform, CI/CD, Langfuse, LangSmith, Weights & Biases,
+      Monitoring, Git, GitHub, Observability]
+    languages: [Python]
+    domains: []
+    other: [Pydantic, NewRelic, Pydantic]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13178569'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:58:47.499684'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

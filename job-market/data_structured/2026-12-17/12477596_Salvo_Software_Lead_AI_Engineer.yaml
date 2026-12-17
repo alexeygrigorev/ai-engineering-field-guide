@@ -1,0 +1,59 @@
+company:
+  name: Salvo Software
+  stage: null
+  focus: |-
+    Custom software development and advanced engineering
+    solutions
+position:
+  title: Lead AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG architectures, MCP integrations, and
+      LLM serving/prompt security themselves, directly shaping
+      model behavior and delivery of LLM-powered features. With
+      LLMs as the core target, this is ai-first despite the team
+      leadership component.
+  responsibilities:
+  - Lead, mentor, and support a team of 6 AI, cybersecurity, and DevOps engineers,
+    including task planning and code reviews
+  - Define architecture, coding standards, and best practices for the AI department's
+    systems
+  - Translate product and client requirements into technical plans, estimates, and
+    priorities
+  - Design, serve, and operate open-source LLMs with Ollama and llama.cpp in local,
+    on-prem, and air-gapped environments
+  - Architect RAG pipelines and lead MCP integrations connecting LLMs to internal
+    tools and data
+  - Troubleshoot and optimize GPU/CUDA inference environments, including model quantization
+    (GGUF)
+  - Build Python backend services for ML inference and AI-driven features, processing
+    structured and semi-structured data
+  - Oversee CI/CD, cloud deployments (Azure, AWS), and cybersecurity including prompt
+    injection, RAG/MCP data leakage, and model integrity
+  use_cases:
+  - Serving open-source LLMs locally, on-prem, and in air-gapped environments
+  - LLM-powered features connected to internal tools and data via RAG and MCP
+  - AI-driven processing of structured and semi-structured data (XML/XSD, Office formats)
+  - Secure GPU-backed inference for AI services
+  - Security and compliance for AI systems including SOC 2 and ISO 27001
+  skills:
+    genai: [Ollama, llama.cpp, RAG, MCP, LLMs, GGUF]
+    ml: [Model Quantization, CUDA]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [CI/CD, Azure DevOps, GitHub Actions, GitLab CI, Docker, DevSecOps]
+    languages: [Python, Bash, PowerShell]
+    domains: []
+    other: [Vulnerability Management, Incident Response, SOC 2, ISO 27001, XML/XSD]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12477596'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:12.464686'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

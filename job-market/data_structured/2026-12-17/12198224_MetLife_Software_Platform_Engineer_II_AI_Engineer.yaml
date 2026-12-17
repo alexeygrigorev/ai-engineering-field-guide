@@ -1,0 +1,63 @@
+company:
+  name: MetLife
+  stage: null
+  focus: Insurance, annuities, employee benefits and asset management
+position:
+  title: Software Platform Engineer II (AI Engineer)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM and agent behavior: designing
+      prompts, chunking strategies, RAG context pipelines, and
+      multi-agent orchestration with the Microsoft Agent
+      Framework, so Step 2 gives ai-first. It is not merely
+      consuming an AI API; the engineer owns agent architecture
+      and output quality.
+  responsibilities:
+  - Architect and deliver AI-driven solutions for document interpretation, automated
+    decision flows, feedback generation, dashboard creation and approval management
+  - Lead development of agent-based workflows using LLMs, retrieval pipelines and
+    multi-agent orchestration frameworks
+  - Set architecture and engineering standards for employee-facing agents built on
+    Microsoft Agent Framework and Microsoft 365 Agent SDK, delivered via Teams and
+    Adaptive Cards
+  - Build composite AI architectures combining language models, search, business rules,
+    embeddings and analytics
+  - Design and optimize context pipelines including chunking strategies, prompting
+    structure, memory systems and vector retrieval on Azure AI Search
+  - Develop C#/.NET and Python backend components and API integrations supporting
+    AI agents and MCP-based tools
+  - Own Infrastructure as Code for AI workloads using Terraform, plus CI/CD and DevOps
+    practices
+  - Define observability, telemetry and AI performance optimization; mentor engineers
+    and lead design and code reviews
+  use_cases:
+  - Employee information access and decision support across the enterprise
+  - Document interpretation and automated decision flows
+  - Approval management and feedback generation
+  - Dashboard creation via AI agents
+  - Knowledge management and self-service capabilities delivered through Microsoft
+    Teams
+  skills:
+    genai: [LLMs, Generative AI, Agentic Workflows, Multi-Agent Systems, RAG, Prompt
+        Engineering, Embeddings, Vector Search, MCP, Semantic Search, Conversational
+        AI, LangChain, LangGraph, Semantic Kernel, LlamaIndex, Guardrails, Responsible
+        AI, Microsoft Agent Framework, Microsoft 365 Agent SDK]
+    ml: [Transformers, Hugging Face]
+    web: [REST APIs, APIs, Microservices]
+    databases: [Pinecone, FAISS, Vector Databases]
+    data: []
+    cloud: [Azure, Azure OpenAI, Azure Functions, Azure AI Foundry, Azure AI Search]
+    ops: [Terraform, CI/CD, DevOps, Infrastructure as Code, Observability, Monitoring,
+      Automated Testing]
+    languages: [Python, C#, .NET]
+    domains: []
+    other: [Microsoft Teams, Adaptive Cards]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12198224'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:29:25.200505'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

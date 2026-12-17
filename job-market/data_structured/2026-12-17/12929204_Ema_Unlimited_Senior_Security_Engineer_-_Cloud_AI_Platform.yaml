@@ -1,0 +1,58 @@
+company:
+  name: Ema Unlimited
+  stage: null
+  focus: Agentic AI solutions for HR, IT, and Finance
+position:
+  title: Senior Security Engineer  - Cloud & AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs guardrails, output filtering, least-
+      privilege tool scopes, and builds automated adversarial
+      prompt-injection tests for agentic workflows — directly
+      shaping model/agent behaviour and output quality on LLM
+      systems, so it is ai-first despite the security engineer
+      title.
+  responsibilities:
+  - Threat model new AI agent features including prompt injection, jailbreaks, data
+    exfiltration, and over-privileged tool use
+  - 'Design guardrails for agentic workflows: least-privilege tool scopes, human-in-the-loop
+    approvals, and output filtering'
+  - Enforce tenant and data isolation across RAG, context stores, and model calls
+  - 'Secure the AI supply chain: model and provider vetting, third-party MCP servers,
+    prompt and config versioning'
+  - Run AI red-team exercises and build automated adversarial tests into CI
+  - Define security baselines for Kubernetes and cloud infrastructure including RBAC,
+    network policies, and secrets management
+  - 'Implement security in CI/CD: IaC scanning, SAST, dependency scanning, policy-as-code'
+  - Build AI-aware detection with logging of prompts, tool calls, and agent actions,
+    and alerting on anomalous behavior
+  use_cases:
+  - Securing autonomous AI agents that act on sensitive enterprise data and systems
+  - Preventing direct and indirect prompt injection and data exfiltration in agent
+    outputs
+  - Tenant and data isolation across multi-tenant retrieval and model calls
+  - AI red-teaming and adversarial testing of agentic workflows
+  - Cloud and Kubernetes platform security for multi-tenant and air-gapped deployments
+  - Compliance evidence for SOC 2, ISO 27001, HIPAA, and ISO 42001
+  skills:
+    genai: [MCP, RAG, Guardrails, Agentic Workflows, LLMs]
+    ml: [Model Evaluation]
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [GCP, Azure]
+    ops: [Kubernetes, CI/CD, Terraform, Helm, DevSecOps, IaC Scanning, RBAC]
+    languages: [Python, Bash]
+    domains: []
+    other: [Threat Modeling, Prompt Injection, AI Red Teaming, SOC 2, ISO 27001, ISO
+        42001, HIPAA Compliance, NIST AI RMF, MITRE ATLAS, OWASP Top 10 for LLM Applications,
+      SIEM, Secrets Management, Sandboxing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12929204'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:42:58.501331'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

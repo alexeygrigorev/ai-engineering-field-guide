@@ -1,0 +1,57 @@
+company:
+  name: DataZymes Analytics Pvt. Ltd.
+  stage: null
+  focus: Pharma commercial analytics and data science consulting
+position:
+  title: AI Engineer (Claude)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds Claude-based systems end to end:
+      prompt design, agentic orchestration, tool schemas,
+      retrieval/RAG, and evaluation harnesses — clearly shaping
+      LLM behaviour, making it ai-first.
+  responsibilities:
+  - Build Claude workflows producing research syntheses, market briefings, and slide/document
+    outputs for pharma clients
+  - Design agentic pipelines with tool definitions, multi-agent orchestration, context/memory
+    handling, and human review points
+  - Prepare analytical datasets and run Databricks/PySpark pipelines feeding those
+    workflows
+  - Take on modelling and analytics engineering tasks such as forecasting, segmentation,
+    and dataset validation
+  - Build and rerun evaluation harnesses with metrics and test set sizes on every
+    prompt, tool, or model change
+  - Monitor production systems, tracking token cost, latency, and failures; enforce
+    governance controls (PII, audit trails, prompt injection defence)
+  - 'Work client-facing: gather requirements, explain Claude capabilities and limits,
+    deliver status updates, and hand over systems with runbooks'
+  - Build MCP servers exposing client data and tools to Claude, and package procedures
+    as Skills
+  use_cases:
+  - Research synthesis and market briefings for pharma clients
+  - Automated slide, document, and spreadsheet generation against client templates
+  - Multi-step agentic pipelines grounded in client data via MCP and retrieval
+  - 'Pharma commercial analytics: forecasting, segmentation, and dataset validation'
+  - Analytical dataset preparation on Databricks/PySpark
+  skills:
+    genai: [Anthropic API, LLMs, Agentic Workflows, Multi-Agent Systems, MCP, Structured
+        Outputs, Prompt Engineering, RAG, Embeddings, Claude Code, Fine-Tuning, LLM
+        Evaluation, Guardrails, LangChain, LangGraph, CrewAI]
+    ml: [Machine Learning, RAGAS, DeepEval, Promptfoo]
+    web: []
+    databases: [Delta Lake, SQL]
+    data: [Databricks, PySpark, Data Pipelines]
+    cloud: [AWS Bedrock, Vertex AI]
+    ops: [Monitoring, Langfuse]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12744292'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:42:14.473580'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

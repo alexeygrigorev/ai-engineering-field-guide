@@ -1,0 +1,57 @@
+company:
+  name: EQT Corp.
+  stage: null
+  focus: |-
+    Natural gas production company building an internal agent
+    fleet
+position:
+  title: AI Engineer I/II/III
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role configures, deploys, and optimizes LLM prompt
+      agents: writing instructions, selecting models, assigning
+      tools, guardrails, and evaluating outputs - clearly shaping
+      model behavior. LLM/agent components dominate, so ai-first.
+  responsibilities:
+  - Build and maintain shared agent tools and capabilities
+  - 'Configure Foundry prompt agents: instructions, model selection, tool assignments,
+    permissions, and guardrails'
+  - Customize and extend tools when an agent needs capabilities beyond the shared
+    set
+  - Partner with AI Specialists and domain experts, coaching them on prompt design
+    and evaluation
+  - 'Deploy agents and monitor the fleet through the Foundry control plane: evaluations,
+    alerts, audit trail, and cost'
+  - Optimize production agents and recognize drift or need for tighter guardrails
+    or narrower scope
+  - Build pro-code hosted agents or specialized tooling when prompt agents can't do
+    the job reliably
+  - Ensure agents adhere to security and identity standards and help shape Agent Factory
+    standards
+  use_cases:
+  - Fleet of LLM agents working alongside employees across enterprise systems
+  - Agents posting into Salesforce and other enterprise systems
+  - Agent fleet monitoring, evaluation, guardrails, and cost tracking in production
+  - Self-serve agent building by business users with shared tools and patterns
+  skills:
+    genai: [Prompt Engineering, Function Calling, RAG, AI Agents, Guardrails, MCP,
+      LangGraph, Semantic Kernel, LLMs, LLM Evaluation]
+    ml: []
+    web: [APIs]
+    databases: [Databricks]
+    data: []
+    cloud: [Azure, Azure AI Foundry]
+    ops: [Monitoring]
+    languages: [Python, SQL, Git]
+    domains: []
+    other: [Salesforce, Responsible AI, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12151810'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:30.931785'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,49 @@
+company:
+  name: Crosby
+  stage: null
+  focus: AI-native law firm automating commercial contract legal work
+position:
+  title: Member of Technical Staff, AI Developer Experience
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds internal tooling for prompt management,
+      evaluation, benchmarking, and comparison of model outputs
+      across approaches — directly shaping LLM behavior and output
+      quality. All targets are LLMs (prompting, fine-tuning
+      workflows, OpenAI/Anthropic APIs), so it is ai-first.
+  responsibilities:
+  - Build internal AI developer tooling for prompt management, evaluation, experimentation,
+    and model iteration
+  - Create systems for rapid testing, debugging, and comparison of model outputs
+  - Own evaluation infrastructure for benchmarking, regression testing, and monitoring
+    AI system performance
+  - Build data pipelines and tooling for data collection, labeling, and feedback loops
+  - Partner with engineering teams to keep AI features reliable, observable, and maintainable
+    in production
+  - Identify development bottlenecks and build systems that increase developer velocity
+  use_cases:
+  - Prompt management and iteration for legal AI features
+  - Benchmarking and regression testing of AI system outputs
+  - Data collection and labeling loops for model improvement
+  - Debugging and comparison of model outputs across approaches
+  - Reliable, observable AI features in production
+  skills:
+    genai: [LLMs, OpenAI API, Anthropic API, Prompt Engineering, Fine-Tuning]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [Model Deployment]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13220584'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:59:47.245293'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

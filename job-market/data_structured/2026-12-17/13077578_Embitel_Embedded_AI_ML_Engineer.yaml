@@ -1,0 +1,55 @@
+company:
+  name: Embitel
+  stage: null
+  focus: Automotive software services, subsidiary of Volkswagen Group
+position:
+  title: Embedded AI ML Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role applies PTQ/QAT quantization, mixed-precision
+      optimization, and performance tuning of model internals,
+      which is shaping model behavior. The targets are computer-
+      vision/ADAS models deployed on Qualcomm hardware with no LLM
+      or agent component, so the classification is ml-first.
+  responsibilities:
+  - Convert PyTorch/TensorFlow and ONNX models into Qualcomm QNN target-compatible
+    formats, resolving operator compatibility and conversion issues
+  - Apply PTQ and mixed-precision optimization and collaborate on QAT to meet latency
+    and memory budgets while maintaining task-level KPIs
+  - Profile CPU activity, HTP execution, memory usage, and latency across preprocessing,
+    inference, and postprocessing to identify bottlenecks
+  - Develop and integrate C++14/17 inference pipelines on Linux/QNX with threading,
+    scheduling, synchronization, IPC, and buffer ownership management
+  - Cross-compile target binaries for ARM64 using CMake or Bazel and build supporting
+    tools in Python
+  - Automate reference-to-target output validation and packaging via CI/CD or Azure
+    ML workflows with versioned deployment artifacts
+  - Run long-duration stability testing, releases, rollbacks, and production issue
+    analysis
+  - Collaborate with model development, platform, and automotive software teams
+  use_cases:
+  - Automotive ADAS model deployment on Qualcomm Snapdragon platforms
+  - Driver monitoring and in-cabin sensing
+  - Computer vision inference on embedded automotive hardware
+  - Optimized low-latency AI inference on QNX real-time systems
+  skills:
+    genai: []
+    ml: [PyTorch, TensorFlow, ONNX, Quantization, Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure ML]
+    ops: [Docker, CI/CD, Model Deployment, Git, CMake, Qualcomm QNN, Azure DevOps,
+      TensorRT, OpenVINO, TensorFlow Lite]
+    languages: [C++, Python]
+    domains: [Computer Vision]
+    other: [Bazel, QNX, ARM64 Cross-Compilation, ISO 26262, AUTOSAR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13077578'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:57:50.753968'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

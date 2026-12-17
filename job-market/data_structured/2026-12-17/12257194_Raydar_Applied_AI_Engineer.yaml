@@ -1,0 +1,51 @@
+company:
+  name: Raydar
+  stage: null
+  focus: Financial technology company acquiring accounting firms
+position:
+  title: Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer builds and launches agents, document-processing
+      and LLM systems themselves, covering construction,
+      evaluation and launch - shaping model behaviour via agents
+      and driving browser-based automation. LLM/agent components
+      are present, so ai-first.
+  responsibilities:
+  - Map bookkeeping and close routines inside partner accounting practices to identify
+    wasted effort
+  - Build automated tools running on live client records, including document reading,
+    bank activity matching, transaction classification, and browser-based agents
+  - Drive adoption of tools by firm staff, monitoring workarounds and refining until
+    routine use
+  - Design tools for reuse across firms and contribute shared components to the core
+    platform
+  - Support acquisition due diligence by assessing target firms' systems and data
+    for automation opportunities
+  use_cases:
+  - Automating bookkeeping and close processes in accounting firms
+  - Document reading and transaction classification on live client records
+  - Bank activity matching
+  - Browser-based agent automation of legacy desktop financial software
+  - Driving adoption of automation tools by non-technical firm staff
+  - Assessing automation opportunities for margin improvement in acquisition targets
+  skills:
+    genai: [LLMs, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript, SQL]
+    domains: []
+    other: [Document Processing]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12257194'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:36:01.053796'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

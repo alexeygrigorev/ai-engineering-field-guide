@@ -1,0 +1,49 @@
+company:
+  name: Prolifics
+  stage: null
+  focus: Global technology and IT consulting solutions provider
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role ships LLM-powered features, designs agent flows,
+      builds LLM evaluation frameworks, and designs RAG
+      architectures, all of which directly shape LLM behavior and
+      output quality. No classical-ML-only component, so it is ai-
+      first.
+  responsibilities:
+  - Ship and debug production LLM-powered features used by real users
+  - Design agents that are deterministic and reliable for enterprise use
+  - Design systems for latency, failure modes, retry logic, and observability
+  - Incorporate data residency, compliance, audit trails, and guardrails as first-class
+    constraints
+  - Build evaluation frameworks including automated evals, regression tests, and LLM-as-judge
+    pipelines
+  - Design RAG architectures covering chunking, embedding models, vector DBs, and
+    retrieval quality
+  use_cases:
+  - Enterprise LLM applications with deterministic agent behavior
+  - Retrieval-augmented generation for enterprise data
+  - Automated model output evaluation and regression testing
+  - Compliant, audit-ready AI features for regulated industries
+  skills:
+    genai: [LLMs, Anthropic API, OpenAI API, LangChain, LlamaIndex, Agentic Workflows,
+      RAG, Embeddings, LLM Evaluation]
+    ml: [Machine Learning]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12242524'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:29:11.657385'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

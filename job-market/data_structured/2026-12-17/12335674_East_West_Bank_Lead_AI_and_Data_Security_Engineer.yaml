@@ -1,0 +1,57 @@
+company:
+  name: East West Bank
+  stage: null
+  focus: Commercial banking bridging U.S. and Asia
+position:
+  title: Lead AI and Data Security Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role implements and operates security controls (DSPM,
+      DLP, Purview, AI security governance) around data
+      protection; it never shapes model behaviour, prompts, or
+      model output quality. AI appears only as a governed risk
+      surface, so this is ai-support.
+  responsibilities:
+  - Lead data security projects including data masking, data handling, DLP, data classification,
+    and data sanitization across environments
+  - Design, build, and operate a DSPM program to discover, classify, and monitor sensitive
+    data on-premise and in the cloud
+  - Implement and operate AI security controls protecting sensitive data used by AI-enabled
+    and automation tools
+  - Integrate Microsoft Purview for secure AI tool usage, data governance, and data
+    loss prevention
+  - Monitor security events from SIEM, DLP, DSPM, and Purview platforms and investigate
+    data-related incidents
+  - Ensure controls align with regulatory requirements (GLBA, CCPA, ISO 27001) and
+    support audits with evidence
+  - Automate security assessments, reporting, and policy enforcement; support secure
+    cloud deployments on AWS and Azure
+  use_cases:
+  - Enterprise data masking and handling across production and non-production environments
+  - Continuous discovery, classification, and monitoring of sensitive data via DSPM
+  - Data loss prevention and leakage risk reduction in cloud and on-premise environments
+  - Securing sensitive data used by AI-enabled and automation tools
+  - Regulatory compliance and audit support for a commercial bank
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [DLP, SIEM]
+    languages: []
+    domains: []
+    other: [Microsoft Purview, DSPM, Splunk, LogRhythm, InsightIDR, Sumo Logic, Delphix,
+      Cyera, Digital Guardian, Forcepoint, Varonis, Data Masking, Data Classification,
+      Data Governance, Incident Response, Security Automation, CISSP, GLBA, CCPA,
+      ISO 27001, AI Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12335674'
+  location: San Marino, USA
+  extracted_at: '2026-12-17T17:33:03.589479'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

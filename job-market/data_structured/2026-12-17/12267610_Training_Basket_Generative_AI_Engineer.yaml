@@ -1,0 +1,48 @@
+company:
+  name: Training Basket
+  stage: null
+  focus: IT training and upskilling services
+position:
+  title: Generative AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: designing RAG
+      pipelines, prompt engineering, building agents/chatbots, and
+      fine-tuning/evaluating LLMs. All shaping work targets LLMs,
+      so it is ai-first.
+  responsibilities:
+  - Design, develop, and deploy Generative AI applications using LLMs
+  - Build and optimize RAG pipelines
+  - Integrate LLM APIs such as OpenAI, Gemini, Claude, or open-source models
+  - Develop prompt engineering techniques to improve AI responses
+  - Build AI-powered chatbots, virtual assistants, and intelligent automation solutions
+  - Fine-tune and evaluate language models based on business requirements
+  - Optimize model performance, accuracy, latency, and cost
+  - Implement testing, monitoring, and evaluation frameworks for AI applications
+  use_cases:
+  - AI-powered chatbots and virtual assistants
+  - Intelligent automation solutions
+  - Retrieval-augmented question answering over business knowledge
+  - Semantic search over embeddings
+  skills:
+    genai: [LLMs, RAG, Prompt Engineering, Context Engineering, Generative AI, OpenAI
+        API, Gemini, Claude, LangChain, LlamaIndex, Fine-Tuning, Embeddings, Semantic
+        Search]
+    ml: [Hugging Face, Machine Learning, Deep Learning, NLP]
+    web: [REST APIs, FastAPI, Flask]
+    databases: [Vector Databases, Pinecone, FAISS, Chroma, Weaviate]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Docker, Git]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12267610'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:31:57.066716'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

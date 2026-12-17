@@ -1,0 +1,58 @@
+company:
+  name: Vrinda International
+  stage: null
+  focus: IT services with AI/ML engineering division
+position:
+  title: Machine Learning & Applied AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role designs, evaluates, tunes, and optimizes ML models
+      and inference pipelines (ONNX, TensorRT, CUDA), which is
+      shaping model behaviour/internals. All targets are classical
+      ML (LiDAR, sensor fusion, geospatial, robotics) with no LLM
+      or agent component, so it is ml-first.
+  responsibilities:
+  - Design and implement end-to-end AI and machine learning models with evaluation,
+    validation, and performance tuning
+  - Develop and optimize low-latency inference pipelines using ONNX and TensorRT on
+    CUDA-accelerated hardware
+  - Architect scalable backend services and REST APIs using gRPC and Protobuf for
+    inter-service communication
+  - Manage containerized applications and orchestrate deployments in Kubernetes
+  - Process geospatial data and integrate LiDAR sensor fusion for perception and navigation
+    systems
+  - Build and test robotic software components and simulations using ROS and ROS2
+  - Write production-grade Python code for data processing, algorithms, and system
+    integration
+  - Collaborate with cross-functional teams to translate business requirements into
+    technical specifications
+  use_cases:
+  - Low-latency ML inference on CUDA-accelerated hardware
+  - Robotic perception and navigation via LiDAR sensor fusion
+  - Geospatial data analysis for perception systems
+  - Robotics software components and simulation environments
+  - Scalable backend services for AI-driven products
+  skills:
+    genai: []
+    ml: [Model Training, Model Evaluation, ONNX, CUDA, Machine Learning]
+    web: [REST APIs, gRPC, Protobuf]
+    databases: []
+    data: []
+    cloud: []
+    ops: [TensorRT, Kubernetes, Model Deployment]
+    languages: [Python]
+    domains: []
+    other: [LiDAR Sensor Fusion, Geospatial Data, ROS, ROS2]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12567549'
+  location: IND
+  locations:
+  - IND
+  - Bengaluru, IND
+  remote: true
+  extracted_at: '2026-12-17T17:39:20.814483'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,60 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location sharing, safety, and tracking app
+position:
+  title: Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds mobile premium/monetization features; AI
+      appears as developer workflow tooling (Claude Code, Cursor,
+      Copilot) used to write and review code, not as a product
+      whose model behaviour this engineer shapes. Orchestrating
+      coding agents to ship app features is the ai-support edge
+      case.
+  responsibilities:
+  - Design, build, and maintain premium features and services behind Life360 membership
+    end-to-end
+  - Build subscription, pricing, paywall, upsell, and in-app purchase surfaces
+  - Own the quality of the ads experience including placement, mediation, and app
+    performance impact
+  - Partner with product, design, data science, and analytics to run experiments and
+    ship monetization improvements
+  - Use AI coding assistants (Claude Code or equivalent) as a primary workflow for
+    specs, code generation, testing, and reviews
+  - Ship polished, performant mobile experiences to 100M+ users with attention to
+    performance and stability
+  - Contribute to architecture decisions, code reviews, and continuous improvement
+    across mobile codebases
+  - Mentor engineers and evolve the team's AI-native engineering practices
+  use_cases:
+  - Premium membership features for a family safety and location-sharing app
+  - Subscription tiering, pricing, packaging, and paywall experiences
+  - In-app purchase and upsell/upgrade flows
+  - Mobile ad placement and mediation
+  - Mobile app performance and stability at 100M+ MAU scale
+  skills:
+    genai: [Prompt Engineering, MCP, Claude Code, Cursor, GitHub Copilot, Agentic
+        Workflows, Context Engineering, LLMs]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: [Databricks]
+    cloud: []
+    ops: [Gradle, Fastlane, GitHub Actions, Bitrise, CI/CD]
+    languages: [Kotlin, Kotlin Coroutines]
+    domains: []
+    other: [Jetpack Compose, Android Studio, Flow, MVVM, MVI, Clean Architecture,
+      Jetpack, Hilt, Dagger, Google Play Billing, StoreKit, Feature Flagging, A/B
+        Testing, Perfetto, Macrobenchmark, Crashlytics, AdMob, AppLovin MAX, Statsig,
+      LaunchDarkly, Optimizely, Eppo, GrowthBook, Amplitude, Segment]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12905706'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:06.336736'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

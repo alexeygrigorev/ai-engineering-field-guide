@@ -1,0 +1,47 @@
+company:
+  name: Netcompany
+  stage: null
+  focus: IT consulting and digital transformation services
+position:
+  title: Senior AI Developer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role develops, deploys, and maintains machine learning
+      models (classical algorithms, evaluation, MLOps) but no LLM,
+      agent, or prompt-shaping work appears. Model development and
+      evaluation of classical ML is shaping, so it is ml-first.
+  responsibilities:
+  - Design and implement data science and AI solutions translating requirements into
+    technical components
+  - Apply machine learning techniques to analyse data and solve business problems
+  - Build, test, and deploy machine learning models into production environments
+  - Contribute to design and maintenance of MLOps pipelines for scalable solutions
+  - Work with clients and internal teams to communicate technical findings
+  - Apply responsible AI principles and support governance and compliance standards
+  - Mentor junior data scientists and engineers
+  use_cases:
+  - Client-facing machine learning solutions for business problems
+  - Public sector AI/ML solutions with regulatory compliance
+  - Data analysis and predictive modelling
+  - Production ML deployment and monitoring
+  skills:
+    genai: []
+    ml: [scikit-learn, TensorFlow, PyTorch, Regression, Decision Trees, Random Forest,
+      XGBoost, k-means, Anomaly Detection, Time Series Forecasting, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure ML, SageMaker, Vertex AI]
+    ops: [MLOps, Monitoring]
+    languages: [Python, C#, SQL, R]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13577854'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:51:43.246993'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

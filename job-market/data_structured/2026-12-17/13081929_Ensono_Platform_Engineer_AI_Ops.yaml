@@ -1,0 +1,56 @@
+company:
+  name: Ensono
+  stage: null
+  focus: |-
+    Managed services and technology advisory for cloud
+    infrastructure
+position:
+  title: Platform Engineer, AI Ops
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates the cloud platform,
+      infrastructure, CI/CD, and automation that AIOps products
+      run on; it never shapes model behaviour or output quality.
+      AI/ML workload support and MLOps familiarity appear only as
+      bonus qualifications, and the engineer partners with
+      separate AI/ML engineers.
+  responsibilities:
+  - Design, build and enhance cloud infrastructure supporting AIOps applications and
+    services
+  - Develop reusable platform components, services and APIs for engineering teams
+  - Automate provisioning, configuration, deployment and operational processes
+  - Develop and maintain Infrastructure as Code and CI/CD pipelines
+  - Build monitoring, logging, alerting and observability into platform services
+  - Diagnose complex production issues and contribute to incident response and root-cause
+    analysis
+  - Partner with software engineers, architects, AI/ML engineers and product teams
+    on architecture decisions
+  use_cases:
+  - Cloud platform supporting AIOps products and capabilities
+  - Operational diagnostics product (DiagnoseNow)
+  - Change management/monitoring capability (Change Guardian and EPE)
+  - Internal developer platform for building and deploying solutions
+  - Production reliability and observability for managed services
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, AKS]
+    ops: [Terraform, CI/CD, Azure DevOps, GitHub Actions, Docker, Kubernetes, Infrastructure
+        as Code, Monitoring, Observability, Distributed Systems, MLOps, Bicep, ARM
+        Templates]
+    languages: [Python, PowerShell, C#]
+    domains: []
+    other: [Site Reliability Engineering]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13081929'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:05.272779'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

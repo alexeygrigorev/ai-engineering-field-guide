@@ -1,0 +1,57 @@
+company:
+  name: Harmonic Security
+  stage: Series B
+  focus: Workforce AI security platform for enterprises
+position:
+  title: AI Enablement Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and maintains the shared AI coding tooling
+      (skills, plugins, MCP tools, agents for code review) that
+      other engineers use to ship faster - a developer workflow
+      deliverable. While agents and evals are involved, the agents
+      are internal productivity tooling, not a product shaped for
+      customers, and the core deliverable is developer enablement
+      rather than shaping a product model's behaviour. Per the
+      edge cases, rolling out AI coding tools so engineers ship
+      faster is ai-support.
+  responsibilities:
+  - Own the shared AI coding setup and internal plugin marketplace, including skills,
+    hooks, MCP tools, settings and safe access
+  - Own the AI-driven development lifecycle and build agents for tasks such as code
+    review
+  - Use telemetry and engineer feedback to spot recurring problems and fix them in
+    skills, plugins or deterministic checks
+  - Own evaluations that show whether changes to skills and agents improve them
+  - Work with engineers across disciplines to build tooling, assess new harness and
+    model features, and retire unused tools
+  - Own documentation and onboarding that help engineers use the tooling effectively
+  - Configure, roll out and maintain shared developer tools with safe handling of
+    access, secrets and sensitive data
+  use_cases:
+  - Shared AI coding setup and internal plugin marketplace for engineers
+  - Agents automating parts of the software delivery lifecycle such as code review
+  - Turning repeated manual corrections into automated skills, hooks and checks
+  - Security monitoring of workforce AI usage across browsers, desktop apps and developer
+    tools
+  skills:
+    genai: [AI Agents, MCP, LLM Evaluation]
+    ml: []
+    web: [React]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Terraform, Git, CI/CD]
+    languages: [Python, Java, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12440805'
+  location: London, GBR
+  remote: true
+  extracted_at: '2026-12-17T17:42:17.437093'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

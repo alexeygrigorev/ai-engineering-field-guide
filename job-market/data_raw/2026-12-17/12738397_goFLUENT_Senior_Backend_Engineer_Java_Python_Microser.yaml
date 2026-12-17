@@ -1,0 +1,181 @@
+job_id: 12738397
+title: "Senior Backend Engineer (Java & Python) – Microservices & AI"
+company: goFLUENT
+location: Chennai, IND
+work_type: FULL_TIME
+company_size: 1,500 Employees
+description: |
+  goFLUENT accelerates language learning by delivering hyper-
+  personalized solutions that blend technology, content, and
+  human interaction, available globally on any device.
+
+  Our goal is to give everyone an equal voice by giving
+  everyone access to language improvement, which builds
+  confidence, empowers careers and transforms lives.
+
+  If you believe that everyone deserves the opportunity to
+  conduct business and casual conversations with speakers of
+  other languages without feeling inferior, join us on our
+  mission!
+
+  Working @ goFLUENT IT department
+
+  We look for smart, energetic, action-driven people. The role
+  is based in our office in Chennai, with the flexibility to
+  work from home.
+
+  We work Agile: expertise, innovation and accountability
+  matter. Engineers are treated as tech leaders. They own
+  their services from design to production, challenge how
+  efficient our platform is, and are encouraged to share
+  opinions and offer other perspectives.
+
+  Diversity is valued in the team. You will meet hikers,
+  marathoners, chefs, backpackers and more, who all share the
+  same passion for building software.
+
+  Challenges of your role
+
+  Every year we train hundreds of thousands of learners at
+  large corporate customers worldwide, through our web and
+  mobile apps and directly inside our customers' own learning
+  platforms (LMS/LXP). Our platform runs on several dozen Java
+  microservices and a growing set of Python AI services on
+  Kubernetes, alongside a legacy platform that we are actively
+  retiring.
+
+  AI is now at the core of the product: AI Conversation
+  (spoken role-play with speech recognition and pronunciation
+  feedback), AI Writing, the AI Whiteboard and AI-powered
+  search all run on our own backend services, behind a central
+  LLM gateway that combines self-hosted open models with
+  commercial ones.
+
+  As a Senior Backend Engineer, you will build and run these
+  services in Java and Python: the learning core, the
+  enterprise integrations and the AI features. If scale,
+  reliability and applied AI excite you, join us!
+
+  What you'll do
+
+  - Design, build and run microservices with Java 21 and Spring
+    Boot, from API design to production, including monitoring,
+    alerting and on-call follow-up of what you ship.
+  - Build AI features in production: LLM-backed services with
+    Spring AI (prompting, structured outputs, tool calling,
+    retrieval/RAG with embeddings and vector search,
+    reranking), speech pipelines (speech-to-text,
+    pronunciation scoring) and the evaluation, cost and
+    latency monitoring that keep them reliable.
+  - Develop Python services with FastAPI and Pydantic: model-
+    serving and inference APIs (PyTorch, Hugging Face
+    Transformers), AI avatar and speech services, MCP servers
+    that expose our platform to AI agents, and the benchmark,
+    evaluation and data tooling behind our AI features.
+  - Work with our LLM gateway to route requests across self-
+    hosted models (GPU inference) and commercial APIs per
+    language and use case, with fallbacks, quotas and
+    observability.
+  - Integrate with enterprise customers: single sign-on (SAML
+    2.0, OpenID Connect), user provisioning (SCIM, HR feeds),
+    LMS integrations (LTI 1.3, AICC/SCORM, Cornerstone and
+    others) and learning-data reporting back to customers.
+  - Model and move data across distributed SQL and NoSQL stores,
+    and design asynchronous, event-driven flows between
+    services.
+  - Help retire the legacy platform: migrate features and data
+    off older systems and upgrade our services to current Java
+    and Spring Boot versions.
+  - Raise the bar on code quality, testing, security (dependency
+    and CVE management) and performance, and use AI-assisted
+    development tools to deliver faster without lowering it.
+  - Work with Product Owners, QA, front-end, data/BI and
+    infrastructure engineers to turn business needs into
+    robust technical solutions.
+
+  What you'll need
+
+  - 5+ years of backend software development, including at least
+    2 years building and operating microservices in
+    production.
+  - Strong Java 17/21 and Spring Boot 3 (Spring Data, Spring
+    Security, Spring Cloud: OpenFeign, Resilience4j),
+    JPA/Hibernate, REST API design (OpenAPI), design patterns.
+  - Databases: PostgreSQL-compatible SQL (we run YugabyteDB, a
+    distributed PostgreSQL), Cassandra, Redis; SQL Server is a
+    plus. Comfortable reading query plans and fixing indexes.
+  - Messaging: JMS/ActiveMQ and/or Kafka; Apache Camel is a
+    plus. You understand delivery guarantees, retries and
+    idempotency.
+  - Python 3 for production services: FastAPI (or Flask),
+    Pydantic, async HTTP (httpx), pytest, packaging and
+    dependency management (pyproject, virtual environments),
+    and containerizing Python apps.
+  - Kubernetes and Docker: deploying, configuring and debugging
+    services in a cluster; CI/CD pipelines (GitLab CI or
+    similar).
+  - Observability: metrics (Micrometer/Prometheus, Grafana) and
+    logs (Elasticsearch/Kibana); you troubleshoot production
+    from data, not guesses.
+  - Testing: JUnit 5, Mockito, Testcontainers.
+  - Hands-on experience integrating LLMs into backend services
+    (Spring AI or LangChain4j in Java, the OpenAI/Anthropic
+    SDKs in Python, or the OpenAI-compatible APIs directly):
+    prompts, structured outputs, tool/function calling,
+    embeddings and retrieval, plus handling latency, cost,
+    timeouts and failures.
+  - Good English; French or another language is a plus.
+  - A passion for high-quality, stable, performant code, a "can
+    do" attitude, and a collaborative way of solving problems.
+
+  Nice to have
+
+  - Self-hosted model serving (vLLM, Ollama, NVIDIA Triton), GPU
+    workloads, quantized open models (Qwen, Llama…).
+  - Speech technologies: speech-to-text, phoneme or
+    pronunciation assessment, real-time audio (WebRTC,
+    WebSockets).
+  - RAG and evaluation: vector stores, rerankers, LLM-as-judge,
+    benchmark design, multilingual quality (including CJK
+    languages).
+  - Model Context Protocol (MCP) or agentic workflows.
+  - Enterprise identity and e-learning standards: SAML, OIDC,
+    SCIM, LTI 1.3, AICC/SCORM, Keycloak.
+  - Analytics stores (ClickHouse) and event pipelines feeding
+    BI.
+  - Python ML stack: PyTorch, Transformers, ONNX Runtime,
+    pandas/NumPy for data and model experiments.
+  - Spring Boot 4 / Java 25 migration experience; experience
+    retiring a monolith.
+
+  What we offer:
+
+  - Hybrid Work Setup: Enjoy the flexibility of working both
+    remotely and onsite, designed to support work-life balance
+    and productivity.
+  - Flexible Work Hours: We value outcomes over hours—manage
+    your time effectively while meeting project goals.
+  - Opportunities for Career Growth: Be part of a company that
+    invests in your professional development through
+    continuous learning and clear growth paths.
+  - Collaborative Global Environment: Work with diverse teams
+    across 20+ countries, fostering innovation and cross-
+    cultural learning.
+  - Employee Engagement and Culture: Join a supportive,
+    inclusive workplace where teamwork, respect, and
+    engagement are at the core of everything we do.
+
+  Be a part of a workplace that encourages growth, celebrates
+  your uniqueness, and empowers everyone with an equal voice,
+  but its not just a click away! We need your resume to start
+  with!!
+
+  If you want to know more, watch our video to discover
+  goFLUENT in the words of our own global family:
+  https://careers.gofluent.com/
+industries:
+  - Edtech
+  - Professional Services
+posted_date: 2026-12-02
+url: "https://builtin.com/job/senior-backend-engineer-java-python-microservices-ai/12738397"
+source: Built In

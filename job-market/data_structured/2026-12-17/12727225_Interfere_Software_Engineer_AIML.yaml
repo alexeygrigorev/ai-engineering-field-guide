@@ -1,0 +1,53 @@
+company:
+  name: Interfere
+  stage: Seed-stage with $5.1M raised from Y Combinator, Vercel Ventures, and others
+  focus: |-
+    Real-time detection and diagnosis of product failures for
+    teams
+position:
+  title: Software Engineer, AI/ML
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly builds agents, LLM pipelines, model
+      routing, context engineering/retrieval, and evals — all
+      shaping LLM behavior. Clear ai-first.
+  responsibilities:
+  - Build agents that reason about codebases, traces, logs, and runtime behavior to
+    find and explain bugs, including their sandboxes and browser/web research tools
+  - Build LLM pipelines for triage, root-cause analysis, and automated fix proposals
+    with model routing
+  - Build detection systems for anomalies in product behavior, performance, and user
+    experience
+  - Build evals, datasets, observability, and feedback loops for the agentic parts
+    of the product
+  - 'Design context engineering: retrieval, indexing, and context construction for
+    understanding customer codebases'
+  - Build continual learning systems that turn every bug found and fixed into signal
+    improving detection
+  use_cases:
+  - Automated bug detection in codebases before users encounter them
+  - Root-cause analysis and automated fix proposals
+  - Anomaly detection in product behavior, performance, and user experience
+  - Triage of user-blocking failures such as broken checkout flows
+  - Continual learning from found and fixed bugs
+  skills:
+    genai: [AI Agents, Agentic Workflows, Function Calling, RAG, LLM Evaluation, Context
+        Engineering]
+    ml: [Anomaly Detection, Time-Series Modeling]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: [NLP]
+    other: [Program Analysis]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12727225'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:42:09.459728'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

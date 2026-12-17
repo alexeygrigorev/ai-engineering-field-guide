@@ -1,0 +1,59 @@
+company:
+  name: Johnson Controls
+  stage: null
+  focus: Building systems, HVAC, and smart building technologies
+position:
+  title: AI Engineer – Data & Analytics
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and optimizes LLM-based solutions, develops
+      RAG architectures with vector databases, does prompt
+      engineering, fine-tuning, and LLM evaluation including
+      hallucination mitigation. This directly shapes model
+      behavior and output quality, and LLMs are central, so it is
+      ai-first.
+  responsibilities:
+  - Design and implement advanced ML models including deep learning, time-series forecasting,
+    recommendation engines, and LLM-based solutions
+  - Develop LLM use cases such as enterprise search, document summarization, conversational
+    AI, and automated knowledge retrieval
+  - Evaluate and optimize LLM performance, latency, cost-effectiveness, and hallucination
+    mitigation for production
+  - Develop retrieval-augmented generation (RAG) architectures using vector databases
+  - Collaborate with data and ML engineering teams to integrate LLM-powered applications
+    into scalable pipelines
+  - Support model deployment with MLOps principles including monitoring and lifecycle
+    management
+  - Lead workshops and proofs-of-concept to demonstrate value of LLM use cases across
+    business units
+  - Mentor and upskill data science team members in advanced AI techniques
+  use_cases:
+  - Enterprise search
+  - Document summarization
+  - Conversational AI
+  - Automated knowledge retrieval
+  - Domain-specific LLM applications
+  - Smart building and IoT analytics
+  skills:
+    genai: [LLMs, Generative AI, OpenAI API, Azure OpenAI, RAG, LangChain, Prompt
+        Engineering, Fine-Tuning, Microsoft Agent Framework, LLM Evaluation, Semantic
+        Kernel, Conversational AI]
+    ml: [Machine Learning, Deep Learning, Time-Series Forecasting, Recommendation
+        Engines, Hugging Face, Transformers, PyTorch, TensorFlow]
+    web: []
+    databases: [FAISS, Vector Databases]
+    data: []
+    cloud: [Azure Cognitive Search, Azure ML, AWS Bedrock]
+    ops: [MLOps, LLMOps]
+    languages: [Python, SQL]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13710504'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:52:40.904926'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

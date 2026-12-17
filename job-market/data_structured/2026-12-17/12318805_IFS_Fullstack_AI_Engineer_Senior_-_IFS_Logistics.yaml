@@ -1,0 +1,56 @@
+company:
+  name: IFS
+  stage: null
+  focus: AI-driven enterprise software including logistics SaaS
+position:
+  title: Fullstack AI Engineer (Senior) - IFS Logistics
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs where agents sit in product flows, human-
+      in-the-loop review points, and guardrails, and the stack
+      names LLMs, RAG, agent frameworks and evals as core AI
+      technology — this is shaping agent behaviour and output
+      quality, so it is ai-first. The frontend/product-engineering
+      depth doesn't change that the agent architecture is part of
+      the deliverable.
+  responsibilities:
+  - Own the product surface of the transport execution product end to end, closing
+    open questions
+  - Build freight booking across road, sea and rail, including spot quoting and multi-leg
+    movements
+  - Build carrier integration and self-serve carrier setup customers perform without
+    IFS
+  - Build self-serve configuration for fulfilment rules, packaging types, products
+    and SKUs
+  - Generate shipping and customs documents
+  - Design Django endpoints, API contracts and data validation behind these flows
+  - Decide where the agent sits in each flow, design human-in-the-loop review points
+    and guardrails
+  - Mentor earlier-career engineers and raise code review and quality standards
+  use_cases:
+  - Freight booking and spot quoting across road, sea and rail
+  - Carrier spend optimisation and self-serve carrier integration
+  - Automated fulfilment rule configuration and transport execution
+  - Shipping and customs document generation
+  - Consolidation, load optimisation and dock/transport scheduling
+  - Human-in-the-loop agent automation with guardrails for moving freight
+  skills:
+    genai: [LLMs, RAG, Guardrails, LLM Evaluation]
+    ml: []
+    web: [React, Django, Django REST Framework]
+    databases: [BigQuery]
+    data: [dbt]
+    cloud: [GCP]
+    ops: [Kubernetes, Terraform, GitLab CI, Cursor, Claude Code]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Cube Cloud, Superset, Pub/Sub, Datastream, Notion, Jira]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12318805'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:32:26.092278'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

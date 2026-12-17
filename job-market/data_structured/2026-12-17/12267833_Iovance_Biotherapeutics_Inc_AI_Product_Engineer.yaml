@@ -1,0 +1,57 @@
+company:
+  name: Iovance Biotherapeutics, Inc.
+  stage: null
+  focus: TIL cell therapies for solid tumor cancer treatment
+position:
+  title: AI Product Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-powered internal tools using LLM APIs
+      (Anthropic/OpenAI) and is explicitly responsible for testing
+      and evaluating LLM outputs and designing safeguards against
+      hallucination with human-in-the-loop review, which is
+      shaping model output quality. AI coding assistants
+      accelerate the engineering but the LLM evaluation work makes
+      this ai-first.
+  responsibilities:
+  - Prototype, build, and deploy AI-powered micro-applications using React and Node.js/Python
+  - Convert prototypes from AI Strategists into production-ready tools
+  - Test and evaluate LLM outputs for accuracy and design safeguards against hallucination
+    and misuse
+  - Own CI/CD pipelines with automated build, test, deployment, and security checks
+  - Work with business stakeholders to translate pain points into technical solutions
+  - Design and maintain data models and databases with attention to data integrity
+    and sensitive data handling
+  - Review and integrate work from offshore engineering and testing resources
+  - Build reusable components and patterns to accelerate future application delivery
+  use_cases:
+  - Internal AI-enabled business tools for cost savings and operational efficiency
+    across departments
+  - Workflow automations solving business problems in Commercial, Technical Operations,
+    Clinical, R&D, and corporate functions
+  - LLM-powered applications with human-in-the-loop review for business, quality,
+    and regulatory decisions
+  - Dashboards surfacing AI-generated insights
+  - Integrations with enterprise systems including MES, LIMS, and QMS platforms
+  skills:
+    genai: [Anthropic API, OpenAI API, LLMs, Prompt Engineering, LLM Evaluation, MCP,
+      Claude Code, Cursor, GitHub Copilot]
+    ml: []
+    web: [React, Node.js, APIs]
+    databases: [SQL, Relational Databases]
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD, Git]
+    languages: [Python, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12267833'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:21.880052'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

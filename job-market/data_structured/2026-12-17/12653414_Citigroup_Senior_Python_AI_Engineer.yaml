@@ -1,0 +1,51 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global financial services and banking
+position:
+  title: Senior Python AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI workflows, multi-
+      agent orchestration, RAG pipelines, function calling, and
+      guardrails, directly shaping LLM behavior and output
+      quality. This clearly fits ai-first classification.
+  responsibilities:
+  - Design and build an enterprise-scale, multi-tenant AI platform from ground zero
+  - Build multi-agent systems, tool-use loops, RAG pipelines, and conversational interfaces
+    for end-to-end financial adjustment processing
+  - Implement resilient, API-first microservices on cloud-native infrastructure (OpenShift/Kubernetes)
+  - Enforce human-in-the-loop controls, auditability, guardrails, and DevSecOps best
+    practices
+  - Mentor junior engineers, instill engineering standards, and drive cross-functional
+    adoption
+  use_cases:
+  - Automating complex financial adjustment processes at enterprise scale
+  - Conversational interfaces for end-to-end financial processing across Wholesale
+    and Retail businesses
+  - NLP-driven systems for finance operations
+  - Multi-tenant enterprise AI platform
+  skills:
+    genai: [LLMs, AI Agents, Multi-Agent Systems, Agentic Workflows, LangGraph, LlamaIndex,
+      Google ADK, Function Calling, RAG, Prompt Engineering, Guardrails, LLM Evaluation,
+      Conversational AI]
+    ml: [Machine Learning]
+    web: [Microservices]
+    databases: [PostgreSQL, Vector Databases, Neo4j, MongoDB, Knowledge Graphs, Event-Driven
+        Architecture]
+    data: [Kafka]
+    cloud: []
+    ops: [Kubernetes, CI/CD, Harness, GitHub Actions, Tekton, Jenkins, DevSecOps,
+      Observability]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12653414'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:42:34.340757'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

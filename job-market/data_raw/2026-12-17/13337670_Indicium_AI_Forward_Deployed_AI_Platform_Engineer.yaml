@@ -1,0 +1,236 @@
+job_id: 13337670
+title: Forward Deployed AI Platform Engineer
+company: Indicium AI
+location: London, GBR
+work_type: FULL_TIME
+company_size: 600 Employees
+description: |
+  About Indicium AI
+
+  Indicium AI is a Preferred Partner in Anthropic’s Claude
+  Partner Network, a launch partner for EMEA and LATAM, and a
+  US Enterprise Growth Partner. Our teams work side-by-side
+  with Anthropic to put Claude into production for the world’s
+  leading enterprises. Join us, and you’ll be part of the team
+  doing it. We are a global AI-native consultancy with proven
+  experience across Financial Services, Energy & Utilities,
+  Healthcare & Life Sciences, Retail & CPG, and Manufacturing.
+  From strategy, to build, to business outcomes, we unlock
+  value from AI with unmatched clarity, speed, and capability.
+  Powered by 600+ certified experts serving 50+ enterprise
+  clients from offices across the Americas and Europe, we also
+  partner with Databricks, AWS, and Microsoft. We were named
+  Databricks Consulting Partner of the Year and are backed by
+  Databricks Ventures.
+
+  The Role
+
+  This is a role for an experienced platform engineer who
+  wants to build the foundations that let a whole enterprise
+  adopt AI safely and quickly. Our clients are moving past
+  isolated pilots. They want one governed route to models, one
+  place to find and publish agents, skills and MCP servers,
+  golden paths that make the right way to build an agent the
+  fastest way, and the operational discipline to run all of it
+  in production. You will design and build those platforms,
+  embedded with the client's platform, security and developer
+  experience teams.
+
+  The work covers the full stack of an enterprise AI platform:
+  LLM and MCP gateways in front of Claude on Amazon Bedrock,
+  Azure AI Foundry or Anthropic's own API; identity, model
+  entitlements, spend controls and cost attribution; agent
+  runtimes and the harness of guardrails, evals and
+  observability around them; and marketplaces that distribute
+  skills, plugins and agents through quality and security
+  gates. You will make the architecture calls across these and
+  be accountable for how they hold up in production.
+
+  It is a hands-on engineering role with a wider technical
+  remit and more people and commercial responsibility
+  attached. You will be in the codebase and the infrastructure
+  code regularly, working on the hardest parts. You will also
+  deliver through the Lead and Senior FDEs on your
+  engagements, setting direction, reviewing designs and
+  intervening early when a platform starts to drift from what
+  its users need. You will manage the commercial health of the
+  work, and you will recognise when a platform decision, such
+  as an account topology or a quota strategy, will have a
+  delivery or commercial impact months later.
+
+  Platforms only matter if people use them. You will work
+  alongside our enablement FDEs and the client's own champions
+  so that adoption comes from a better developer experience
+  rather than a mandate, and you will measure it from the
+  platform's own telemetry. By the end of an engagement, the
+  client's teams should own, operate and extend what you
+  built.
+
+  You will also play an active role in growing the wider
+  Indicium AI business. You will bring reference
+  architectures, infrastructure-as-code modules, and gateway,
+  marketplace and evaluation patterns back into the group to
+  make the next engagement faster. You will help with
+  discovery and pre-sales for platform programmes, and you
+  will help hire and grow the next generation of platform
+  FDEs.
+
+  What you will do
+
+  - Own the technical direction of enterprise AI platform
+    engagements, or several concurrent engagements, making the
+    architecture calls and being accountable for how they hold
+    up in production
+  - Design and build AI gateways and the control plane around
+    them: model routing, SSO through Entra ID or Okta, per-
+    group model entitlements, rate limits, spend caps, virtual
+    keys and cost attribution across business units
+  - Build golden paths for agentic solutions inside the client's
+    internal developer platform, so that the agent runtime,
+    approved models, guardrails, evals and observability come
+    with every new agent by default
+  - Build skills, plugin and agent marketplaces: git-based
+    catalogues, CI gates for security, quality and evals,
+    versioning and promotion, automated distribution to every
+    client device, and an authoring route for people who do
+    not use git
+  - Design the context layer agents depend on: MCP servers and
+    MCP gateways that give agents governed access to
+    enterprise systems such as SAP, ServiceNow, Databricks and
+    internal APIs, with tool discovery, entitlements, audit
+    and AppSec sign-off
+  - Run the platform as a production service from the start:
+    infrastructure as code, multi-environment CI/CD with
+    release gates and rollback, SLOs, runbooks and incident
+    management, OpenTelemetry tracing and evals, self-hosted
+    observability where telemetry must stay inside the
+    client's network, dashboards for adoption, cost, quality
+    and developer productivity, and load and failover testing
+    before go-live
+  - Deliver through and develop the Lead and Senior FDEs on your
+    engagements, intervening early with reviews and course
+    corrections rather than quietly taking the work back, and
+    help hire platform engineers and shape coaching and L&D
+    across the technology practice
+  - Be accountable for delivery quality across your engagements:
+    outcomes, timeline, and commercial health including scope,
+    burn and margin
+  - Act as trusted advisor to client platform, security and
+    engineering leadership, and help them set up the AI
+    operations and platform teams that will own the platform
+    and its roadmap after we leave
+  - Influence wins through discovery, pre-sales, technical
+    points of view and proposal shaping for platform
+    programmes, working alongside Anthropic, AWS and Microsoft
+    field teams and representing Indicium AI at the highest
+    level
+  - Create IP, accelerators and reference architectures, such as
+    gateway infrastructure code, tenant onboarding SDKs and
+    marketplace pipelines, that improve speed and margin on
+    engagements you are not personally on
+
+  We'd Like To Speak To You If…
+
+  Read this as "some of these", not "all of these." Principal
+  AI Platform Engineer is a wide role, and people arrive at it
+  from different directions: cloud and platform engineering,
+  developer experience and internal developer platforms, or AI
+  engineering with a strong operational streak. If a good
+  number of these sound like you, we encourage you to apply.
+
+  - You have designed and built a self-service platform that
+    many engineering teams used in production, such as an
+    internal developer platform, a cloud landing zone or a
+    shared data or ML platform, inside a large organisation
+  - You have put LLMs into production behind a gateway or
+    platform layer, dealing with routing, entitlements,
+    quotas, cost attribution and observability, not only
+    calling a model API from an application
+  - You are hands-on. You write production code and
+    infrastructure as code, you do not only review it, and you
+    would be comfortable pairing with one of our engineers
+    tomorrow
+  - You have deep experience of AWS or Azure, including
+    identity, networking, private connectivity and security,
+    and you know Kubernetes well enough to run critical shared
+    services on it
+  - You have owned the technical direction of a platform, made
+    the architecture calls, and been accountable for how they
+    held up as usage grew
+  - You have run what you built: on-call, incidents, SLOs,
+    capacity and cost, and you design for operability from the
+    first sprint
+  - You have driven adoption of a platform by teams that did not
+    have to use it, and you know what makes engineers choose a
+    golden path
+  - You have led a delivery team: planning, sequencing,
+    unblocking, and being straight with people about where
+    things actually stand
+  - You have navigated the reality of working in a large
+    organisation: security and AppSec reviews, change control,
+    compliance, legacy systems, and multiple teams with
+    different incentives
+
+  Also Interesting But Not Required
+
+  - A consultancy background is helpful; understanding the
+    commercial model and how to navigate the landscape of a
+    consultancy/client relationship
+  - LLM gateways such as LiteLLM, Kong or Portkey, and LLM
+    observability and evaluation tooling such as Langfuse or
+    LangSmith
+  - MCP server and MCP gateway development, or agent runtimes
+    such as kagent, Amazon Bedrock AgentCore or the Claude
+    Agent SDK
+  - Internal developer portals and golden paths built with tools
+    such as Backstage, or time in a platform engineering or
+    developer experience function
+  - Measuring developer productivity with DORA metrics or
+    similar, and connecting platform telemetry to business
+    outcomes
+  - Depth in Financial Services, Energy, Trading or Healthcare,
+    enough to be a credible peer rather than a technology
+    generalist
+  - Writing, speaking, or community presence in platform
+    engineering or AI engineering
+  - Experience working alongside partner ecosystems such as
+    Anthropic, AWS, Microsoft or Databricks
+
+  What we are not asking for: a specific number of years, a
+  consulting background, or hands-on time with every tool on
+  this list. We care about what you have built, whether teams
+  chose to use it, and how it ran in production.
+
+  Why Indicium AI
+
+  Access to leading AI Labs: Anthropic’s first European launch
+  partner. Databricks Ventures invested and on our board. Our
+  engineers work with capabilities before the wider market
+  does and work jointly with teams from leading AI Labs on
+  customer delivery.
+
+  We are builders: We embed, we architect, we build - and we
+  stay until it works. Our engineers make real decisions on
+  live systems, for clients in industries where getting it
+  wrong has consequences. There are no layers between you and
+  the work.
+
+  Problems worth solving: No two engagements are the same. The
+  variety and complexity of enterprise AI problems at Indicium
+  AI is something a product company simply cannot offer. If
+  you want engagements that test every dimension of what you
+  can do, this is where they are.
+
+  Investment in staying at the frontier: The best engineers we
+  know are relentlessly curious - and we build an environment
+  that supports learning and growth. Every engineer has access
+  to leading AI training and tools, career development
+  pathways, and a flexible L&D budget. We think that’s how it
+  should be.
+industries:
+  - Artificial Intelligence
+  - Analytics
+  - Consulting
+posted_date: 2026-12-14
+url: "https://builtin.com/job/forward-deployed-ai-platform-engineer/13337670"
+source: Built In

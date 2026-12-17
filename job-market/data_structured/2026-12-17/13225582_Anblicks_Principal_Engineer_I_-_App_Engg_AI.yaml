@@ -1,0 +1,60 @@
+company:
+  name: Anblicks
+  stage: null
+  focus: Cloud, full-stack and AI-enabled software delivery services
+position:
+  title: Principal Engineer I - App Engg & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role uses and evaluates AI coding assistants and agentic
+      tools (GitHub Copilot, Cursor, Claude Code, MCP) to speed up
+      developer workflow, which is explicitly ai-support
+      territory: the deliverable is delivery workflow, not model
+      behaviour. The core work is full-stack architecture, Azure,
+      and DevOps with AI tools consumed, not shaped.
+  responsibilities:
+  - Design, build, integrate, and maintain full-stack applications and distributed
+    systems
+  - Manage Azure DevOps repos, policies, YAML configurations, builds, releases, approvals,
+    and gates
+  - Work with Azure services including APIM, App Services, Function Apps, Key Vault,
+    VNets, and Front Door
+  - Manage Octopus Deploy lifecycles, deployment processes, and variable sets
+  - Implement quality automation with code review and security scanning tools (CodeRabbit,
+    Veracode, SonarQube)
+  - Monitor and troubleshoot production issues using Application Insights, Event Viewer,
+    and custom logs
+  - Evaluate and use AI coding assistants and agentic tools, establishing workflows
+    for reviewing, testing, securing, and maintaining AI-generated changes
+  - Share architectural guidance and practices with teams for maintainable software
+    and responsible AI tool use
+  use_cases:
+  - Full-stack application architecture and delivery across cloud environments
+  - Automated, secure software delivery pipelines on Azure and Octopus Deploy
+  - AI-assisted development workflows using coding assistants and agentic tools
+  - Quality automation including code review and security scanning
+  - Production monitoring and troubleshooting of distributed systems
+  skills:
+    genai: [GitHub Copilot, Cursor, Claude Code, MCP, AI Agents]
+    ml: []
+    web: [Angular, Vue, .NET, CSS, Microservices, REST APIs]
+    databases: [Relational Databases]
+    data: []
+    cloud: [Azure, Azure AI Foundry, AWS Bedrock]
+    ops: [Azure DevOps, Octopus Deploy, CI/CD, Jenkins, Docker, Terraform, Monitoring,
+      Distributed Systems, Git]
+    languages: [PowerShell, Bash, Python, SQL]
+    domains: []
+    other: [Agile, Code Review, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13225582'
+  location: Ahmedabad, IND
+  locations:
+  - Ahmedabad, IND
+  - Hyderabad, IND
+  extracted_at: '2026-12-17T17:59:54.839112'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Vrinda International
+  stage: null
+  focus: IT services company building agentic AI solutions
+position:
+  title: Full Stack AI Engineer (Agentic AI & GenAI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic workflows with LangGraph
+      and AWS Bedrock, directly shaping LLM and agent behavior,
+      plus LLM observability/evaluation practices. LLM/agent
+      components are central, so it is ai-first.
+  responsibilities:
+  - Design and implement scalable microservices and distributed systems using FastAPI,
+    Python, and asynchronous patterns
+  - Develop agentic workflows and generative AI features with LangGraph and AWS Bedrock
+    AgentCore
+  - Build responsive frontend interfaces using Next.js, React, TypeScript, and JavaScript
+  - Engineer data pipelines and message queues with Redis, Celery, SQS, and Kafka
+  - Manage cloud infrastructure and containerized deployments on AWS with Docker and
+    Terraform/CloudFormation
+  - Ensure reliability and performance through monitoring, logging, and LLM observability
+    with DeepEval and LangFuse
+  - Execute testing strategies with PyTest and Jest to validate code quality and model
+    outputs
+  - Optimize database interactions using PostgreSQL/MySQL and SQLAlchemy
+  use_cases:
+  - Autonomous AI agents driving business innovation
+  - Real-time data transformation into actionable insights
+  - High-throughput AI applications with background task processing
+  - Generative AI product features with LLM observability and evaluation
+  skills:
+    genai: [LangGraph, Agentic Workflows, Generative AI, LLMs, AI Agents]
+    ml: []
+    web: [FastAPI, Next.js, React, REST APIs, Microservices]
+    databases: [Redis, PostgreSQL, MySQL]
+    data: [Kafka, SQS]
+    cloud: [AWS, AWS Bedrock, ECS]
+    ops: [Docker, Terraform, CloudFormation, Langfuse, PyTest, Distributed Systems,
+      Infrastructure as Code, CI/CD]
+    languages: [Python, TypeScript, JavaScript]
+    domains: []
+    other: [Celery, DeepEval, Jest, SQLAlchemy, Pydantic, Agile, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12858244'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:46:22.072245'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

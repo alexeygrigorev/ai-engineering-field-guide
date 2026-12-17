@@ -1,0 +1,52 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: |-
+    AI frameworks, compilers, and supercomputing software for
+    accelerators
+position:
+  title: Software Engineering II - AI Compiler Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds compiler, JIT, and runtime infrastructure
+      (LLVM IR, code-gen, deployment) for AI accelerators. It does
+      not shape model behaviour through prompts, retrieval,
+      training, or output evaluation; it delivers compilation and
+      deployment tooling, which is infrastructure support for AI
+      models.
+  responsibilities:
+  - Design and implement software architectures and components for dynamic code generation
+    and deployment
+  - Analyze and transform code using the LLVM IR API
+  - Develop advanced JIT-compilation features
+  - Build system and runtime components for deploying application code to AI accelerator
+    devices
+  - Develop software in C/C++, Python, and other languages
+  - Collaborate across disciplines from hardware architects to ML developers
+  - Identify requirements, scope solutions, estimate work, and plan deliverables
+  use_cases:
+  - Training and deploying advanced AI models on Microsoft supercomputers
+  - Code generation and deployment to the Maia-200 AI accelerator
+  - End-to-end AI software stack for accelerators
+  - Dynamic JIT compilation and runtime deployment of application code on AI hardware
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux]
+    languages: [C, C++, Python, C#]
+    domains: []
+    other: [LLVM IR, JIT Compilation, Compiler Development]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12024271'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:47.914538'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,64 @@
+company:
+  name: Zip Co
+  stage: null
+  focus: Digital financial services and point-of-sale payments
+position:
+  title: Principal AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds security guardrails, AI red-
+      teaming/evals, and secure patterns for LLM, RAG, and agentic
+      systems — this directly shapes model behaviour and output
+      quality of LLM/agent components. Security governance alone
+      would be ai-support, but here the person builds the
+      guardrails, evaluations, and testing themselves.
+  responsibilities:
+  - Lead technical direction for securing AI applications, autonomous agents, and
+    AI-enabled engineering workflows
+  - Architect security controls and boundaries for LLM applications, RAG systems,
+    and agentic AI platforms
+  - Engineer protections against prompt injection, data exfiltration, insecure tool
+    execution, and excessive agency
+  - Develop guardrails and secure harnesses for AI coding assistants, autonomous development
+    agents, MCP servers, and agent tool integrations
+  - Build automated AI security testing, red teaming, prompt injection testing, and
+    security regression testing
+  - Implement monitoring and detection for suspicious AI behavior, unauthorized tool
+    execution, and sensitive data exposure
+  - Partner with the Agentic Platform team on incident response and controls to prevent
+    agent misalignment recurrence
+  - Establish security architecture standards, risk-tiering logic, and a security
+    evaluation framework for new AI models and third-party tools
+  use_cases:
+  - Securing LLM applications, RAG systems, and autonomous agents in production
+  - Protecting AI systems against prompt injection, data exfiltration, and tool abuse
+  - Securing AI coding assistants and autonomous development agents in engineering
+    workflows
+  - Securing MCP servers and agent tool integrations interacting with enterprise systems,
+    APIs, databases, and cloud infrastructure
+  - Detecting and responding to suspicious AI behavior and agent misalignment
+  - Automating security engineering activities like threat modeling and vulnerability
+    analysis using AI
+  skills:
+    genai: [LLMs, RAG, AI Agents, Agentic Workflows, MCP, Guardrails, LangChain, LangGraph,
+      Semantic Kernel, OpenAI API, Prompt Injection, LLM Evaluation]
+    ml: [Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [Azure, Azure AI, Vertex AI, GCP, IAM]
+    ops: [Terraform, Kubernetes, CI/CD, Containers, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Security Engineering, Threat Modeling, Red Teaming, Incident Response,
+      OWASP Top 10 for LLM Applications, MITRE ATLAS, NIST AI RMF]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12121994'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:16.877847'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

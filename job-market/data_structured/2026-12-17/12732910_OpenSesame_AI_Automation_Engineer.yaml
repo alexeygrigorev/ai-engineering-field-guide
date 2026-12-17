@@ -1,0 +1,55 @@
+company:
+  name: OpenSesame
+  stage: null
+  focus: AI-powered e-learning marketplace for workforce development
+position:
+  title: AI Automation Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns building production-grade RAG systems and
+      custom AI agents, directly designing retrieval architecture
+      and agent workflows that shape model behavior. No
+      training/fine-tuning of classical ML is mentioned, so this
+      is ai-first rather than ml-first.
+  responsibilities:
+  - Mature existing AI proofs-of-concept into reliable production systems supporting
+    internal business operations
+  - Build and deploy production-grade RAG workflows and intelligent internal tools
+  - Design custom AI agents, reusable automation components, and modular tools for
+    internal teams
+  - Partner with internal AI Champions in Sales, Marketing, and Finance to identify
+    workflow bottlenecks and enable safe self-service automation
+  - Establish engineering rigor through Test-Driven Development, CI/CD automation,
+    and infrastructure-as-code with Terraform
+  - Implement monitoring, logging, and observability standards with a 99.9% uptime
+    target for internal automation APIs
+  - Build and maintain a reusable component library for AI-driven and traditional
+    automation workflows
+  - Lead improvements to the CI/CD pipeline to reduce manual deployment steps and
+    accelerate delivery
+  use_cases:
+  - Internal workflow automation for Sales, Marketing, and Finance teams
+  - Retrieval-Augmented Generation systems for internal business operations
+  - Reducing operational toil through scalable intelligent workflows
+  - Self-service automation capabilities for non-technical business teams
+  skills:
+    genai: [RAG, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Terraform, Infrastructure as Code, Monitoring, Observability, Logging]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12732910'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:56.580688'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

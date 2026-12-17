@@ -1,0 +1,53 @@
+company:
+  name: PURE Insurance
+  stage: null
+  focus: Member-owned property and casualty insurance
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs LLM-based solutions including RAG, tool
+      calling, context engineering, and evaluation frameworks,
+      directly shaping model behavior and output quality. LLM
+      components dominate, making it ai-first.
+  responsibilities:
+  - Design and build end-to-end AI solutions from scoping through development, evaluation,
+    and production deployment
+  - Select and apply effective AI/ML techniques including LLMs for business problems
+  - Make technical design decisions on document parsing, information extraction, retrieval,
+    and context engineering
+  - Develop reusable components and patterns for PURE's AI platform with the AVP of
+    AI Engineering
+  - Define success criteria and develop evaluation and validation strategies with
+    business stakeholders
+  - Monitor AI solutions in production and continuously improve performance
+  - Establish engineering standards and best practices for the AI Engineering function
+  - Mentor junior AI engineers through code reviews and technical guidance
+  use_cases:
+  - Extracting insights from claim notes, inspection reports, policy documents, and
+    correspondence
+  - Processing property photos and call recordings for insurance workflows
+  - Improving business processes in Claims, Underwriting, Actuarial, and Finance
+  - Information extraction and retrieval from unstructured and semi-structured data
+  skills:
+    genai: [LLMs, RAG, Tool Calling, Context Engineering, Prompt Engineering, LLM
+        Evaluation]
+    ml: [Machine Learning, Model Evaluation]
+    web: [FastAPI, Flask]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, Git, Code Review, Arize, MLflow]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12354580'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:55.538374'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

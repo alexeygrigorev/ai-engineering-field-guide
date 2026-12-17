@@ -1,0 +1,57 @@
+company:
+  name: Barclays
+  stage: null
+  focus: Global retail and investment banking
+position:
+  title: Lead Engineer - AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires GenAI/Agentic AI engineering —
+      LangGraph/LangChain, Google ADK, MCP/A2A, RAG pipelines, and
+      LLM integration — plus AI safety controls like guardrails
+      and prompt injection defence. This means the engineer shapes
+      LLM behavior through retrieval, agent flows, and guardrails,
+      making it ai-first.
+  responsibilities:
+  - Design, develop and improve software providing business, platform and technology
+    capabilities
+  - Deliver scalable, maintainable, performance-optimized code using industry-aligned
+    languages, frameworks and tools
+  - Collaborate cross-functionally with product managers, designers and engineers
+    to define requirements and solution strategies
+  - Participate in code reviews and promote code quality and knowledge sharing
+  - Adhere to secure coding practices to protect sensitive data
+  - Lead a team performing complex tasks, set objectives, coach employees and appraise
+    performance
+  - Contribute to policy development and take ownership of managing risk and strengthening
+    controls
+  use_cases:
+  - AI platform providing business, platform and technology capabilities for customers
+    and colleagues
+  - GenAI/Agentic AI platform subsystems with RAG pipelines and LLM integration
+  - AI safety controls including guardrails, prompt injection defence and content
+    filtering
+  skills:
+    genai: [Generative AI, Agentic Workflows, LangGraph, LangChain, Google ADK, MCP,
+      A2A, RAG, LLMs, Guardrails]
+    ml: []
+    web: [FastAPI, APIs, Microservices, OAuth]
+    databases: [RDS/Aurora]
+    data: []
+    cloud: [AWS, EKS, AWS Bedrock, IAM, EntraID]
+    ops: [Distributed Systems, Kubernetes, Envoy Proxy, API Gateway]
+    languages: [Python, asyncio, Go, Java]
+    domains: []
+    other: [OPA/Rego, Prompt Injection Defence, Zero Trust]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12263286'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Bengaluru East, IND
+  extracted_at: '2026-12-17T17:36:13.198147'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

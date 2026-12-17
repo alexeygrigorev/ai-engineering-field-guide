@@ -1,0 +1,58 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal AI software and information services
+position:
+  title: Senior Software Engineer - AI, CoCounsel FDE
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: architecting RAG
+      pipelines, agentic workflows, MCP integrations, prompt
+      engineering, and LLM evaluation/red-teaming. As an FDE
+      building bespoke legal AI solutions for clients, it is
+      clearly ai-first.
+  responsibilities:
+  - Design and implement bespoke AI solutions for law firm and corporate legal workflows
+    from zero to one
+  - Architect RAG pipelines, custom AI agents, and multi-component systems integrating
+    into client environments
+  - Build multi-step agentic workflows and A2A/MCP integrations for interoperability
+    with enterprise systems
+  - Implement MLOps/LLMOps practices for production deployment of AI solutions
+  - Implement monitoring and observability for LLM performance, latency, token usage,
+    and system health
+  - Build LLM evaluation benchmarks, test suites, and red-teaming protocols grounded
+    in legal workflows
+  - Participate in client technical discovery, prototyping, and technical demonstrations
+  - Translate legal domain knowledge from SMEs into AI pipeline design and evaluation
+    criteria
+  use_cases:
+  - Legal AI solutions for law firms and corporate legal departments
+  - Contract review and regulatory analysis automation
+  - Litigation support and discovery automation
+  - Bespoke AI agents embedded in legal document management systems
+  - Interoperability between AI agents and enterprise legal platforms via MCP and
+    A2A
+  skills:
+    genai: [RAG, AI Agents, Agentic Workflows, MCP, Prompt Engineering, LLMs, LangChain,
+      LangGraph, AutoGen, Fine-Tuning, Claude Code, Cursor, GitHub Copilot, LLM Evaluation,
+      Multi-Agent Systems]
+    ml: [Vector Databases, Model Training]
+    web: [FastAPI, REST APIs, Event-Driven Architecture, OAuth]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Terraform, Datadog, Grafana, Prometheus, LangSmith, Langfuse, Weights &
+        Biases, MLOps, LLMOps, Docker, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: [System Design, Distributed Systems]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12371111'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:34:07.571159'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

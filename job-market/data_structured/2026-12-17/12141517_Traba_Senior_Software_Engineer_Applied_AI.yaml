@@ -1,0 +1,49 @@
+company:
+  name: Traba
+  stage: null
+  focus: AI operating system for industrial supply chain
+position:
+  title: Senior Software Engineer (Applied AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role integrates LLMs and agents into product with
+      prompting, tool wiring, and evals, which is shaping model
+      behavior and output quality even though the agent platform
+      is built by a separate team. The targets are LLM agents, so
+      it is ai-first.
+  responsibilities:
+  - Apply frontier models and existing agents across the stack to automate vetting,
+    matching, and fulfillment
+  - Lead frontend and backend development, mentoring other engineers
+  - Architect and build core systems including real-time matching, autonomous vetting
+    pipelines, distributed systems, and APIs
+  - Own product surfaces end to end, partnering with product and design
+  - Partner with the CTO on architecture and roadmap
+  - Build the platform the rest of the company runs on
+  use_cases:
+  - Automating worker sourcing, vetting, matching, and placement on shifts in a staffing
+    marketplace
+  - Autonomous vetting pipelines for temporary industrial workers
+  - Real-time matching of workers to shifts across a marketplace
+  - Automating manual workflows for logistics providers, manufacturers, and 3PLs
+  - Payments and fulfillment flows for worker placement
+  skills:
+    genai: [LLMs, AI Agents, Prompt Engineering, Function Calling, LLM Evaluation]
+    ml: []
+    web: [APIs]
+    databases: [PostgreSQL]
+    data: [Kafka, RabbitMQ]
+    cloud: []
+    ops: [Distributed Systems]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12141517'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:27:25.335241'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,55 @@
+company:
+  name: Platinumlist
+  stage: null
+  focus: Online event guide and ticketing platform
+position:
+  title: Lead AI Engineer (Full-Stack)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM features with evals and custom MCP
+      servers for agents, which is directly shaping LLM behavior
+      (evals, guardrails, tool/MCP design). Classical ML work
+      (computer vision prototypes) is only an "as needed" support
+      duty, so Step 2 yields ai-first.
+  responsibilities:
+  - Build and run venture products and internal tools from prototype to production
+  - Turn client conversations into working interactive demos within days
+  - Integrate with and extend the core PHP platform, pulling event and ticketing data
+    via APIs and BigQuery
+  - Maintain Python and SQL data pipelines and build LLM features with evals and custom
+    MCP servers
+  - Manage deployments, CI/CD, auth, monitoring and API cost controls
+  - Enforce code review, automated testing and documentation
+  - Support R&D prototypes including computer vision and 3D web visualisation
+  use_cases:
+  - Event and ticketing data platform features and internal tools
+  - LLM features backed by evals and custom MCP servers for agents
+  - Client-facing interactive product demos
+  - R&D prototypes for computer vision and 3D web visualisation
+  - Venture products and revenue stream experiments
+  skills:
+    genai: [LLMs, LLM Evaluation, MCP, AI Agents, Claude Code, Agentic Workflows]
+    ml: []
+    web: [Laravel, Symfony, React, Next.js, OAuth]
+    databases: [BigQuery, Relational Databases]
+    data: []
+    cloud: [AWS, GCP]
+    ops: [CI/CD, Docker, Vercel, Code Review, Monitoring]
+    languages: [PHP, Node.js, TypeScript, Python, SQL]
+    domains: [Computer Vision]
+    other: [Row-Level Security, OWASP Top 10, Three.js, WebGL, NVIDIA Jetson, GA4,
+      Coolify]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12504308'
+  location: IND
+  locations:
+  - IND
+  - SRB
+  - USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:37.218442'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

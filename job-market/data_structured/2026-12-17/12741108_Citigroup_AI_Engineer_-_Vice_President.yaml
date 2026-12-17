@@ -1,0 +1,58 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: |-
+    Global bank; Markets Technology building Generative AI
+    products
+position:
+  title: AI Engineer - Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-based Generative AI
+      products: agentic workflows, tool calling including MCP,
+      retrieval, guardrails, evaluation and orchestration,
+      directly shaping model behaviour and output quality. No
+      classical-ML-only focus, so it is ai-first. VP is a hands-on
+      technical lead without direct reports, so not management.
+  responsibilities:
+  - Design, build and evolve Generative AI solutions for Markets use cases across
+    asset classes
+  - Build production services in Python and user-facing applications in TypeScript
+    and React
+  - Apply LLM orchestration, agentic workflows, tool calling (including MCP), retrieval
+    and structured evaluation
+  - Engineer guardrails, hallucination mitigation, observability and cost/latency/quality
+    trade-offs for AI in production
+  - Act as technical lead for a product area, owning design, delivery and production
+    quality
+  - Mentor and coach engineers through pairing, code review and design review
+  - Own risk and controls including data entitlements, client confidentiality, AI
+    and model risk governance and change control
+  - Work directly with Markets sales and trading users, product partners and senior
+    stakeholders
+  use_cases:
+  - Multi-agent conversational assistant for Markets sales used in production
+  - Generative AI products spanning multiple asset classes in Markets
+  - Retrieval and evaluation techniques for financial market workflows
+  - Guardrails and hallucination mitigation for AI in production in finance
+  skills:
+    genai: [LLMs, Agentic Workflows, MCP, Function Calling, RAG, Guardrails, LLM Evaluation,
+      Google ADK, AI Agents, Conversational AI, Devin]
+    ml: []
+    web: [React, FastAPI]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: [GitHub Copilot, Kubernetes, OpenShift, CI/CD, Observability]
+    languages: [Python, TypeScript, Java, C#, Kotlin]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12741108'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:40:42.554917'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

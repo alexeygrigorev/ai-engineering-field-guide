@@ -1,0 +1,63 @@
+company:
+  name: Milliman
+  stage: null
+  focus: |-
+    Actuarial consulting and analytics for insurance,
+    healthcare, and financial services
+position:
+  title: AI Engineer III
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG pipelines (chunking, embeddings,
+      retrieval optimization), builds agentic workflows with
+      tool/function calling and MCP, and implements guardrails and
+      LLM evaluation — all directly shaping model behavior of LLM-
+      based systems. LLM components are central, so it is ai-
+      first.
+  responsibilities:
+  - Design and develop enterprise Generative AI applications using Azure OpenAI and
+    other LLM services
+  - Build RAG pipelines over SharePoint, documents, databases, and APIs with chunking,
+    embeddings, and vector/hybrid search on Azure AI Search
+  - Develop AI agents with planning, tool/function calling, and multi-step workflows,
+    integrating MCP and orchestration frameworks
+  - Optimize LLM response quality, latency, token consumption, and operating costs
+  - Implement guardrails, evaluation, observability, and security controls for production
+    AI solutions
+  - Build full stack applications with React, TypeScript/JavaScript frontends and
+    Python (FastAPI/Flask) or C#/.NET backends with REST APIs
+  - Deploy applications on Azure App Services, Azure Functions, Azure OpenAI, and
+    Azure AI Search; develop CI/CD pipelines with Azure DevOps or GitHub Actions
+  - Promote GitHub Copilot and AI-assisted development practices; evaluate emerging
+    AI technologies for enterprise adoption
+  - Partner with business analysts, architects, and stakeholders; contribute to code
+    reviews, mentor developers, and troubleshoot production issues
+  use_cases:
+  - Enterprise AI applications and agents that automate business workflows
+  - RAG over enterprise knowledge in SharePoint, documents, and databases
+  - Business-focused AI agents with multi-step workflow execution
+  - Enterprise chatbot and copilot applications with reusable chat interfaces and
+    dashboards
+  skills:
+    genai: [Generative AI, LLMs, RAG, MCP, Azure OpenAI, Embeddings, Function Calling,
+      Agentic Workflows, LangGraph, Guardrails, LLM Evaluation, GitHub Copilot, Prompt
+        Engineering, AI Agents, Conversational AI]
+    ml: []
+    web: [React, FastAPI, Flask, REST APIs, TypeScript, Microservices]
+    databases: [Azure SQL, Cosmos DB, PostgreSQL, Microsoft Graph APIs]
+    data: []
+    cloud: [Azure, Azure Functions, Azure AI Search, Azure API Management]
+    ops: [Docker, CI/CD, Azure DevOps, GitHub Actions, Git, Monitoring, Observability]
+    languages: [Python, JavaScript, C#, .NET]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12314452'
+  location: Gurugram, IND
+  remote: true
+  extracted_at: '2026-12-17T17:38:22.595289'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

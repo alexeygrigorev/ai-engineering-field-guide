@@ -1,0 +1,53 @@
+company:
+  name: Micron Technology
+  stage: null
+  focus: Memory and storage solutions (DRAM, NAND, HBM)
+position:
+  title: Principal AI Systems Performance Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role profiles and benchmarks AI workloads to guide
+      memory/storage hardware design — the deliverable is system
+      capacity and performance insights (bandwidth, latency,
+      tiering), not model behavior or output quality. Serving and
+      optimizing KV cache placement at the infrastructure level,
+      not shaping an LLM via prompts, retrieval, or evals, so it
+      is ai-support.
+  responsibilities:
+  - Develop and perform controlled AI experiments on current and pre-production CPU-GPU
+    systems, evaluating memory, storage, power, and thermal tradeoffs
+  - Profile workloads across GPU memory, system memory, CXL-attached memory, storage,
+    and interconnects from node to cluster scale
+  - Evaluate data placement, migration, prefetching, compression, and tiering approaches
+    for KV cache and model state
+  - Build and validate performance models, simulations, traces, and reusable benchmarking
+    tools
+  - Lead cross-functional projects and convert findings into product requirements
+    and recommendations
+  - Publish results and provide customer mentorship and demonstrations
+  use_cases:
+  - AI training and inference workload performance on multi-GPU server systems
+  - Memory and storage architecture guidance for future DRAM, HBM, CXL, and storage
+    products
+  - KV cache and model state tiering across memory hierarchy
+  - Cluster-scale AI infrastructure performance and scalability analysis
+  skills:
+    genai: []
+    ml: [PyTorch, CUDA, Triton]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: [Python, C, C++]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12214868'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:29:22.986981'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

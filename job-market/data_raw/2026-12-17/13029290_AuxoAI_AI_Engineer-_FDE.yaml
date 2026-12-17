@@ -1,0 +1,178 @@
+job_id: 13029290
+title: AI Engineer- FDE
+company: AuxoAI
+location: Yelahanka, IND
+work_type: FULL_TIME
+company_size: 2200 Employees
+description: |
+  AuxoAI is hiring an AI Engineer (Forward Deployed Engineer)
+  at the Experience Associate level to design, build, and own
+  production-grade AI agent features capable of structured
+  reasoning, planning, and decision-making.
+
+  This role focuses on building intelligent agent systems that
+  power real-world enterprise workflows — going well beyond
+  chatbot or RAG-style application development. The ideal
+  candidate will design AI architectures that combine LLM-
+  based reasoning with reliable orchestration, operating in
+  production environments with constraints around latency,
+  cost, data quality, and enterprise system integration.
+
+  You will work on advanced AI systems that power autonomous
+  workflows, decision engines, and tool-driven agent
+  ecosystems — with a focus on healthcare and other regulated
+  enterprise operations.
+
+  Our engineers work as architect-developers. You will write
+  the design docs and task specs that coding agents and
+  teammates build from, direct coding agents across several
+  workstreams, and own the quality of everything you ship. As
+  a Forward Deployed Engineer, you will work alongside client
+  teams and Senior Associates to stand these systems up inside
+  real enterprise environments, adapting integration choices
+  to each client's cloud, data, and compliance constraints.
+
+  Responsibilities
+
+  ●        Write feature-level design documents and
+  architecture decision records (ADRs) covering data models,
+  API contracts, failure modes, and trade-offs, and break
+  features into well-specified tasks with acceptance criteria
+  that coding agents (such as Claude Code) can execute
+  reliably.
+
+  ●        Run coding agents on several independent tasks in
+  parallel, maintain the agent context for your codebase
+  (repository rules, instruction files, skills), and catch
+  subtle agent errors through review, tests, and static
+  analysis — you can explain every line you merge.
+
+  ●        Build agents with tool-use and function-calling
+  architectures, including execution validation, retry
+  mechanisms, and failure recovery.
+
+  ●        Develop decision-making loops that balance trade-
+  offs between cost vs. accuracy and latency vs. reasoning
+  depth.
+
+  ●        Implement short-term agent memory with
+  summarisation and durable storage (Aurora PostgreSQL), and
+  contribute to episodic, semantic, and vector-based memory
+  layers with optimised retrieval strategies.
+
+  ●        Build multi-step agent workflows using AWS Step
+  Functions (or equivalent) that coordinate LLM calls, data
+  pipelines, and downstream systems.
+
+  ●        Build ETL/ELT pipelines that feed agents with
+  clean, versioned data using AWS Glue and dbt, and use graph
+  sources such as Amazon Neptune where relationship-based
+  reasoning improves agent decisions.
+
+  ●        Contribute to evaluation frameworks that measure
+  agent performance using task success metrics, rollout
+  simulations, and multi-sample validation approaches.
+
+  ●        Integrate AI agents with enterprise systems,
+  including human-in-the-loop review and override workflows
+  where decisions require expert sign-off.
+
+  ●        Apply distributed-system fundamentals (idempotency,
+  retries with backoff, circuit breakers, timeouts) and
+  lightweight threat modelling, with particular care for
+  regulated and patient data.
+
+  ●        Deploy services to AWS with infrastructure as code
+  and CI/CD quality gates for generated code, add monitoring
+  and alerting (CloudWatch, X-Ray, OpenTelemetry), and take
+  full on-call shifts, owning incident follow-ups for your
+  features.
+
+  ●        Help onboard new engineers, including how the team
+  works with agents, and give rigorous code reviews on human-
+  and agent-authored changes.
+
+  Requirements
+
+  The following are mandatory for this role — hands-on
+  development experience is required, not optional:
+
+  ●        2–4 years of professional software engineering,
+  including at least 1 year shipping LLM or agent features to
+  production, with hands-on agentic development in Python.
+
+  ●        Demonstrated design skill: design docs or ADRs you
+  have written for systems that were built.
+
+  ●        Daily, production-grade use of agentic coding
+  tools, with a clear method for specifying, verifying, and
+  reviewing their work.
+
+  ●        Hands-on experience designing tool-use or function-
+  calling architectures, with prompt and context engineering
+  and at least one agent or RAG framework (LangGraph,
+  LangChain, or Amazon Bedrock).
+
+  ●        Hands-on experience with AWS as a primary cloud AI
+  platform, including:
+
+  ○        Amazon Bedrock for agent and foundation-model
+  workloads
+
+  ○        AWS Lambda for event-driven processing
+
+  ○        ECS/Fargate for containerised agent and service
+  workloads
+
+  ○        Aurora PostgreSQL or another RDS database
+
+  ○        S3, CloudWatch, and IAM
+
+  ●        Exposure to Bedrock AgentCore Runtime (or an
+  equivalent managed agent runtime), AWS Step Functions, AWS
+  Glue and dbt, Amazon Neptune or another graph database, and
+  Amazon Textract (or an equivalent document-extraction
+  service) — you will build with them here.
+
+  ●        Hands-on AWS development experience: writing and
+  deploying services using SDKs/CLI and infrastructure as code
+  (CDK, CloudFormation, or Terraform), with least-privilege
+  IAM. This is a development role on AWS, not an AI/ML role
+  that merely happens to run on AWS.
+
+  ●        Understanding of RAG architectures, vector
+  databases, and retrieval strategies — with the ability to go
+  beyond retrieval into agentic reasoning and action.
+
+  ●        Strong Python engineering skills with a focus on
+  reliable, maintainable system design.
+
+  ●        Working knowledge of Docker, CI/CD, SQL, and REST
+  and event-driven APIs, plus experience with logging,
+  monitoring, and alerting.
+
+  Nice to Have
+
+  ●        Experience in regulated industries (healthcare,
+  financial services, or similar), including HIPAA.
+
+  ●        AWS Certified Developer – Associate or Solutions
+  Architect – Associate (or actively working toward one).
+
+  ●        Experience with LangSmith, Langfuse, or equivalent
+  LLM-specific evaluation/observability tooling.
+
+  ●        Experience building multi-agent systems or agent
+  evaluation frameworks.
+
+  ●        Strong communication skills — comfortable
+  explaining technical trade-offs to both engineering and non-
+  technical/clinical stakeholders.
+industries:
+  - Artificial Intelligence
+  - Software
+  - Consulting
+  - Generative AI
+posted_date: 2026-12-09
+url: "https://builtin.com/job/ai-engineer-fde/13029290"
+source: Built In

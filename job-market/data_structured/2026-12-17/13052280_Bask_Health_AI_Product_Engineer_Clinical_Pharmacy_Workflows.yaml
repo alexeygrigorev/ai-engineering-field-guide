@@ -1,0 +1,51 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: Direct-to-consumer telehealth platform software
+position:
+  title: AI Product Engineer, Clinical & Pharmacy Workflows
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer builds AI-powered features by writing/improving
+      prompts, designing retrieval, implementing tool calling, and
+      evaluating model outputs themselves - direct shaping of LLM
+      behavior. LLMs are central to the role, so ai-first.
+  responsibilities:
+  - Build and maintain AI-powered features for clinical and pharmacy-related applications
+  - Integrate large language models into approved healthcare operational workflows
+  - Build retrieval capabilities and AI-powered information extraction from documents
+  - Develop tool-calling functionality and structured model outputs with validation
+  - Implement safeguards, human review steps, and auditability for AI workflows
+  - Evaluate and improve model outputs, prompts, and retrieval configurations
+  - Build backend services, APIs, and user-facing interfaces for AI features
+  - Own AI product features through testing, deployment, and continuous improvement
+  use_cases:
+  - AI-assisted administrative summaries for clinical and pharmacy teams
+  - Information extraction from approved documents and structured records
+  - Workflow navigation and contextual assistance for clinical and pharmacy operations
+  - Intelligent assistance for authorized clinical and pharmacy coordination processes
+  - Retrieval of relevant information from approved internal sources
+  skills:
+    genai: [LLMs, Prompt Engineering, Structured Outputs, RAG, Embeddings, Semantic
+        Search, Vector Databases, Function Calling, Generative AI, OpenAI API, Anthropic
+        API, Human-in-the-Loop AI]
+    ml: [LLM Evaluation]
+    web: [APIs, React, Next.js, tRPC]
+    databases: [Prisma, Relational Databases, Vector Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Git, Monitoring, Logging]
+    languages: [TypeScript, JavaScript, Python, Node.js]
+    domains: []
+    other: [HIPAA Compliance, Code Review, Cursor, Claude Code, Document Parsing,
+      Automated Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13052280'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:24.447534'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

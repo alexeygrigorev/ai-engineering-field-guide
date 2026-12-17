@@ -1,0 +1,56 @@
+company:
+  name: Cyberhaven
+  stage: Backed by $250M from Khosla, Redpoint
+  focus: Data security and data lineage protection
+position:
+  title: Staff/Principal Software Engineer (AI Security)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds backend infrastructure, connectors, and
+      security systems that observe and control data flowing to
+      and from LLMs and GenAI apps. The engineer never shapes
+      model behaviour — no prompt design, RAG, training, or evals
+      — they consume and monitor AI platforms built by others, so
+      it is ai-support.
+  responsibilities:
+  - Architect and optimize a fault-tolerant, large-scale system processing billions
+    of AI-related events from hundreds of thousands of endpoints in real time with
+    sub-second latency
+  - Set technical direction for how data flowing into and out of AI models, GenAI
+    applications, and agents is secured
+  - Architect and implement security features protecting customer data end-to-end
+  - Solve real-world scaling problems requiring deep performance analysis and troubleshooting
+  - Build connectors integrating at the API level with SaaS and AI platforms such
+    as ChatGPT and Copilot
+  - Write hardened, secure-by-design software that processes untrusted data at internet
+    scale
+  - Raise the technical bar through architecture reviews, mentorship, and setting
+    engineering patterns
+  use_cases:
+  - Real-time visibility and control over enterprise data flowing into and out of
+    LLMs and GenAI applications
+  - Tracing how sensitive data moves across endpoints, cloud, SaaS, and AI tools and
+    agents
+  - Data security for the agentic enterprise
+  - Protecting customer data end-to-end against real-world attacks
+  skills:
+    genai: [ChatGPT, GitHub Copilot, Generative AI]
+    ml: []
+    web: [Microservices]
+    databases: [BigTable, BigQuery, Spanner, Redis, Etcd]
+    data: []
+    cloud: [GCP]
+    ops: [Kubernetes, Docker]
+    languages: [Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12927934'
+  location: Bengaluru, IND
+  remote: true
+  extracted_at: '2026-12-17T17:44:27.777274'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

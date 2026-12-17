@@ -1,0 +1,62 @@
+company:
+  name: GiveCampus
+  stage: null
+  focus: Fundraising platform for nonprofit educational institutions
+position:
+  title: AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds the platform that shapes agent
+      behavior: shared context and memory for agents, retrieval,
+      MCP connections, evaluation gates, guardrails against prompt
+      injection, and agent governance. These are retrieval,
+      guardrails, and agent-flow design done by the engineer, so
+      Step 1 is yes and the target is LLM/agent systems → ai-
+      first.
+  responsibilities:
+  - Design, build, and operate the AI infrastructure layer including shared company
+    and Partner context sources
+  - Build agent identity and access controls with auditable permissions, credential
+    and MCP connection management, and a registry of existing builds
+  - 'Implement governance: evaluation gates before production, audit trails, monitoring,
+    and prompt injection and data leak protections'
+  - Provide a paved road for internal builders with templates, guardrails, and impact
+    measurement by department
+  - Build shared memory that carries context across agents so changes propagate to
+    every tool
+  - Make build-versus-buy decisions alongside the Infrastructure team
+  - Grow the platform into an internal deployment platform for apps and agents, plus
+    model and cost strategy
+  - Set AI architecture standards across the company as long-term technical lead for
+    AI
+  use_cases:
+  - Internal agents for meeting prep, CRM updates, research, and follow-ups for field
+    teams
+  - 'Customer-facing context delivery: school data, usage, and relationship history
+    before conversations'
+  - AI-generated briefings and alerts for managers
+  - Agents running recurring Finance, People, and Ops processes with human exception
+    handling
+  - Company-wide agent memory, identity, governance, and knowledge foundation
+  skills:
+    genai: [LLMs, RAG, Function Calling, MCP, AI Agents, Guardrails, LLM Evaluation,
+      Agent Orchestration, Multi-Agent Systems]
+    ml: []
+    web: [APIs]
+    databases: [Snowflake]
+    data: [dbt]
+    cloud: [AWS]
+    ops: [Observability]
+    languages: [Python]
+    domains: []
+    other: [Salesforce]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12130610'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:43.312779'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

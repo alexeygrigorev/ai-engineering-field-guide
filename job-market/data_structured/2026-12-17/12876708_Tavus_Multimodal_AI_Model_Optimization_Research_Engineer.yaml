@@ -1,0 +1,48 @@
+company:
+  name: Tavus
+  stage: Series B
+  focus: Multimodal AI for conversational video avatars
+position:
+  title: Multimodal AI Model Optimization Research Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes model behaviour by optimizing model
+      internals (sparsification, distillation, quantization,
+      custom kernels). Per Step 2, the primary targets are
+      diffusion and video/audio generative models producing audio-
+      visual output, which are ml-first; LLMs appear only as
+      preferred experience.
+  responsibilities:
+  - Make cutting-edge research models fast, efficient, and production-ready using
+    sparsification, distillation, and quantization
+  - 'Own the optimization lifecycle for key models: define metrics, run experiments,
+    and benchmark trade-offs across latency, cost, and quality'
+  - Partner with researchers and engineers to turn new ideas into deployable systems
+  - Read ML papers, reproduce results, and adapt ideas to the production stack
+  use_cases:
+  - Text-to-video AI avatars
+  - Real-time conversational video experiences
+  - Audio-visual avatar behavior generation
+  - Human-AI interaction for healthcare, recruiting, sales, and education
+  skills:
+    genai: [Diffusion Models, LLMs]
+    ml: [PyTorch, Knowledge Distillation, Quantization, Fine-Tuning, Pandas, CUDA,
+      Model Evaluation, Machine Learning, Deep Learning]
+    web: [REST APIs, WebRTC]
+    databases: []
+    data: []
+    cloud: [Cloud Environments]
+    ops: [TensorRT, Triton, Model Deployment]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12876708'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:46.699154'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

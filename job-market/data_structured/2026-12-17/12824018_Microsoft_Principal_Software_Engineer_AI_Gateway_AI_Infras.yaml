@@ -1,0 +1,58 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: |-
+    Developer platform and AI coding assistant (GitHub Copilot)
+    infrastructure
+position:
+  title: Principal Software Engineer, AI Gateway (AI Infrastructure & Performance)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role operates the AI Gateway that routes, scales, and
+      serves traffic to models built by external providers. The
+      engineer manages capacity, latency, caching, and routing
+      infrastructure rather than shaping model behaviour (no
+      prompt design, RAG, evals, or training). Per the edge case,
+      hosting/scaling models others shape is ai-support even when
+      it names inference routing and prompt-cache management.
+  responsibilities:
+  - Contribute to the gateway's architecture and technical roadmap as it scales to
+    new models, providers, APIs, and agent workloads
+  - Deliver improvements in latency, cost, and reliability with measurable goals tracked
+    through data from clients and providers
+  - Work directly with model providers on capacity, caching, and API behavior to push
+    for end-to-end improvements
+  - Partner with GitHub teams building on the gateway to shape platform offerings
+  - Shape how the team builds with AI, including agents writing, reviewing, and testing
+    code
+  - Design, code, and review critical system components and own their health in production
+  - Mentor senior engineers and raise the technical bar across the team
+  use_cases:
+  - Routing traffic for GitHub Copilot across dozens of models from leading AI labs
+  - Balancing real-time demand and supply across model providers
+  - Millisecond-sensitive code completions and long-running agent sessions
+  - Optimizing prompt-cache efficiency, latency, and cost for AI inference traffic
+  skills:
+    genai: []
+    ml: [Inference Routing]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Deployment, Distributed Systems]
+    languages: [Go, C, C++, C#, Java, JavaScript, Python, Rust, Ruby]
+    domains: []
+    other: [Performance Engineering, Benchmarking, Telemetry Analysis, Capacity Management]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12824018'
+  location: Redmond, USA
+  locations:
+  - Redmond, USA
+  - New York, USA
+  - Mountain View, USA
+  extracted_at: '2026-12-17T17:54:42.551807'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

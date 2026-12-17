@@ -1,0 +1,64 @@
+company:
+  name: Abtrace
+  stage: null
+  focus: |-
+    AI-powered proactive, preventative primary care software for
+    the NHS
+position:
+  title: AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds the AI platform itself: agent
+      runtimes, LLM routing, MCP integrations, and shared
+      context/rules/skills that shape how agents behave and what
+      output they produce. This is designing agent flows, tool
+      calling, and context assembly directly, not merely consuming
+      an API another team built, so with LLM/agent components
+      involved it is ai-first.
+  responsibilities:
+  - 'Design and run shared AI platform services: model access via a central gateway,
+    LLM routing and fallback, and agent runtimes'
+  - Integrate AI agents into the development workflow, including code review, CI pipelines,
+    ticket triage, and documentation
+  - Build and maintain MCP server integrations with internal tools and knowledge such
+    as Jira, Confluence, GitHub, and Datadog
+  - Curate shared context, rules, and skills so agent output fits company standards
+  - Provision AWS infrastructure for the platform using infrastructure as code
+  - Monitor adoption, cost, and impact per team and provide leadership with data to
+    guide investment
+  - Drive adoption of AI tools across teams through templates, documentation, demos,
+    and pairing
+  - Champion automation, testing, and pragmatic trade-offs; document decisions and
+    write runbooks
+  use_cases:
+  - Internal AI platform enabling Engineering, Product, and Design to use AI safely
+    in daily work
+  - AI-assisted code review, CI pipelines, ticket triage, and documentation
+  - Central model gateway with LLM routing, fallback, and cost tracking across teams
+  - Agent access to internal context via MCP integrations with Jira, Confluence, GitHub,
+    and Datadog
+  - Proactive, preventative primary care delivered at scale in the NHS
+  skills:
+    genai: [LLMs, MCP, Claude Code, Cursor, GitHub Copilot, Context Engineering, Function
+        Calling, Agentic Workflows, LiteLLM]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, IAM, EKS, AWS Lambda, AWS S3, AWS Bedrock]
+    ops: [Terraform, CloudFormation, CI/CD, Datadog, GitHub]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Jira, GDPR, AI Coding Tools]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12548297'
+  location: Porto, PRT
+  locations:
+  - Porto, PRT
+  - London, GBR
+  extracted_at: '2026-12-17T17:38:30.107243'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

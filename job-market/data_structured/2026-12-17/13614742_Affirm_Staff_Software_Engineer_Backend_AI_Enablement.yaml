@@ -1,0 +1,58 @@
+company:
+  name: Affirm
+  stage: null
+  focus: Buy now, pay later consumer credit
+position:
+  title: Staff Software Engineer, Backend (AI Enablement)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic developer workflows -
+      coding agents with tool use, context management,
+      permissions, and failure recovery - and evaluates LLM
+      applications, so the person directly shapes agent behaviour
+      and model output quality. This is an LLM/agent component,
+      making it ai-first.
+  responsibilities:
+  - Set year-long technical strategy for the team and tie it to business-impacting
+    projects
+  - Build end-to-end agentic workflows that carry ideas through implementation, validation,
+    deployment, and monitoring with human decision points
+  - 'Improve the code review workflow: expectations, reviewer routing, automated feedback,
+    and clear next actions'
+  - Build agents that prepare changes, run checks, interpret failures, and revise
+    code toward reliable deployment and monitoring
+  - Partner with AI Platform on model access, tools, and runtime capabilities, and
+    with CI/CD, Developer Environments, Test Engineering, and service teams
+  - 'Own team operations and availability: monitoring, triage rotations, playbooks,
+    policies, testing, and alerting'
+  - Mentor engineers and guide technical decisions across teams
+  use_cases:
+  - Agentic workflow that takes an idea through implementation, validation, deployment,
+    and monitoring with human decision points
+  - 'Automated code review: expectations, reviewer routing, feedback, and next actions
+    for authors and reviewers'
+  - Coding agents that prepare changes, run checks, interpret failures, and revise
+    code
+  - Reliable deployment and monitoring of agent-driven changes
+  - Developer productivity and workflow improvement across CI/CD and production operations
+  skills:
+    genai: [LLMs, Agentic Workflows, AI Agents, Context Engineering, LLM Evaluation]
+    ml: []
+    web: []
+    databases: [MySQL]
+    data: [Spark]
+    cloud: [AWS]
+    ops: [Kubernetes, CI/CD, Distributed Systems]
+    languages: [Python, Kotlin]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13614742'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T18:02:08.993166'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

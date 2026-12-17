@@ -1,0 +1,51 @@
+company:
+  name: Ande
+  stage: Seed and Series A funded ($52M+ raised)
+  focus: |-
+    AI concierge for corporate entertainment booking and spend
+    management
+position:
+  title: Software Engineer, AI (Early Career)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes the Ande Agent directly: designing
+      agent/subagent planning, tool calling, LLM-judge evals,
+      prompt engineering, and classifiers that determine agent
+      behavior. This is LLM/agent work, so ai-first.
+  responsibilities:
+  - Improve the concierge and its subagents for sourcing, comparison and venue coordination,
+    including planning, tool calling and error recovery
+  - Build typed tool capabilities for search, hold, book, pay and messaging
+  - Write eval scenarios, graders and LLM judges, converting bug fixes into test cases
+  - Turn venue conversations into structured memory and supply data to improve recommendations
+  - Ship typed classifiers for consent, triage, ranking and urgency with thresholds,
+    timeouts and fallbacks
+  - Use AI coding agents daily and improve the guides and checks that make them effective
+    in the codebase
+  use_cases:
+  - End-to-end corporate entertainment booking agent that plans, books and pays
+  - Venue sourcing, comparison and coordination via subagents
+  - On-policy compliance for spend and logistics
+  - Recommendation improvement from structured venue conversation data
+  - Consent, triage, ranking and urgency classification
+  skills:
+    genai: [AI Agents, Agentic Workflows, Function Calling, LLMs, LLM Evaluation,
+      Prompt Engineering, Structured Outputs, Claude Code]
+    ml: []
+    web: [React, Node.js]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: []
+    languages: [TypeScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12134835'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:27:14.848055'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,61 @@
+company:
+  name: Sparta Commodities SA
+  stage: Series B
+  focus: AI-powered operating system for commodity trading
+position:
+  title: Developer Experience Engineer - AI SDLC
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This role rolls out AI coding tools (Claude Code, MCP
+      servers, agent harnesses) so other engineers ship faster —
+      the deliverable is developer workflow and CI/CD, not model
+      behaviour. The AI product (Leonidas AI) is owned elsewhere;
+      per the edge case, rolling out AI coding tooling is ai-
+      support even when MCP servers and guardrails are built,
+      since the agents here are not the product.
+  responsibilities:
+  - Own the AI development toolchain, setting up and evolving Claude Code and other
+    development agents with shared skills, MCP servers, repo context, and guardrails
+  - Build agents into the software development lifecycle including AI-assisted code
+    review, test generation, dependency upgrades, migrations, and incident triage
+  - Own build, test, and release pipelines across the Nx monorepo with caching, affected-only
+    builds, preview environments, and frequent deploys to AWS
+  - Create tooling and guardrails that let non-engineering teams safely contribute
+    code, including quality gates, code ownership rules, policy checks, and agent
+    evals in the pipeline
+  - Define the testing strategy across levels of the stack and make the right tests
+    cheap to write
+  - Keep agent operations secure via secrets, permissions, sandboxing, and supply-chain
+    checks
+  - Run enablement, write playbooks, and pair with teams to spread best practices
+    across engineering
+  use_cases:
+  - AI-native software development lifecycle for an engineering organization
+  - Developer agents assisting with code review, test generation, upgrades, and migrations
+  - Fast, safe CI/CD and frequent releases in a monorepo
+  - Guardrails enabling non-engineers to contribute code safely
+  - Secure agent execution with sandboxing and supply-chain checks
+  skills:
+    genai: [MCP, Claude Code]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, GitHub, AWS, Infrastructure as Code]
+    languages: [TypeScript, Python, Kotlin]
+    domains: []
+    other: [Nx Monorepo]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12321338'
+  location: Barcelona, ESP
+  locations:
+  - Barcelona, ESP
+  - London, GBR
+  - Madrid, ESP
+  extracted_at: '2026-12-17T17:32:15.924023'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

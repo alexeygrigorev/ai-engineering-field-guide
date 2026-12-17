@@ -1,0 +1,61 @@
+company:
+  name: AuxoAI
+  stage: null
+  focus: |-
+    Enterprise AI platform with self-hosted open-weight model
+    serving
+position:
+  title: AI Engineer- Inference & Model Serving
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      While the bulk of the role is serving/operating self-hosted
+      LLMs, the role explicitly performs quantisation of LLMs
+      (optimising model internals), builds evaluation and A/B
+      pipelines that compare model task quality and select between
+      models and commercial APIs, and tunes inference behaviour
+      for quality/latency trade-offs. Shaping LLM behaviour and
+      evaluating LLM output quality makes this ai-first.
+  responsibilities:
+  - Deploy and operate open-weight LLMs (Llama, Qwen, Mistral) using vLLM, SGLang
+    or equivalent frameworks and Hugging Face Transformers
+  - Optimise GPU memory and utilisation through model quantisation, batching, KV-cache
+    management and concurrency tuning, and plan capacity for workload growth
+  - Build load and stress tests measuring throughput, TTFT, inter-token latency, end-to-end
+    latency and concurrent-user capacity
+  - Productionise the serving platform with Docker, Kubernetes, CI/CD, model versioning,
+    autoscaling, health checks, rollback and failure recovery
+  - Build repeatable evaluation and A/B testing pipelines comparing model task quality,
+    accuracy, latency, throughput and cost, including against commercial model APIs
+  - Implement monitoring, logging and alerting for GPU utilisation, latency, errors,
+    token consumption and cost; troubleshoot and support production incidents
+  - Implement security controls including authentication, access control, secrets
+    management, audit logging and data privacy
+  - Partner with the Applied AI team to define workload requirements and service targets
+    and document deployment procedures, benchmarks and runbooks
+  use_cases:
+  - Self-hosted open-weight LLM serving platform for enterprise AI workloads
+  - Optimising model quality, latency, throughput, GPU capacity and cost under concurrent
+    workloads
+  - Model evaluation and A/B comparison of open-weight vs commercial model APIs
+  - Secure, reliable production model serving with observability and autoscaling
+  skills:
+    genai: [LLMs, Llama, Mistral, Qwen]
+    ml: [Hugging Face, Quantization, CUDA, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, EKS, EC2]
+    ops: [vLLM, SGLang, Docker, Kubernetes, CI/CD, Model Deployment, Monitoring, A/B
+        Testing]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12852909'
+  location: Bengaluru South, IND
+  extracted_at: '2026-12-17T17:43:36.259170'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

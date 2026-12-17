@@ -1,0 +1,49 @@
+company:
+  name: Bertelsmann
+  stage: null
+  focus: Book publishing with data science and ML platforms
+position:
+  title: Senior Infrastructure Engineer, AI & ML, Penguin Random House (Open to Remote)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates cloud infrastructure and MLOps
+      pipelines for ML systems; it does not shape model behaviour,
+      prompts, retrieval, or evals. AI agents are used as tools to
+      build infrastructure, and the person serves models others
+      build, so the role is ai-support.
+  responsibilities:
+  - Design and own core components of the AWS environment used across data science
+    products
+  - Set standards for how people and AI agents change infrastructure, including review,
+    tests, and guardrails
+  - Build self-service paths to production for scientists via CI/CD pipelines, promotion
+    gates, and automated triggers
+  - Maintain security, compliance, and reliability of cloud environments
+  - Shape the platform roadmap by identifying infrastructure work that unblocks scientists
+    and keep stakeholders informed
+  use_cases:
+  - Recommendation systems for book discovery
+  - Forecasting models
+  - AI-powered tools for reader book discovery
+  - Self-service ML platform for deploying models to production
+  skills:
+    genai: [AI Agents]
+    ml: [Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD, MLOps, Model Deployment, SLOs]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12909873'
+  location: New York, USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:05.771091'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

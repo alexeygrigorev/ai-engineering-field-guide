@@ -1,0 +1,67 @@
+company:
+  name: Chiri
+  stage: ''
+  focus: |-
+    Governed AI operating layer and forward-deployed solutions
+    for mid-sized businesses
+position:
+  title: Applied AI Engineer – Document Intelligence
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer designs prompts and extraction logic, selects
+      and quantizes models, builds evaluation harnesses, and
+      shapes citation-grounded output quality for an LLM/VLM
+      document pipeline — clear model-behaviour shaping with
+      vision-language models, so ai-first.
+  responsibilities:
+  - Design, develop, and maintain the end-to-end RFQ screening pipeline from PDF ingestion
+    to structured report generation
+  - Build document-processing workflows covering PDF text extraction, page rendering
+    as images, document classification, and technical content processing
+  - Deploy and optimize open-weight multimodal models for fully offline inference
+    on a single GPU server within ~48 GB of memory
+  - Develop prompts and extraction logic for quality clauses, material tables, engineering
+    drawings, and technical specifications
+  - Implement citation-grounded extraction with page references and supporting source
+    text for every value
+  - Build validation and rule-based logic to identify disqualifiers, compare materials
+    against stock lists, and flag missing or conflicting values
+  - Develop the application layer against Azure OpenAI via Azure Government for local
+    vs Azure comparison
+  - Build an evaluation harness for per-field accuracy scoring and deliver a final
+    accuracy scorecard
+  use_cases:
+  - RFQ package screening for a defense-supply-chain electronics manufacturer
+  - Automatic identification of bid disqualifiers in technical documents
+  - Extraction of quality clauses, material specifications, and drawing data with
+    citations
+  - Flagging missing or conflicting information for human estimators
+  - Comparing local GPU inference vs Azure OpenAI deployment options for accuracy
+  skills:
+    genai: [Prompt Engineering, Structured Outputs, Azure OpenAI, LLM Evaluation,
+      RAG, Agentic Workflows]
+    ml: [Quantization, Hugging Face]
+    web: []
+    databases: [SQL, SQLite, SQL Server, PostgreSQL]
+    data: []
+    cloud: [Azure, Azure Networking]
+    ops: [vLLM, llama.cpp, Ollama, Hugging Face TGI, Model Deployment, Azure Government,
+      Reproducible Builds, Windows Server, Linux, Microsoft Exchange]
+    languages: [Python]
+    domains: []
+    other: [OCR, PDF Text Extraction, SBOM, Software Supply-Chain Security, System
+        Security Plan, NIST SP 800-171, CMMC, DFARS, Rules Engines, IPC Standards,
+      CAM Workflows]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12107279'
+  location: USA
+  locations:
+  - USA
+  - Santa Ana, USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:57.562265'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

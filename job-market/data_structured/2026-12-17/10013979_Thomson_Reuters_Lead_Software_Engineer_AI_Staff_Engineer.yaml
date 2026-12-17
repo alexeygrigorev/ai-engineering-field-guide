@@ -1,0 +1,56 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal, tax, accounting, and audit information and software
+position:
+  title: Lead Software Engineer AI (Staff Engineer)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behavior: developing AI
+      orchestration including MCP servers, tool calling, workflow
+      routing, guardrails, and LLM integrations, plus
+      retrieval/vector search systems. This is architecting LLM
+      agent systems themselves, so it is ai-first.
+  responsibilities:
+  - Own architecture and technical direction of Cloud Audit Suite backend and AI orchestration
+    systems
+  - Define AI engineering patterns for MCP servers, agent frameworks, LLM integration,
+    experimentation, and scalable infrastructure
+  - Develop AI orchestration capabilities including tool calling, workflow routing,
+    guardrails, reliability, and LLM integrations
+  - Architect backend services with C#/.NET, Python, FastAPI, PostgreSQL, AWS, and
+    Vercel
+  - Build retrieval and search systems over large document collections using vector
+    databases and indexing
+  - Design high-throughput, low-latency AI systems with caching, queuing, rate limiting,
+    and cost optimization
+  - Establish observability, SLOs, and incident management for auditable AI systems
+  - Mentor senior engineers and lead cross-functional initiatives across AI, platform,
+    and product
+  use_cases:
+  - Audit workflows transforming frontier models into reliable production-grade systems
+  - Document-centric AI experiences over millions of documents
+  - AI-driven analysis of structured financial data and evolving regulations
+  - Retrieval and semantic search over large document collections for audit
+  - Scalable concurrent AI interactions for enterprise audit customers
+  skills:
+    genai: [MCP, Function Calling, Guardrails, LLMs, AI Agents, OpenAI API, Anthropic
+        API, Embeddings, Semantic Search]
+    ml: [Model Evaluation]
+    web: [FastAPI, React, Angular, ASP.NET Core]
+    databases: [Vector Databases, PostgreSQL, SQL Server, Relational Databases]
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD, GitHub Actions, Observability, Monitoring, Model Deployment]
+    languages: [C#, .NET, Python, JavaScript, TypeScript]
+    domains: []
+    other: [Distributed Systems, Data Modeling, Vercel]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '10013979'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:25:28.269070'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

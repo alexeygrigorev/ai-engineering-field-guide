@@ -1,0 +1,55 @@
+company:
+  name: ServiceNow
+  stage: null
+  focus: |-
+    Cloud-based workflow automation platform with AI
+    capabilities
+position:
+  title: Forward Deployed Solution Engineer - Applied AI FDE
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-enabled applications end-to-end,
+      including LLM pipelines, prompts, vector DBs, and LLM
+      frameworks, so the engineer shapes LLM behavior (prompting,
+      retrieval, orchestration). As a Forward Deployed Engineer
+      adapting and deploying AI solutions at customer sites, this
+      is ai-first per the FDE edge case.
+  responsibilities:
+  - Build solution-ready LLM-enabled applications spanning backend logic, data orchestration,
+    and front-end UI
+  - Work side-by-side with customers in the field to adapt, deploy, and iterate in
+    live environments
+  - Codify reusable assets including libraries, prompts, scaffolds, SDKs, and documentation
+  - Engineer with versatility across APIs, orchestration pipelines, vector DBs, LLM
+    frameworks, and UI components
+  - Integrate with legacy systems and ship production-ready solutions in agile sprints
+  - Inform product and platform strategy through field-tested insights and extensible
+    code
+  - Implement monitoring and tune distributed systems for latency and reliability
+  use_cases:
+  - Enterprise GenAI solutions deployed at strategic customer sites
+  - LLM-powered enterprise workflows on the Now Platform
+  - Customer mission-critical problem solving through AI-native software
+  - Reusable AI patterns and scaffolds for scaled enterprise deployments
+  - Integration of LLM capabilities with legacy enterprise systems
+  skills:
+    genai: [LoRA, PEFT, LangChain, Semantic Kernel, Prompt Chaining, Context Management]
+    ml: [SHAP, LIME]
+    web: [React, Angular, REST APIs, GraphQL]
+    databases: [Vector Databases, Vector Search]
+    data: [Airflow, Prefect, Pandas, Spark]
+    cloud: [SageMaker, Vertex AI, Azure ML, AWS, Azure, GCP]
+    ops: [MLflow, Weights & Biases, Kubeflow, Triton, vLLM, TorchServe, Monitoring,
+      Distributed Systems, CI/CD, Infrastructure as Code]
+    languages: [Python, Node.js, Java, SQL]
+    domains: []
+    other: [Salesforce, ServiceNow]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12978991'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:46:13.506764'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

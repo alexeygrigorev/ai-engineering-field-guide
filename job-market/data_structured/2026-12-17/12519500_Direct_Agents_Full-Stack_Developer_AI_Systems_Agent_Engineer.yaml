@@ -1,0 +1,57 @@
+company:
+  name: Direct Agents
+  stage: null
+  focus: Marketing/media analytics and AI-powered client reporting
+position:
+  title: Full-Stack Developer – AI Systems & Agent Engineering
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM and agent behavior directly: prompting
+      and steering agentic coding workflows, building custom
+      skills and subagents, integrating LLM APIs for generative
+      features, and architecting a generative AI product with
+      agent orchestration and retrieval/vector search. This is
+      clearly ai-first.
+  responsibilities:
+  - Build and maintain full-stack features across Python/FastAPI backends, JavaScript
+    front ends (Vue), and SQL data layer
+  - 'Work inside Claude Code daily: prompt and steer agentic coding workflows, review
+    AI-generated code, and extend custom skills and subagents'
+  - Debug and harden data pipelines (marketing-data extracts, SQL views, workflow
+    automations) feeding client dashboards and internal agents
+  - Integrate LLM APIs (Claude, GPT) for generative features including copy generation,
+    insight extraction, and creative/image analysis
+  - Own deploys for live client-facing sites and internal tools, including monitoring,
+    rollback, and incident response
+  - Document systems, prompts, and workflows
+  - Contribute to architecture and feature decisions on a new generative AI product
+    for the media industry
+  use_cases:
+  - Internal agent platform syncing account data, call transcripts, and performance
+    signals across client accounts
+  - Client-facing report sites and marketing dashboards backed by SQL data layers
+  - Workflow automations connecting data sources, chat, and email/calendar tools
+  - 'Generative AI features: copy generation, insight extraction, creative/image analysis'
+  - Confidential from-scratch generative AI product for the media industry
+  skills:
+    genai: [Anthropic API, OpenAI API, Agentic Workflows, Claude Code, Prompt Engineering,
+      LLMs]
+    ml: []
+    web: [FastAPI, Vue, React, Angular, REST APIs]
+    databases: [SQL Server, Vector Search]
+    data: []
+    cloud: [Azure]
+    ops: [Docker, Git]
+    languages: [Python, SQL]
+    domains: []
+    other: [Netlify, n8n, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12519500'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:39:24.691347'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

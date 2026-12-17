@@ -1,0 +1,57 @@
+company:
+  name: 3Cloud
+  stage: ''
+  focus: Azure cloud, data, and AI consulting and managed services
+position:
+  title: Senior Data & AI Engineer - Managed Services
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role manages and supports clients' Azure data platforms
+      (Databricks, Fabric, ETL, data warehousing) and resolves
+      escalations; AI/Agentic AI/LLM experience is only
+      "preferred," and the core work is running and supporting
+      environments rather than shaping model behaviour. No prompt
+      design, retrieval, or model training is described as a
+      responsibility.
+  responsibilities:
+  - Support and manage multiple clients' Azure data, Databricks, and Microsoft Fabric
+    / Power BI environments, resolving escalations and incidents
+  - Architect, implement, monitor, and support enhancements to clients' Microsoft
+    Azure and Fabric tool stacks for Data & AI
+  - Advise customers on Microsoft data and AI licensing options and platform trade-offs
+  - Build data solutions including metadata-driven ETL, medallion data lake architecture,
+    and star schema data models for warehousing, BI, and AI/ML applications
+  - Interact with clients to troubleshoot issues within contracted SLAs and serve
+    as lead engineer on technical questions
+  - Configure, administer, and tune client data environments following governance,
+    security, and well-architected best practices
+  - Mentor onshore and offshore engineers and coordinate technical work sessions
+  - Create and maintain documentation for each client's environment and promote best
+    practices
+  use_cases:
+  - Managed services and incident support for client Azure data platforms
+  - Enterprise data warehousing and business intelligence
+  - Metadata-driven ETL and medallion data lake architectures
+  - AI/ML and agentic AI/LLM solutions on the Microsoft data tool stack
+  - Data platform governance, monitoring, and security administration
+  skills:
+    genai: [Agentic Workflows, LLMs]
+    ml: [Machine Learning]
+    web: [Microsoft Power BI]
+    databases: [Data Warehousing, Data Lake Architecture, SQL DW, Semantic Models]
+    data: [Databricks, ETL]
+    cloud: [Azure, Azure Synapse, Azure Data Factory]
+    ops: [MLOps, DevOps, DataOps, Git]
+    languages: []
+    domains: []
+    other: [Predictive Analytics, Metadata-Driven ETL, ITIL, Microsoft Fabric]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12128732'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:23.999385'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

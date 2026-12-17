@@ -1,0 +1,52 @@
+company:
+  name: Reactive Markets
+  stage: null
+  focus: OTC trading platform for FX, equities, crypto
+position:
+  title: AI & Data Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents, MCP servers, and prompt-driven
+      diagnosis agents with guardrails and structured outputs —
+      squarely shaping LLM/agent behaviour, so ai-first.
+  responsibilities:
+  - Build AI-powered Slack bots and agents that analyze support tickets, query production
+    logs, and surface incident context
+  - Build MCP servers providing authenticated access to ClickHouse, Kubernetes, Atlassian,
+    and GitHub for AI agents
+  - Build ClickHouse analytics pipelines, real-time anomaly detection, and platform
+    health monitoring (Radar initiative)
+  - Develop constrained diagnosis agents that follow investigation playbooks, produce
+    structured outputs, and operate with guardrails
+  - Curate knowledge corpus, documentation, structured metadata, and feedback loops
+    to improve AI tool accuracy
+  - Build internal full-stack tools bridging data, AI, and end users
+  use_cases:
+  - Automated incident investigation via Slack bots and AI agents
+  - Real-time anomaly detection and platform health monitoring for a trading platform
+  - AI agents safely interacting with production systems (ClickHouse, Kubernetes,
+    GitHub)
+  - Converting manual investigation workflows into guided automated diagnosis
+  - Internal productivity tooling for engineers and operators
+  skills:
+    genai: [Anthropic API, OpenAI API, Prompt Engineering, Function Calling, MCP,
+      AI Agents, Guardrails, Structured Outputs, LLMs]
+    ml: []
+    web: []
+    databases: [ClickHouse, PostgreSQL, Vector Databases, Vector Search]
+    data: []
+    cloud: []
+    ops: [Docker, Kubernetes, AWS, Git, Linux, Terraform, Monitoring]
+    languages: [Python, TypeScript, JavaScript, Go, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12440382'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:35:48.089072'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

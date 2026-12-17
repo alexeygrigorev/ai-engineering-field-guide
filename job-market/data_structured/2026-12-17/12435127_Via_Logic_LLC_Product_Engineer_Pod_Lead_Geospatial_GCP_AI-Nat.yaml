@@ -1,0 +1,59 @@
+company:
+  name: Via Logic LLC
+  stage: null
+  focus: IT services for federal and commercial clients
+position:
+  title: Product Engineer Pod Lead, Geospatial (GCP, AI-Native)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role ships LLM-powered product features (AI assistants
+      answering natural-language questions, automated
+      imagery/document analysis, voice-to-structured-data) and
+      takes them through evaluation and monitoring, which is
+      shaping LLM behavior and output quality. Although much of
+      the role is generic full-stack product engineering and uses
+      AI coding tools, the explicit ownership of production LLM
+      features with evals makes it ai-first.
+  responsibilities:
+  - Lead and mentor a pod of 4-5 product engineers, setting priorities, running sprints
+    and code review while shipping code daily
+  - Design and ship user-facing geospatial features end to end, from APIs and services
+    to frontend, map layers, imagery and location-based workflows
+  - Ship LLM-powered product features such as AI assistants over product data, automated
+    imagery and document analysis, and voice/field input to structured data
+  - Improve AI-powered features through evaluation, monitoring and user feedback
+  - Own system architecture, code quality, testing standards and production reliability
+    for the pod's work
+  - Use infrastructure as code and automated CI/CD pipelines for repeatable, tested,
+    secure releases
+  - Apply IAM, encryption, secrets management and secure networking across the product
+    stack
+  - Help the pod adopt AI coding tools responsibly, holding AI-agent work to the same
+    quality bar
+  use_cases:
+  - Natural-language AI assistants answering questions about geospatial product data
+  - Automated imagery and document analysis
+  - Turning voice or field input into structured data and reports
+  - Mapping, imagery and location-based workflows for planning and response
+  - Automated reporting for field operations and decision support
+  skills:
+    genai: [LLMs, AI Agents, LLM Evaluation]
+    ml: []
+    web: []
+    databases: [PostGIS, BigQuery]
+    data: [Dataflow, Pub/Sub, Data Pipelines]
+    cloud: [GCP, Cloud Run, GKE, AWS, Azure, IAM]
+    ops: [Terraform, CI/CD, Infrastructure as Code]
+    languages: [Python, Go, Java, TypeScript]
+    domains: []
+    other: [AI Coding Tools, GDAL, Mapbox, Leaflet, deck.gl, Google Earth Engine,
+      ArcGIS, QGIS, Code Review, FedRAMP, NIST SP 800-53, DevSecOps]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12435127'
+  location: El Segundo, USA
+  extracted_at: '2026-12-17T17:35:41.304292'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

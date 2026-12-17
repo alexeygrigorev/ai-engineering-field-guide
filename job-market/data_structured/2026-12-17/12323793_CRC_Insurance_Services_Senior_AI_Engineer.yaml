@@ -1,0 +1,62 @@
+company:
+  name: CRC Insurance Services
+  stage: null
+  focus: Specialty insurance brokerage and underwriting distribution
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns the AI application layer including agents,
+      prompts, MCP services, evaluation assets, guardrails, and
+      model-cost management, with hands-on prompt/agent design and
+      evaluation experience required. This directly shapes
+      LLM/agent behavior, so it is ai-first.
+  responsibilities:
+  - Own the integrated delivery plan, milestones, risks, budget, status reporting,
+    and decision log for the AI applications program from mobilization through production
+    and handover
+  - Coordinate vendors, internal development, DevSecOps, App Support, and CRC governance,
+    risk, and cybersecurity teams with clear responsibilities and escalation paths
+  - Lead requirements and outcome-canvas sessions with business owners, turning agreed
+    outcomes into prioritized releases and gated go/no-go decisions
+  - Become technical product owner of the AI application layer after vendor handover,
+    including agents, prompts, MCP services, evaluation, observability, and AI cost
+    management
+  - Apply a reuse-first approach to CRC MCP services, agent patterns, evaluation methods,
+    and platform capabilities before building or purchasing KV-specific components
+  - Review solution architecture, integration designs, code, tests, and evaluation
+    results; prototype targeted components where internal ownership creates value
+  - Ensure human-in-the-loop controls, source evidence, confidence thresholds, audit
+    history, and approval workflows for title and settlement decisions
+  - Partner with DevSecOps on pipelines, monitoring, identity, environments, reliability,
+    and production releases while protecting sensitive title and settlement data
+  use_cases:
+  - AI-assisted title and settlement order processing with human-in-the-loop review
+  - Agents, prompts, and MCP services supporting insurance and title workflows
+  - Evaluation, observability, and cost management of production AI applications
+  - Automated approval and override workflows for sensitive financial transactions
+  - Reuse of shared enterprise AI platform capabilities across business units
+  skills:
+    genai: [LLMs, AI Agents, Prompt Engineering, Function Calling, Guardrails, LLM
+        Evaluation, MCP, Copilot Studio]
+    ml: []
+    web: []
+    databases: []
+    data: [Databricks]
+    cloud: [Azure, Azure DevOps, Microsoft Graph]
+    ops: [CI/CD, Git, Monitoring, DevSecOps]
+    languages: []
+    domains: []
+    other: [API Management, Microsoft Entra ID]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12323793'
+  location: Woodbury, USA
+  locations:
+  - Woodbury, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:31:24.381581'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

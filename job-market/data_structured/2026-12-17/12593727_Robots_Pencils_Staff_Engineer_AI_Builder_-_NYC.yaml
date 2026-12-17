@@ -1,0 +1,55 @@
+company:
+  name: Robots & Pencils
+  stage: null
+  focus: Digital consultancy building production AI systems
+position:
+  title: Staff Engineer / AI Builder - NYC
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic workflows, tool/function calling,
+      RAG pipelines, MCP tools, production system prompts, and LLM
+      evals/guardrails — clearly shaping LLM behavior. LLM/agent
+      components dominate, so it is ai-first.
+  responsibilities:
+  - Design and build agentic workflows with reasoning loops, tool/function calling,
+    and single- and multi-agent orchestration
+  - Build and maintain RAG pipelines including chunking, embeddings, vector search,
+    re-ranking, and staleness handling
+  - Integrate with AWS Bedrock and Agent Core including MCP-based tool design
+  - Write and iterate on production system prompts with structured role framing and
+    output constraints
+  - 'Build evaluation and observability for agents: golden datasets, LLM-as-judge,
+    and tracing via LangFuse/LangSmith'
+  - Design for LLM failure with retries, circuit breakers, and fallback models
+  - Build backend services in Python and Node.js including serverless AWS architectures
+  - Support deployment, monitoring, and production troubleshooting in cloud-native
+    AWS environments
+  use_cases:
+  - Agentic AI systems integrated into enterprise operations
+  - Retrieval-augmented generation over dynamic knowledge sources
+  - Production LLM agents with conversation state and session memory
+  - Event-driven asynchronous agent operations
+  - Regulated/high-stakes domains requiring rigorous evaluation
+  skills:
+    genai: [Agentic Workflows, Function Calling, Multi-Agent Systems, RAG, Embeddings,
+      Vector Search, AWS Bedrock, MCP, Prompt Engineering, LLM Evaluation, Guardrails,
+      LLMs, Generative AI, Claude Code]
+    ml: []
+    web: [REST APIs]
+    databases: [OpenSearch, DynamoDB, Vector Databases]
+    data: []
+    cloud: [AWS Lambda, API Gateway, AWS, AWS S3]
+    ops: [LangFuse, LangSmith, Docker, Monitoring]
+    languages: [Python, Node.js]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12593727'
+  location: New York, USA
+  remote: true
+  extracted_at: '2026-12-17T17:40:02.845188'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

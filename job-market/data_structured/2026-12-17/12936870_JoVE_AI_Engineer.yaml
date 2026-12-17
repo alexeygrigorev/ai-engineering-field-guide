@@ -1,0 +1,64 @@
+company:
+  name: JoVE
+  stage: null
+  focus: Scientific video content platform for research and education
+position:
+  title: AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role trains, fine-tunes, and optimizes ML models (NLP,
+      CV, predictive analytics, generative AI) with Transformer
+      architectures, so it shapes model behaviour. The model
+      portfolio is broad with classical ML/CV and NLP; while
+      generative AI and Transformer LLMs (GPT) are mentioned, the
+      emphasis is on training and fine-tuning models generally
+      rather than LLM-specific prompt/retrieval work. This is ml-
+      first, as the primary framing is ML development with no
+      dedicated LLM/agent shaping duties.
+  responsibilities:
+  - Integrate AI capabilities into JoVE's products and own deployment, debugging,
+    and iteration for shipped features
+  - Develop, implement, and deploy AI and machine learning models using state-of-the-art
+    frameworks
+  - Build, train, fine-tune, and optimize machine learning models for NLP, computer
+    vision, predictive analytics, and generative AI tasks
+  - Design and maintain scalable data pipelines supporting training, validation, and
+    production environments
+  - Architect and integrate APIs and microservices for AI-driven applications
+  - Develop automated tools for monitoring, maintaining, and retraining deployed models
+  - Collaborate with DevOps to containerize models with Docker and orchestrate deployments
+    with Kubernetes
+  - Research and prototype novel AI methodologies to improve platform capabilities
+  use_cases:
+  - AI-driven enhancement of a scientific video content platform
+  - Natural language processing for content and platform features
+  - Computer vision for video and image analysis
+  - Predictive analytics for user experience and operational efficiency
+  - Generative AI applications for content and user-facing features
+  skills:
+    genai: [Generative AI, LLMs]
+    ml: [PyTorch, TensorFlow, Fine-Tuning, Model Training, Model Evaluation, Neural
+        Networks, Feature Engineering, NLP, Machine Learning, Transformers, BERT,
+      CNNs]
+    web: [APIs, Microservices]
+    databases: [SQL, NoSQL]
+    data: [Data Pipelines, Spark]
+    cloud: [AWS, SageMaker, AWS Lambda, ECS, GCP, Vertex AI, Azure ML]
+    ops: [Docker, Kubernetes, CI/CD, DevOps, Model Monitoring, Agile]
+    languages: [Python, SQL]
+    domains: [NLP, Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12936870'
+  location: IND
+  locations:
+  - IND
+  - New Delhi, IND
+  - Bengaluru, IND
+  remote: true
+  extracted_at: '2026-12-17T17:45:26.945017'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

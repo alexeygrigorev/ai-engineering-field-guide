@@ -1,0 +1,58 @@
+company:
+  name: Fanduel
+  stage: null
+  focus: Mobile sports betting, iGaming, and daily fantasy sports
+position:
+  title: Staff Workplace AI Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects and operates an enterprise agent
+      platform (Bedrock AgentCore, Gemini), designing agent flows,
+      tool calling, MCP servers, guardrails, red-teaming, and
+      evals. This directly shapes model behaviour and output
+      quality, with LLM/agent components throughout, making it ai-
+      first.
+  responsibilities:
+  - Architect and operate the enterprise agent platform on Amazon Bedrock AgentCore
+    including runtime, memory, gateway, identity, and observability
+  - Define model and platform selection across Gemini, Bedrock models, and other tools
+  - 'Build reusable agent building blocks: connectors, MCP servers, skills, context
+    scaffolding, and shared memory'
+  - 'Design agent governance: permissions, least-privilege access, human-in-the-loop
+    approval, observability, evaluation, and red-teaming'
+  - Modernize IT operations with agentic services for ticket triage, onboarding, and
+    incident investigation
+  - Run intake and prioritization for AI use cases across HR, Finance, Legal, and
+    Marketing, with adoption metrics and pilots
+  - Own the technical strategy, write reference architectures and design docs, and
+    lead the engineering delivery
+  - Mentor and grow junior workplace AI engineers
+  use_cases:
+  - Internal workplace productivity agents for all FanDuel employees
+  - 'Agentic IT services: ticket triage, self-service resolution, automated onboarding/offboarding'
+  - Incident investigation assistants across logs and systems
+  - Agent integrations across Google Workspace, Microsoft 365, Slack, Jira, and Confluence
+  - Enterprise knowledge retrieval and cross-suite AI capabilities
+  skills:
+    genai: [Gemini, AI Agents, Agentic Workflows, MCP, Function Calling, Structured
+        Outputs, RAG, LLMs, Prompt Engineering, Guardrails]
+    ml: []
+    web: [OAuth]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock, Vertex AI, AWS]
+    ops: [LLM Evaluation, Observability, Terraform]
+    languages: [Python]
+    domains: []
+    other: [OIDC, SAML, SCIM, AWS CDK, Slack, Jira, Confluence, Google Workspace,
+      Microsoft 365, Responsible AI, Data Loss Prevention, Infrastructure as Code,
+      Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13353617'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:50:59.822280'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,65 @@
+company:
+  name: CoreWeave
+  stage: 'publicly traded (Nasdaq: CRWV)'
+  focus: Cloud infrastructure for AI training and HPC
+position:
+  title: Senior Specialist Field Engineer - AI Training and HPC
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and adapts customers' training, fine-tuning
+      (SFT), RL, and evaluation pipelines, including rollout
+      generation, reward/verifier execution, and evaluation gates
+      for model promotion — this shapes model behaviour and output
+      quality. The components are LLM training and evaluation, so
+      it is ai-first despite the heavy infrastructure focus.
+  responsibilities:
+  - Lead technical discovery with customers to understand their models, training pipelines,
+    and scale, and turn that into a design runnable on CoreWeave
+  - Agree on POC success criteria, run POCs, and convert results into production deployment
+    plans
+  - 'Design training execution on CoreWeave: Slurm and Kubernetes scheduling, partition/QoS
+    policy, topology-aware placement, and shared storage for datasets and checkpoints'
+  - 'Design fine-tuning and RL pipelines: SFT and RL jobs, rollout generation, reward
+    and verifier execution, evaluation gates, and handoff to serving'
+  - Troubleshoot issues spanning scheduler, container runtime, NCCL, NVLink, InfiniBand/RoCE
+    fabric, GPU driver stack, and storage on thousand-GPU jobs
+  - Adapt and migrate customer training, fine-tuning, and evaluation pipelines to
+    CoreWeave, including frameworks, data loading, checkpoint/resume, experiment tracking,
+    and observability
+  - Design and tune GPU-accelerated HPC workloads such as MPI applications, simulation,
+    and scientific computing codes
+  - Identify product gaps for real training workloads and lead customer technical
+    overviews and workshops
+  use_cases:
+  - Pre-training large models on multi-thousand-GPU clusters
+  - Fine-tuning and reinforcement learning pipelines with evaluation gates for model
+    promotion
+  - 'GPU-accelerated HPC workloads: MPI applications, simulation, scientific computing'
+  - Scheduling, placement, and storage design for large-scale AI training
+  - Migration and troubleshooting of customer training and evaluation pipelines on
+    cloud GPU infrastructure
+  skills:
+    genai: [RLHF]
+    ml: [PyTorch, CUDA, Fine-Tuning, Model Evaluation, Distributed Systems]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Slurm, Kubernetes, NCCL, MPI, InfiniBand, Docker]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12486566'
+  location: Bellevue, USA
+  locations:
+  - Bellevue, USA
+  - New York, USA
+  - Livingston, USA
+  - Sunnyvale, USA
+  extracted_at: '2026-12-17T17:48:25.455072'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

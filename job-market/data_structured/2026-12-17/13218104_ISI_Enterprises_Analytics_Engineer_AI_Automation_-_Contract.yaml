@@ -1,0 +1,57 @@
+company:
+  name: ISI Enterprises
+  stage: null
+  focus: |-
+    Managed services and security services for Defense
+    Industrial Base customers
+position:
+  title: Analytics Engineer (AI & Automation) - Contract
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role shapes data models, metrics, and dashboards in
+      Snowflake, not model behaviour. AI appears only as tooling
+      (Claude, Codex) used to accelerate development, which is
+      explicitly an ai-support pattern. No prompt, retrieval, or
+      model-quality work is described.
+  responsibilities:
+  - Model source data from ticketing, compliance, security, and finance systems into
+    conformed Snowflake tables across raw, curated, and consumption layers
+  - Build the semantic layer with shared metric definitions, tests, and lineage, reconciling
+    metrics with finance and operations stakeholders
+  - Build version-controlled dashboards as code in the internal analytics portal and
+    replace manual reports with automated ones
+  - Apply secure data practices including RBAC, masking policies, least-privilege
+    access, and audit logging; support CMMC and NIST SP 800-171 compliance
+  - Implement data quality checks, freshness monitoring, and alerting on owned models
+  - Optimize queries and models for performance and cost efficiency
+  - Run discovery sessions with business owners, demonstrate progress weekly, and
+    document work for handover
+  - Leverage AI tooling to accelerate development and delivery
+  use_cases:
+  - Managed Services, Managed Security Services, and Finance reporting on a Snowflake
+    data platform
+  - Automated contract terms, renewals, and billing reporting
+  - Security review and audit preparation data views
+  - Compliance reporting for CMMC and NIST SP 800-171 in a Defense Industrial Base
+    context
+  skills:
+    genai: [Claude Code, Codex]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: [dbt, Data Modeling, Data Governance]
+    cloud: [AWS]
+    ops: [Git, CI/CD, Terraform, Docker]
+    languages: [SQL, Python]
+    domains: []
+    other: [CMMC, NIST SP 800-171, Data Quality Monitoring]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13218104'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:42.549801'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

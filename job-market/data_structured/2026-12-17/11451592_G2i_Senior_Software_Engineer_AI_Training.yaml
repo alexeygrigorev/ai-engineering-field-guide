@@ -1,0 +1,47 @@
+company:
+  name: G2i
+  stage: null
+  focus: Talent platform hiring engineers for AI evaluation projects
+position:
+  title: Senior Software Engineer, AI Training
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role evaluates and judges the output quality of AI
+      coding agents (Codex, Claude Code), providing opinionated
+      feedback that shapes model behavior — this is judging model
+      output quality, which is shaping. The targets are LLM/code-
+      generation agents, so ai-first.
+  responsibilities:
+  - Evaluate AI-generated coding interactions end to end
+  - Judge whether outputs are useful, correct, and aligned with strong engineering
+    judgment
+  - Assess the quality of explanations and reasoning, not just the code
+  - Distinguish between levels of response quality using defined rubrics
+  - Give clear, opinionated written feedback on what worked and what didn't
+  - Record short video explanations of evaluations
+  - Help define standards for working with tools like Cursor, Codex, and Claude Code
+  use_cases:
+  - Evaluating the quality of AI coding agent interactions
+  - Assessing engineering judgment and reasoning in AI-generated code and explanations
+  - Defining standards for what great AI-assisted development looks like
+  skills:
+    genai: [Codex, Claude Code, Cursor, Prompt Engineering]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11451592'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:25:49.340295'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

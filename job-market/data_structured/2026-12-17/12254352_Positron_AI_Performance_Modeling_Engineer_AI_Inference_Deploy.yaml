@@ -1,0 +1,54 @@
+company:
+  name: Positron AI
+  stage: null
+  focus: AI inference accelerators for LLM serving
+position:
+  title: Performance Modeling Engineer, AI Inference Deployments (Senior/Principal)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds performance models and simulations for
+      inference deployments — predicting throughput, latency, and
+      chip counts — but does not shape model behavior (no prompt
+      engineering, retrieval design, training, or output-quality
+      evals). Deliverable is capacity planning and sizing, not
+      model behavior, so it is ai-support.
+  responsibilities:
+  - Partner with customers and product to turn deployment questions into focused studies
+    with metrics and recommendations
+  - Run comparisons of the same deployment on competitor hardware and explain differences
+  - Design and deliver a standalone performance-estimation tool customers can run
+    on their own workloads
+  - Model large-scale inference deployment topologies including tensor, pipeline,
+    expert, and data parallelism
+  - Model network and system layers including interconnect latency, bandwidth, and
+    redundancy effects on throughput
+  - Build analytical and simulation-based deployment models on top of chip performance
+    simulators
+  - Validate and calibrate projections against measured hardware runs
+  use_cases:
+  - Predicting throughput and latency of LLM inference on custom AI accelerator hardware
+  - Sizing and capacity planning for frontier-scale inference deployments
+  - Comparing custom accelerators against GPUs for the same inference workloads
+  - Serving models beyond 16 trillion parameters in multi-chip systems
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Rust, C++, Python]
+    domains: [LLM Inference]
+    other: [Performance Modeling, KV Cache, Parallelism Strategies, Mixture-of-Experts,
+      Data-Center Networking, Benchmarking, TCO Analysis]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12254352'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:43.139160'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

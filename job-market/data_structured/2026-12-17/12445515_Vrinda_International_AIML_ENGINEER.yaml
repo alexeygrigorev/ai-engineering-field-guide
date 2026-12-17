@@ -1,0 +1,54 @@
+company:
+  name: Vrinda International
+  stage: null
+  focus: IT services delivering intelligent AI solutions
+position:
+  title: AI/ML ENGINEER
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG systems, agent workflows, prompt
+      engineering, and LLM evaluation, all of which directly shape
+      LLM behavior and output quality. LLM/agent components are
+      central, so it is ai-first.
+  responsibilities:
+  - Architect and implement RAG systems using LangChain and LlamaIndex
+  - Design and manage vector database solutions using FAISS, Pinecone, and Chroma
+  - Develop autonomous agent workflows and orchestration pipelines with LangGraph,
+    CrewAI, and Hugging Face
+  - Oversee full ML model lifecycle including versioning, monitoring, and evaluation
+    with MLflow and Kubeflow
+  - Execute model deployment and establish MLOps practices with CI/CD pipelines
+  - Engineer and optimize prompts for LLMs like Gemini and GPT
+  - Use GCP services including Vertex AI, BigQuery, Cloud Storage, and Cloud Run
+  - Perform data analysis and manipulation using Python, SQL, Pandas, and NumPy
+  use_cases:
+  - Enterprise RAG-based knowledge retrieval and Q&A
+  - Autonomous multi-agent workflow automation
+  - LLM applications with prompt-optimized output quality
+  - Production deployment and monitoring of ML and LLM models on cloud infrastructure
+  - Data analysis and insight generation for client solutions
+  skills:
+    genai: [RAG, LangChain, LlamaIndex, Agentic Workflows, LangGraph, CrewAI, LLM
+        Evaluation, Prompt Engineering, LLMs, Gemini, OpenAI API, Multi-Agent Systems]
+    ml: [Hugging Face, Machine Learning]
+    web: []
+    databases: [Vector Databases, FAISS, Pinecone, Chroma, BigQuery]
+    data: [Pandas, NumPy]
+    cloud: [GCP, Vertex AI, Cloud Storage, Cloud Run]
+    ops: [MLflow, Kubeflow, MLOps, CI/CD, Model Deployment]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12445515'
+  location: Chennai, IND
+  locations:
+  - Chennai, IND
+  - Hyderabad, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:37:05.225661'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

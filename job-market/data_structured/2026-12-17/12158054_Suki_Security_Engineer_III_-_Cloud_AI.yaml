@@ -1,0 +1,58 @@
+company:
+  name: Suki
+  stage: null
+  focus: AI voice solutions for healthcare documentation
+position:
+  title: Security Engineer III - Cloud & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is fundamentally a cloud/network security
+      engineering position: securing multi-cloud infrastructure,
+      Kubernetes, IaC, network segmentation, and CI/CD. The AI
+      work (risk assessments, red-teaming, PHI guardrails around
+      RAG/vector DBs) is governance and oversight of AI systems,
+      not shaping model behaviour as the core deliverable, so the
+      role is classified ai-support.
+  responsibilities:
+  - Manage large security projects and mature Suki's overall security posture
+  - Integrate security guardrails into CI/CD pipelines, APIs, and workflows
+  - Manage technical security architecture across AWS, GCP, and Azure with zero-trust
+    principles and CSPM
+  - Secure Kubernetes clusters, container registries, and Infrastructure-as-Code in
+    deployment pipelines
+  - Develop secure code for security tooling and automation integrations
+  - Conduct security assessments and red-teaming on AI/ML models and LLMs including
+    prompt injection and data poisoning tests
+  - Implement guardrails to prevent PHI exposure in model training, vector databases,
+    RAG architectures, and fine-tuning datasets
+  - Design and enforce network micro-segmentation, VPC architecture, and egress/ingress
+    monitoring controls
+  use_cases:
+  - AI voice assistant generating clinical documentation for clinicians
+  - Ambient clinical documentation reducing clinician administrative time
+  - Protecting PHI in healthcare SaaS AI systems
+  - Securing AI/ML models, LLMs, and data pipelines against prompt injection and data
+    poisoning
+  - Preventing PHI leakage in model training, RAG, and vector database workflows
+  skills:
+    genai: [RAG, Fine-Tuning, LLMs, Agentic Workflows, Prompt Engineering]
+    ml: [Machine Learning]
+    web: [APIs, REST APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Kubernetes, Terraform, CloudFormation, CI/CD]
+    languages: []
+    domains: []
+    other: [HIPAA Compliance, HITRUST CSF, NIST AI RMF, OWASP Top 10, Cloud Security
+        Posture Management, IDS/IPS, Web Application Firewalls, Zero Trust Network
+        Access, SASE, VPC Architecture, Red-Teaming, Secure Coding]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12158054'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:33:21.196378'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

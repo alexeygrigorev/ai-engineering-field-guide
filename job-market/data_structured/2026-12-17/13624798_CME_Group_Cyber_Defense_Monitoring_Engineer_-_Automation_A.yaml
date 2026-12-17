@@ -1,0 +1,52 @@
+company:
+  name: CME Group
+  stage: null
+  focus: Global derivatives marketplace and futures exchange
+position:
+  title: Cyber Defense Monitoring Engineer - Automation & AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, trains, and deploys autonomous AI agents
+      for SOC triage, integrates LLMs into investigation
+      pipelines, and uses prompt engineering and LangChain —
+      directly shaping model/agent behaviour. Mixed with classical
+      ML for anomaly detection, but LLM/agent components make it
+      ai-first.
+  responsibilities:
+  - Design, train, and deploy AI-driven autonomous agents performing tier-1/tier-2
+    triage and initial containment
+  - Architect and write SOAR automation playbooks using Python, REST APIs, and SOAR
+    platforms
+  - Apply data analytics and ML models to security datasets to improve SIEM alert
+    fidelity and reduce false positives
+  - Implement Detection as Code with CI/CD, version control, and automated testing
+  - Serve as Level 3 technical escalation point for severe security events and APTs
+  - Conduct hypothesis-driven threat hunting and integrate threat intelligence into
+    automated defenses
+  - Oversee health and tuning of SIEM, EDR, and NDR monitoring tools
+  use_cases:
+  - Autonomous SOC triage and containment agents
+  - Automated incident response playbooks
+  - Anomaly detection and alert quality improvement in SIEM
+  - Advanced threat escalation and APT response
+  - Proactive enterprise threat hunting
+  skills:
+    genai: [Prompt Engineering, LLMs, AI Agents, LangChain, Agentic Workflows]
+    ml: [Machine Learning, Pandas]
+    web: [REST APIs, JSON]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD]
+    languages: [Python, Go, PowerShell, SQL]
+    domains: []
+    other: [SOAR, SIEM, EDR, Threat Hunting, MITRE ATT&CK, Incident Response, Jupyter]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13624798'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:52:46.769018'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

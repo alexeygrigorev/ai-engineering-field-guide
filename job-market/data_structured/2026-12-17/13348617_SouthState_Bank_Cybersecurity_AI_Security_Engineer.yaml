@@ -1,0 +1,65 @@
+company:
+  name: SouthState Bank
+  stage: null
+  focus: Regional bank providing financial services
+position:
+  title: Cybersecurity AI Security Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role reviews and validates AI use cases for security
+      compliance within a governance process - it assesses,
+      documents findings, and escalates rather than shaping model
+      behavior itself. It advises on guardrails and detections
+      rather than building prompts, retrieval, or agent flows.
+      This is safety/governance oversight, which is ai-support.
+  responsibilities:
+  - Coordinate cybersecurity engineering reviews of AI use cases through the AI governance
+    process (AITO, AIGA, AI Steering Committee)
+  - Perform engineering reviews of platform configuration, integrations and APIs,
+    data flows, access management, network exposure, and model and agent permissions
+  - Assess each AI use case's impact on the cybersecurity tool stack and determine
+    control coverage and gaps
+  - Partner with Cyber Architecture and Security Operations to define logging, telemetry,
+    and detection requirements for AI use cases
+  - Support deployment of approved AI capabilities by advising on security configuration,
+    guardrails, and runtime protections
+  - Validate security controls after deployment and reassess use cases when models,
+    integrations, or usage materially change
+  - Perform AI-specific security due diligence on third-party AI providers with Third-Party
+    Risk Management
+  - Document findings, exceptions, and approval conditions in Archer and produce evidence
+    for audit and regulatory examinations
+  use_cases:
+  - Security governance review of vendor-embedded, internally built, retrieval-enabled,
+    and agentic AI use cases at a bank
+  - Validating that AI deployments can be monitored, detected on, and supported in
+    production
+  - Securing AI agent activity, tool access, and non-human identities in enterprise
+    AI systems
+  - AI-specific threat detection and response including prompt injection and data
+    leakage
+  - Third-party AI provider security due diligence covering data use, model training,
+    and sub-processors
+  skills:
+    genai: [AI Agents, Guardrails]
+    ml: [LLMs, Machine Learning]
+    web: [API Security]
+    databases: []
+    data: []
+    cloud: [Cloud Platforms]
+    ops: [SIEM/SOAR, Monitoring, Identity and Access Management, Prompt Injection,
+      EDR, DLP]
+    languages: [Python, PowerShell]
+    domains: []
+    other: [ServiceNow Archer, NIST AI RMF, NIST CSF, MITRE ATLAS, OWASP Top 10 for
+        LLM Applications, CISSP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13348617'
+  location: New York, USA
+  remote: true
+  extracted_at: '2026-12-17T17:50:55.899340'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

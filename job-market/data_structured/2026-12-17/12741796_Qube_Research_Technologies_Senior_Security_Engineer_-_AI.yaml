@@ -1,0 +1,52 @@
+company:
+  name: Qube Research & Technologies
+  stage: null
+  focus: Quantitative and systematic investment management
+position:
+  title: Senior Security Engineer - AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds security controls and guardrails directly
+      into inference gateways, agent identity/permissioning, and
+      developer tooling — defining what agents may do and how
+      those decisions are enforced. Building guardrails and agent-
+      flow constraints for LLM/agent systems is shaping
+      model/agent behavior, so this is ai-first.
+  responsibilities:
+  - Design and implement security controls as code in inference gateways, platforms,
+    and developer tooling
+  - Define agent identity, permissioning, and enforcement for internal agents
+  - Build telemetry and audit trails for agent and automation activity
+  - Secure developer harnesses, plugins, and model/dependency provenance
+  - Own secrets handling and vulnerability management across AI tooling
+  - Threat model live systems across platform, gateway, agent, and AI supply chain
+    security
+  - Deliver remediation from threat modeling and prioritize control gaps
+  - Set technical direction for the AI Security function and define standards other
+    teams adopt
+  use_cases:
+  - Secure adoption of frontier AI across a quantitative investment firm
+  - Agent identity and permission enforcement for internal AI agents
+  - Audit and investigation of agent and automation activity
+  - AI supply chain security including model and dependency provenance
+  - Securing developer tooling and inference gateways used firm-wide
+  skills:
+    genai: [LLMs, AI Agents]
+    ml: []
+    web: [Microservices]
+    databases: []
+    data: []
+    cloud: [Cloud Security]
+    ops: [CI/CD, DevSecOps]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12741796'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:53:06.696102'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

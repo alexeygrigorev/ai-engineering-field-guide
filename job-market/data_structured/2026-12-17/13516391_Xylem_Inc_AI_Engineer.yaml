@@ -1,0 +1,59 @@
+company:
+  name: Xylem Inc.
+  stage: Fortune 500
+  focus: Water technology and solutions company
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role monitors and resolves prompt, model, and retrieval
+      quality issues in production and maintains evaluation sets,
+      which is directly shaping LLM output behavior. LLMs and
+      retrieval (RAG-style) applications are central, making it
+      ai-first.
+  responsibilities:
+  - Monitor model and retrieval quality in production and resolve prompt, model, and
+    knowledge-source issues
+  - Support core platform functionality (APIM, Foundry, Ripple) and handle incidents
+    against SLA
+  - Support feature development on Knowledge Intelligence, observability, BYOA North
+    America rollout, prompt library, and Teams app
+  - Manage model deployment, upgrades, versioning, and regression testing; maintain
+    evaluation sets
+  - Own CI/CD, Docker, Kubernetes, Terraform, and release automation
+  - Build logging, tracing, dashboards, and alerts; track token usage, capacity, and
+    AI spend
+  - Implement access control, secrets management, data privacy, and responsible-AI
+    guardrails
+  - Reduce latency and cost through caching, batching, and efficient API design
+  use_cases:
+  - Production monitoring of model and retrieval quality for live AI solutions
+  - Ripple and BYOA platform features rollout
+  - Knowledge Intelligence and prompt library
+  - Teams app integration for the Ripple platform
+  - AI spend, token usage, and capacity tracking
+  skills:
+    genai: [Prompt Engineering, LLM Evaluation, LLMs, RAG]
+    ml: [Hugging Face, PyTorch]
+    web: [FastAPI]
+    databases: []
+    data: []
+    cloud: [Azure AI Foundry]
+    ops: [Docker, Kubernetes, CI/CD, Infrastructure as Code, Terraform, Monitoring]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13516391'
+  location: CHN
+  locations:
+  - CHN
+  - Vadodara, IND
+  - Bengaluru, IND
+  remote: true
+  extracted_at: '2026-12-17T17:51:27.823337'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

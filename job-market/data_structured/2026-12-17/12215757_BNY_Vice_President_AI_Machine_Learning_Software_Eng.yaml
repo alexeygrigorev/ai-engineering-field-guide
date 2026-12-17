@@ -1,0 +1,57 @@
+company:
+  name: BNY
+  stage: null
+  focus: Global financial services and asset management
+position:
+  title: Vice President, AI / Machine Learning Software Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role supports and operates AI infrastructure and GPU
+      platforms (provisioning, monitoring, incident resolution)
+      without shaping any model's behaviour - no prompt design,
+      RAG, training, or evals. Serving and scaling models others
+      build is explicitly ai-support.
+  responsibilities:
+  - Deliver operational support and issue resolution for AI infrastructure, GPU platforms,
+    and production services
+  - Deploy, orchestrate, and monitor AI/ML workloads across distributed environments
+    using Kubernetes and Docker
+  - Support NVIDIA GPU infrastructure (A100, H100, B200) provisioning, utilization,
+    and performance tuning
+  - Build and maintain automation scripts and tooling with Ansible, Python, and Shell
+    scripting
+  - Manage incidents, service requests, and change activity via JIRA and ServiceNow
+  - Implement DevOps best practices including CI/CD with GitLab, containerized deployments,
+    and Azure AD access management
+  - Create and maintain technical documentation, runbooks, and standard operating
+    procedures
+  - Participate in rotating on-call support, including occasional weekend coverage
+  use_cases:
+  - Operational support for enterprise AI infrastructure and GPU platforms
+  - Deployment and monitoring of distributed AI/ML workloads
+  - High-performance compute platform operations for financial services AI systems
+  skills:
+    genai: []
+    ml: [CUDA]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: [Kubernetes, Docker, Ansible, CI/CD, GitLab CI, DevOps, Linux]
+    languages: [Python, Bash]
+    domains: []
+    other: [JIRA, ServiceNow]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12215757'
+  location: Lake Mary, USA
+  locations:
+  - Lake Mary, USA
+  - New York, USA
+  - Jersey City, USA
+  - Pittsburgh, USA
+  extracted_at: '2026-12-17T17:34:49.661277'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

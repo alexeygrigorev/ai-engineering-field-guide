@@ -1,0 +1,55 @@
+company:
+  name: Rapid7
+  stage: null
+  focus: |-
+    Cybersecurity platform with AI-powered detection and
+    remediation
+position:
+  title: Principal AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM and agentic systems: fine-
+      tuning, distilling, post-training, context engineering,
+      evals, and inference optimization with custom kernels. LLM
+      and agent components dominate, so it is ai-first.
+  responsibilities:
+  - Define architecture and technical roadmap for LLM and agentic AI systems across
+    security products
+  - Lead model strategy for frontier vs open-source models, fine-tuning, distillation
+    and post-training
+  - Fine-tune, distill and post-train open-source LLMs on security data end to end
+  - Set engineering standards for context engineering, inference optimization and
+    evaluation
+  - Optimize LLM inference at scale with speculative decoding, KV-cache management,
+    continuous batching, quantization and custom kernels
+  - Establish evals as the release gate for shipped AI systems
+  - Prototype and build critical model, training and inference code hands-on
+  - Mentor Staff and Senior engineers and shape product and platform investment
+  use_cases:
+  - Alert triage for security detection and response
+  - Threat investigation and automated response
+  - Vulnerability prioritization and guided remediation
+  - Attack surface risk assessment
+  - AI-powered defense against machine-speed attacks
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Context Engineering, Fine-Tuning,
+      LoRA, RLHF, LLM Evaluation]
+    ml: [PyTorch, DeepSpeed, Quantization, DPO, Model Training, FlashAttention, Machine
+        Learning]
+    web: []
+    databases: [Embeddings]
+    data: []
+    cloud: [AWS]
+    ops: [vLLM, TensorRT, CUDA, Triton, Distributed Systems]
+    languages: [Python]
+    domains: [Computer Security]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12267673'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:30:17.695016'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

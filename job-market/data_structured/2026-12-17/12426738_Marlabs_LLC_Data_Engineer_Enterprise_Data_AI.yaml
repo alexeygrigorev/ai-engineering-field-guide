@@ -1,0 +1,56 @@
+company:
+  name: Marlabs LLC
+  stage: null
+  focus: Global AI and digital solutions consulting
+position:
+  title: Data Engineer – Enterprise Data & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and governs data pipelines, connectors, and
+      retrieval layers feeding enterprise AI agents, but does not
+      itself shape model behaviour (no prompt design, RAG
+      architecture, evals, or training). Moving, integrating, and
+      governing data for someone else's AI systems is ai-support.
+  responsibilities:
+  - Design, build, and maintain scalable data pipelines, connectors, and retrieval
+    layers enabling secure access to structured and unstructured enterprise data
+  - Integrate data across enterprise platforms including ERP, Salesforce, SharePoint,
+    Teams, Outlook, and Palantir Foundry
+  - Develop and maintain data models supporting commercial and operational information
+    such as quotes, BOMs, pricing, contracts, and customer history
+  - Build data ingestion, transformation, and retrieval workflows using Python, SQL,
+    REST APIs, Spark or Polars
+  - Implement data quality, metadata, lineage, security, access controls, and refresh
+    processes for governed enterprise data
+  - Develop governed retrieval capabilities for AI agents and enterprise applications,
+    including unstructured document processing
+  - Collaborate with AI, application, data architecture, and business teams on production-ready
+    data solutions including controlled write-back
+  use_cases:
+  - Governed data foundation powering enterprise AI agents and analytics
+  - Secure retrieval of structured and unstructured enterprise data for intelligent
+    business applications
+  - Integration of commercial and operational data such as RFQs, quotes, BOMs, pricing,
+    and contracts
+  - Governed enterprise information access with data quality, lineage, and access
+    controls
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: [Spark, Polars, Data Pipelines, Data Modeling, Data Governance]
+    cloud: []
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: [Salesforce, Palantir Foundry, ERP, Microsoft 365]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12426738'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:34:23.202375'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

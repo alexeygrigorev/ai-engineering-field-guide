@@ -1,0 +1,57 @@
+company:
+  name: CSI
+  stage: null
+  focus: Financial technology services for banks
+position:
+  title: AI Engineer II
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agent frameworks, prompt
+      execution patterns, evaluation workflows for
+      prompts/agents/AI outputs, and RAG-style AI platform
+      components, directly shaping LLM behavior and quality. No
+      classical-ML-only focus, so ai-first.
+  responsibilities:
+  - Design, build, test, and maintain AI platform components, services, connectors,
+    and internal tools including the AI Harness
+  - Implement model routing, prompt execution patterns, API integrations, and reusable
+    utilities aligned to platform standards
+  - Develop reusable agents, skills, workflow components, and connectors usable across
+    engineering teams
+  - Build and maintain evaluation workflows, automated tests, and quality benchmarks
+    for prompts, agents, and AI-generated outputs
+  - Support versioning, release management, and lifecycle management for prompts,
+    agents, and AI components
+  - Embed security and governance controls such as logging, access control, and data
+    classification into AI workflows
+  - Support production operations for AI-enabled services including troubleshooting,
+    monitoring, and on-call incident response
+  - Partner with engineering teams to identify AI-enabled workflow improvements and
+    provide onboarding and technical guidance
+  use_cases:
+  - AI-assisted software delivery workflows for internal engineering teams
+  - Reusable agent frameworks and connectors for AI-assisted SDLC use cases
+  - Evaluation and testing of prompts, agents, tools, and AI-generated outputs
+  - Secure and governed AI-enabled services in a financial services environment
+  - Developer workflow tools and golden-path patterns for AI adoption
+  skills:
+    genai: [Prompt Engineering, RAG, AI Agents, Agent Frameworks, LLMs]
+    ml: []
+    web: [APIs, REST APIs]
+    databases: []
+    data: []
+    cloud: [Cloud Applications]
+    ops: [LLMOps, Model Evaluation, Automated Testing]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13701770'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:53:33.458717'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

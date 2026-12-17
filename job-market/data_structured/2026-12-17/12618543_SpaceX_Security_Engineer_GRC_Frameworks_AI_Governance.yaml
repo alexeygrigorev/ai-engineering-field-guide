@@ -1,0 +1,58 @@
+company:
+  name: SpaceX
+  stage: null
+  focus: Aerospace company building AI Super Intelligence stack
+position:
+  title: Security Engineer, GRC Frameworks & AI Governance
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a GRC/compliance engineering role: the person
+      audits, maps controls, and builds compliance automation for
+      AI systems, but does not shape model behavior through
+      prompts, retrieval, training, or evals. Governance and
+      oversight of AI systems without building evals/guardrails
+      themselves is ai-support.
+  responsibilities:
+  - Execute security compliance implementation and audits across SOC 2, NIST CSF,
+    NIST SP 800-53, ISO 27001, ISO 42001, and the EU AI Act
+  - Build Compliance-as-Code capabilities including policy-as-code, automated control
+    validation, and continuous evidence pipelines
+  - Operate and extend GRC platforms such as Vanta as the system of record for controls
+    and audit readiness
+  - Partner with engineering to embed compliance requirements early in design reviews
+  - Develop and maintain corporate policies, standards, and procedures for governance
+    and AI management posture
+  - Identify and assess risks related to AI/ML operations, cybersecurity, data privacy,
+    and cloud deployments
+  - Lead risk assessments for new products, model deployments, and architectural changes
+  - Own relationships with external auditors, assessors, and regulators
+  use_cases:
+  - Security and AI compliance audits across enterprise, commercial, and public-sector
+    environments
+  - Continuous compliance automation for cloud and AI/ML deployments
+  - Risk assessment and governance of AI systems including model deployments and agentic/conversational
+    surfaces
+  - Audit readiness and external auditor coordination for frameworks like SOC 2, ISO,
+    and EU AI Act
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure, IAM]
+    ops: [CI/CD, Monitoring]
+    languages: []
+    domains: []
+    other: [SOC 2, NIST CSF, NIST SP 800-53, ISO 27001, ISO 42001, EU AI Act, NIST
+        AI RMF, Vanta, Drata, Compliance-as-Code, SOX, ITGC, HIPAA Compliance, FedRAMP,
+      CMMC, GDPR, CCPA, CISSP, Encryption]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12618543'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:42:03.927264'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Data Platform Engineer with AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      Beyond core data engineering, the role explicitly designs
+      and develops AI Agents, configures MCP servers, designs MCP-
+      compatible tool interfaces, and applies RAG with vector
+      databases to ground agents in enterprise data. Designing
+      agent flows and retrieval is shaping LLM behavior, so ai-
+      first.
+  responsibilities:
+  - Design, develop, and optimize scalable ETL/ELT data pipelines using Python and
+    Starburst
+  - Transform complex raw data into high-quality, analytics-ready datasets and actionable
+    data models for reporting and BI
+  - Build and maintain robust data solutions ensuring integrity, scalability, performance,
+    and security across enterprise data platforms
+  - Implement Lakehouse architectures using Delta Lake, Apache Iceberg, or Apache
+    Hudi
+  - Design and integrate AI Agents into data engineering workflows, including MCP
+    servers exposing data tools to LLM-powered agents
+  - Apply RAG and vector databases to ground agents in enterprise data
+  - Collaborate with data architects, business stakeholders, and cross-functional
+    technology teams on end-to-end data solutions
+  use_cases:
+  - Enterprise reporting and business intelligence
+  - Advanced analytics on analytics-ready datasets
+  - LLM-powered agents autonomously querying, transforming, and validating enterprise
+    data
+  - Grounding AI agents in enterprise data via RAG and vector databases
+  - Natural language querying, automated schema inference, and intelligent data cataloging
+  skills:
+    genai: [AI Agents, MCP, LLMs, RAG, Gemini, Llama]
+    ml: []
+    web: []
+    databases: [Snowflake, MongoDB, Oracle, Relational Databases, Pinecone, Weaviate,
+      ChromaDB]
+    data: [ETL, Starburst, Databricks, Trino, Delta Lake, Apache Iceberg, Apache Hudi,
+      Data Quality, Data Lineage, Data Modeling, Spark, Hadoop, Airflow, Ab Initio,
+      Talend, Flink]
+    cloud: []
+    ops: []
+    languages: [Python, Java, PL/SQL, SQL, Bash]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13330477'
+  location: Pune, IND
+  extracted_at: '2026-12-17T18:00:40.255287'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

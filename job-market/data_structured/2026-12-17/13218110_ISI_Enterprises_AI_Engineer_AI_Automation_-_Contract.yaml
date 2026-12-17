@@ -1,0 +1,54 @@
+company:
+  name: ISI Enterprises
+  stage: null
+  focus: Security and compliance services for federal government
+position:
+  title: AI Engineer (AI & Automation) - Contract
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and ships LLM-powered applications, designs
+      agents with tool/function calling, RAG, prompt and context
+      design, and builds LLM evaluations that gate releases -
+      directly shaping model behavior, so ai-first. It also
+      deploys on AWS, but the core work shapes LLM outputs.
+  responsibilities:
+  - Build and ship LLM-powered applications including AI agents, tool/function calling,
+    structured outputs, RAG, and prompt/context design
+  - Build evaluation harnesses with regression sets and accuracy metrics and use them
+    to gate releases
+  - Implement tracing, logging, and cost monitoring for AI workflows in production
+  - Embed secure practices into AI workflows including least-privilege access, human-in-the-loop
+    controls, audit logging, and data classification
+  - Support CMMC, NIST SP 800-171, and related compliance obligations and apply AI
+    governance controls
+  - Deploy and operate AI services in AWS including AWS GovCloud using Terraform and
+    CI/CD
+  - Work with business unit stakeholders to scope MVPs and demonstrate weekly progress
+  - Contribute via pull requests, code reviews, and documentation for knowledge transfer
+  use_cases:
+  - Document extraction and form-filling automation
+  - Workflow automation for business operations
+  - Enterprise LLM-powered applications in regulated environments
+  - Secure AI workflows handling CUI and controlled information for government clients
+  skills:
+    genai: [LLMs, AI Agents, Function Calling, Structured Outputs, RAG, Prompt Engineering,
+      LLM Evaluation, Context Engineering, Claude Code, Codex, Generative AI]
+    ml: []
+    web: [REST APIs]
+    databases: [Vector Databases, pgvector, OpenSearch, Pinecone]
+    data: []
+    cloud: [AWS, AWS Bedrock, AWS GovCloud]
+    ops: [Git, CI/CD, Terraform, Docker, Kubernetes, Observability]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [NIST SP 800-171, CMMC]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13218110'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:47.298638'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

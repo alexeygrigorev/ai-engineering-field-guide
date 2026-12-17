@@ -1,0 +1,58 @@
+company:
+  name: Fireworks AI
+  stage: Series D
+  focus: Platform for building, training, and serving AI models
+position:
+  title: AI Field Engineer, EMEA
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds fine-tuning pipelines (SFT, DPO, RFT),
+      designs evaluation frameworks, chooses quantization configs
+      and model families, and tunes model serving for output
+      quality with customers — that is shaping LLM behavior
+      directly, so it is ai-first. It is also a forward deployed
+      engineer role, which is explicitly ai-first.
+  responsibilities:
+  - Build end-to-end POCs and MVPs with customer engineering teams inside their codebases
+    and infrastructure
+  - Architect inference foundations and size deployments so customers can scale without
+    infrastructure bottlenecks
+  - Run load tests, establish latency/throughput/cost baselines, and tune deployments
+    to hit targets
+  - Deploy and validate model families on inference frameworks (vLLM, SGLang) with
+    optimal quantization and serving patterns
+  - Guide customers on model selection, fine-tuning strategy (SFT, DPO, RFT), and
+    evaluation methodology
+  - Build and run fine-tuning pipelines and production-quality evaluation frameworks
+    directly with customers
+  - Lead discovery conversations and own technical relationships from first engagement
+    through production deployment, on-site
+  - Feed recurring customer pain points and deployment patterns back into the product
+    roadmap
+  use_cases:
+  - Production GenAI deployments for enterprises and digital-native companies
+  - Inference serving and deployment scaling for GenAI product companies
+  - Fine-tuning and model strategy for customer-specific AI workloads
+  - Production-quality evaluation of model outputs
+  - GenAI proof-of-concepts taken to production scale
+  - Agentic systems and tool-use chains for AI-native applications
+  skills:
+    genai: [LLMs, Generative AI, Fine-Tuning, AI Agents]
+    ml: [Quantization]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP, Azure AI Foundry, AWS Bedrock, SageMaker, Vertex AI]
+    ops: [vLLM, SGLang, TensorRT, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12714180'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:42:59.963917'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

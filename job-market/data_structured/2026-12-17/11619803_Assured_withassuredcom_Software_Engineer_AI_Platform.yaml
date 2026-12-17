@@ -1,0 +1,54 @@
+company:
+  name: Assured (withassured.com)
+  stage: early-stage
+  focus: Healthcare provider credentialing and workflow automation
+position:
+  title: Software Engineer, AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role leads the design and deployment of LLM- and rules-
+      driven agents ("AI-powered digital workers") and evaluates
+      AI tools and frameworks, which is shaping agent/model
+      behaviour and output quality. Because LLM and agent
+      components are central to the platform, this is ai-first.
+  responsibilities:
+  - Design and evolve a modular architecture for configurable healthcare workflows
+    at scale
+  - Build a workflow orchestration engine for thousands of concurrent stateful tasks
+    (credentialing, verification, enrollment)
+  - Define integration frameworks connecting external systems such as web portals,
+    APIs, PDFs, and spreadsheets
+  - Drive reliability, auditability, and performance via observability, self-healing,
+    and fault-domain boundaries
+  - Lead design and deployment of LLM- and rules-driven AI digital workers that execute
+    operational workflows end-to-end
+  - Evaluate AI tools, frameworks, and third-party APIs for platform alignment and
+    data protection
+  - Engage with customers to understand operational challenges and iterate on solutions
+  - Provide technical mentorship to the engineering team
+  use_cases:
+  - Healthcare credentialing and verification
+  - Provider enrollment workflows
+  - Automation of operational workflows via AI digital workers
+  - Integration with external systems such as web portals, APIs, PDFs, and spreadsheets
+  - Accelerating patient access to providers
+  skills:
+    genai: [AI Agents, LLMs]
+    ml: [Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: [Cloud Architecture]
+    ops: [Distributed Systems, Observability]
+    languages: []
+    domains: []
+    other: [Workflow Orchestration]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11619803'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:25:59.527061'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

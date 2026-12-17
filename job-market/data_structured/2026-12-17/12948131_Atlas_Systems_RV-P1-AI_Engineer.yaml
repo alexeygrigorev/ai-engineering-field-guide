@@ -1,0 +1,49 @@
+company:
+  name: Atlas Systems
+  stage: null
+  focus: |-
+    Software solutions for GRC, healthcare, procurement, Oracle
+    consulting
+position:
+  title: RV-P1-AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships agentic systems end-to-end,
+      including prompting, context management, RAG, tool calling,
+      and agent workflows, plus evaluating model outputs — clear
+      LLM shaping. Customer-facing delivery of AI workflows.
+  responsibilities:
+  - Identify business workflows where AI can deliver measurable value
+  - Design AI solution architectures including data requirements, scope, success criteria,
+    and cost
+  - Build agents, APIs, integrations, and user interfaces from prototype to production
+  - Evaluate outputs, handle failures, protect sensitive data, and manage accuracy,
+    latency, and cost
+  - Maintain cloud environments, containers, CI/CD pipelines, and production monitoring
+  - Communicate technical decisions to clients and teams and evaluate new tools
+  use_cases:
+  - Internal AI products for business workflow automation
+  - Agentic systems shipped to production for clients
+  - Document processing and information extraction from PDFs and websites
+  - RAG-based context management for AI applications
+  skills:
+    genai: [LLMs, Prompt Engineering, Embeddings, RAG, Function Calling, Agentic Workflows,
+      LangGraph, MCP, Claude Code, Cursor]
+    ml: [Model Evaluation]
+    web: [APIs, React]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [Docker, CI/CD]
+    languages: [Python, SQL, TypeScript]
+    domains: []
+    other: [OCR, Multi-Tenant SaaS]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12948131'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:43:23.658170'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

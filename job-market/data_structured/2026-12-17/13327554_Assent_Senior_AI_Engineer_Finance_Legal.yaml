@@ -1,0 +1,66 @@
+company:
+  name: Assent
+  stage: null
+  focus: |-
+    Supply chain compliance and product intelligence platform
+    for manufacturers
+position:
+  title: Senior AI Engineer, Finance & Legal
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds production agentic AI systems
+      (tool calling, orchestration, memory/context, prompts, RAG-
+      style grounded retrieval, agent evals) for Finance and
+      Legal, directly shaping LLM behavior. This is squarely ai-
+      first.
+  responsibilities:
+  - Design and build production agent systems with tool calling, sub-agent orchestration,
+    memory and context management, and multi-step reasoning workflows for Finance
+    and Accounting processes
+  - Partner directly with CFO organization stakeholders (FP&A, Accounting, Legal)
+    to scope use cases and co-design solutions
+  - Take prototypes from proof-of-concept to production as governed services with
+    authentication, logging, monitoring and documentation
+  - Ground solutions in trusted Finance data from Snowflake and operational systems
+    such as Salesforce, NetSuite, UKG and enterprise planning platforms
+  - Build and maintain tested SQL and Python pipelines, semantic models and integrations
+    for forecasting, reporting, reconciliation, analytics and AI use cases
+  - Evaluate every shipped agent with golden datasets, CI regression suites and metrics
+    for task success, faithfulness, hallucination rate, latency, reliability and cost
+  - Design Finance controls including data lineage, role-based access, agent identity,
+    approval gates before ledger posting, audit trails and human review
+  - Build agents for Legal workflows such as contract review, NDA triage and obligations
+    tracking, grounded in document retrieval and routed to attorney review
+  - Contribute reusable patterns to the governed catalog and extend solutions to Legal
+    and other CFO functions
+  use_cases:
+  - Agentic automation of recurring Finance and Accounting processes such as close,
+    reconciliation and planning
+  - Contract review, NDA triage and obligations tracking for Legal, grounded in document
+    retrieval
+  - Financial forecasting, reporting and analytics on governed Finance data
+  - AI-assisted dashboards and prototypes converted into production Finance applications
+  - Data products and semantic models supporting FP&A workflows like revenue, budgeting
+    and variance analysis
+  skills:
+    genai: [Agentic Workflows, Function Calling, AI Agents, Multi-Agent Systems, Prompt
+        Engineering, LLMs, Fine-Tuning, RAG, LLM Evaluation, Custom GPTs, Claude Code,
+      GitHub Copilot]
+    ml: []
+    web: [FastAPI, APIs]
+    databases: [Snowflake]
+    data: [Data Pipelines, Data Modeling, Data Lineage]
+    cloud: [AWS, Containers, Serverless, Identity and Secrets Management]
+    ops: [Git, CI/CD, Automated Testing]
+    languages: [Python, SQL, JavaScript, HTML]
+    domains: []
+    other: [Salesforce, NetSuite, UKG, ERP, HRIS, BI Tools, FP&A]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13327554'
+  location: Pune, IND
+  extracted_at: '2026-12-17T18:00:09.676705'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

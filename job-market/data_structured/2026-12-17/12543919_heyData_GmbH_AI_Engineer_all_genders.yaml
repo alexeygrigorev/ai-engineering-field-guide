@@ -1,0 +1,57 @@
+company:
+  name: heyData GmbH
+  stage: null
+  focus: Compliance platform for SMBs (ISO 27001, NIS2, GDPR)
+position:
+  title: AI Engineer (all genders)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements LLM features with RAG
+      pipelines, prompt engineering, fine-tuning, agents, and
+      monitors/evaluates model output quality, so they clearly
+      shape model behaviour. LLM/agent components are central,
+      making it ai-first.
+  responsibilities:
+  - Identify manual compliance workflows that AI can automate and define AI feature
+    specs
+  - Design and implement AI features on foundation models with RAG, prompt engineering,
+    and fine-tuning where justified
+  - Expose AI services as RESTful APIs for the NestJS/VueJS application on AWS EKS
+  - Build data ingestion and transformation pipelines feeding AI systems in line with
+    GDPR
+  - Integrate AI agents and multi-step workflows using frameworks like LangChain or
+    LlamaIndex
+  - 'Own the full AI lifecycle: development, deployment, monitoring, and retraining'
+  - Set up CI/CD pipelines for AI models and monitor model quality in production
+  - Design and run AI/ML experiments and communicate findings to non-technical stakeholders
+  use_cases:
+  - Automating manual compliance workflows (ISO 27001, NIS2, GDPR)
+  - Audit-ready compliance guidance for SMBs
+  - AI-powered features for customer-facing compliance platform
+  - RAG over internal and customer compliance data
+  - AI agents for multi-step compliance tasks
+  skills:
+    genai: [OpenAI API, Anthropic API, Mistral, RAG, Prompt Engineering, Fine-Tuning,
+      AI Agents, Agentic Workflows, LangChain, LlamaIndex, Embeddings, Claude Code,
+      Codex, LLMs]
+    ml: [Model Evaluation]
+    web: [REST APIs, NestJS, Vue, Microservices]
+    databases: [Vector Databases, Pinecone, Weaviate, pgvector]
+    data: [Data Pipelines]
+    cloud: [AWS Bedrock, Vertex AI, AWS, EKS]
+    ops: [CI/CD, MLflow, Weights & Biases, Model Monitoring]
+    languages: [Python]
+    domains: []
+    other: [GDPR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12543919'
+  location: Berlin, DEU
+  locations:
+  - Berlin, DEU
+  - Munich, DEU
+  extracted_at: '2026-12-17T17:37:59.820040'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

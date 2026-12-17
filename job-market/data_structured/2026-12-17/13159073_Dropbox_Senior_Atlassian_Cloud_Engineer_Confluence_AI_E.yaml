@@ -1,0 +1,52 @@
+company:
+  name: Dropbox
+  stage: null
+  focus: Cloud storage and collaboration software
+position:
+  title: Senior Atlassian Cloud Engineer, Confluence & AI Enablement
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is an Atlassian/Confluence administration role: the
+      person owns platform architecture, governance, and
+      integrations, and merely partners with an Enterprise Context
+      Architect to prepare content for AI features like Rovo. They
+      do not themselves write prompts, design retrieval, or shape
+      model behaviour, so it is ai-support.
+  responsibilities:
+  - Own and evolve Confluence Cloud architecture, governance and platform standards
+  - Optimize space structures, templates, metadata and permissions to improve content
+    quality and discoverability
+  - Automate content review, ownership, cleanup, archival and reporting
+  - Partner with the Enterprise Context Architect to improve AI readiness and implement
+    Rovo and other AI capabilities
+  - Ensure security and access controls across knowledge and AI workflows
+  - Build integrations across Confluence, Jira, JSM and related enterprise platforms
+  - Guide stakeholders on scalable knowledge practices and contribute to the Atlassian
+    roadmap and reliability
+  use_cases:
+  - Enterprise knowledge management and governance in Confluence
+  - AI-powered enterprise search and knowledge retrieval
+  - AI assistants and intelligent agents over enterprise content
+  - Content lifecycle automation and knowledge platform reliability
+  skills:
+    genai: [RAG]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, JavaScript, Groovy]
+    domains: []
+    other: [Confluence Cloud, Atlassian, Jira Cloud, Jira Service Management, Loom,
+      Atlassian Rovo, Enterprise Search, Atlassian Certifications]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13159073'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:27.980218'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

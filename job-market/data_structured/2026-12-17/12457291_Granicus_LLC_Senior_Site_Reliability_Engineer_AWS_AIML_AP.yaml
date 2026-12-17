@@ -1,0 +1,60 @@
+company:
+  name: Granicus LLC
+  stage: null
+  focus: Government technology and digital civic engagement solutions
+position:
+  title: Senior Site Reliability Engineer (AWS, AI/ML, & APM)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a Site Reliability Engineer role focused on
+      infrastructure reliability, monitoring, incident response,
+      and automation. AI/ML appears only as infrastructure support
+      (model deployment, inference optimization, AWS Bedrock
+      integration, vector databases) — the person does not shape
+      model behavior through prompts, retrieval, training, or
+      evaluation. Serving and maintaining AI infrastructure that
+      others build is ai-support per the edge cases.
+  responsibilities:
+  - Provide on-call production support according to the team on-call roster
+  - Resolve tickets raised by customers and internal engineering/implementation teams,
+    including data corrections on database servers
+  - Monitor and maintain the health, performance, and availability of services, systems,
+    and infrastructure
+  - Develop and maintain automation scripts and tools to streamline operations
+  - Troubleshoot and resolve incidents, perform root cause analysis, and implement
+    long-term fixes
+  - Design and implement system improvements to enhance reliability, scalability,
+    and performance
+  - Collaborate with software engineers on application requirements, architecture,
+    and deployment/release processes
+  - Create and maintain documentation, assist with capacity planning, and implement
+    security best practices
+  use_cases:
+  - Reliable hosting and monitoring of government digital services used by millions
+    of citizen subscribers
+  - Supporting AI/ML infrastructure including model deployment and inference on AWS
+    Bedrock
+  - Automating operational processes to reduce manual intervention in production systems
+  - Centralized logging and observability for incident detection and root cause analysis
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: [Vector Databases, Elasticsearch]
+    data: []
+    cloud: [AWS Bedrock, AWS, Azure, GCP]
+    ops: [Model Deployment, Inference Optimization, Linux, LLMOps, SageMaker, ELK
+        Stack, Observability, Ansible, Chef, Puppet]
+    languages: [Python, Bash, Ruby, Go, Java, C++]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12457291'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:40.227525'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

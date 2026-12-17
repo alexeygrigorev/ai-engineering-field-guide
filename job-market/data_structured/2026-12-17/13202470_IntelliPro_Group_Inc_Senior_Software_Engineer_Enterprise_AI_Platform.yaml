@@ -1,0 +1,50 @@
+company:
+  name: IntelliPro Group Inc.
+  stage: null
+  focus: Global talent acquisition and HR solutions
+position:
+  title: Senior Software Engineer, Enterprise AI Platform
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds enterprise platform infrastructure (RBAC,
+      billing, multi-tenant backend, React frontend) and merely
+      uses AI coding assistants (Claude Code, Codex, Cursor) as a
+      tool to write code faster. No shaping of model behaviour,
+      prompts, retrieval, or agent flows as the product, so it is
+      ai-support.
+  responsibilities:
+  - 'Design and build core enterprise primitives: organizations/workspaces, RBAC,
+    SSO/SAML, and audit logging'
+  - Build usage-based billing, invoicing, and payment infrastructure (e.g. Stripe)
+  - Harden platform security and reliability including access control, data isolation,
+    and compliance groundwork (e.g. SOC 2)
+  - Design scalable backend architectures and APIs supporting multi-tenant, team-based
+    usage
+  - Build frontend experiences (React/Next.js) for admin, billing, and workspace management
+  - Partner with founders, sales, and customers to turn deal-blocking requirements
+    into shipped features
+  - Make build-vs-buy infrastructure decisions and communicate trade-offs
+  - Define enterprise engineering practices as first hire and help shape the growing
+    team
+  use_cases: []
+  skills:
+    genai: [Claude Code, Codex, Cursor]
+    ml: []
+    web: [React, Next.js, REST APIs, Microservices, APIs]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Observability]
+    languages: [Python]
+    domains: []
+    other: [RBAC, SSO/SAML, Stripe, SOC 2]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13202470'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:23.525666'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

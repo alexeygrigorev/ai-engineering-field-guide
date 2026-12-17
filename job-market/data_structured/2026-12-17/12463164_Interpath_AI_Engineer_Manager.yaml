@@ -1,0 +1,55 @@
+company:
+  name: Interpath
+  stage: null
+  focus: |-
+    Advisory firm spanning deals, restructuring, and turnaround
+    services
+position:
+  title: AI Engineer | Manager
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM agents, copilots, RAG, tool-
+      calling, guardrails and evaluation, directly shaping model
+      behaviour. LLM/agent components are central, so ai-first.
+      Title says Manager, but responsibilities are hands-on
+      technical lead; no direct reports or hiring evidence besides
+      mentoring juniors, so not management.
+  responsibilities:
+  - Design and build LLM agents, tools, copilots and integrations including planning,
+    tool-calling, RAG, guardrails and evaluation
+  - Own delivery of priority use cases end-to-end from scope and prototype through
+    pilot, hardening and production
+  - Act as technical SME to business teams, translating problems into solutions and
+    de-risking delivery
+  - Integrate AI solutions with enterprise systems, data and MLOps, ensuring reliability,
+    security and cost-efficiency
+  - Set technical standards, mentor junior engineers, and contribute reusable accelerators
+    and patterns
+  - Partner with the PMO Lead and AI Support on delivery tracking and stakeholder
+    updates
+  use_cases:
+  - LLM agents, copilots and tools for business advisory teams
+  - Internal AI use cases taken from idea through pilot to production
+  - RAG-based retrieval over enterprise data
+  - Evaluation and monitoring of production AI applications
+  skills:
+    genai: [LangChain, LangGraph, Semantic Kernel, RAG, AI Agents, Guardrails, Azure
+        OpenAI, Anthropic API, LLM Evaluation, Generative AI]
+    ml: []
+    web: [FastAPI, React, Next.js]
+    databases: [Vector Databases, pgvector]
+    data: []
+    cloud: [AWS, Azure, GCP, Azure AI Search, Azure Functions]
+    ops: [Docker, GitHub, Azure DevOps, MLOps, LLMOps]
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12463164'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:36:24.671236'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

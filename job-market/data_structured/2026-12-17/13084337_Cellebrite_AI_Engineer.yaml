@@ -1,0 +1,50 @@
+company:
+  name: Cellebrite
+  stage: null
+  focus: Digital forensics and investigation software
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic workflows, RAG, evaluation
+      harnesses, and quality gates for LLM output — direct shaping
+      of model behavior. LLM/agent components are central, so ai-
+      first.
+  responsibilities:
+  - Build agentic workflows with tool use, RAG, investigation chat, and human-in-the-loop
+    flows
+  - Integrate LLMs, embeddings, vector search, PostgreSQL, and Temporal
+  - Run models locally on customer hardware with Ollama, vLLM, or llama.cpp
+  - Build evaluation harnesses and quality gates proving answers are correct and grounded
+  - Build backend services, APIs, and data ingestion and classification pipelines
+  - Protect evidence integrity and tenant data isolation
+  - Deliver features end to end, backend and frontend
+  - Package and support on-premise and air-gapped installs
+  use_cases:
+  - AI-powered digital investigations platform for intelligence teams
+  - Content classification and evidence connection from large data volumes
+  - Investigation chat with AI agents
+  - Lawful digital evidence access, analysis, and sharing
+  - On-premise, air-gapped, and cloud deployments for law enforcement and intelligence
+  skills:
+    genai: [Agentic Workflows, RAG, LLMs, Embeddings, AI Agents, Function Calling,
+      LLM Evaluation, Claude Code]
+    ml: [OCR, Speech-to-Text, Multimodal AI]
+    web: [APIs]
+    databases: [PostgreSQL, Vector Search]
+    data: [Data Pipelines]
+    cloud: [Cloud]
+    ops: [vLLM, Ollama, Docker, Linux, Kubernetes, CI/CD]
+    languages: [Python, C#, .NET, TypeScript, Java, Go]
+    domains: [Computer Vision]
+    other: [Temporal]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13084337'
+  location: New York, USA
+  remote: true
+  extracted_at: '2026-12-17T17:57:56.664074'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

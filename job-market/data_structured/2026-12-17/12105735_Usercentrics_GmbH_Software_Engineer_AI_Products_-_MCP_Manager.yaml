@@ -1,0 +1,55 @@
+company:
+  name: Usercentrics GmbH
+  stage: null
+  focus: Consent management and AI governance software
+position:
+  title: Software Engineer, AI Products - MCP Manager
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds full-stack features for a
+      governance/management platform (gateway config, access
+      policies, audit logging) around MCP and AI agents. The
+      engineer does not shape any model's behavior — no prompt
+      design, retrieval, evals, or training. Claude Code and AI
+      assistants are tools used to write code, which is ai-
+      support.
+  responsibilities:
+  - Design, build, and ship full-stack features across Vue.js front end and Python/Django
+    and TypeScript back end
+  - Turn product specs and designs into working software, raising tradeoffs early
+    with product and design
+  - Design clear APIs and data models for other engineers to understand and extend
+  - Write automated tests and keep the test suite fast and reliable
+  - Review teammates' pull requests and respond to feedback constructively
+  - Investigate and fix bugs escalated from customers across front end, back end,
+    and infrastructure
+  - Use Claude Code and other AI coding assistants daily to plan, write, test, and
+    review code
+  - Build understanding of MCP and how enterprises connect AI agents to business systems
+  use_cases:
+  - Governance and management platform for Model Context Protocol (MCP) connections
+  - Visibility, security, and control over what AI agents can access in enterprises
+  - Gateway configuration, identity and access policies, and audit logging for AI
+    agent connections
+  - Connecting AI agents to business systems like Salesforce, Confluence, Slack, and
+    GitHub
+  skills:
+    genai: [Claude Code]
+    ml: []
+    web: [Vue.js, Django, APIs]
+    databases: [Relational Databases, SQL]
+    data: []
+    cloud: [GCP]
+    ops: []
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Model Context Protocol]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12105735'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:26:46.627623'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

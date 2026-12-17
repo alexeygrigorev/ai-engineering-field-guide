@@ -1,0 +1,54 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Global cloud, software, and AI technology company
+position:
+  title: Sr Digital Solution Engineer - Cloud & AI Data
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a technical pre-sales solution engineer role focused
+      on database and analytics architectures on Azure. The person
+      demos and designs cloud data solutions but never shapes
+      model behavior (no prompts, RAG design, training, or evals),
+      so it is ai-support. AI is contextual (agentic AI
+      exploration), not the deliverable.
+  responsibilities:
+  - Lead Databases & Analytics customer engagements
+  - Drive technical sales with decision makers using demos and PoCs to influence solution
+    design and enable production deployments
+  - Run technical workshops with live demos, whiteboarding, architecture co-creation,
+    rapid prototyping, and pilots to resolve technical blockers
+  - Prove technical solutions and influence customer technical decisions for Azure
+    deployments
+  - Maintain deep expertise in Microsoft Fabric, OneLake, Azure Databricks, and Azure
+    Databases
+  - Deepen knowledge of on-prem EDW, Hadoop, and BI solutions
+  - Guide customers through secure, scalable database and analytics migration and
+    modernization
+  use_cases:
+  - Cloud database and analytics modernization for education customers
+  - Enterprise data warehouse and big data migration to Azure
+  - Secure, scalable database and analytics architectures on Azure
+  - Frontier AI and agentic AI data platform transformation
+  skills:
+    genai: [Agentic AI]
+    ml: []
+    web: []
+    databases: [Cosmos DB, PostgreSQL, SQL, BigQuery, Redshift, Snowflake, Data Warehouse,
+      DocumentDB, Teradata, Netezza, Oracle]
+    data: [Microsoft Fabric, Azure Databricks, ETL, Hadoop, Cloudera, Hortonworks]
+    cloud: [Azure, Azure Synapse]
+    ops: []
+    languages: []
+    domains: []
+    other: [Power BI, Exadata, Proof of Concept]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12111145'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:52.543779'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

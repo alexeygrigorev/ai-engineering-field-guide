@@ -1,0 +1,58 @@
+company:
+  name: Anblicks
+  stage: null
+  focus: Enterprise data and AI platform services
+position:
+  title: Sr AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains, deploys, and evaluates models, and also
+      explores and applies GenAI/LLM techniques including
+      embeddings and retrieval-augmented workflows, which is
+      direct model-behaviour shaping (RAG design). Since both LLM-
+      based and classical ML components are shaped, the role
+      classifies as ai-first.
+  responsibilities:
+  - Develop, train, and productionize ML models spanning supervised, unsupervised,
+    and deep-learning techniques
+  - Engineer features from curated data models and maintain reproducible training
+    and scoring pipelines
+  - Implement anomaly detection, classification/ranking, clustering, and behavioral-profiling
+    models
+  - Build model explainability and transparency (e.g., feature attribution) into the
+    delivery
+  - 'Contribute to MLOps practices: experiment tracking, model registry, versioning,
+    automated retraining, and drift/performance monitoring'
+  - Explore and apply generative AI / LLM techniques (e.g., embeddings, retrieval-augmented
+    workflows) where they add value
+  - Integrate model outputs into downstream views and applications
+  - Collaborate with data engineers and the onshore lead on feature availability and
+    model design decisions
+  use_cases:
+  - Anomaly detection in enterprise data
+  - Classification and ranking models
+  - Clustering and behavioral profiling
+  - Model explainability and transparency
+  - Retrieval-augmented workflows for value-add use cases
+  - Integrating ML outputs into downstream applications and analytics surfaces
+  skills:
+    genai: [Generative AI, LLMs, Embeddings, RAG]
+    ml: [Machine Learning, Model Training, Feature Engineering, Anomaly Detection,
+      XGBoost, LightGBM, Deep Learning, SHAP, Model Evaluation, Snowpark ML]
+    web: []
+    databases: [Snowflake]
+    data: []
+    cloud: []
+    ops: [MLOps, Model Deployment, Model Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: [Code Review, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13333980'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:50:28.614522'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

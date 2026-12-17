@@ -1,0 +1,56 @@
+company:
+  name: Ki Insurance
+  stage: null
+  focus: Algorithmic insurance marketplace carrier
+position:
+  title: Senior Application Security Engineer (AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds guardrails, allowlists, telemetry, and safe-
+      by-default configurations for agentic LLM integrations and
+      developer AI tooling directly, which counts as shaping model
+      behaviour per the guardrails exception. The targets are
+      LLM/agentic systems (prompt injection mitigation, OWASP Top
+      10 for LLM Applications), so it is ai-first.
+  responsibilities:
+  - Advise engineering and product teams on securing AI-powered applications aligned
+    with OWASP ASVS and the OWASP Top 10 for LLM Applications
+  - Lead threat modelling for AI and agentic systems using STRIDE and AI-specific
+    frameworks during technical design
+  - Establish guardrails, allowlists, telemetry, and safe-by-default configurations
+    for developer AI tooling
+  - Manage security testing workflows in the SDLC, scanning for standard and AI-specific
+    risks such as prompt injection and data leakage
+  - Coordinate penetration tests, vulnerability triage, and cloud security posture
+    management across GCP and Azure
+  - Automate security tasks by contributing code to infrastructure and security tooling
+  - Facilitate the Security Champions network and deliver AI tooling safety training
+  - Mentor team members and lead technical security discussions across product groups
+  use_cases:
+  - Securing agentic LLM integrations in an insurance platform that quotes brokers
+    in seconds
+  - Protecting AI-powered applications against prompt injection and data leakage
+  - Securing developer AI tooling and coding harnesses across the SDLC
+  - Cloud security posture management across GCP and Azure for a digital insurance
+    carrier
+  skills:
+    genai: [Guardrails, LLMs, AI Agents, Agentic Workflows, Prompt Injection]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [GCP, Azure, AWS]
+    ops: [Kubernetes, Docker, CI/CD, GitHub Actions]
+    languages: [Python, TypeScript, Kotlin, Terraform]
+    domains: []
+    other: [Threat Modelling, OWASP ASVS, STRIDE, SAST, DAST, SCA, Penetration Testing,
+      Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11894250'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:26:34.059148'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,60 @@
+company:
+  name: Shield
+  stage: null
+  focus: |-
+    Defense deep-tech company building autonomous aircraft and
+    AI systems
+position:
+  title: Staff Engineer, AI Governance & Operations
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds evaluation pipelines, benchmarks, CI-gated
+      regression suites, and LLM-as-judge harnesses, and designs
+      controls/policy enforcement for LLM tools and agents -
+      directly shaping model output quality and LLM system
+      behavior, so it is ai-first. It is not merely operating
+      models others built.
+  responsibilities:
+  - 'Build the data and control plane for enterprise AI: telemetry capture, policy
+    enforcement, and proactive controls across AI tools and agents'
+  - 'Design, implement, and tune AI observability: tracing, logging, and alerting
+    for traceability, auditability, and compliance'
+  - 'Lead evaluation pipelines: own benchmarks, regression suites, and CI-gated evaluation
+    for model and workflow changes'
+  - Own integrations, data access paths, secrets, and least-privilege access reviews
+  - 'Drive production change safely: model swaps, policy updates, and rollout plans'
+  - 'Build the AI inventory: risk-tiered intake triage and registry system of record'
+  - Solve hard governance problems such as agent identity, delegated authority, and
+    proving compliance from telemetry in commercial and export-controlled environments
+  - Build and support the internal AI apps ecosystem and provide technical direction
+    and mentorship
+  use_cases:
+  - AI governance control plane for enterprise AI tools and agents
+  - Telemetry, tracing, and auditability for compliance of AI workloads
+  - CI-gated model and workflow evaluation with benchmarks and regression suites
+  - AI policy enforcement and production change management (model swaps, rollouts)
+  - Agent identity and delegated authority governance in commercial and export-controlled
+    environments
+  skills:
+    genai: [LLMs, AI Agents, LLM Evaluation, Guardrails]
+    ml: [Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Infrastructure as Code, CI/CD, Monitoring, Observability, DevOps, Model
+        Deployment]
+    languages: []
+    domains: []
+    other: [NIST AI RMF, ISO/IEC 42001, OWASP Top 10 for LLM Applications, MITRE ATLAS,
+      Red Teaming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13572156'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:53:46.540572'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Fireworks AI
+  stage: Series D
+  focus: GenAI platform for building, training, and serving AI models
+position:
+  title: AI Field Engineer - Enterprise
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      This is a Forward Deployed Engineer role that guides model
+      selection, builds fine-tuning pipelines (SFT/DPO/RFT), and
+      designs evaluation frameworks directly — all shaping LLM
+      behaviour and output quality. Step 2: LLM targets involved,
+      so ai-first.
+  responsibilities:
+  - Build end-to-end POCs and MVPs inside customer codebases and infrastructure
+  - Architect and size inference deployments for customers whose products are built
+    on GenAI
+  - Run load tests and tune deployments for latency, throughput, and cost targets
+  - Deploy and validate model families on inference frameworks with optimal quantization
+    and serving configurations
+  - Guide customers on model selection, fine-tuning strategy (SFT, DPO, RFT), and
+    evaluation methodology
+  - Build and run fine-tuning pipelines with customers
+  - Design and implement production-quality evaluation frameworks
+  - Lead discovery conversations, manage executive relationships, and feed field signals
+    back into the product roadmap
+  use_cases:
+  - Production inference infrastructure for GenAI-native customer products
+  - Enterprise POC-to-production deployments of fine-tuned models
+  - Latency, throughput, and cost optimization of model serving at scale
+  - Model selection, fine-tuning, and evaluation strategy for enterprise customers
+  - Integrating agentic systems and tool-use chains into customer offerings
+  skills:
+    genai: [Fine-Tuning, LLMs, Generative AI, LLM Evaluation, AI Agents, Agentic Workflows]
+    ml: [Fine-Tuning]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP, Azure AI Foundry, AWS Bedrock, SageMaker, Vertex AI]
+    ops: [vLLM, SGLang, TensorRT-LLM, Quantization, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12714116'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:35.864956'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

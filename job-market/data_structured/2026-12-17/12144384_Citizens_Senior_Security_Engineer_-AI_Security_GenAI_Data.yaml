@@ -1,0 +1,64 @@
+company:
+  name: Citizens
+  stage: null
+  focus: Retail and commercial banking financial services
+position:
+  title: Senior Security Engineer -AI Security & GenAI Data Protection
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This role configures and operates a security gateway that
+      monitors, filters, and blocks AI traffic (prompts, uploads,
+      browser traffic) to prevent data loss. The engineer does not
+      shape any model's behavior via prompts, retrieval, or
+      training; they enforce security policies on AI usage, which
+      is governance and control plumbing, not model shaping.
+  responsibilities:
+  - Engineer, configure, and support AI Gateway capabilities across evaluation, proof
+    of concept, deployment, policy tuning, and operational support
+  - Support phased implementation of AI security controls from monitoring to warn/coach
+    to targeted blocking informed by AI traffic and risk metrics
+  - Develop and tune controls for GenAI prompts, file uploads, browser traffic, embedded
+    copilots, sanctioned AI platforms, and unsanctioned AI applications
+  - Implement inline remediation capabilities including redaction, quarantine, user
+    coaching, warning, and blocking
+  - Assess security risks associated with AI agents, MCP, non-human identities, third-party
+    integrations, APIs, and emerging AI access patterns
+  - Integrate AI Gateway telemetry and security events with SIEM, SOAR, ITSM, identity
+    platforms, and data protection solutions
+  - Develop and maintain AI security policies, detection logic, enforcement rules,
+    and technical operating procedures
+  - Monitor and improve control effectiveness through coverage, policy accuracy, false
+    positive/negative trends, and user experience metrics
+  use_cases:
+  - Data loss prevention for GenAI usage across prompts, file uploads, and browser
+    traffic
+  - Monitoring and controlling sanctioned and unsanctioned AI applications in the
+    enterprise
+  - Inline remediation of sensitive data exposure via redaction, quarantine, coaching,
+    and blocking
+  - Securing AI agents, MCP integrations, and non-human identities
+  - AI security telemetry integration with SIEM, SOAR, and ITSM for detection and
+    response
+  - Risk, audit, and regulatory readiness for secure AI adoption in a regulated bank
+  skills:
+    genai: [MCP, AI Agents]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, PowerShell]
+    domains: []
+    other: [SIEM, SOAR, ITSM, DLP, SSE, SASE, CASB, IAM, OAuth, OIDC, AI Gateway,
+      GenAI Security, AISecOps, Cyera Omni, Netskope AI Security, DSPM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12144384'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:28:04.463259'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

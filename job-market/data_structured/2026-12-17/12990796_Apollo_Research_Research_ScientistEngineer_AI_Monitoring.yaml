@@ -1,0 +1,57 @@
+company:
+  name: Apollo Research
+  stage: null
+  focus: AI safety research and coding agent security monitoring
+position:
+  title: Research Scientist/Engineer, AI Monitoring
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model behaviour and output quality:
+      designing and fine-tuning LLM monitors, building evaluation
+      frameworks, red-teaming LLMs/agents and feeding adversarial
+      findings back into monitor design. These are LLM/agent
+      targets, so ai-first.
+  responsibilities:
+  - Red-team monitoring systems at frontier AI labs and internally, including threat
+    modelling of rogue internal deployments
+  - 'Design and build control settings: realistic software environments with hidden
+    harmful side tasks for testing monitors'
+  - Build automated red-teaming pipelines that generate and run attacks at scale
+  - Design and implement control protocols and test them on production systems
+  - Build and maintain evaluation frameworks and datasets to train and test monitors
+  - Fine-tune open-source models to create efficient monitors for high-volume production
+  - Design and build agentic monitoring systems that autonomously investigate logs
+    for failure modes
+  - Incorporate adversarial red-teaming findings into monitor design, closing the
+    attack-defense loop
+  use_cases:
+  - Monitoring coding agents for harmful, deceptive, or unauthorized actions in real
+    deployments
+  - Red-teaming frontier AI monitoring systems and control protocols
+  - Detecting security vulnerabilities introduced by coding agents, e.g. leaked credentials
+    or insecure API calls
+  - Threat modelling of rogue internal agent deployments at frontier AI labs
+  - Agentic log investigation to identify known and novel agent failure modes
+  skills:
+    genai: [AI Agents, Agentic Workflows, LLM Evaluation, Guardrails]
+    ml: [Fine-Tuning, Model Evaluation, Hugging Face]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Red-Teaming, Threat Modelling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12990796'
+  location: San Francisco, USA
+  locations:
+  - San Francisco, USA
+  - London, GBR
+  extracted_at: '2026-12-17T17:46:18.559126'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

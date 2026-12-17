@@ -1,0 +1,75 @@
+company:
+  name: Zensar Technologies
+  stage: null
+  focus: Digital solutions and experience engineering for enterprises
+position:
+  title: Senior Full Stack Generative AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM/agent behavior: designing
+      Copilot Studio agents (instructions, topics, generative
+      orchestration), building RAG pipelines (chunking,
+      embeddings, retrieval), prompt engineering, MCP
+      servers/clients, agent orchestration with
+      LangGraph/LangChain, and building LLM evals and guardrails.
+      LLM/agent components are central, so it's ai-first.
+  responsibilities:
+  - Design, build, test, deploy and maintain enterprise Microsoft Copilot Studio agents
+    including instructions, topics, variables, knowledge sources, actions and generative
+    orchestration
+  - Build intelligent workflows integrating Copilot Studio with Power Automate, SharePoint,
+    Microsoft 365, REST APIs and enterprise systems
+  - Develop full stack AI-enabled web applications using React, Next.js, TypeScript/JavaScript,
+    Streamlit, FastAPI, Node.js and REST/GraphQL APIs
+  - Design and implement RAG solutions including document ingestion, chunking, embedding,
+    indexing and retrieval pipelines with semantic and hybrid search
+  - Develop agentic applications using LangGraph and LangChain, including MCP servers/clients,
+    tool contracts and multi-agent collaboration patterns
+  - Apply Specification-Driven Development to translate requirements into version-controlled
+    specifications covering agent behavior, prompt contracts, API schemas and evaluation
+    criteria
+  - Build automated evaluation frameworks for agents and GenAI applications covering
+    groundedness, retrieval quality, hallucination risk, latency, token usage and
+    cost
+  - Implement security, identity and observability controls including Entra ID authentication,
+    OAuth, RBAC, CI/CD pipelines and LLMOps monitoring
+  use_cases:
+  - Enterprise Copilot Studio agents for business tasks in Teams and Microsoft 365
+  - Conversational analytics and intelligent enterprise search grounded in trusted
+    information
+  - AI-assisted decision and workflow applications with human-in-the-loop controls
+  - Multi-agent collaboration for enterprise task completion
+  - Retrieval-Augmented Generation over governed enterprise data sources
+  - Agent integration with Snowflake, SharePoint, Microsoft 365, Power BI and Salesforce
+  skills:
+    genai: [Copilot Studio, Prompt Engineering, RAG, LLMs, Structured Outputs, Function
+        Calling, MCP, LangGraph, LangChain, Agentic Workflows, Azure OpenAI, AWS Bedrock,
+      Copilot Studio Agents, Multi-Agent Systems, Conversational AI, Generative AI]
+    ml: [Embeddings, Hugging Face]
+    web: [React, Next.js, TypeScript, JavaScript, Streamlit, FastAPI, Flask, Node.js,
+      REST APIs, GraphQL, MUI, Vite]
+    databases: [pgvector, Weaviate, ChromaDB, Snowflake, PostgreSQL, MongoDB, Neo4j,
+      Vector Search]
+    data: []
+    cloud: [Azure, Microsoft Foundry, AWS]
+    ops: [CI/CD, GitHub Actions, GitLab CI, Docker, Kubernetes, ECS, Terraform, MLflow,
+      Langfuse, OpenTelemetry, Prometheus, LLMOps, Model Evaluation, Git]
+    languages: [Python]
+    domains: []
+    other: [Power Automate, SharePoint, Microsoft 365, Microsoft Graph API, Power
+        BI, Microsoft Fabric, Microsoft Entra ID, OAuth 2.0, MSAL, RBAC, Snowflake
+        Cortex, Specification-Driven Development, Agile, Responsible AI, Microsoft
+        Teams, Salesforce]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12803702'
+  location: IND
+  locations:
+  - IND
+  - Pune, IND
+  remote: true
+  extracted_at: '2026-12-17T17:54:28.407332'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

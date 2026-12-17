@@ -1,0 +1,62 @@
+company:
+  name: Saarthee
+  stage: null
+  focus: Global strategy, analytics, technology and AI consulting
+position:
+  title: Cloud AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds GenAI/Agentic AI solutions: RAG
+      architectures, AI agents, prompt engineering, tool calling,
+      MCP servers, and LLM guardrails/evaluation, all of which
+      directly shape model behavior. LLMs and agents are
+      explicitly involved, so it is ai-first.
+  responsibilities:
+  - Design, develop, and deploy production-grade GenAI and Agentic AI solutions using
+    managed LLM services such as Amazon Bedrock and Azure OpenAI
+  - Design and implement RAG architectures including document ingestion, chunking,
+    embeddings, vector stores, semantic retrieval, reranking, and context management
+  - Build, configure, integrate, and troubleshoot MCP servers/tools for AI models
+    and agents to interact with enterprise systems
+  - Develop AI agents and agentic workflows using Amazon Bedrock Agents, AgentCore,
+    LangChain, or LlamaIndex
+  - Implement production-ready prompt engineering and AI guardrails including output
+    validation, hallucination mitigation, and content filtering
+  - Evaluate and optimize LLM applications for accuracy, latency, scalability, reliability,
+    cost, and response quality
+  - Develop scalable Python AI applications including AWS Lambda handlers, boto3 integrations,
+    APIs, and automation workflows
+  - Design serverless architectures using AWS Lambda, API Gateway, S3, DynamoDB, Bedrock,
+    EventBridge, and SQS/SNS
+  use_cases:
+  - Enterprise GenAI and agentic AI solutions on AWS
+  - RAG-based document retrieval and semantic search
+  - AI agents interacting with enterprise tools, data sources, and APIs via MCP
+  - Enterprise AI workflow automation with human-in-the-loop processes
+  - Production LLM applications with guardrails, content filtering, and hallucination
+    mitigation
+  skills:
+    genai: [AWS Bedrock, Azure OpenAI, RAG, AI Agents, Prompt Engineering, Function
+        Calling, Agentic Workflows, MCP, LangChain, LlamaIndex, Embeddings, Guardrails,
+      LLMs, Amazon Bedrock Agents, AgentCore, GitHub Copilot, Cursor, Kiro, Amazon
+        Q Developer]
+    ml: []
+    web: [REST APIs, OAuth, EventBridge, SQS/SNS]
+    databases: [Vector Databases, Vector Search, DynamoDB, Semantic Search]
+    data: []
+    cloud: [AWS, AWS Lambda, AWS S3, API Gateway, AWS Bedrock, SageMaker, Azure ML,
+      IAM, Azure, Azure RBAC, Entra ID, AWS Secrets]
+    ops: [Docker, Kubernetes, Terraform, AWS CDK, CI/CD, GitHub Actions, Azure DevOps,
+      Jenkins, GitLab CI, MLOps, Observability, Code Review]
+    languages: [Python, JSON, boto3]
+    domains: []
+    other: [Distributed Systems, System Design, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12940783'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:45:47.812003'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: OpenAI
+  stage: null
+  focus: |-
+    AI research and deployment company building general-purpose
+    AI
+position:
+  title: Applied AI Engineer, Codex Core Agent
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes agent behavior for Codex: designing prompts,
+      tool-use strategies, context construction, and running evals
+      to measure and improve agent performance on LLM-based coding
+      tasks. This is directly shaping LLM/agent output quality, so
+      it is ai-first.
+  responsibilities:
+  - Design and iterate on agent behaviors across real-world coding tasks and long-horizon
+    workflows
+  - Develop and run evals with research to measure agent performance, regressions,
+    and failure modes
+  - Improve agent performance through prompting, tool-use strategies, and context
+    construction
+  - Analyze production failures and improve robustness and reliability
+  - Build feedback loops and data systems to get real-task data into evaluation and
+    research
+  - Work with product teams to shape user-facing agent experiences
+  use_cases:
+  - AI coding agent for real-world software engineering tasks
+  - Long-horizon coding workflows executed autonomously by agents
+  - Improving agent solve rate, usefulness, and reliability for developer users
+  skills:
+    genai: [LLMs, Fine-Tuning, Prompt Engineering, AI Agents, LLM Evaluation]
+    ml: [Machine Learning, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12402933'
+  location: Seattle, USA
+  locations:
+  - Seattle, USA
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:33:35.657591'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

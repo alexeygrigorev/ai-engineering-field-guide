@@ -1,0 +1,46 @@
+company:
+  name: RADcube LLC
+  stage: null
+  focus: AWS data platform automation and integrations
+position:
+  title: Agentic AI Engineer – AWS
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents with LLM frameworks and MCP
+      servers, directly shaping agent flows and tool calling.
+      LLM/agent components are central, so it is ai-first.
+  responsibilities:
+  - Build AI agents and integrations that provision AWS data platforms through APIs
+  - Build agents using LLM frameworks such as Anthropic/Claude SDK and LangGraph
+  - Build MCP servers and tool integrations
+  - Use AWS SDK (boto3) to provision Amazon DataZone, IAM, EC2, and S3
+  - Configure Databricks workspaces, networks, and credentials via the Databricks
+    Account API on AWS
+  - Integrate ServiceNow REST APIs for creating and updating tickets
+  - Engineer robust APIs with error handling, idempotency, rollback, and async status
+    polling
+  use_cases:
+  - Automated provisioning of AWS data platforms via AI agents
+  - Databricks workspace, network, and credential configuration on AWS
+  - ServiceNow ticket creation and update automation
+  - Tool integrations between AI agents and cloud APIs
+  skills:
+    genai: [Anthropic API, LangGraph, MCP]
+    ml: []
+    web: [REST APIs, GitHub API]
+    databases: []
+    data: []
+    cloud: [AWS, AWS S3, IAM, Amazon DataZone, Databricks]
+    ops: [Terraform, GitHub Actions]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12072630'
+  location: Bengaluru South, IND
+  extracted_at: '2026-12-17T17:26:30.696660'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

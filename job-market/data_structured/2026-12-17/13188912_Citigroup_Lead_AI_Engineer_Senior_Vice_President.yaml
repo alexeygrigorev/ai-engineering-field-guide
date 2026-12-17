@@ -1,0 +1,56 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global bank's Markets Technology Generative AI
+position:
+  title: Lead AI Engineer — Senior Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM/agent behaviour directly: designing
+      agent orchestration, tool/data access via MCP, evaluation,
+      observability and guardrails, and choosing models and
+      frameworks. An LLM-based multi-agent assistant is the
+      product, so it is ai-first despite the leadership scope.
+  responsibilities:
+  - Set technical vision, architecture and roadmap for Generative AI products and
+    the shared platform beneath them
+  - Design reusable foundations covering agent orchestration, tool and data access
+    (MCP), evaluation, observability and guardrails
+  - Make key architectural decisions including build-versus-buy and choice of models,
+    frameworks and vendors
+  - Define engineering standards for design, coding, testing, release and production
+    support
+  - Remain hands-on in Python, TypeScript and React - prototyping, reviewing code
+    and unblocking complex problems
+  - Partner with product management and Markets sales/trading leaders to shape the
+    product roadmap
+  - Lead, coach, hire and develop engineers, including possible line management and
+    performance/career growth
+  - Own risk and control posture including data entitlements, AI/model risk governance,
+    auditability and change control
+  use_cases:
+  - Multi-agent conversational assistant used in production by Markets sales
+  - Generative AI products spanning multiple asset classes in Markets
+  - Agent orchestration, retrieval and evaluation platform shared across products
+  - AI-assisted engineering with agentic development tools
+  skills:
+    genai: [Generative AI, LLMs, Agentic Workflows, Multi-Agent Systems, MCP, Google
+        ADK, LLM Evaluation]
+    ml: []
+    web: [FastAPI, React, APIs]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [Kubernetes]
+    ops: [OpenShift, CI/CD, Observability, Guardrails]
+    languages: [Python, TypeScript, Java, C#, Kotlin]
+    domains: []
+    other: [GitHub Copilot, Devin, mypy, Pyright, Financial Markets]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '13188912'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:47:27.124154'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

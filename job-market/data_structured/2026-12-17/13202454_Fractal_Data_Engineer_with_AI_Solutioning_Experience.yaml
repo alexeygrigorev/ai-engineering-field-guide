@@ -1,0 +1,57 @@
+company:
+  name: Fractal
+  stage: null
+  focus: AI consulting and analytics for enterprises
+position:
+  title: Data Engineer with AI Solutioning Experience
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds GenAI applications directly: RAG,
+      embeddings, tool calling, agent orchestration, prompt
+      design, and evals. Forward Deployed Engineers adapting AI
+      solutions are ai-first per the edge cases. LLM-centric work
+      throughout.
+  responsibilities:
+  - Partner with customers and domain specialists to identify AI use cases and define
+    solution scope
+  - Translate ambiguous requirements into technical designs, prototypes and delivery
+    plans
+  - Build GenAI applications using LLM APIs, RAG, embeddings, structured outputs and
+    tool calling
+  - Develop agents and orchestration with state, validation, failure handling and
+    human approval
+  - Build and integrate Python services, REST APIs, data workflows and reusable tools
+    including MCP
+  - Deploy and operate solutions in customer cloud environments with CI/CD, secrets
+    management and observability
+  - Create evaluation datasets and regression checks measuring answer quality, groundedness
+    and cost
+  - Implement privacy and security controls including prompt injection protection
+    and audit logging
+  - Lead technical demos, incorporate feedback, and support rollout and handover
+  use_cases:
+  - Customer-deployed GenAI applications for enterprise workflows
+  - Agentic AI workflow automation with human oversight
+  - Retrieval-augmented generation over enterprise knowledge repositories
+  - AI solution delivery from prototyping to production deployment at customer sites
+  skills:
+    genai: [RAG, Embeddings, Structured Outputs, Function Calling, Prompt Engineering,
+      MCP, Agentic Workflows, AI Agents, Vector Search, LLMs]
+    ml: []
+    web: [REST APIs]
+    databases: [Azure AI Search]
+    data: [Databricks, PySpark, Spark, Delta Lake, Azure Data Factory]
+    cloud: [Azure, Azure AI Foundry, Azure OpenAI, AWS, GCP, Azure Functions]
+    ops: [CI/CD, Git, Monitoring, Docker, Infrastructure as Code]
+    languages: [Python, SQL, Bash]
+    domains: []
+    other: [AI Coding Assistants]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13202454'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:48:22.491266'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

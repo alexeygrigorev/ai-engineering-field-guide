@@ -1,0 +1,54 @@
+company:
+  name: Advantest
+  stage: null
+  focus: Automatic test equipment for the semiconductor industry
+position:
+  title: Test Automation Engineer AI Solutions
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role tests GenAI applications, AI agents, and MCP-based
+      solutions but does not shape model behaviour — no prompt
+      design, retrieval, evals, or training. It builds test
+      automation and validates quality of AI solutions built by
+      others.
+  responsibilities:
+  - Design, develop, and maintain automated test frameworks and reusable test components
+    for functional, interface, integration, regression, and system-level testing
+  - Develop automated tests for GenAI applications, AI agents, and MCP-based solutions
+  - Translate product requirements into test scenarios and test cases, and maintain
+    test plans and strategies
+  - Test GenAI-based functionality, MCP servers and clients, tool integrations, APIs,
+    and interfaces between distributed software components
+  - Validate functional behavior, error handling, reliability, and end-to-end workflows
+  - Work with Linux-based development and test environments, application configurations,
+    and deployment infrastructure
+  - Develop automation using Python and Shell scripting and support Docker-based workflows
+  - Consolidate test results, generate test reports and quality metrics, and improve
+    test coverage and release quality
+  use_cases:
+  - Quality assurance and reliability of GenAI applications and AI agents
+  - Testing MCP servers, clients, and tool integrations with external systems
+  - Interface, API, and end-to-end testing of distributed software applications
+  - Automated regression and release validation for semiconductor test software
+  skills:
+    genai: [MCP, AI Agents, LLMs, Generative AI]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux, Docker, CI/CD, Jenkins, Git]
+    languages: [Python]
+    domains: []
+    other: [Shell Scripting, Bazel, Bitbucket, Software Testing, Agile, Advantest
+        V93000, SmarTest 8, OWASP Top 10 for LLM Applications]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12652588'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:41:10.090584'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,55 @@
+company:
+  name: Quantanite
+  stage: null
+  focus: Customer experience and digital solutions with AI
+position:
+  title: AI Security Engineer/DevsecOps
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role secures Azure GenAI systems — threat modeling,
+      penetration testing, and infrastructure security — but does
+      not shape model behaviour through prompts, retrieval design,
+      evals, or guardrail building. It is security/governance
+      oversight of AI systems the person does not design. Per the
+      security oversight edge case, this is ai-support.
+  responsibilities:
+  - Lead end-to-end security implementation for Generative AI projects from design
+    to production
+  - Design and implement secure Azure architectures for AI applications
+  - Protect AI systems against prompt injection, jailbreaks, model inversion, and
+    data leakage
+  - Secure RAG pipelines, vector databases, AI agents, and inference endpoints
+  - Configure security for Azure OpenAI, Azure AI Foundry, Azure AI Search, and AKS
+  - Implement Defender for Cloud, Sentinel, Azure Firewall, WAF, and Private Endpoints
+  - Enforce identity and access management with Entra ID and secret management via
+    Key Vault
+  - Implement secure CI/CD pipelines with automated security gates and IaC with Terraform
+    or Bicep
+  - Perform threat modeling, code security reviews, and penetration testing
+  use_cases:
+  - Securing enterprise Generative AI applications on Azure
+  - Protecting AI systems against prompt injection, jailbreaks, and data leakage
+  - Securing RAG pipelines, vector databases, and inference endpoints
+  - DevSecOps and security governance across the AI lifecycle
+  - Threat monitoring and supply-chain risk detection in the AI ecosystem
+  skills:
+    genai: [RAG, AI Agents]
+    ml: []
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: [Azure OpenAI, Azure AI Foundry, AKS, Azure, IAM]
+    ops: [Azure DevOps, CI/CD, GitHub Actions, Terraform, Infrastructure as Code,
+      DevSecOps, Penetration Testing, Monitoring]
+    languages: [Python, PowerShell, Bash]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13186097'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:50:59.204938'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

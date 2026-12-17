@@ -1,0 +1,53 @@
+company:
+  name: Zenoti
+  stage: null
+  focus: Cloud-based SaaS for beauty and wellness businesses
+position:
+  title: Senior Software Engineer - .NET + AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds SaaS applications with .NET and uses AI
+      coding assistants (Copilot, Claude Code, Cursor) as
+      engineering tools. AI features are a bonus ("prompt
+      libraries, MCP servers... is a plus"), not core
+      responsibilities. This is developer workflow usage, not
+      shaping model behavior, so ai-support.
+  responsibilities:
+  - Own end-to-end development and technical success of significant features within
+    a product module
+  - Design, build, and evolve scalable SaaS applications using .NET/C#, REST APIs,
+    SQL/NoSQL, and Flutter/React
+  - Lead technical design reviews and make architectural decisions within your domain
+  - Drive testing standards and automation coverage for features you build
+  - Own compliance, data governance adherence, and security-first design including
+    threat modelling
+  - 'Own production health: monitoring, alerts, dashboards, and incident response'
+  - Leverage AI-assisted development tools (Claude Code, Cursor) across the engineering
+    lifecycle
+  - Apply engineering judgment to decide where AI-generated output can be trusted
+    vs. needs human expertise
+  use_cases:
+  - Cloud-based management software for salons, spas, medspas, and fitness businesses
+  - Online appointment bookings, POS, CRM, and inventory management
+  - Built-in marketing programs and customer retention for wellness businesses
+  - Developer productivity via AI-assisted engineering tooling
+  skills:
+    genai: [Claude Code, Cursor, GitHub Copilot, MCP]
+    ml: []
+    web: [REST APIs, Flutter, React]
+    databases: [NoSQL, SQL Server]
+    data: []
+    cloud: [AWS, Azure]
+    ops: []
+    languages: [.NET, C#]
+    domains: []
+    other: [Prompt Libraries]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11413054'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T18:05:40.741867'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

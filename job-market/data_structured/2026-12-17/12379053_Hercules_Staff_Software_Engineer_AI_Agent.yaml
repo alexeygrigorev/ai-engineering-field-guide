@@ -1,0 +1,48 @@
+company:
+  name: Hercules
+  stage: null
+  focus: AI software development and coding agents
+position:
+  title: Staff Software Engineer, AI Agent
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and owns the company's AI coding agent, its
+      evals, and context/harness engineering (prompting,
+      subagents, RAG, summarization, context management), directly
+      shaping model behavior and output quality of an LLM agent
+      product. This is clearly ai-first.
+  responsibilities:
+  - Build, maintain, and own Hercules' AI coding agent
+  - Build, maintain, and own online and offline evals for the agent
+  - Research novel ways to make the agent cheaper, faster, and more accurate using
+    a large corpus of repos and chat messages
+  - Apply context and harness engineering techniques like summarization, prompting,
+    context management, subagents, and RAG at scale
+  - Write clean, maintainable code and work effectively in monorepos
+  - Independently ship features to customers
+  use_cases:
+  - Autonomous AI coding agent for software development
+  - Evaluating agent accuracy, speed, and cost at scale
+  - Agent research over 1M+ repositories and millions of chat messages
+  skills:
+    genai: [AI Agents, Prompt Engineering, RAG, Subagents, Context Engineering, Prompt
+        Caching, LLM Evaluation, OpenAI API, Anthropic API, AI SDK]
+    ml: []
+    web: [TypeScript, React, API Design]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [System Design]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12379053'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:50.549003'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,56 @@
+company:
+  name: HERE Technologies
+  stage: null
+  focus: Location data and technology platform company
+position:
+  title: Sr ML & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs LLM/GenAI/Agentic systems directly: RAG,
+      embeddings, multi-agent orchestration with
+      LangGraph/CrewAI/AutoGen, and hybrid LLM + classical ML
+      architectures. Shaping LLM behavior puts it in ai-first per
+      Step 2, even though classical ML is also involved.
+  responsibilities:
+  - Architect and build AI-first systems combining LLMs, Generative AI, Agentic AI
+    and classical machine learning
+  - Design representation and retrieval systems including embeddings, vector similarity
+    search and RAG
+  - Build agentic and multi-agent solutions with orchestration, tool invocation, memory
+    and evaluation
+  - Develop and productionize deep learning and multimodal systems across language,
+    imagery and structured data
+  - Design scalable AI solutions with data pipelines, evaluation, human-in-the-loop
+    workflows and MLOps practices
+  - Apply AI to spatial and geospatial problems including indexing and entity resolution
+  - Collaborate across teams, mentor engineers, and evaluate emerging AI technologies
+  use_cases:
+  - AI-powered location intelligence products and platforms
+  - Reasoning over spatial and geospatial data, including entity resolution and spatial
+    indexing
+  - Retrieval and reasoning across heterogeneous data sources
+  - Multimodal intelligence across language, imagery and structured data
+  - Scalable production AI solutions for complex business problems
+  skills:
+    genai: [LLMs, Generative AI, Agentic Workflows, Embeddings, RAG, Vector Search,
+      LangGraph, CrewAI, AutoGen, Prompt Engineering, Multi-Agent Systems, Function
+        Calling]
+    ml: [XGBoost, PyTorch, TensorFlow, Machine Learning, Deep Learning, Neural Networks,
+      Transformers, CNNs, Fine-Tuning]
+    web: []
+    databases: []
+    data: [Spark]
+    cloud: []
+    ops: [MLOps]
+    languages: [Python, C++, Java]
+    domains: [Computer Vision]
+    other: [Model Evaluation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11589606'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:27:10.548061'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

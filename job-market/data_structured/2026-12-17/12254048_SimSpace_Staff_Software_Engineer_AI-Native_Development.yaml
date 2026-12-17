@@ -1,0 +1,57 @@
+company:
+  name: SimSpace
+  stage: null
+  focus: Cybersecurity simulation and AI proving grounds platform
+position:
+  title: Staff Software Engineer – AI-Native Development
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is about rolling out AI coding agents and spec-
+      driven development so other engineers ship faster — the
+      deliverable is developer workflow and standards, not model
+      behavior. The description explicitly says it's not a product
+      that shapes LLMs via prompts/retrieval/training; agents like
+      Codex are used as engineering tools, which is ai-support per
+      the edge cases.
+  responsibilities:
+  - Define and model AI-native development standards for how work is specified, agents
+    are directed, and AI-generated code is reviewed, tested, and owned
+  - Champion spec-driven development by writing specs, plans, and acceptance criteria
+    that AI agents implement against
+  - Lead complex cross-team initiatives end to end from problem framing through architecture,
+    delivery, and rollout
+  - Drive maturity of end-to-end testing in CI/CD pipelines so AI-assisted delivery
+    maintains quality
+  - Build or adopt headless AI agents running in CI/CD or on event triggers with appropriate
+    guardrails
+  - Mentor engineers through code reviews, pairing, and design walkthroughs
+  - Act as technical counterpart to the Engineering Manager, owning the team's technical
+    direction
+  - Evaluate emerging AI tools and workflows, adopting what improves delivery
+  use_cases:
+  - Cyber range platform for training, testing, and operationalizing cyber capabilities
+  - High-fidelity digital replicas of production environments for attack simulation
+  - Spec-driven development with AI coding agents for internal software delivery
+  - Automated quality gates and headless agents in CI/CD pipelines
+  - Preemptive security testing of controls, tools, teams, and agentic capabilities
+  skills:
+    genai: [Codex]
+    ml: []
+    web: [React, Playwright]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Git, GitHub, Docker, Kubernetes, ArgoCD, CI/CD]
+    languages: [TypeScript, Kotlin]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12254048'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:29.929930'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

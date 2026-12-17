@@ -1,0 +1,65 @@
+company:
+  name: JUPUS GmbH
+  stage: null
+  focus: Legal tech SaaS platform for law firms
+position:
+  title: Senior Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds RAG pipelines, agentic workflows, and LLM
+      evaluation/observability systems in production, directly
+      shaping model behavior and output quality. LLM/agent
+      components dominate, so it is ai-first. No people
+      management; technical lead.
+  responsibilities:
+  - Own and lead 6-8 week projects end to end, making technical decisions and bringing
+    other engineers in
+  - Architect and implement production-ready generative AI and LLM-based solutions
+    in the product suite
+  - Design and develop agentic systems like Jara performing multi-step casework with
+    approval gates and traceability
+  - Build and maintain RAG pipelines for interacting with documents and case files
+  - Design and own evaluation, testing, and observability for AI systems, offline
+    and online
+  - Establish best practices for AI development, testing, and deployment across products
+  - Collaborate with product, design, and engineering teams to integrate AI capabilities
+    into product workflows
+  use_cases:
+  - Document understanding over legal case files
+  - Document generation for legal workflows
+  - Conversational interfaces over legal case files
+  - Agentic legal assistant (Jara) that preps lawyers' day, requests missing documents,
+    drafts briefs and creates case files
+  - Improving productivity for law firms
+  skills:
+    genai: [RAG, Agentic Workflows, AI Agents, Generative AI, LLMs, Embeddings, Function
+        Calling, Prompt Engineering, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [LangSmith, Langfuse]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11631374'
+  location: ESP
+  locations:
+  - ESP
+  - PRT
+  - CZE
+  - GBR
+  - Hamburg, DEU
+  - Berlin, DEU
+  - Frankfurt, DEU
+  - Munich, DEU
+  - Cologne, DEU
+  remote: true
+  extracted_at: '2026-12-17T17:27:15.210358'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

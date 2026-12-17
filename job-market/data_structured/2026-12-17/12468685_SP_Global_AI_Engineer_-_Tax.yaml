@@ -1,0 +1,56 @@
+company:
+  name: S&P Global
+  stage: null
+  focus: Financial data, ratings, analytics and market intelligence
+position:
+  title: AI Engineer - Tax
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and develops AI/agentic solutions using
+      LLMs, RAG, prompt engineering, tool calling, and evaluation
+      for tax processes, directly shaping model behavior and
+      output quality. Vertex tax technology integration work is
+      secondary.
+  responsibilities:
+  - Design, configure, integrate, and support Vertex tax solutions including Vertex
+    O Series
+  - Develop integrations between Vertex and enterprise platforms such as Oracle Fusion,
+    SAP, and Salesforce/Revenue Cloud
+  - Design and develop AI/agentic solutions for tax processes using LLMs, APIs, and
+    workflow orchestration
+  - Build AI-assisted capabilities for tax exception identification, validation, reconciliation,
+    and research
+  - Implement human-in-the-loop controls for AI recommendations affecting tax calculations
+    and filings
+  - Build REST/API-based integrations and data pipelines for tax data validation and
+    reconciliation
+  - Ensure solutions meet enterprise security, auditability, and financial control
+    requirements
+  use_cases:
+  - Tax exception identification and resolution
+  - Transaction and invoice tax validation
+  - Tax reconciliation and root-cause analysis of calculation differences
+  - Automated tax monitoring and anomaly detection
+  - Tax data extraction and classification
+  - Indirect tax determination across sales/use tax and VAT/GST
+  skills:
+    genai: [LLMs, AI Agents, RAG, Function Calling, Prompt Engineering, LLM Evaluation,
+      Generative AI, Agentic Workflows]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: [Data Pipelines]
+    cloud: [AWS, Azure, AWS Bedrock, Azure OpenAI, Copilot Studio]
+    ops: [Git, CI/CD, Observability, Monitoring]
+    languages: [Python, SQL, JSON]
+    domains: []
+    other: [Vertex O Series, Tax Determination, Oracle Fusion, SAP, Salesforce]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12468685'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:37:43.075033'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

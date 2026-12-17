@@ -1,0 +1,66 @@
+company:
+  name: SitusAMC
+  stage: null
+  focus: |-
+    Real estate services and technology for financial
+    institutions
+position:
+  title: API Platform Engineer - AI Gateway - Remote US
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role administers the Gravitee API gateway and enterprise
+      AI tool tenancies (ChatGPT, Claude, Cursor, Copilot),
+      routing and securing traffic that others designed. It
+      implements policies defined by AI GRC and InfoSec, does not
+      shape model behavior, write prompts, or build agents.
+  responsibilities:
+  - Administer and operate the Gravitee API management platform, including environments,
+    gateways, developer portal, users, groups, and role-based access
+  - Configure and maintain APIs, plans, applications, and subscriptions for AI services,
+    LLM endpoints, and AI integrations
+  - 'Manage the API lifecycle in Gravitee: publishing, versioning, promotion across
+    environments, and deprecation under change control'
+  - Operate and maintain gateways and supporting components including monitoring,
+    patching, upgrades, certificate rotation, capacity, and high availability
+  - Onboard approved AI use cases, connectors, MCP servers, and agent endpoints with
+    standard policy templates, ensuring traffic is authenticated, logged, and routed
+    through approved paths
+  - Monitor analytics, logs, and alerts; troubleshoot API issues; produce usage, error,
+    latency, and cost reporting and forward logs to SIEM and GRC evidence sources
+  - Integrate Gravitee with enterprise identity providers and secrets management including
+    SSO, OAuth2, JWT, API key, and mTLS configurations
+  - Administer enterprise AI tools (ChatGPT, Claude, Cursor, Microsoft Copilot) including
+    tenant settings, permissions, retention, and usage/spend controls, and manage
+    the access lifecycle with SSO/SCIM provisioning
+  - Apply GRC configuration baselines, remediate drift, and support Shadow AI discovery
+    and prevention
+  - Provide Tier 2 operational support via ITSM and produce audit evidence, runbooks,
+    and operational metrics
+  use_cases:
+  - Enterprise AI gateway governing access to LLM services and agent traffic
+  - Secured API management for AI integrations in a regulated financial services environment
+  - Administrative governance of enterprise AI tools (ChatGPT, Claude, Cursor, Copilot)
+  - AI audit and compliance evidence reporting and Shadow AI discovery
+  skills:
+    genai: [ChatGPT, Claude Code, Cursor, GitHub Copilot, MCP, Function Calling, LLMs]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Gravitee, Kubernetes, Terraform, Git]
+    languages: [Python, PowerShell, JSON]
+    domains: []
+    other: [OAuth2, JWT, mTLS, SSO, SCIM, YAML, Microsoft Entra ID, Okta, ServiceNow,
+      ITIL, NIST AI RMF, ISO/IEC 42001, NIST CSF, OWASP Top 10 for LLM Applications,
+      SIEM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12099349'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:55.023126'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,52 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing agency placing engineers at client organizations
+position:
+  title: Backend Engineer, AI Expert
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a backend engineer who integrates AI/ML and
+      Generative AI capabilities into production systems but there
+      is no indication they write prompts, design RAG/agent flows,
+      or shape model behavior. Using AI-powered dev tools and
+      consuming AI APIs designed elsewhere is ai-support.
+  responsibilities:
+  - Lead development and delivery of backend features with cross-functional teams
+  - Design, develop, and maintain scalable backend services using Node.js, TypeScript,
+    and Rust
+  - Build and optimize server-to-server integrations and API layers using REST and
+    GraphQL
+  - Develop backend solutions for high-traffic customer-facing web and mobile applications
+  - Integrate AI/ML capabilities including Generative AI into production services
+    and workflows
+  - Participate in architecture discussions, solution design, and implementation planning
+  - Conduct code reviews and monitor application performance
+  - Work across the full software lifecycle including testing, deployment, and CI/CD
+    processes
+  - Mentor team members and share technical knowledge
+  use_cases:
+  - Scalable backend services for customer-facing web and mobile applications
+  - Server-to-server API integrations
+  - Generative AI integration into production services and product workflows
+  skills:
+    genai: [Generative AI]
+    ml: []
+    web: [REST APIs, GraphQL, Microservices]
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD]
+    languages: [Node.js, TypeScript, Rust]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12436836'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:31.114694'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: Wolters Kluwer
+  stage: null
+  focus: Professional information services and software solutions
+position:
+  title: Enterprise Cloud Software Engineer (Cloud Operations, AI Engineering, Azure/AWS)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role integrates AI services via APIs into CloudOps
+      workflows but never shapes model behavior — no prompt
+      design, RAG, agent design, training, or evaluation of model
+      outputs. The core work is cloud automation, IaC, and CI/CD,
+      with AI as a consumed augmentation layer.
+  responsibilities:
+  - Design, develop, test, and maintain cloud automation solutions in Python, PowerShell,
+    Bash, and JavaScript
+  - Build reusable automation frameworks and services using cloud SDKs, APIs, and
+    serverless technologies
+  - Lead Infrastructure-as-Code with Terraform, CloudFormation, ARM/Bicep, and Ansible
+  - Develop and maintain CI/CD pipelines for infrastructure and automation
+  - Design and automate solutions across AWS and Azure supporting IaaS, PaaS, containerized,
+    and serverless workloads
+  - Automate container platforms such as Docker, Kubernetes, AKS, and EKS
+  - Integrate AI-driven automation into CloudOps workflows for alert enrichment, operational
+    insights, and basic remediation
+  - Partner with Architecture, Security, Platform, and Operations teams to drive automation
+    adoption in Agile delivery
+  use_cases:
+  - Replacing manual IT operations with automated, governed workflows
+  - Cloud provisioning, scaling, patching, backup, and disaster recovery through code
+  - AI-augmented alert enrichment and basic operational remediation
+  - Cloud governance automation for tagging, security baselines, and cost optimization
+  - Multi-cloud and hybrid infrastructure automation across AWS and Azure
+  skills:
+    genai: []
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, AWS Lambda, Azure Functions, AKS, EKS]
+    ops: [Terraform, CloudFormation, Ansible, CI/CD, Azure DevOps, GitHub Actions,
+      Jenkins, GitLab CI, Docker, Kubernetes, Infrastructure as Code]
+    languages: [Python, PowerShell, Bash, JavaScript]
+    domains: []
+    other: [Agile, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12286185'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:32:20.812533'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

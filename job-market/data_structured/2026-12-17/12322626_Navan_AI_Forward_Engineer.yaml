@@ -1,0 +1,51 @@
+company:
+  name: Navan
+  stage: null
+  focus: Corporate travel and expense management SaaS
+position:
+  title: AI Forward Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs custom AI solutions with LLM tool-calling,
+      RAG architectures, and agentic frameworks, directly shaping
+      model behavior and output quality. It builds production AI
+      agents and LLM pipelines, so it is ai-first.
+  responsibilities:
+  - Build and ship production-ready AI agents and autonomous workflows for travel
+    booking, expense auditing, and financial reconciliation
+  - Engage with internal operational teams and external enterprise clients to audit
+    manual workflows and codify tribal knowledge into software
+  - Integrate LLM pipelines, vector databases, and agentic frameworks into backend
+    platforms, data lakes, and third-party ERP/HRIS systems
+  - Develop proof-of-concepts with end-users, gather usage data, and iterate rapidly
+    to maximize adoption
+  - Ensure AI solutions comply with data privacy, SOC 2, and financial auditing requirements
+  - Act as feedback loop to core Product and AI Engineering teams on edge cases and
+    customer requirements
+  use_cases:
+  - Automated travel booking
+  - Expense policy auditing
+  - Financial reconciliation
+  - Workflow automation for enterprise clients via AI agents
+  - Codifying tribal knowledge into custom software
+  skills:
+    genai: [LLMs, RAG, AI Agents, Agentic Workflows, Function Calling, Multi-Agent
+        Systems, LangChain, LlamaIndex, OpenAI API, Anthropic API]
+    ml: []
+    web: [REST APIs, GraphQL, Microservices]
+    databases: [Vector Databases, Pinecone, Weaviate, Qdrant]
+    data: [Data Pipelines]
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Kubernetes]
+    languages: [Python, TypeScript, JavaScript, Go, SQL]
+    domains: []
+    other: [SOC 2 Compliance]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12322626'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:32:40.578654'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

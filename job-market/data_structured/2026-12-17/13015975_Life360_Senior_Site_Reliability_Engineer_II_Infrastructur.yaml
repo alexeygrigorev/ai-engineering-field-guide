@@ -1,0 +1,56 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location sharing and safety app
+position:
+  title: Senior Site Reliability Engineer II, Infrastructure (AI Native)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The team is explicitly building multi-agent systems that
+      automate operations (incident response pipelines,
+      infrastructure remediation), and the role contributes
+      directly to those agentic systems and automates prompting
+      strategies — designing agent flows is shaping model
+      behavior. Beyond AI tool usage for coding, the agentic
+      systems are core to the role, so it is ai-first.
+  responsibilities:
+  - Scale and maintain infrastructure and services using AI coding assistants like
+    Claude Code in daily development workflow
+  - Own core platform pieces spanning AWS, EKS, compute, Cloudflare edge, networking,
+    Kafka, and cost analysis
+  - Contribute to multi-agent systems automating operational work, including incident
+    response and infrastructure remediation
+  - Diagnose and resolve complex infrastructure problems across 200+ backend services
+  - Automate manual operational work to reduce toil and improve reliability, security,
+    and cost efficiency
+  - Mentor other engineers and document technical direction and strategy
+  - Partner with the security team to keep infrastructure secure as it evolves
+  - Participate in a shared on-call rotation
+  use_cases:
+  - Autonomous incident response workflows for infrastructure
+  - AI-powered infrastructure scripting and self-healing platform automation
+  - Multi-agent automation of operational work such as infrastructure remediation
+  - Scaling a large multi-service infrastructure platform supporting 107.7 million
+    MAU
+  skills:
+    genai: [Claude Code, Cursor, GitHub Copilot, Multi-Agent Systems]
+    ml: []
+    web: []
+    databases: [PostgreSQL, MySQL, Redis]
+    data: [Kafka]
+    cloud: [AWS, EKS, Cloudflare, AWS Lambda]
+    ops: [MLOps, Kubernetes, ArgoCD, HAProxy, Linux, Terraform, Infrastructure as
+        Code, CI/CD, GitHub Actions, Docker, Helm, Monitoring]
+    languages: [Java, Python, Bash]
+    domains: []
+    other: [Consul, Nexus, Valkey, Memcached]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13015975'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:56:49.961944'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

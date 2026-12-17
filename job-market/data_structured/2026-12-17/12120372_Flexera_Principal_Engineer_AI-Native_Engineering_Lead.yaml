@@ -1,0 +1,59 @@
+company:
+  name: Flexera
+  stage: null
+  focus: |-
+    Hybrid ITAM and FinOps SaaS for technology value
+    optimization
+position:
+  title: Principal Engineer & AI-Native Engineering Lead
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds software using AI coding agents (Claude
+      Code, OpenAI Codex) as developer productivity tools. Per the
+      edge cases, rolling out AI coding tools so other engineers
+      ship faster is ai-support — the agents/prompts here are the
+      workflow, not the product, and no model behaviour, prompts,
+      retrieval, or agent design is shipped to users.
+  responsibilities:
+  - Own technical architecture, design decisions, and implementation strategy for
+    the team's applications, services, and systems
+  - Build AI-assisted workflows for requirements analysis, code generation, testing,
+    debugging, refactoring, and code review
+  - Decompose work into bounded tasks that AI coding agents can execute independently
+    and in parallel
+  - Evaluate AI-generated code critically and establish mechanisms that improve consistency
+    of AI-generated work
+  - Deliver production-ready capabilities end to end, including deployment automation
+    and operational support
+  - Define quality strategy covering automated testing, code review, integration testing,
+    and production validation
+  - Establish guardrails for AI access to source code, credentials, production systems,
+    and customer data
+  - Mentor two supporting engineers and share AI engineering practices across the
+    organization
+  use_cases:
+  - AI-assisted software development lifecycle for a small autonomous engineering
+    team
+  - AI agent task execution with automated validation pipelines
+  - Automated code generation, testing, and review verification
+  - Production delivery with automated quality, security, and reliability controls
+  skills:
+    genai: [Claude Code, Codex, AI Agents, Agentic Workflows, Prompt Engineering]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Observability, Model Deployment]
+    languages: []
+    domains: []
+    other: [Automated Testing, Code Review, Application Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12120372'
+  location: Niuland, IND
+  extracted_at: '2026-12-17T17:27:05.468487'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

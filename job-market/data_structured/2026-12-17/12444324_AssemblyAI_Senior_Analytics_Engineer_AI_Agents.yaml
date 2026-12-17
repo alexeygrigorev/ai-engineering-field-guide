@@ -1,0 +1,58 @@
+company:
+  name: AssemblyAI
+  stage: null
+  focus: Voice AI models and speech-to-text APIs
+position:
+  title: Senior Analytics Engineer, AI & Agents
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agents that perform analytics engineering
+      work: designing agent flows, MCP tools, context, guardrails,
+      and evals measuring agent output accuracy. That is directly
+      shaping LLM/agent behavior, so it is ai-first.
+  responsibilities:
+  - 'Build agents that automate analytics engineering work: writing and reviewing
+    dbt models, adding tests and docs, triaging failed runs, and handling schema changes'
+  - 'Build the agent environment: sandboxed warehouse access, scoped permissions,
+    CI gates, and review paths'
+  - 'Build agent tools: MCP servers, governed query endpoints, and connectors to the
+    warehouse, dbt, Looker, GitHub and Slack'
+  - Write evals with answer keys, measure accuracy before and after changes, and monitor
+    agent runs in production
+  - Own dbt models and metric definitions across GTM, revenue, ARR, usage, and cost
+    domains
+  - Extend the semantic layer for uniform metric definitions across Looker, SQL, and
+    agent interfaces
+  - 'Run warehouse infrastructure: ingestion, orchestration, CI, deploys, and infrastructure
+    as code'
+  - Partner with Finance, GTM, and Product stakeholders and set standards via code
+    review and conventions
+  use_cases:
+  - Agents that write, review, and maintain dbt models and documentation
+  - Automated triage of failed data pipeline runs and upstream schema changes
+  - Data quality checks and tracing incorrect metrics to their source
+  - Centralized metric reporting across revenue, ARR, usage, cost, and GTM domains
+  - Governed self-serve data access for humans and agents
+  skills:
+    genai: [MCP, AI Agents, LLM Evaluation, Guardrails]
+    ml: []
+    web: []
+    databases: [SQL, BigQuery]
+    data: [dbt, Data Pipelines, Data Modeling]
+    cloud: [GCP]
+    ops: [CI/CD, Infrastructure as Code, Monitoring, Terraform]
+    languages: [Python]
+    domains: []
+    other: [Looker, LookML, Claude Code, Cursor, Salesforce, GitHub, Slack]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12444324'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:36:12.967397'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

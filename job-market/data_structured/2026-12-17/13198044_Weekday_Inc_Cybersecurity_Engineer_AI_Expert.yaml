@@ -1,0 +1,56 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: |-
+    Talent/staffing firm placing contractors for client AI
+    research projects
+position:
+  title: Cybersecurity Engineer, AI Expert
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role performs cybersecurity, penetration testing, and
+      reverse engineering tasks to produce training data for AI
+      models. The person does not shape model behaviour — no
+      prompt work, retrieval design, fine-tuning, or output
+      evaluation — they generate data that feeds someone else's
+      model development, which is data plumbing for AI.
+  responsibilities:
+  - Perform application and network security assessments and penetration-testing tasks
+  - Analyze software binaries, executables, and potential malware using reverse engineering
+    techniques
+  - Identify, investigate, and triage software vulnerabilities and security weaknesses
+  - Use industry-standard security tools to conduct technical investigations and analyze
+    system behavior
+  - Document security findings, vulnerabilities, testing procedures, and technical
+    observations
+  - Explain methodology and technical reasoning while completing assigned tasks
+  - Generate structured, high-quality training data for AI systems through realistic
+    security engineering scenarios
+  use_cases:
+  - Generating high-quality technical training data for advanced AI models
+  - Benchmarking how AI models understand and solve real-world cybersecurity challenges
+  - Application and network security assessments
+  - Malware investigation and binary reverse engineering
+  - Vulnerability discovery and triage
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Penetration Testing, Reverse Engineering, Vulnerability Analysis, Malware
+        Analysis, Application Security, Network Security, macOS, Debugging]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13198044'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:16.161572'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: UFORCE
+  stage: null
+  focus: |-
+    Defence technology: uncrewed vessels, robotics, autonomy
+    software
+position:
+  title: Staff Data Engineer (AI Data Platform)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates the data platform that feeds ML
+      training and validation, but model research and performance
+      decisions stay with ML/product owners. The work is
+      pipelines, governance, quality and lineage — moving and
+      preparing data, not shaping model behaviour.
+  responsibilities:
+  - Design and deliver a data platform for ingesting, storing, discovering and preparing
+    heterogeneous data for analytics and ML workflows
+  - Build reliable batch and streaming pipelines with validation, schema evolution,
+    retries, backfills and replay
+  - Establish data contracts, metadata, interfaces and ownership boundaries across
+    teams
+  - Enable reproducible training and evaluation datasets with versioning, labels,
+    filters and split definitions
+  - Build data-quality checks for missing data, corruption, duplication and temporal
+    misalignment
+  - Make data rights, classification, retention and access restrictions visible and
+    actionable
+  - Instrument and operate data workflows with visibility into health, freshness,
+    quality, throughput and cost
+  - Lead technical decisions across teams, mentor engineers and deliver reusable components
+  use_cases:
+  - Preparing operational data (telemetry, time series, imagery, video, documents)
+    for AI model training and validation
+  - Reproducible training and evaluation datasets for ML teams
+  - Data quality, provenance and traceability for defence platform data
+  - Governed data access for security-sensitive and constrained deployment environments
+  skills:
+    genai: []
+    ml: [Model Evaluation]
+    web: []
+    databases: []
+    data: [Data Pipelines, Data Governance, Data Engineering]
+    cloud: []
+    ops: [Observability, Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12516038'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:36:15.048723'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

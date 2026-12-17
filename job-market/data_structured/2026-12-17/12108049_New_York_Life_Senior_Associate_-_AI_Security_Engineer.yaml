@@ -1,0 +1,57 @@
+company:
+  name: New York Life
+  stage: Fortune 100 mutual company
+  focus: Life insurance and financial services
+position:
+  title: Senior Associate - AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds security solutions for agentic
+      AI systems: agent identity/auth flows, MCP security, policy
+      enforcement, tool access control, and secure agent-to-agent
+      communication, plus prompt injection and jailbreak testing.
+      This is shaping LLM/agent behavior via guardrails, tool
+      design, and security patterns, making it ai-first.
+  responsibilities:
+  - Build, test, and evaluate AI security solutions across cloud and third-party platforms
+  - Translate emerging security challenges into working prototypes and validate vendor
+    security claims
+  - Develop reusable security patterns for engineering teams
+  - Design agentic AI security covering agent identity, authentication, authorization,
+    workload identity, and policy enforcement
+  - Secure MCP interactions, tool access, and agent-to-agent communication
+  - Conduct security testing including prompt injection, jailbreaks, data poisoning,
+    and excessive agency
+  - Research emerging AI technologies and troubleshoot complex technical issues
+  - Produce technical documentation of findings and recommendations
+  use_cases:
+  - Securing enterprise agentic AI deployments in a financial services firm
+  - Agent identity, authentication, and authorization across cloud and third-party
+    platforms
+  - MCP security and secure agent-to-agent communication
+  - Tool access control and policy enforcement for AI agents
+  - Validating AI security capabilities and vendor claims via PoCs
+  - AI security testing against prompt injection, jailbreaks, and data poisoning
+  skills:
+    genai: [Google ADK, LangChain, LangGraph, Generative AI, LLMs, RAG, AI Agents,
+      MCP, Agentic Workflows, Multi-Agent Architectures, Function Calling, GitHub
+        Copilot, Claude Code, Cursor]
+    ml: [AI/ML]
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Git, Kubernetes, CI/CD, Infrastructure as Code, Terraform]
+    languages: [Python]
+    domains: []
+    other: [OAuth 2.0, OIDC, JWT, Threat Modeling, OWASP AI Security Guidance, MITRE
+        ATLAS, NIST AI RMF, Prompt Injection, Secrets Management, Secure SDLC]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12108049'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:32:18.794517'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

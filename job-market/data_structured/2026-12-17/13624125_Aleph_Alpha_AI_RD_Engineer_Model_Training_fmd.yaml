@@ -1,0 +1,55 @@
+company:
+  name: Aleph Alpha
+  stage: null
+  focus: European sovereign foundation models (LLMs)
+position:
+  title: AI R&D Engineer – Model Training  (f/m/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and improves the training pipeline used to
+      train the company's foundation model, including enabling
+      large-scale code execution for reinforcement learning and
+      improving evaluation throughput. This directly shapes model
+      behavior and output quality for an LLM, so it is ai-first.
+  responsibilities:
+  - Build and improve the model training pipeline used to train the company's foundation
+    model
+  - Optimize training load scheduling on the compute cluster and make the pipeline
+    more robust and performant
+  - Enable large-scale code execution for reinforcement learning
+  - Improve inference throughput of the evaluation codebase
+  - Design and build tooling and infrastructure that speeds up experimentation and
+    model improvement
+  - Improve code maintainability through tests, design, and architecture changes
+  - Collaborate via mob and pair programming with on-site presence in Heidelberg or
+    Berlin
+  use_cases:
+  - Foundation model pre-training for German-language and European regulatory contexts
+  - LLM training for high-stakes finance, manufacturing, and public administration
+    use cases
+  - Reinforcement learning with large-scale code execution
+  - Model evaluation at scale
+  skills:
+    genai: []
+    ml: [Reinforcement Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes]
+    languages: [Python, Rust]
+    domains: []
+    other: [Test Driven Development, Trunk-Based Development, Continuous Integration,
+      Domain Driven Design, Extreme Programming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13624125'
+  location: Berlin, DEU
+  locations:
+  - Berlin, DEU
+  - Heidelberg, DEU
+  extracted_at: '2026-12-17T17:52:18.504543'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

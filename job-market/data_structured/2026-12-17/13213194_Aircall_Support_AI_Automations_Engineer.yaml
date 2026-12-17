@@ -1,0 +1,60 @@
+company:
+  name: Aircall
+  stage: null
+  focus: AI-powered cloud communications platform
+position:
+  title: Support AI Automations Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds the L1 AI automation layer:
+      retrieval, guardrails, prompt iteration, model routing, and
+      quality evaluation of LLM output. This is directly shaping
+      LLM behaviour, so it's ai-first.
+  responsibilities:
+  - 'Design and build production-grade AI automation for support: ticket pre-diagnosis,
+    enrichment, routing, translation, L1 resolution and self-service'
+  - 'Build the L1 layer end to end: automatable scenario detection, retrieval over
+    knowledge sources, guardrails, human hand-off and quality evaluation'
+  - 'Design and operate LLM gateways and orchestration layers: model routing, authentication,
+    rate limits, cost and usage tracking, logging and fallbacks'
+  - Build and run internal MCP servers and API integrations to Zendesk, Datadog, Looker,
+    Salesforce, Slack and Jira
+  - 'Own the delivery pipeline in GitLab or GitHub: repositories, CI/CD, testing,
+    code review and releases for AI services'
+  - Deploy and run services on AWS with serverless, containers, queues, storage, secrets,
+    IAM, monitoring and alerting
+  - Define evaluation methods for AI quality (accuracy, deflection, escalation rate,
+    hallucination) and iterate on prompts, retrieval and models
+  - Review and productionize prototypes from the Support Specialist track; set technical
+    standards and templates
+  use_cases:
+  - Automated L1 support ticket resolution and self-service
+  - Ticket pre-diagnosis, enrichment, routing and translation
+  - Customer support deflection with human hand-off
+  - AI quality evaluation for support automation
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Guardrails, MCP, AI Agents, Anthropic API,
+      OpenAI API, LLM Evaluation, Agentic Workflows, Generative AI]
+    ml: []
+    web: [APIs]
+    databases: [Redis]
+    data: []
+    cloud: [AWS, IAM, AWS Lambda, AWS S3]
+    ops: [CI/CD, Docker, Monitoring, Terraform, Datadog, LLMOps, GitLab CI, GitHub]
+    languages: [Python, SQL]
+    domains: []
+    other: [Zendesk, Salesforce, Slack, Jira, Looker, Data Protection]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13213194'
+  location: ESP
+  locations:
+  - ESP
+  - FRA
+  - DEU
+  remote: true
+  extracted_at: '2026-12-17T17:48:36.877466'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

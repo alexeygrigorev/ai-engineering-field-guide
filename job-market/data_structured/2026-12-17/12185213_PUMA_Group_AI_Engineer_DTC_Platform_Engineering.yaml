@@ -1,0 +1,69 @@
+company:
+  name: PUMA Group
+  stage: null
+  focus: Global sports apparel and footwear brand
+position:
+  title: AI Engineer – DTC Platform Engineering
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic workflows, RAG pipelines, AI memory
+      architectures, and eval harnesses for LLM systems, directly
+      shaping model behaviour and output quality. LLMs and agents
+      are the core target, so it is ai-first.
+  responsibilities:
+  - Build multi-step AI agents and orchestration workflows using frameworks like LangChain,
+    LlamaIndex, and LangGraph
+  - Deploy and configure enterprise AI gateways for model routing, semantic caching,
+    load balancing, rate limiting, and cost tracking
+  - Design and secure the universal integration layer connecting AI models to enterprise
+    systems using MCP
+  - Build semantic search, document ingestion, and RAG pipelines using vector databases
+    and embedding models
+  - Design and maintain cognitive memory systems including episodic memory, semantic
+    memory, and conversational state management
+  - Deploy, version, and monitor AI services with containerization, cloud infrastructure,
+    and tools like MLflow or Weights & Biases
+  - Build automated evaluation platforms and CI/CD testing harnesses to stress-test
+    prompts, RAG outputs, and multi-agent systems
+  - Collaborate with product managers, SREs, Infosec, and frontend/backend engineers
+    on end-to-end experiences
+  use_cases:
+  - LLM-powered applications and agentic workflows for internal product engineering
+    teams
+  - Enterprise semantic search and document retrieval over internal codebases and
+    databases
+  - Stateful AI agents with long-term memory across sessions
+  - AI gateway management for model routing, cost, and rate control
+  - Automated evaluation and stress-testing of prompts, RAG outputs, and multi-agent
+    systems
+  skills:
+    genai: [Agentic Workflows, Multi-Agent Systems, LangChain, LlamaIndex, LangGraph,
+      Function Calling, MCP, RAG, Semantic Search, Embeddings, Vector Databases, Pinecone,
+      LLMs, LLM Evaluation]
+    ml: [Hugging Face]
+    web: [REST APIs, gRPC, GraphQL]
+    databases: [pgvector, Milvus, Qdrant, Neo4j, Graph Databases, Redis]
+    data: []
+    cloud: [AWS, GCP, Azure, IAM]
+    ops: [MLOps, MLflow, Weights & Biases, Docker, Kubernetes, CI/CD]
+    languages: [Python, TypeScript, Rust, Java]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12185213'
+  location: CAN
+  locations:
+  - CAN
+  - IND
+  - AUS
+  - IRL
+  - GBR
+  - Local, USA
+  - Singapore, SGP
+  remote: true
+  extracted_at: '2026-12-17T17:28:12.921266'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

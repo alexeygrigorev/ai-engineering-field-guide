@@ -1,0 +1,58 @@
+company:
+  name: Skadden, Arps, Slate, Meagher & Flom
+  stage: null
+  focus: Global law firm delivering complex legal services
+position:
+  title: AI Engineer, Knowledge Systems
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/RAG, agent tooling via MCP,
+      context assembly, model routing, and builds LLM evaluation
+      suites with LLM-as-judge — all directly shaping LLM behavior
+      and output quality, making it ai-first.
+  responsibilities:
+  - Design and maintain the enterprise retrieval stack with keyword and semantic/vector
+    search, relevance evaluation, and security-trimmed results respecting confidentiality
+    and ethical-wall rules
+  - Build and operate document-ingestion pipelines covering content capture, OCR,
+    text extraction, embedding generation, and index feeds
+  - Develop the internal AI assistant including MCP tool integrations, agent harnesses,
+    workflow orchestration, model routing, fallbacks, and context assembly for long-context
+    models
+  - Build assistant features end to end in Python services with React/TypeScript UI
+    contributions
+  - Integrate language, embedding, reranking, and vision-language models into applications
+    and pipelines for transcription, extraction, retrieval, and structured generation
+  - 'Build and maintain evaluation suites: error analysis, golden question sets, regression
+    tests, and LLM-as-judge evaluators validated against attorney labels'
+  - Design the data layer for assigned subsystems including relational stores, vector
+    indexes, blob storage, and reversible schema migrations
+  - Build automated tests, observability, tracing, and metrics for latency, token
+    usage, and cost, and troubleshoot production pipelines
+  use_cases:
+  - Internal AI assistant for law firm attorneys
+  - Enterprise legal document search and retrieval with confidentiality controls
+  - Document ingestion, OCR, transcription, and extraction pipelines
+  - Agentic tooling with MCP tool integrations and model routing
+  - Evaluation of AI feature quality with legal-domain datasets and attorney labels
+  skills:
+    genai: [MCP, AI Agents, Embeddings, RAG, LLM Evaluation, LLMs, OpenAI API, Anthropic
+        API, Structured Outputs, Semantic Search, DSPy, Claude Code, Codex]
+    ml: [Model Evaluation]
+    web: [React, APIs, Playwright]
+    databases: [SQL, PostgreSQL, SQL Server, Vector Search]
+    data: [Data Pipelines]
+    cloud: [Azure, AWS S3]
+    ops: [Docker, Git, Observability, Distributed Systems]
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12730483'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:40:30.639055'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,59 @@
+company:
+  name: The Orthodox Union
+  stage: null
+  focus: |-
+    Orthodox Jewish nonprofit organization with kosher
+    certification and community programs
+position:
+  title: Data Engineer (Analytics Engineering & Applied AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly builds AI-powered applications, agents,
+      and workflows using existing LLMs, with practical
+      understanding of prompt/context engineering, tool calling,
+      and structured outputs — this is shaping LLM behavior, so it
+      is ai-first. Data engineering (Snowflake, dbt) is secondary
+      but the applied AI component involves designing LLM-driven
+      systems.
+  responsibilities:
+  - Build and maintain ELT/ETL pipelines integrating CRM, donation, registration,
+    finance, web, and third-party data into Snowflake
+  - Develop dbt models, dimensional datasets, incremental transformations, and automated
+    data quality tests
+  - Design, build, and integrate AI-powered applications, agents, and workflows using
+    existing LLMs, APIs, and external tools
+  - Experiment with emerging AI technologies, prototype solutions, and evaluate their
+    practical value
+  - Use AI coding agents to accelerate development, debugging, testing, and documentation
+  - Develop AI-ready datasets, consistent business metrics, and semantic models to
+    support analytics and natural-language querying
+  - Implement validation, monitoring, security, and human oversight for data pipelines
+    and AI workflows
+  - Collaborate with technical teams and departmental stakeholders to develop solutions
+  use_cases:
+  - Integrating nonprofit CRM, donation, registration, and finance data for analytics
+  - AI-powered automation of complex organizational processes
+  - Natural-language querying of consistent business metrics and semantic models
+  - AI agents and automated workflows solving organizational challenges
+  - Data quality testing and monitoring across ELT pipelines
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Prompt Engineering, Context Engineering,
+      Function Calling, Structured Outputs, RAG, Embeddings, MCP]
+    ml: []
+    web: []
+    databases: [Snowflake, Vector Search]
+    data: [dbt, ETL, Data Pipelines, Data Quality, Data Observability]
+    cloud: []
+    ops: [Claude Code, Cursor, GitHub Copilot, CI/CD, Git]
+    languages: [SQL, Python]
+    domains: []
+    other: [Dimensional Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12761293'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:42:49.091199'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

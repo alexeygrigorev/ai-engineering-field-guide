@@ -1,0 +1,63 @@
+company:
+  name: FinacPlus
+  stage: null
+  focus: |-
+    Virtual business process and technology services for global
+    finance clients
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG pipelines (chunking, embeddings, vector
+      stores), prompt engineering standards, fine-tuning
+      strategies, and model evaluation frameworks for LLM-based
+      document processing, directly shaping LLM output quality.
+      Developer productivity AI tooling is secondary; the core
+      deliverable is LLM system behaviour.
+  responsibilities:
+  - Design and maintain intelligent document pipelines for mortgage artefacts covering
+    classification, splitting, field extraction, and audit tagging using LLMs and
+    OCR
+  - Build and optimise RAG workflows for structured credit data including chunking
+    strategies, embeddings, and vector store management
+  - Evaluate and integrate AI coding assistants, automated PR review bots, and test
+    generation pipelines into CI/CD workflows
+  - Develop prompt engineering standards, fine-tuning strategies, and model evaluation
+    frameworks aligned with SDLC quality gates
+  - Own MLOps infrastructure including model versioning, A/B testing, drift detection,
+    and observability on GCP
+  - Build LLM-powered reporting layers, anomaly detection, and insights extraction
+    from loan performance data
+  - Establish AI engineering best practices and mentor junior and intern engineers
+  - Identify risks in LLM outputs and implement mitigation guardrails
+  use_cases:
+  - Classification, extraction, splitting, and compliance tagging of mortgage and
+    structured credit documents
+  - Loan package, appraisal, title report, and closing disclosure processing at scale
+  - Retrieval over structured credit data for analytics and insights
+  - LLM-powered reporting and anomaly detection on loan performance data
+  - 'AI-assisted developer productivity: code generation, automated PR review, and
+    test coverage analysis'
+  skills:
+    genai: [LLMs, Anthropic API, Gemini, RAG, Prompt Engineering, Fine-Tuning, LoRA,
+      QLoRA, Embeddings, LangChain, LlamaIndex, LLM Evaluation, Multimodal LLMs, MCP,
+      Claude Code, LangGraph, AutoGen, GitHub Copilot, Cursor]
+    ml: [BigQuery ML, NLP, Hugging Face, Anomaly Detection]
+    web: [FastAPI, Flask]
+    databases: [pgvector, Qdrant, BigQuery, PostgreSQL]
+    data: []
+    cloud: [GCP, Vertex AI, Cloud Run, AWS S3, Google Document AI]
+    ops: [Docker, Kubernetes, Jenkins, Grafana, SonarQube, CI/CD, A/B Testing, MLOps]
+    languages: [Python, Node.js]
+    domains: []
+    other: [Loki, Tempo, Document Classification, Information Extraction, PDF Parsing,
+      OCR, Tesseract, Forgejo, Apache Superset]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12489778'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:38:06.792163'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

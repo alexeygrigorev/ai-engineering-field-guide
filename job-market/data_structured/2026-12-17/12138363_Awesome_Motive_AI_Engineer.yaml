@@ -1,0 +1,64 @@
+company:
+  name: Awesome Motive
+  stage: Bootstrapped
+  focus: Marketing and web products for websites
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships LLM pipelines with prompt design,
+      RAG, guardrails, agentic workflows, and output evaluation,
+      directly shaping model behaviour and output quality. LLMs
+      and agents are central, so it is ai-first.
+  responsibilities:
+  - Design and ship AI features that turn user goals, websites, or data into campaigns,
+    content, and recommendations
+  - 'Build AI-powered internal tools and data-driven systems: analytics platforms,
+    reporting automation, workflow intelligence'
+  - Design and build LLM pipelines with prompt design, structured validated output,
+    RAG, guardrails, and agentic workflows
+  - Clean and analyze messy product and behavioral data and ground AI output in facts
+  - Build data pipelines that ingest, transform, and serve behavioral and operational
+    data at scale
+  - Set up evaluation and observability so iterations measurably improve and failures
+    are caught before users see them
+  - Evaluate and select models, frameworks, and infrastructure balancing quality,
+    cost, and latency
+  - Own the full path from model output to user interface, backend and frontend, in
+    production
+  use_cases:
+  - AI-generated marketing campaigns, content, and recommendations from user goals
+    and website data
+  - Plain-English recommendations for users of products running on millions of websites
+  - Internal analytics, reporting automation, and workflow intelligence tools
+  - Automations that save hours of manual work
+  - Grounding AI output in behavioral and operational data to avoid hallucinated numbers
+  - Conversational and agentic AI features for marketing optimization
+  skills:
+    genai: [Prompt Engineering, RAG, Guardrails, Agentic Workflows, Function Calling,
+      Structured Outputs, LangChain, LangGraph, LlamaIndex, Embeddings, LoRA, Fine-Tuning,
+      MCP, Multi-Agent Systems, CrewAI, AutoGen, Claude Code, Cursor, Codex, LLM Evaluation]
+    ml: [Machine Learning, Model Evaluation, Pandas, Quantization, LLM-as-a-Judge]
+    web: [FastAPI, Flask, React, Node.js, APIs]
+    databases: [Vector Databases, Pinecone, Chroma, FAISS, Qdrant]
+    data: [Data Pipelines, Spark, Databricks]
+    cloud: [AWS, GCP, Azure, SageMaker, AWS Bedrock]
+    ops: [Docker, Kubernetes, MLOps, MLflow, Weights & Biases, Observability, Monitoring,
+      Git, GitHub, Langfuse]
+    languages: [Python, SQL, PHP]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12138363'
+  location: IND
+  locations:
+  - IND
+  - BRA
+  - Miami Beach, USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:59.316058'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,52 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: Accelerated computing, graphics, and AI technology
+position:
+  title: Senior AI Tools Engineer, SRE Operations - GeForce NOW
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs AI agents that investigate alerts, use tool
+      calling, retrieval, and prompt/context design, and builds
+      evaluation datasets and safeguards for LLM output quality —
+      clearly shaping LLM behaviour. Therefore ai-first.
+  responsibilities:
+  - Develop AI agents that investigate alerts, support diagnosis, summarize incidents,
+    and prepare on-call handoffs
+  - Connect AI tools to metrics, logs, traces, tickets, chat, inventory, and source
+    code with read-only, task-scoped permissions
+  - Build evaluation datasets from historical incidents and measure accuracy, time
+    saved, and incorrect diagnoses
+  - Reduce alert noise and automate recurring investigations with human review for
+    service-affecting actions
+  - Apply forecasting, simulation, and data analysis to capacity and deployment planning
+  - Deliver and maintain tools via CLI, chat, and dashboards; write documentation
+    and train colleagues
+  use_cases:
+  - AI agents for on-call incident investigation and diagnosis support
+  - Incident summarization and handoff preparation
+  - Automating recurring investigations and reducing alert noise
+  - Capacity and deployment planning with forecasting and simulation
+  - Operational decision support from metrics, logs, traces, tickets, and source code
+  skills:
+    genai: [LLMs, Function Calling, RAG, Prompt Engineering, MCP, AI Agents, Guardrails,
+      Agent Frameworks]
+    ml: [Anomaly Detection, Forecasting]
+    web: []
+    databases: [Elasticsearch]
+    data: [Databricks, Spark]
+    cloud: []
+    ops: [Kubernetes, Monitoring, Incident Response, Service-Level Objectives]
+    languages: [Python, SQL, Go, Rust, C++]
+    domains: [Causal Analysis]
+    other: [Queueing Simulation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12917009'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:14.731371'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

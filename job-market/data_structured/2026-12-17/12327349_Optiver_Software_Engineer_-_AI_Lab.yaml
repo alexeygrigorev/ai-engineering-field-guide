@@ -1,0 +1,52 @@
+company:
+  name: Optiver
+  stage: null
+  focus: Market making and liquidity provision in financial markets
+position:
+  title: Software Engineer - AI Lab
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds infrastructure for serving and executing ML-
+      driven trading strategies: optimizing inference pipelines,
+      latency, and production systems. It does not shape model
+      behavior (no training, fine-tuning, prompt design, or eval
+      building), so per the serving/inference edge case it is ai-
+      support.
+  responsibilities:
+  - Design, build, and deploy large-scale software systems supporting ML-driven trading
+    strategy execution
+  - Develop and optimize inference pipelines and computationally intensive workloads
+    for latency, throughput, and reliability
+  - Integrate research models into production infrastructure across Python, C++, and
+    GPU environments
+  - Investigate and resolve complex issues across research and production, including
+    model output discrepancies and system performance
+  - Build tooling and infrastructure to test, deploy, monitor, and iterate on models
+    and strategies
+  - Take end-to-end ownership of engineering solutions from design through deployment
+    and production support
+  use_cases:
+  - ML-driven quantitative trading strategies
+  - Low-latency production execution of trading systems
+  - High-performance ML inference for performance-critical financial applications
+  - Real-time market data processing
+  skills:
+    genai: []
+    ml: [PyTorch, JAX, CUDA]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Triton, Model Deployment, Monitoring, Distributed Systems]
+    languages: [Python, C++]
+    domains: []
+    other: [High-Performance Computing, Low-Latency Systems, Quantitative Trading]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12327349'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:32:20.816992'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

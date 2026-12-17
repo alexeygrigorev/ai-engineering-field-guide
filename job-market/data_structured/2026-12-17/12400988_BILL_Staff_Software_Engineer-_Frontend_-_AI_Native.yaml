@@ -1,0 +1,61 @@
+company:
+  name: BILL
+  stage: null
+  focus: Financial automation for small and midsize businesses
+position:
+  title: Staff Software Engineer- Frontend - AI Native
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a frontend rebuild role where AI coding agents
+      (Claude Code, Cursor) are used as tooling to ship UI faster
+      and to build reusable agent skills for other engineers. The
+      person does not shape an LLM's behavior via prompts,
+      retrieval, or evals as the product; the deliverables are web
+      workflows and developer productivity, so the role is ai-
+      support.
+  responsibilities:
+  - Rebuild core AP and AR web flows (bills, invoices, payments, approvals, vendor
+    and customer management) in TypeScript and React
+  - Own frontend architecture, deciding host application vs micro-frontends and setting
+    patterns for state, typed GraphQL data access, performance, accessibility and
+    testing
+  - Build with and contribute back to the shared design system used by Angular and
+    React apps
+  - Design queries and mutations as product surfaces shared with AI agents, partner
+    integrations, mobile and developer APIs
+  - Partner with backend engineers to move business rules out of the UI into shared
+    APIs
+  - Plan and run incremental migrations with feature flags, staged rollouts and parity
+    checks
+  - 'Use AI coding agents across the lifecycle: design exploration, task decomposition
+    for agents, first-pass code review, and production monitoring'
+  - Codify architecture patterns, migration recipes and review conventions as reusable
+    agent skills and templates
+  use_cases:
+  - Accounts payable and accounts receivable web workflows for small and midsize businesses
+  - Payments, invoicing, approvals and vendor/customer management
+  - Modernizing a legacy web product onto a component-driven architecture
+  - Exposing product APIs as tools for AI agents and partner integrations
+  - AI-assisted frontend development lifecycle including design, review, testing and
+    production operations
+  skills:
+    genai: [Claude Code, Cursor, MCP]
+    ml: []
+    web: [React, Angular, GraphQL, Microservices]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Feature Flags, Code Review]
+    languages: [TypeScript, HTML, CSS]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12400988'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:43.763173'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: Razorsight
+  stage: null
+  focus: |-
+    Enterprise cloud and personal cloud solutions for telecom
+    carriers
+position:
+  title: AI/ML Software engineer III
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-powered data pipelines for
+      summarization, classification and extraction, and prepares
+      embeddings powering vector/hybrid search and RAG. This is
+      designing retrieval (RAG, embeddings, vector search) and LLM
+      integration into production flows themselves, which is
+      shaping LLM behaviour, so it is ai-first.
+  responsibilities:
+  - Build and optimize large-scale PySpark pipelines on Kubernetes (AWS EKS) processing
+    billions of records
+  - Develop and maintain an S3-based lakehouse using Apache Iceberg and Parquet
+  - Orchestrate, schedule and monitor data workflows with Apache Airflow
+  - Ingest structured, unstructured and streaming data (Kafka) into reliable datasets
+  - Build data pipelines that use hosted and self-hosted LLMs for summarization, classification,
+    extraction and insight generation
+  - Prepare embeddings and power vector/hybrid search and RAG on vector databases
+    and search engines
+  - Support deployment of ML models into production data pipelines and services
+  - Build data quality, evaluation and regression checks for pipelines and AI outputs
+  use_cases:
+  - Personal cloud backup, sync and content sharing for tens of millions of users
+  - LLM-based summarization, classification, extraction and insight generation on
+    user content
+  - Semantic vector and hybrid search with RAG over content data
+  - Production data platform and ML model serving for cloud analytics
+  skills:
+    genai: [LLMs, RAG]
+    ml: [Embeddings, Model Deployment]
+    web: [FastAPI]
+    databases: [Vector Databases, Redis, Valkey]
+    data: [PySpark, Apache Iceberg, Parquet, Airflow, Kafka, Delta Lake]
+    cloud: [AWS, EKS, AWS S3]
+    ops: [Kubernetes, Docker, Helm, Prometheus, Grafana, CI/CD, Git]
+    languages: [Python, SQL]
+    domains: []
+    other: [Jira, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12255542'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:29:44.671909'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

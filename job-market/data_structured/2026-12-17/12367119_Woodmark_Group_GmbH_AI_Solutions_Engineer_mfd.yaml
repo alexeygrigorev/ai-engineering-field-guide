@@ -1,0 +1,60 @@
+company:
+  name: Woodmark Group GmbH
+  stage: null
+  focus: Consulting for AI, data, and analytics
+position:
+  title: AI Solutions Engineer (m/f/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds GenAI solutions with RAG, AI
+      agents, and tool calling, integrating foundation models via
+      Bedrock — this is directly shaping LLM behavior and
+      retrieval/agent flows. LLM components are central, so ai-
+      first. Customer-facing consulting but that does not change
+      the shaping classification.
+  responsibilities:
+  - Analyze client requirements, identify AI use cases, and translate them into technical
+    solutions and cloud architectures
+  - Develop generative AI applications using foundation models and AWS Bedrock, including
+    RAG, AI agents, and tool calling
+  - Integrate AI functionality into enterprise systems via APIs and ensure secure,
+    reliable data provisioning
+  - Implement solutions in Python using Infrastructure as Code and DevOps practices,
+    covering security, performance, monitoring, and cost
+  - Take technical responsibility for smaller projects or subprojects from conception
+    through production
+  - Communicate with clients, business units, and project teams on architecture decisions
+    and expectations
+  - Mentor less experienced team members and share AI and cloud knowledge
+  use_cases:
+  - Client-facing generative AI solutions built on foundation models and cloud services
+  - Agentic AI applications with tool calling
+  - RAG-based enterprise AI integrations
+  - Secure integration of AI functionality into existing enterprise systems
+  skills:
+    genai: [Generative AI, LLMs, AWS Bedrock, RAG, AI Agents, Function Calling, LangChain,
+      LangGraph]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, Azure, IAM, AWS CDK]
+    ops: [Infrastructure as Code, Terraform, CloudFormation, CI/CD, DevOps, Git, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Automated Testing]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12367119'
+  location: DEU
+  locations:
+  - DEU
+  - Berlin, DEU
+  - Grasbrunn, DEU
+  - Düsseldorf, DEU
+  remote: true
+  extracted_at: '2026-12-17T17:33:56.193575'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

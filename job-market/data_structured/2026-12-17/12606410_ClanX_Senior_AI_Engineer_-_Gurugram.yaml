@@ -1,0 +1,55 @@
+company:
+  name: ClanX
+  stage: null
+  focus: AI-powered personal assistant for everyday tasks
+position:
+  title: Senior AI Engineer - Gurugram
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM agents end-to-end: agent
+      architecture, tool calling, MCP servers, memory, structured
+      outputs, and agent evaluation frameworks. This is directly
+      shaping LLM behavior and output quality, so it is ai-first.
+  responsibilities:
+  - Own architecture and development of AI agents that complete multi-step tasks independently
+  - Build and improve the agent harness including tool calling, MCP servers, memory,
+    context management, and structured outputs
+  - Develop browser and computer-use agents that complete real-world tasks across
+    third-party websites including login flows and OTP verification
+  - Build intelligent workflows that recover from failures, handle incomplete tasks,
+    and verify completed actions
+  - Design scheduling systems that keep tasks running across multiple days and resume
+    execution when required
+  - Build evaluation frameworks and observability including trajectory logging, replayable
+    runs, LLM-as-judge scoring, and regression testing
+  - Improve agent performance using real-world task outcomes and feedback
+  - Take ownership of AI systems from architecture to production deployment and scaling,
+    working directly with founders
+  use_cases:
+  - AI personal assistant completing everyday requests for millions of Indians
+  - Phone calls, WhatsApp, payments, and digital services task execution
+  - Browser/computer-use agents completing tasks on third-party websites including
+    logins and OTP verification
+  - Long-running scheduled task execution with failure recovery and resumption
+  - Agent reliability verification of completed real-world actions
+  skills:
+    genai: [LLMs, Function Calling, MCP, Structured Outputs, AI Agents, Agentic Workflows,
+      LLM Evaluation, Context Engineering]
+    ml: []
+    web: [Playwright, FastAPI, Django]
+    databases: []
+    data: []
+    cloud: [AWS, ECS, AWS S3]
+    ops: [CI/CD, CloudWatch]
+    languages: [Python, asyncio]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12606410'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:41:44.817175'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

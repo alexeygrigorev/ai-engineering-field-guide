@@ -1,0 +1,50 @@
+company:
+  name: QuantumLoopAi
+  stage: null
+  focus: AI voice receptionist for NHS patient care routing
+position:
+  title: Lead Conversational AI Engineer (Voice Agents)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs multi-turn dialogues, dialogue policy,
+      prompts, tool-calling behaviour, and safeguards for an LLM
+      voice agent, directly shaping model behaviour and output
+      quality. It is an LLM/agent system, so it is ai-first.
+  responsibilities:
+  - Design multi-turn dialogues and tool-calling behaviour for practice workflows
+  - Own changes to dialogue policy, prompts and safeguards, reviewing failure cases
+    before release
+  - Develop simulated calls covering interruptions, tool timeouts, corrections and
+    transfers with reproducible regression examples
+  - Guide engineers in London and India on shared implementation and review standards
+    for production agents
+  - Use call outcomes, transfers and latency metrics to prioritise improvements and
+    analyse failure modes
+  - Map high-frequency patient journeys and breakdown points in calls
+  - Define how tools report success, failure and uncertainty to the conversation logic
+  use_cases:
+  - Voice AI receptionist for GP practices in the NHS
+  - Routing patients to the right care team member without repeat calls
+  - Handling corrections, interruptions and uncertain tool outcomes in patient calls
+  - Safe transfers to human staff when the agent cannot complete a request
+  - Reducing call transfers and failure modes through conversation evaluation
+  skills:
+    genai: [AI Agents, Function Calling, LLMs, Prompt Engineering, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12628801'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:42:20.442219'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

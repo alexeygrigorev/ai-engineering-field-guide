@@ -1,0 +1,55 @@
+company:
+  name: Alaan
+  stage: null
+  focus: AI-powered spend management fintech platform
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompt management, model orchestration,
+      tool calling, RAG, evaluation frameworks, and fine-tuning
+      experiments for LLM-powered applications, so they directly
+      shape model behaviour and output quality. LLMs and agents
+      are central, making it ai-first.
+  responsibilities:
+  - Design, build, and deploy AI-powered features across Alaan's products
+  - Create reliable workflows for prompt management, model orchestration, tool calling,
+    and structured outputs
+  - Build backend services and APIs integrating AI capabilities into production applications
+  - Develop evaluation frameworks measuring accuracy, relevance, reliability, latency,
+    and cost of AI outputs
+  - Experiment with models, prompting techniques, embeddings, retrieval strategies,
+    and fine-tuning approaches
+  - Implement safeguards for sensitive financial and customer information
+  - Monitor and continuously improve AI systems in production using user feedback
+    and evaluation data
+  - Collaborate with PMs, Designers, Data, and Backend teams to identify high-impact
+    AI use cases
+  use_cases:
+  - Extracting and structuring financial data
+  - Automating expense workflows
+  - Building intelligent financial assistants
+  - Helping customers interact with their financial information
+  - AI-powered spend management for businesses
+  skills:
+    genai: [LLMs, Prompt Engineering, Embeddings, RAG, LangChain, Guardrails, Conversational
+        AI, Agentic Workflows]
+    ml: [Fine-Tuning, Jupyter Notebooks]
+    web: []
+    databases: [Vector Search, PostgreSQL, MongoDB, OpenSearch, Snowflake, Vector
+        Databases]
+    data: []
+    cloud: [SageMaker, AWS, GCP, Azure]
+    ops: [Weights & Biases, Langfuse]
+    languages: [Python, Node.js]
+    domains: []
+    other: [PromptFoo, OCR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12611345'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:19.860658'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

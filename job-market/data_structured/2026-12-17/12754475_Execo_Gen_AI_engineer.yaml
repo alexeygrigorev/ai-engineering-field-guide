@@ -1,0 +1,58 @@
+company:
+  name: Execo
+  stage: null
+  focus: GenAI solutions for enterprise and consulting-led delivery
+position:
+  title: Gen AI engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: designing RAG,
+      agents, prompt tuning, fine-tuning (SFT, LoRA, DPO, RLHF),
+      and building evaluation frameworks and guardrails. LLMs are
+      the explicit core, so it is ai-first.
+  responsibilities:
+  - Design and build production LLM features including RAG, agents, tool use and structured
+    outputs
+  - Build and maintain end-to-end fine-tuning pipelines (SFT, LoRA/QLoRA, DPO, RLHF)
+    from data curation to model registry
+  - Source, clean, label and version training datasets, including synthetic data generation
+    and validation
+  - Define evaluation frameworks and metrics (accuracy, groundedness, hallucination,
+    safety) with golden datasets, automated evals and LLM-as-judge setups
+  - Benchmark and select models, tune prompts and decoding, balancing quality, latency
+    and cost
+  - Deploy and serve models (vLLM, TGI, AWS Bedrock) and monitor quality drift, failures
+    and usage in production
+  - Build guardrails, red-team models and support data privacy and security reviews
+  - Collaborate with product, engineering and delivery teams on measurable GenAI solutions
+  use_cases:
+  - Production LLM features with RAG, agents and tool use
+  - Fine-tuned LLMs adapted to business tasks outperforming baselines
+  - Automated LLM quality evaluation including hallucination and safety checks
+  - Model benchmarking and selection balancing quality, latency and cost
+  - Guardrailed, red-teamed LLM deployment in regulated or air-gapped environments
+  skills:
+    genai: [LLMs, Fine-Tuning, RAG, AI Agents, Function Calling, Structured Outputs,
+      LoRA, RLHF, Prompt Engineering, LLM Evaluation, Guardrails, LangChain, LlamaIndex,
+      PEFT, TRL, Embeddings, Embeddings, Multi-Agent Systems]
+    ml: [PyTorch, Hugging Face, Transformers, SFT, DPO, Quantization, Machine Learning,
+      Model Training, DeepSpeed, FSDP, GPU Training]
+    web: []
+    databases: [Vector Databases, pgvector, Pinecone, OpenSearch, FAISS]
+    data: []
+    cloud: [AWS Bedrock, SageMaker, Azure OpenAI, Vertex AI]
+    ops: [vLLM, MLOps, MLflow, Weights & Biases, CI/CD, Model Deployment, Model Monitoring,
+      Docker, LangSmith]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI, RAGAS, DeepEval, promptfoo]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12754475'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:44:48.575681'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

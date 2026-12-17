@@ -1,0 +1,50 @@
+company:
+  name: Harvey
+  stage: null
+  focus: Agentic AI platform for legal and professional services
+position:
+  title: Creative AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns an LLM agent end-to-end, including tool use,
+      MCP, prompt/skill design, evals, and output quality —
+      clearly shaping model behavior. The agent is an LLM-driven
+      creative agent, so ai-first.
+  responsibilities:
+  - 'Own the creative agent end to end: skills, templates, tool connections, and output
+    quality'
+  - Turn designer workflows into reusable recipes for ads, social posts, decks, and
+    demo videos
+  - 'Build and run media pipelines: rendering, video and audio processing, voiceover,
+    music, and generated imagery'
+  - Write evals that catch off-brand copy, layout, and numbers before release
+  - Make the agent dependable for non-designers with clear questions and tool-failure
+    recovery
+  - Ship creative work with the agent weekly and feed learnings back into it
+  - Decide roadmap priorities with the Creative Director based on usage
+  use_cases:
+  - On-brand ad, social post, and deck generation
+  - Tailored demo videos for prospects
+  - Product films and voiceover/music media production
+  - Designer workflow automation with editable output files
+  - Brand compliance checking via evals
+  skills:
+    genai: [AI Agents, MCP, Prompt Engineering, LLM Evaluation, Function Calling]
+    ml: [Generative AI, Image Generation]
+    web: [Full-Stack Development]
+    databases: []
+    data: []
+    cloud: []
+    ops: [ffmpeg]
+    languages: []
+    domains: []
+    other: [Figma Plugin API]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12404246'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:41:15.564242'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,52 @@
+company:
+  name: Hilton
+  stage: null
+  focus: Global hospitality and hotel company
+position:
+  title: AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents, LLM integrations, MCP servers,
+      agent flows, and evaluation pipelines — directly shaping
+      model behavior and agent workflows. LLM/agent components are
+      central, so it is ai-first.
+  responsibilities:
+  - Build APIs, MCP servers, AI agents, and LLM interactions using Python, FastAPI,
+    LangChain, or Strands
+  - Develop full-stack web applications with React, TypeScript, Tailwind CSS, Vitest,
+    and Testing Library
+  - Design and implement scalable cloud applications on AWS services including S3,
+    EKS, ElastiCache, Bedrock, AgentCore, and Guardrails
+  - Build observability using Datadog and Splunk
+  - Propose UI/UX concepts and iterate based on Product and UX feedback
+  - Work with Security and Legal teams to evaluate and maintain AI assistants
+  - Implement custom instructions, custom agents, and agent skills adapted to Hilton
+    codebases
+  - Guide implementation and production deployment of AI agents, including API integrations,
+    evaluation pipelines, monitoring, and best practices
+  use_cases:
+  - AI stay planner for hotel guests
+  - AI agents and assistants for customer experience
+  - AI agents for developer productivity
+  - LLM integrations across Hilton platforms
+  skills:
+    genai: [MCP, AI Agents, LangChain, LLMs, Guardrails, Generative AI, Strands]
+    ml: []
+    web: [FastAPI, APIs, React, TypeScript, Tailwind CSS, Vitest, Testing Library]
+    databases: [ElastiCache, OpenSearch, NoSQL]
+    data: []
+    cloud: [AWS, AWS S3, EKS, AWS Bedrock]
+    ops: [Datadog, Splunk, CI/CD, Jenkins, GitLab CI]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12113711'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:57.915981'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

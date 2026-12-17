@@ -1,0 +1,57 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: |-
+    Staffing platform placing contractors with AI-training
+    clients
+position:
+  title: GPU Kernel Engineer, AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The core work is evaluating and giving rubric-based feedback
+      on AI-generated GPU kernel solutions, which is judging model
+      output quality and building evaluation standards for an LLM-
+      generated-code product. Per the rule that judging model
+      output quality is shaping, and the target is LLM/code
+      generation, this is ai-first.
+  responsibilities:
+  - Evaluate GPU and accelerator kernel development tasks for technical quality, correctness,
+    completeness, and feasibility
+  - Assess numerical correctness using absolute, relative, and ULP-based tolerances
+    against reference implementations
+  - Review performance benchmarks for fairness, consistency, and reproducibility across
+    environments
+  - Identify compilation and runtime issues such as driver incompatibilities, OOM
+    errors, launch-configuration problems, and shape/stride mismatches
+  - Assess kernel generation, framework translation, hardware migration, debugging,
+    optimization, and operator-fusion tasks
+  - Analyze performance bottlenecks using profiling tools and roofline analysis
+  - Provide actionable rubric-based written feedback to improve kernel implementations
+    and evaluation standards
+  use_cases:
+  - Training and assessment of advanced AI models via kernel development tasks
+  - Evaluating correctness of AI-generated GPU/accelerator kernels
+  - Performance benchmarking and bottleneck analysis of kernels across hardware platforms
+  - Quality control of framework translation, hardware migration, and operator-fusion
+    tasks
+  skills:
+    genai: []
+    ml: [CUDA, JAX, Fine-Tuning, MLIR, XLA, cuDNN]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Triton]
+    languages: []
+    domains: []
+    other: [NVIDIA Nsight, Nsight Compute, cuBLAS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12418096'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:08.295947'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

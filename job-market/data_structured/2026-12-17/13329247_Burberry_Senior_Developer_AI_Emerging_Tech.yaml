@@ -1,0 +1,60 @@
+company:
+  name: Burberry
+  stage: null
+  focus: Luxury fashion and retail brand
+position:
+  title: Senior Developer, AI & Emerging Tech
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behaviour directly: it owns prompt
+      engineering patterns, model selection and evaluation
+      frameworks, agent orchestration, and guardrails for an
+      agentic AI platform. LLM/agent components are central, so it
+      is ai-first.
+  responsibilities:
+  - Design, build and maintain shared agentic platform services for enterprise-scale
+    agent deployment
+  - Own the agent platform engineering layer including orchestration, registry, monitoring
+    and governance
+  - Develop prompt engineering patterns, model selection frameworks and evaluation
+    methodologies
+  - Collaborate with architects to define agentic orchestration strategy and platform
+    requirements
+  - Work with integration engineers to enable agent-to-system connectivity via the
+    governed integration layer
+  - Ensure agents can consume shared data infrastructure reliably, securely and aligned
+    to governance standards
+  - Support product and platform teams in building domain-specific agents with engineering
+    guidance and pattern review
+  - Define and enforce platform SLOs for the agentic layer and evaluate emerging agentic
+    AI tooling
+  use_cases:
+  - Enterprise agentic AI platform for deploying agents at scale
+  - Agent orchestration, registry and governance across IT
+  - Agent-to-system and agent-to-data integration for enterprise tools and knowledge
+    bases
+  - Automated evaluation, hallucination detection and regression testing of agent
+    outputs
+  - AI governance with guardrails, human-in-the-loop review and auditability
+  skills:
+    genai: [LangChain, LangGraph, Semantic Kernel, AutoGen, CrewAI, RAG, Embeddings,
+      Copilot Studio, Prompt Engineering, LLMs, Agentic Workflows, Guardrails, Multi-Agent
+        Systems, Responsible AI]
+    ml: [Model Evaluation]
+    web: [REST APIs, APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Azure AI Foundry, Azure OpenAI]
+    ops: [CI/CD, Infrastructure as Code, Docker, Kubernetes, Monitoring, MLOps]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13329247'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:49:08.483773'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

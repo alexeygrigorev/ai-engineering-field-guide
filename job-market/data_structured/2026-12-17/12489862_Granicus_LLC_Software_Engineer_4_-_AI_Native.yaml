@@ -1,0 +1,63 @@
+company:
+  name: Granicus LLC
+  stage: null
+  focus: |-
+    Government technology software and digital services for
+    public-sector agencies
+position:
+  title: Software Engineer 4 - AI Native
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer directs an agent array, decomposes work for
+      agent execution, authors evaluation suites that hold agent
+      output to a measurable standard, and remediates prompts and
+      pipeline patterns — directly shaping code-generation agent
+      behaviour and quality. This is not merely using AI tooling;
+      the role explicitly states it sets standards for agent-
+      directed delivery, which is shaping LLM/code-gen components,
+      so ai-first.
+  responsibilities:
+  - Decompose production problems into tasks for autonomous coding agents, dispatch
+    them, and integrate output into shipped software
+  - Review agent-generated pull requests at volume and depth, catching correctness,
+    security, and accessibility defects
+  - Author evaluation suites that make agent output quality measurable, practicing
+    eval-driven development
+  - Own end-to-end quality of shipped software, including performance, security posture,
+    and WCAG accessibility
+  - Advance workstreams along the autonomy ladder based on measured reliability evidence
+  - Identify where prompts or pipeline components degrade and work with the lead architect
+    to remediate them
+  - 'Maintain agent operations within security boundaries: branch-only execution,
+    vaulted credentials, sandboxed actions, in-VPC inference'
+  - Contribute to lifecycle standards and reusable prompt and evaluation patterns,
+    and mentor engineers transitioning to agent-directed delivery
+  use_cases:
+  - Autonomous agent-driven software development lifecycle for government technology
+    products
+  - High-volume agent-generated pull-request pipeline with senior human review for
+    production software
+  - Generator-verifier architecture with eval-driven validation of agent code output
+  - Production software delivery within a FedRAMP-authorized, NIST 800-53 and SOC
+    2 compliant environment
+  skills:
+    genai: [AI Agents, Prompt Engineering, LLM Evaluation, Generative AI]
+    ml: []
+    web: [Full-Stack Development]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Code Review]
+    languages: []
+    domains: []
+    other: [System Design, FedRAMP, NIST 800-53, SOC 2, HIPAA Compliance, WCAG]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12489862'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:38:57.628049'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

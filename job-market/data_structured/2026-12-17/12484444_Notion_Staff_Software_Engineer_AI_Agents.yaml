@@ -1,0 +1,57 @@
+company:
+  name: Notion
+  stage: null
+  focus: |-
+    Collaborative AI workspace for knowledge, projects, and
+    agents
+position:
+  title: Staff Software Engineer, AI Agents
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and owns agent harness components: which
+      tools agents call, context assembly, model routing, and
+      evals that measure output quality. This is directly shaping
+      LLM/agent behavior, so ai-first. It is an IC technical
+      leadership role, not people management.
+  responsibilities:
+  - Set technical direction for search, knowledge, and the agent harness, making architecture
+    calls and running design reviews
+  - 'Improve agent quality, latency, and cost through the harness: tool selection,
+    context, and model choice per request'
+  - Define and evolve metrics and evals for measuring agent quality and use them to
+    decide what ships
+  - Build agentic search and memory systems that turn company data into context agents
+    can use
+  - Partner with model research, search platform, and AI product teams to ship improvements
+    into production
+  - Mentor engineers, review designs, and develop the next tech leads
+  use_cases:
+  - Agent knowledge retrieval over company data in Notion
+  - Agentic search and memory so agents learn and remember across platforms
+  - Agent harness providing tools, context, and model routing for working agents
+  - Model routing to deliver frontier quality at lower cost (Auto)
+  - Measuring and improving AI agent quality, latency, and cost
+  skills:
+    genai: [AI Agents, LLMs, Prompt Engineering, LLM Evaluation, MCP, Agentic Workflows,
+      Semantic Search]
+    ml: [Model Training, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12484444'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:36:54.268000'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

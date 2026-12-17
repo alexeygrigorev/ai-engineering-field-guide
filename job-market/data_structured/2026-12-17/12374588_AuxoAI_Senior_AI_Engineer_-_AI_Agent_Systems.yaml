@@ -1,0 +1,56 @@
+company:
+  name: AuxoAI
+  stage: null
+  focus: AI agents and predictive ML for enterprise workflows
+position:
+  title: Senior AI Engineer - AI Agent Systems
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent frameworks, tool-calling
+      architectures, structured memory, and evaluation frameworks
+      for LLM-based agents, which is shaping model behavior. It
+      combines LLM agent systems with classical ML, so per the
+      rules it is ai-first.
+  responsibilities:
+  - Design and architect modular AI agent frameworks with skill decomposition, tool
+    orchestration, and persistent state tracking
+  - Build and deploy supervised and unsupervised ML models for prediction, classification,
+    and anomaly detection in production
+  - Develop decision-making loops balancing cost, accuracy, latency, and reasoning
+    depth trade-offs
+  - Build structured memory systems with episodic and semantic memory layers and vector-based
+    retrieval
+  - Design tool-calling architectures with execution validation, retries, and failure
+    recovery
+  - Develop evaluation frameworks measuring agent and model performance
+  - Integrate AI agents and ML models with enterprise systems
+  - Deliver production-ready AI systems meeting reliability, cost, throughput, observability,
+    and security requirements
+  use_cases:
+  - Autonomous enterprise workflows and decision engines
+  - Manufacturing operations
+  - Finance workflows
+  - Supply chain optimization
+  - Prediction, classification, and anomaly detection in enterprise operations
+  skills:
+    genai: [AI Agents, Function Calling, RAG, Multi-Agent Systems, Prompt Engineering,
+      Gemini, LLM Evaluation]
+    ml: [scikit-learn, XGBoost, PyTorch, Feature Engineering, Model Evaluation, Anomaly
+        Detection, Reinforcement Learning, Model Training]
+    web: [ERP APIs]
+    databases: [Vector Databases]
+    data: [Databricks]
+    cloud: [Vertex AI, GCP]
+    ops: [MLOps, Model Monitoring, Model Deployment, Model Registries]
+    languages: [Python]
+    domains: []
+    other: [LLM Inference Optimization]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12374588'
+  location: Yelahanka, IND
+  extracted_at: '2026-12-17T17:34:34.371837'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

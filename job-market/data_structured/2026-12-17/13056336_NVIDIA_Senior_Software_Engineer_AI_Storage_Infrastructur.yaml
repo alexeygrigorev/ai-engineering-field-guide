@@ -1,0 +1,43 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU-accelerated computing and AI hardware/software
+position:
+  title: Senior Software Engineer, AI Storage Infrastructure
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role develops storage infrastructure and IO stack for
+      GPU IO — CUDA libraries, filesystems, NVMe, virtualization.
+      No prompt design, RAG, agent flows, or model
+      training/evaluation; the deliverable is infrastructure
+      performance, not model behaviour.
+  responsibilities:
+  - Develop industry-first performance and security improvements for infrastructure
+    used by leading applications
+  - Develop new features and technologies around data storage for GPU IO
+  - Build advanced C++/CUDA libraries and algorithms for speed-of-light performance
+  - Remove performance bottlenecks in the IO stack, frameworks, and applications
+  - Collaborate with research teams and other specialists on complex engineering tasks
+  use_cases: []
+  skills:
+    genai: []
+    ml: [CUDA]
+    web: []
+    databases: [Object Storage, Key-Value Stores, Redis]
+    data: []
+    cloud: [VMware]
+    ops: [Linux, Docker, Kubernetes]
+    languages: [C++, Bash, Python, C]
+    domains: []
+    other: [Linux Kernel Internals, Filesystems, NVMe, KVM, Virtualization, Computer
+        Architecture, Data Structures and Algorithms]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13056336'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:55.066710'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

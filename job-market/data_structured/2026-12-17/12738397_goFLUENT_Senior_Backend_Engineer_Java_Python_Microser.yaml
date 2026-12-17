@@ -1,0 +1,65 @@
+company:
+  name: goFLUENT
+  stage: null
+  focus: Corporate language learning platform
+position:
+  title: Senior Backend Engineer (Java & Python) – Microservices & AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-backed services with prompting,
+      structured outputs, tool calling, retrieval/RAG, reranking,
+      and LLM evaluation/monitoring — clearly shaping model
+      behaviour, with LLMs as the target. Python model serving and
+      speech pipelines are secondary but involve evaluation of
+      output quality, keeping the classification ai-first.
+  responsibilities:
+  - Design, build, and operate Java 21 / Spring Boot microservices from API design
+    to production, including monitoring, alerting, and on-call
+  - 'Build production AI features: LLM-backed services with Spring AI covering prompting,
+    structured outputs, tool calling, retrieval/RAG with embeddings and vector search,
+    and reranking'
+  - 'Develop Python services with FastAPI and Pydantic: model serving and inference
+    APIs, AI avatar and speech services, MCP servers, and benchmark/evaluation tooling'
+  - Operate the LLM gateway routing across self-hosted models (GPU inference) and
+    commercial APIs per language and use case with fallbacks, quotas, and observability
+  - 'Integrate with enterprise customers: SSO (SAML 2.0, OIDC), user provisioning
+    (SCIM, HR feeds), LMS integrations (LTI 1.3, AICC/SCORM, Cornerstone), and learning-data
+    reporting'
+  - Model and move data across distributed SQL and NoSQL stores and design asynchronous,
+    event-driven flows
+  - Migrate features and data off the legacy platform and upgrade to current Java
+    and Spring Boot versions
+  - Raise the bar on code quality, testing, security, and performance, using AI-assisted
+    development tools
+  use_cases:
+  - 'AI Conversation: spoken role-play with speech recognition and pronunciation feedback
+    for language learners'
+  - AI Writing and AI Whiteboard features for language improvement
+  - AI-powered search across the learning platform
+  - Hyper-personalized corporate language learning delivered via web, mobile, and
+    customer LMS/LXP platforms
+  - Enterprise learning-data reporting back to corporate customers
+  skills:
+    genai: [Spring AI, LangChain4j, Prompt Engineering, Structured Outputs, Function
+        Calling, RAG, Embeddings, Vector Search, Reranking, LLM Evaluation, MCP, Agentic
+        Workflows, OpenAI API, Anthropic API, LLMs]
+    ml: [PyTorch, Transformers, Hugging Face, ONNX Runtime, Pandas, NumPy, LLM-as-Judge]
+    web: [Spring Boot, FastAPI, Flask, REST APIs, OpenAPI, WebSockets, WebRTC]
+    databases: [PostgreSQL, YugabyteDB, Cassandra, Redis, SQL Server, NoSQL, ClickHouse]
+    data: [Kafka, JMS, ActiveMQ, Apache Camel]
+    cloud: []
+    ops: [vLLM, Ollama, Triton, Quantization, Kubernetes, Docker, GitLab CI, CI/CD,
+      Prometheus, Grafana, Elasticsearch, Micrometer]
+    languages: [Java, Python, SQL]
+    domains: []
+    other: [SAML, OpenID Connect, SCIM, LTI 1.3, SCORM, Keycloak, Pydantic, JUnit
+        5, Mockito, Testcontainers, pytest, Agile, Speech-to-Text]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12738397'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:42:27.132640'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

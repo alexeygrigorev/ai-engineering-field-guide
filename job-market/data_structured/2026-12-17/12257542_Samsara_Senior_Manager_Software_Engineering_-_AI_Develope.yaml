@@ -1,0 +1,63 @@
+company:
+  name: Samsara
+  stage: 'Publicly traded (NYSE: IOT)'
+  focus: |-
+    Connected Operations IoT cloud platform for physical
+    operations
+position:
+  title: Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents
+    and SRE AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns agent infrastructure (Agent Gateway, internal
+      MCPs, skills, cloud runners) and the SRE AI agent that
+      orchestrates incident diagnosis and automated actions —
+      directly shaping agent flows and model behavior. LLM/agent
+      components are central, so ai-first. This is a builder of
+      the agents themselves, not merely a rollout of AI coding
+      tools.
+  responsibilities:
+  - Lead the Dev Agents and SRE AI teams and decide what AI bets come next across
+    the software development lifecycle
+  - 'Set direction and choose experiments for agent infrastructure: Agent Gateway,
+    internal MCPs, managed skills, and cloud runners'
+  - Make build, integrate, or buy decisions across AI vendors such as Claude and Codex
+    as model capabilities and prices shift
+  - Drive cost per pull request (token spend plus infrastructure) down while increasing
+    developer output
+  - Scale SRE AI from two teams to every team as first responder, including building
+    trust in automated actions like severity escalation and rollbacks
+  - Stand up end-to-end agent systems for campaign-style work such as backfilling
+    tests and fixing recurring logging problems
+  - Work directly with R&D leaders and developers without a product manager
+  - Manage, hire, and grow a team of 5-10 senior to principal engineers
+  use_cases:
+  - 'Developer productivity: agent-assisted coding and pull request automation for
+    an R&D organization'
+  - 'Automated incident response: SRE agent as first responder writing root cause
+    analyses, escalating severity, and rolling back bad deployments'
+  - 'Campaign-style automation: backfilling tests and fixing recurring logging problems
+    at scale'
+  - 'Agent infrastructure: gateway serving internal MCPs, managed skills, and cloud
+    runners for fan-out work'
+  skills:
+    genai: [AI Agents, MCP, Claude Code, Codex, Agentic Workflows, Agent Gateway]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12257542'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:30:52.530643'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

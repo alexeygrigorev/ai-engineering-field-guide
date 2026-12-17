@@ -1,0 +1,47 @@
+company:
+  name: Hexaware Technologies
+  stage: null
+  focus: IT services and technology consulting
+position:
+  title: Gen AI Developer Specialist
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      Despite the "Gen AI Developer" title, the responsibilities
+      are pure Python application development, architecture, and
+      database work with no prompt engineering, RAG, model
+      training, or output-quality shaping described. Per the
+      rules, AI named only in the title with no shaping
+      responsibilities is ai-support.
+  responsibilities:
+  - Lead, architect, and deliver complex software development projects from inception
+    through production deployment
+  - Provide technical leadership, guidance, and mentoring to team members
+  - Conduct comprehensive code reviews
+  - Develop Python applications using modern frameworks and design patterns
+  - Design distributed systems using microservices and event-driven architecture
+  - Work with relational and non-relational databases for data modeling, query optimization,
+    and indexing
+  use_cases:
+  - Python application development for enterprise systems
+  - Distributed system design and software architecture
+  skills:
+    genai: []
+    ml: []
+    web: [FastAPI, Flask, Django, Microservices]
+    databases: [MongoDB, SQL Server, Oracle, Relational Databases]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13170977'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:58:33.516506'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

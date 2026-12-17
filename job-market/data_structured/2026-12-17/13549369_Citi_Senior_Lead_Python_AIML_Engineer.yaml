@@ -1,0 +1,66 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global retail banking and financial services
+position:
+  title: Senior Lead Python AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects and builds GenAI systems (RAG, agents,
+      prompt engineering frameworks, LoRA fine-tuning, guardrails,
+      model evaluation) plus classical ML for fraud. LLM
+      components are central, so it is ai-first.
+  responsibilities:
+  - Architect, build, and deploy production Generative AI systems including RAG, autonomous
+    agents, semantic search pipelines, and multi-modal workflows
+  - Integrate LLMs (Gemini, Claude, Llama, Mistral) optimizing latency, cost, and
+    accuracy
+  - Build prompt engineering frameworks, fine-tuning pipelines (LoRA/QLoRA), evaluation
+    benchmarks, and guardrails against hallucinations and bias
+  - Lead architecture of predictive ML algorithms (anomaly detection, graph neural
+    networks, classifiers) for real-time risk assessment
+  - Design scalable low-latency microservices and APIs in Python handling high-throughput
+    transactional traffic
+  - Integrate vector databases with caching and event streaming; implement MLOps/LLMOps
+    practices including CI/CD and model drift monitoring
+  - Collaborate with global Risk, Compliance, and Loss Prevention teams on fraud use
+    cases like identity theft, ATO, and CNP fraud
+  - Mentor data scientists and engineers across the Chennai hub and drive the technical
+    roadmap
+  use_cases:
+  - Fraud mitigation including identity theft, account takeover, synthetic identity
+    fraud, and CNP fraud
+  - Real-time risk scoring and transaction anomaly detection
+  - Automated fraud triage and investigative summarization using unstructured data
+    like investigator notes and SAR filings
+  - Loss prevention across US Retail Banking products
+  - Regulatory-compliant explainable AI for US banking standards
+  skills:
+    genai: [RAG, AI Agents, Semantic Search, Prompt Engineering, Fine-Tuning, LoRA,
+      Guardrails, LLMs, Gemini, Anthropic API, Llama, Mistral, OpenAI API, LangChain,
+      LlamaIndex, CrewAI, AutoGen, DSPy, Embeddings, Function Calling, Generative
+        AI]
+    ml: [PyTorch, TensorFlow, scikit-learn, XGBoost, LightGBM, Transformers, Hugging
+        Face, Anomaly Detection, Model Evaluation, Neural Networks]
+    web: [FastAPI, Flask, gRPC, REST, Microservices]
+    databases: [Pinecone, Milvus, Qdrant, Weaviate, FAISS, pgvector, Elasticsearch,
+      DuckDB]
+    data: [Kafka, PySpark, Ray, Pandas, Polars, RabbitMQ]
+    cloud: [AWS, GCP, Azure]
+    ops: [MLOps, LLMOps, MLflow, Kubeflow, Docker, Kubernetes, CI/CD, GitHub Actions,
+      Terraform, Prometheus, Grafana, Weights & Biases, Monitoring]
+    languages: [Python, SQL, Bash, asyncio]
+    domains: []
+    other: [Explainable AI, SHAP, LIME, PII Masking]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13549369'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - DLF Cybercity, IND
+  extracted_at: '2026-12-17T17:51:37.910243'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,63 @@
+company:
+  name: Tempus AI
+  stage: null
+  focus: Precision medicine and real-world clinical data platform
+position:
+  title: Senior Staff AI Scientist / Engineer – Oncology Foundation Models & Agentic
+    Platforms
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: it trains/fine-
+      tunes oncology foundation models AND architects agentic
+      workflows with RAG, tool-use, and safety guardrails. Since
+      agentic/LLM components are central alongside multimodal
+      models, it is ai-first.
+  responsibilities:
+  - Design, train, and fine-tune large-scale multimodal oncology foundation models
+    on genomics, histopathology, EHR, and clinical imaging data
+  - Implement pre-training strategies including self-supervised, contrastive, and
+    masked token prediction for biomedical domains
+  - Evaluate model robustness, generalization, and domain shift across patient cohorts,
+    tumor types, and sequencing platforms
+  - Architect scalable agentic frameworks with tool-use, multi-agent communication,
+    autonomous planning, and retrieval-augmented generation for clinical workflows
+  - Design safety guards, reasoning trace verification, and human-in-the-loop interventions
+    for medical AI agents
+  - Expose oncology foundation models as tools within the agentic platform for dynamic
+    multi-omic analysis
+  - Develop agent-driven workflows that summarize patient trajectories, propose treatment
+    hypotheses, and query trial eligibility
+  - Optimize end-to-end latency, reasoning chains, and output interpretability for
+    clinical and research end-users
+  use_cases:
+  - Biomarker-driven treatment hypothesis generation in oncology
+  - Summarizing complex patient trajectories from multimodal cancer data
+  - Clinical trial eligibility querying
+  - Multi-step evidence synthesis and clinical decision support
+  - Multi-omic oncology analysis via agentic tool invocation
+  skills:
+    genai: [Agentic Workflows, RAG, Multi-Agent Systems, Function Calling, Fine-Tuning,
+      Guardrails]
+    ml: [Self-Supervised Learning, Contrastive Learning, Model Evaluation, Model Training]
+    web: []
+    databases: [EHR Integration]
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: [Computer Vision, NLP]
+    other: [Spatial Transcriptomics, Whole-Slide Imaging]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12379482'
+  location: Chicago, USA
+  locations:
+  - Chicago, USA
+  - Boston, USA
+  - New York, USA
+  - Redwood City, USA
+  extracted_at: '2026-12-17T17:40:39.050845'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

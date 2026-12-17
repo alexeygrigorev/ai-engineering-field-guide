@@ -1,0 +1,175 @@
+job_id: 12422546
+title: "Senior Site Reliability Engineer - AI Infrastructure & Cloud Platform"
+company: Suki
+location: Bengaluru, IND
+work_type: FULL_TIME
+company_size: 114 Employees
+description: |
+  What we want to accomplish and why we need you
+
+  Suki is a leading technology company that provides AI voice
+  solutions for healthcare. Its mission is to reimagine the
+  healthcare technology stack, making it invisible and
+  assistive to lift the administrative burden from clinicians.
+  Its flagship product is Suki Assistant, an AI assistant
+  thatuses generative AI to automatically create clinical
+  documentation by ambiently listening to patient-clinician
+  conversations. Suki helps clinicians complete notes 72%
+  faster on average, assists with other tasks including coding
+  and answering questions, and generates incremental revenue
+  for organizations, delivering a 9X ROI in year 1. Suki also
+  offers its proprietary AI and speech platform, Suki
+  Platform, to partners who want to create best-in-class
+  ambient and voice experiences for their solutions.
+  Clinicians that use Suki already spend over 70% less time on
+  administrative tasks, and we’re striving to do even better.
+  Come and join us!
+
+  We are a user-driven company and are committed to making
+  sure every pixel of our product is in service of the
+  doctors. We’re a team of technologists, clinicians, and
+  industry experts working together to push the limits on
+  technology used in medicine. We’re confident enough to move
+  fast and talented enough not to break things.
+
+  About the Role
+
+  We are hiring a Senior Site Reliability Engineer to own the
+  reliability, scalability, and operational velocity of our
+  cloud and generative AI platform across multiple regions.
+  You will work across core cloud infrastructure (GCP and GKE)
+  and high-throughput model serving (frontier and fine-tuned
+  models). Your work will build stable production systems
+  without sacrificing uptime, reduce operational noise, enable
+  faster releases, and secure data. You will also manage the
+  AI infrastructure orchestration layer, including the
+  distributed ASR inference. What You Will Do AI and LLM
+  Platform Operations
+
+  - Architect and operate our centralized LLM Gateway for
+    unified routing, fallback handling, rate limiting, quota
+    management, and latency optimization across multiple model
+    providers.
+  - Standardize and automate onboarding pipelines for new models
+    and rapid version migrations (for example,Gemini, OpenAI,
+    and Baseten)
+
+  Multiple Regions Cloud and Kubernete
+
+  - Design, scale, and maintain fault-tolerant production GKE
+    clusters across multiple regions with strict SLA and SLO
+    adherence.
+  - Optimize workload scheduling, networking, GPU node pools,
+    and resource utilization across regions, including
+    autoscaling (HPA pipeline).
+
+  Infrastructure as Code and Delivery
+
+  - Maintain modular, DRY infrastructure definitions across
+    environments using Terraform and Terragrunt.
+  - Build zero-touch CI/CD and GitOps workflows (GitHub Actions,
+    Cloud Build, ArgoCD) for safe, automated infrastructure
+    and model configuration rollouts.
+  - Execute weekly releases of services across multiple
+    clusters, ensuring zero-downtime deployments and smooth
+    rollbacks
+
+  Reliability Tooling and AI-Native Workflows
+
+  - Build internal services, CLIs, and automation in Python or
+    Go to eliminate repetitive operational toil.
+  - Embed AI-assisted engineering into daily workflows to
+    accelerate IaC authoring, PR creation, and automated code
+    reviews
+
+  Production Resilience and Incident Operations
+
+  - Participate in an on-call rotation, handling live break-fix
+    issues and urgent production escalations.
+  - Lead incident response, perform deep log and trace analysis,
+    and run blameless root cause analyses (RCAs), turning
+    findings into permanent automated remediations.
+  - Define and maintain SLIs, SLOs, and error budgets, with
+    observability built on Cloud Logging and Monitoring and
+    OpenTelemetry.
+  - Support and mentor other SREs and engineers on reliability
+    practices
+
+  What You Bring
+
+  - 6+ years in DevOps, SRE, or cloud platform engineering, with
+    at least 3 years on Google Cloud Platform.
+  - Hands-on production experience with Kubernetes, particularly
+    GKE, including cluster setup, networking, ingress, and
+    autoscaling.
+  - Strong Infrastructure as Code skills with Terraform
+    (Terragrunt is a plus) across multiple environments,
+    including networking, IAM, and KMS.
+  - Proficiency in Python or Go for building reliability tooling
+    and automation.
+  - Experience running on-call and incident response for
+    production systems, including RCAs and blameless
+    postmortem practice.
+  - Familiarity with observability tooling (Cloud Logging and
+    Monitoring, OpenTelemetry) and with SRE practices such as
+    SLOs, error budgets, and toil reduction.
+  - Experience with zero-downtime deployment strategies and safe
+    rollback practices.
+
+  Preferred
+
+  - Experience operating LLM or model-serving infrastructure,
+    such as Vertex AI, Gemini, OpenAI, Baseten, or LiteLLM,
+    including inference routing, fallback, and rate limiting.
+  - Experience with automatic speech recognition (ASR) model
+    serving or infrastructure.
+  - Experience with GPU/TPU resource optimization and GPU node
+    pools on GKE.
+  - Hands-on experience with NVIDIA T4, L4, and RTX GPUs.
+  - Experience with GitOps tooling (ArgoCD) and cloud-native CI
+    systems.
+  - Experience with multi-provider routing, quota management, or
+    AI gateway design.
+  - Expert in AI-assisted engineering tools (for example, Cursor
+    or Claude) in daily workflows.
+
+  Tell me more about Suki
+
+  - On a roll: Named by Fast Company as one of the most
+    innovative companies, named Google’s Partner of the Year
+    for AI/ML, named by Forbes as one of the top 50 companies
+    in AI .
+  - Great team: Founded, managed, and backed by successful tech
+    veterans from Google and Apple and medical leaders from
+    UCSF and Stanford. We have technologists and doctors
+    working side-by-side to solve complex problems.
+  - Great investors: We’re backed by Venrock, First Round
+    Capital, Flare Capital, March Capital, Hedosophia and
+    others. With more than $250M raised so far, we have the
+    resources to scale.
+  - Huge market: Disrupting a massive, growing $30+ billion
+    market for transcription, dictation, and order-entry
+    solutions. Our vision is to become the voice user
+    interface for healthcare, relieving the administrative
+    burden on doctors instead of adding to it.
+  - Great customers: Our solutions are used in health systems
+    and clinics across the country, supporting clinicians
+    across dozens of specialties. Check out what one of our
+    users says about how Suki has helped his practice.
+  - Impact: You’ll make an impact from day one. You’ll join a
+    team working towards a shared purpose with a culture built
+    upon deep empathy for doctors and passion for making their
+    lives better.
+
+  Suki is an Equal Opportunity Employer. We are dedicated to
+  building a company that fosters inclusion and belonging and
+  reflects the diverse communities we serve across the
+  country. We know we are stronger this way, and we look
+  forward to growing our team with these shared values.
+industries:
+  - Artificial Intelligence
+  - Healthtech
+  - Software
+posted_date: 2026-11-23
+url: "https://builtin.com/job/senior-site-reliability-engineer-ai-infrastructure-cloud-platform/12422546"
+source: Built In

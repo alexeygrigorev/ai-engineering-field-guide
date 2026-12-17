@@ -1,0 +1,56 @@
+company:
+  name: PwC
+  stage: null
+  focus: 'Professional services: audit, assurance, and advisory'
+position:
+  title: AI Engineer / Data Scientist, AI Senior Associate
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and executes tests for AI system behavior,
+      robustness, bias, hallucinations, and guardrails, and builds
+      reusable evaluation tools, automated tests, and monitoring —
+      building evals and guardrails is shaping model output
+      quality. Evaluation targets include LLM-style failure modes
+      like hallucinations, pointing to ai-first.
+  responsibilities:
+  - Design and optimize AI and machine learning algorithms to enhance business processes
+    and drive innovation
+  - Transform raw data into actionable insights for informed decision-making
+  - Develop and implement advanced AI solutions using Python
+  - Build and maintain data infrastructure and integration systems for complex data
+    analysis
+  - Collaborate with teams on speech recognition algorithms and NLP tools
+  - Independently design and execute tests for AI system behavior, performance, robustness,
+    bias, explainability, and failure modes
+  - Evaluate technical controls and evidence, documenting findings, limitations, and
+    recommendations
+  - Build reusable evaluation tools, automated tests, reference datasets, monitoring
+    capabilities, and evidence workflows
+  - Translate technical findings and limitations for clients and non-technical stakeholders
+  use_cases:
+  - AI assurance and evaluation of AI-enabled systems for clients
+  - Speech recognition and natural language processing tools
+  - Intelligent decision-making and business process automation
+  - Data-driven insights and business intelligence for assurance practice
+  - Responsible and reliable AI deployment testing including bias, drift, and hallucination
+    evaluation
+  skills:
+    genai: [Guardrails]
+    ml: [Machine Learning, Deep Learning]
+    web: []
+    databases: []
+    data: [Data Modeling]
+    cloud: []
+    ops: [Model Monitoring]
+    languages: [Python]
+    domains: [NLP]
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13024282'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:46:53.206680'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

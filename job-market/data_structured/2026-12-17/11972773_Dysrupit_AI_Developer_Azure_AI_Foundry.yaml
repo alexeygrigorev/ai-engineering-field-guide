@@ -1,0 +1,67 @@
+company:
+  name: Dysrupit
+  stage: null
+  focus: Consulting-led technology services for business applications
+position:
+  title: AI Developer (Azure AI Foundry)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds multi-agent systems, RAG
+      pipelines, tool calling, guardrails, and evaluation on Azure
+      AI Foundry — clearly shaping LLM/agent behavior, so ai-
+      first. Consulting delivery to clients makes it customer-
+      facing, but it reports to an internal AI Practice Lead and
+      is an IC role.
+  responsibilities:
+  - Design and build multi-agent systems on Foundry Agent Service using Microsoft
+    Agent Framework (Python and .NET), including orchestration, hand-offs and tool
+    calling
+  - Build ingestion, chunking, indexing and retrieval pipelines on Azure AI Search
+    with permission trimming, grounding and citations
+  - Package reusable skills and tools (Foundry toolboxes, MCP servers, Azure Functions)
+    so new agents inherit capability
+  - Integrate with Dataverse as system of record and agent state, trigger Power Automate
+    flows, and surface agents in Copilot Studio, Teams and Microsoft 365 Copilot
+  - 'Implement governance: autonomy levels, human-in-the-loop approval gates and audit
+    logging'
+  - Set up tracing, evaluators, regression datasets, red-team tests and production
+    monitoring of quality, latency and token cost
+  - Secure agents with Microsoft Entra identities, managed identities, Key Vault,
+    private networking and content safety
+  - Deploy with infrastructure as code (Bicep or Terraform) and CI/CD across dev,
+    test and production
+  use_cases:
+  - Agentic business applications for financial services, property, government and
+    legal clients
+  - Autonomous execution of routine process steps with human-in-the-loop approval
+    gates
+  - Grounded Q&A over a governed, permission-trimmed knowledge repository
+  - Agent capability surfaced inside Dynamics 365, Power Platform, Teams and Microsoft
+    365 Copilot
+  - Governed agent workflows with audit trails and evaluation in regulated settings
+  skills:
+    genai: [Agentic Workflows, Multi-Agent Systems, Microsoft Agent Framework, Azure
+        AI Foundry, Foundry Agent Service, RAG, Azure OpenAI, MCP, Copilot Studio,
+      Function Calling, Guardrails, LLM Evaluation, AI Agents]
+    ml: []
+    web: []
+    databases: [Dataverse]
+    data: []
+    cloud: [Azure, Azure Functions, Container Apps, Azure API Management, Azure Key
+        Vault, Microsoft Entra ID, Azure AI Search, Azure AI Document Intelligence,
+      Microsoft Fabric, Azure AI Content Safety, Azure Application Insights]
+    ops: [CI/CD, Infrastructure as Code, Bicep, Terraform, GitHub Actions, Azure DevOps,
+      Monitoring, Git]
+    languages: [Python, C#, .NET]
+    domains: []
+    other: [Power Automate, Power Platform, Red-Team Testing, Tracing, Code Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11972773'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T18:06:05.293362'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

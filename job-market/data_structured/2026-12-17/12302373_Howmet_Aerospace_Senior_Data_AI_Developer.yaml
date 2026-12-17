@@ -1,0 +1,57 @@
+company:
+  name: Howmet Aerospace
+  stage: null
+  focus: |-
+    Advanced engineered solutions for aerospace and
+    transportation industries
+position:
+  title: Senior Data AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and develops AI solutions using Azure
+      OpenAI, LLMs, RAG, AI agents, and agentic workflows, and
+      does prompt engineering — clearly shaping LLM behavior. AI
+      development sits alongside data engineering work, but the
+      LLM-shaping components make it ai-first.
+  responsibilities:
+  - Design and support scalable Data Lake, Lakehouse, Data Warehouse, and AI-enabled
+    data platforms across cloud and hybrid environments
+  - Design, develop, and maintain ETL/ELT pipelines using Microsoft Fabric and Azure
+    Data Factory
+  - Develop scalable data models and integration architectures connecting ERP, CRM,
+    PLM, MES, and manufacturing applications
+  - Implement data validation, quality controls, monitoring, and data governance practices
+  - Develop reusable semantic models, datasets, and governed data products for self-service
+    analytics
+  - Design AI-powered solutions using Azure OpenAI, LLMs, and Retrieval-Augmented
+    Generation
+  - Design and implement AI agents and agentic workflows to automate business processes
+  - Develop AI proofs of concept, validate business value, and transition solutions
+    into production
+  use_cases:
+  - Intelligent applications and process automation for enterprise manufacturing
+  - Business insights and self-service analytics via governed data products
+  - AI-powered decision support in aerospace manufacturing operations
+  - Data integration across ERP, CRM, PLM, and MES enterprise systems
+  - AI proof-of-concept development and productionization for productivity gains
+  skills:
+    genai: [LLMs, RAG, Prompt Engineering, AI Agents, Agentic Workflows]
+    ml: [PyTorch, TensorFlow, scikit-learn, Machine Learning]
+    web: [APIs]
+    databases: [Data Lake]
+    data: [ETL, Data Pipelines, Data Modeling, Apache Spark, PySpark, Data Lakehouse]
+    cloud: [Azure, Microsoft Fabric, Azure Data Factory, Azure OpenAI]
+    ops: [Monitoring]
+    languages: [SQL, Python]
+    domains: []
+    other: [Microsoft Entra ID, RBAC, Event-Driven Architecture, Responsible AI, Data
+        Governance, Microsoft DP-600]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12302373'
+  location: Torrance, USA
+  extracted_at: '2026-12-17T17:31:08.840487'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

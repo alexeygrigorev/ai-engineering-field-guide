@@ -1,0 +1,53 @@
+company:
+  name: American Express
+  stage: null
+  focus: Financial services and payments
+position:
+  title: AI Engineer II - GSGT Corporate Technology
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships LLM-powered and agentic product
+      features, builds RAG pipelines, and contributes to agent
+      orchestration and evaluation tooling — all direct shaping of
+      model behavior and output quality. LLMs/agents are central,
+      so ai-first.
+  responsibilities:
+  - Design, build, and ship LLM-powered and agentic product features for customer
+    finance management
+  - Build agentic AI systems that reason over context, invoke tools, take actions,
+    and recover from failure
+  - Architect and implement production-grade RAG pipelines over sensitive financial
+    data
+  - Contribute to shared AI infrastructure including LLM services, agent orchestration
+    frameworks, and evaluation/monitoring tooling
+  - Own systems in production covering reliability, latency, cost, and failure modes
+  - Partner with product and design to shape solutions end to end
+  use_cases:
+  - Customer-facing LLM-powered financial features
+  - Agentic automation of financial workflows
+  - Decision support systems
+  - Autonomous enterprise workflows
+  - Internal AI capabilities enabling safe AI development
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, Vector Databases, Function Calling]
+    ml: [Applied ML]
+    web: [REST APIs, gRPC]
+    databases: []
+    data: [Kafka]
+    cloud: [AWS, GCP]
+    ops: [Kubernetes]
+    languages: [Python, Go, TypeScript]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13344522'
+  location: Phoenix, USA
+  locations:
+  - Phoenix, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:50:48.758230'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

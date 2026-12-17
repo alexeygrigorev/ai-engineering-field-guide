@@ -1,0 +1,60 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Developer platform and AI coding tools
+position:
+  title: Principal Software Engineer, AI Gateway (Safety, Security & Privacy)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds content safety, abuse/fraud defenses and
+      protections against prompt injection and agent misuse
+      directly into the gateway request path — i.e., constructs
+      guardrails for LLM/agent traffic themselves, not merely
+      oversight. That is shaping model behavior at an LLM/agent
+      boundary, so ai-first.
+  responsibilities:
+  - Contribute to the gateway's safety, security and privacy architecture as it scales
+    to new models, providers and agent workloads
+  - Lead threat modeling for the gateway and its provider integrations, including
+    AI-specific risks like prompt injection, agent misuse, and compromised providers
+  - 'Strengthen customer data protection: tenant isolation, per-provider retention
+    and handling commitments, and controlling what data reaches which model'
+  - Build content safety, abuse and fraud defenses into the request path without degrading
+    model performance
+  - Assess and negotiate model providers' security, privacy and safety posture and
+    push for changes where it falls short
+  - Turn Security, Privacy, Responsible AI, Legal and Compliance requirements into
+    platform capabilities and own incident readiness
+  - Design, code and review critical system components in Go and own their production
+    health
+  - Mentor senior engineers and raise the security bar across the team
+  use_cases:
+  - AI gateway for GitHub Copilot routing traffic to dozens of model providers
+  - Tenant isolation and per-provider data handling across a multi-tenant AI platform
+  - Content safety, abuse and fraud defenses on LLM request paths
+  - Defenses against prompt injection, agent misuse and misbehaving model providers
+  - Incident response and operational trust boundary for a large-scale AI product
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: [Go, C, C++, C#, Java, JavaScript, Python, Rust, Ruby]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13695509'
+  location: Redmond, USA
+  locations:
+  - Redmond, USA
+  - New York, USA
+  - Mountain View, USA
+  extracted_at: '2026-12-17T17:54:02.551175'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

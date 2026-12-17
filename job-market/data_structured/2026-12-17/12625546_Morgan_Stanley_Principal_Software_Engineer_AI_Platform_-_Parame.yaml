@@ -1,0 +1,57 @@
+company:
+  name: Morgan Stanley
+  stage: null
+  focus: Investment management and custom portfolio solutions
+position:
+  title: Principal Software Engineer (AI Platform) - Parametric
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and operationalizes GenAI solutions
+      including prompt engineering, RAG, fine-tuning, agentic
+      workflows, and evaluation frameworks, directly shaping LLM
+      behavior. Management duties exist but the core technical
+      work is LLM-centric, so it is ai-first.
+  responsibilities:
+  - Manage and mentor a team of engineers while driving team vision and strategy
+  - Lead GenAI development projects across the full lifecycle from requirements to
+    deployment and support
+  - Design and build platform-level GenAI solutions using prompt engineering, RAG,
+    fine-tuning, and agentic workflows
+  - Design and execute AI evaluation frameworks including metrics, regression testing,
+    and output quality monitoring
+  - Select and optimize foundation models for diverse use cases using deep LLM internals
+    knowledge
+  - Implement and manage AWS cloud deployments with high availability and observability
+  - Work with business users and engineering teams to translate business problems
+    into AI solutions
+  - Conduct code and design reviews for GenAI solutions to enforce engineering standards
+  use_cases:
+  - GenAI platform supporting production workloads across business units
+  - Governance and safe, compliant GenAI solution delivery
+  - Business problem translation into GenAI solutions in asset management
+  - Model evaluation and continuous quality monitoring of GenAI outputs
+  skills:
+    genai: [LLMs, Generative AI, Prompt Engineering, RAG, Fine-Tuning, Agentic Workflows,
+      OpenAI API, Azure OpenAI, Anthropic API, Llama, LangChain, LlamaIndex, Embeddings]
+    ml: [Machine Learning, PyTorch, TensorFlow, Hugging Face]
+    web: [Microservices, REST APIs, Event-Driven Architecture]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Docker, Terraform, GitLab CI, GitHub Actions, Datadog, Git]
+    languages: [Python]
+    domains: [NLP]
+    other: [Agile, Code Review, GitHub Copilot, Claude Code]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12625546'
+  location: Seattle, USA
+  locations:
+  - Seattle, USA
+  - New York, USA
+  - Minneapolis, USA
+  extracted_at: '2026-12-17T17:39:25.546010'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

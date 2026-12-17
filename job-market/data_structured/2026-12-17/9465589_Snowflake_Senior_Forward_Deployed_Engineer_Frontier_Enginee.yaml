@@ -1,0 +1,62 @@
+company:
+  name: Snowflake
+  stage: null
+  focus: Cloud data platform with enterprise AI capabilities
+position:
+  title: Senior Forward Deployed Engineer, Frontier Engineering - Applied AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds production AI systems on Cortex AI/Agents,
+      tuning prompts and retrieval, and building evals and
+      guardrails for LLM/agent systems - clear model-behaviour
+      shaping with LLM and agent components. Forward Deployed
+      Engineers adapting and deploying AI at customer sites are
+      ai-first.
+  responsibilities:
+  - Own end-to-end delivery of AI features and workstreams from design through build,
+    deployment, and production adoption on Cortex AI, Cortex Agents, Cortex Search,
+    Snowpark, and Snowflake ML
+  - Lead a pod of 2 to 4 engineers, setting technical direction, unblocking the team,
+    and holding a high bar for delivery quality
+  - Write production code and prototypes on the most critical components and lead
+    design and code reviews
+  - 'Own AI quality: build and maintain evaluation datasets and metrics, tune prompts
+    and retrieval, and resolve edge cases and failure modes'
+  - Run AI reliably in production with guardrails, access controls, observability,
+    and human-review workflows; monitor quality and lead root-cause analysis
+  - Serve as the day-to-day technical counterpart to customer engineering managers,
+    architects, and developers
+  - Share field learnings and reusable patterns with Snowflake Product and Engineering
+    to shape Cortex AI
+  - Mentor and coach Forward Deployed Engineers in the pod on production AI engineering
+    and customer delivery
+  use_cases:
+  - Production-grade enterprise AI systems on sensitive enterprise data
+  - Agentic AI applications using Cortex Agents with multi-step workflows
+  - Enterprise retrieval and search with Cortex Search
+  - AI quality monitoring with guardrails, human review, and cost/latency management
+  - Customer-specific AI program delivery at strategic enterprise sites
+  skills:
+    genai: [Cortex AI, AI Agents, RAG, Prompt Engineering, LLMs, Guardrails, LLM Evaluation]
+    ml: [Snowflake ML, Fine-Tuning]
+    web: []
+    databases: []
+    data: [Snowpark]
+    cloud: [AWS, Azure, GCP]
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: [A/B Testing, Code Review]
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '9465589'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - Bellevue, USA
+  - Menlo Park, USA
+  extracted_at: '2026-12-17T17:56:12.178471'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

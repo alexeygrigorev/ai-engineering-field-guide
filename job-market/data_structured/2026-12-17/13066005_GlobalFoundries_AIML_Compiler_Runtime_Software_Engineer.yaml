@@ -1,0 +1,60 @@
+company:
+  name: GlobalFoundries
+  stage: null
+  focus: Semiconductor manufacturing enabling AI at scale
+position:
+  title: AI/ML Compiler & Runtime Software Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role designs compiler passes, lowering pipelines, code
+      generation, and quantization to optimize AI model execution
+      on edge/NPU hardware - this is shaping model behavior
+      (optimizing model internals and output quality), so Step 1
+      is yes. The primary targets are classical ML/edge inference
+      workloads (vision, audio, transformers via IREE/MLIR) with
+      LLM stacks only mentioned as optional exposure, so it is ml-
+      first.
+  responsibilities:
+  - Architect and develop AI/ML compiler and runtime software for RISC-V-based IP,
+    NPU, and SoC platforms
+  - Develop and enhance IREE-based compiler flows including MLIR lowering, code generation,
+    runtime integration, and deployment for edge AI workloads
+  - Create custom MLIR dialects, compiler passes, and lowering pipelines to map AI
+    workloads to NPU and accelerator hardware
+  - Optimize neural network workloads for edge deployment including operator fusion,
+    tiling, memory planning, quantization, and layout transformation
+  - Enable efficient AI model execution across CPU, vector, matrix, and NPU acceleration
+    paths
+  - Collaborate with architecture, hardware, firmware, FPGA, validation, and product
+    teams to bring up AI workloads on simulators, FPGA, emulation, and silicon
+  - Build test infrastructure, validation flows, benchmark suites, and CI pipelines
+    for compiler/runtime correctness and performance
+  - Provide technical leadership and support customer-facing teams for software enablement
+    and performance tuning
+  use_cases:
+  - Physical AI workloads on RISC-V IP and SoC platforms
+  - Edge AI model deployment on NPUs and accelerators
+  - Real-time, low-latency, power-efficient AI inference on edge devices and silicon
+  - AI acceleration across CPU, vector, matrix, and NPU paths
+  - Vision, audio, transformer, robotics, automotive, and industrial embedded workloads
+  skills:
+    genai: []
+    ml: [IREE, LLVM, MLIR, Quantization, PyTorch, ONNX, TensorFlow Lite, torch-mlir,
+      TOSA, Linalg, llama.cpp, GGML, ONNX Runtime, TVM, XNNPACK]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux, CI/CD, Jenkins, Git]
+    languages: [C++, Python]
+    domains: []
+    other: [RISC-V, NPU, FPGA, CMake, Bazel, Jira, Agile, Jira]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13066005'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:46:43.528505'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

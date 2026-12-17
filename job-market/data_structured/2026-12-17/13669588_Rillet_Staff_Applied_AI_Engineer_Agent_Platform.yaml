@@ -1,0 +1,54 @@
+company:
+  name: Rillet
+  stage: Backed by Sequoia, a16z, ICONIQ, Bain Capital Ventures, Oak HC/FT; valued
+    at $1B
+  focus: Agentic ERP software for accounting and finance
+position:
+  title: Staff Applied AI Engineer, Agent Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent runtimes, tool calling, agent
+      orchestration, and evals for agent quality — directly
+      shaping model behavior. LLM/agent components are central, so
+      ai-first. Technical leadership (Staff, set direction)
+      without direct reports, so not management.
+  responsibilities:
+  - Design shared infrastructure behind finance workflows like collections, reconciliation,
+    and month-end close
+  - Design and build a runtime for long-running agents that call tools across systems
+    and resume from interruptions
+  - Handle agent work decomposition, context sharing, and failure recovery without
+    duplicate actions
+  - Build APIs letting engineers add tools, set permissions, and trigger human review
+    of agent decisions
+  - Define quality criteria with accounting experts and build evals for models, prompts,
+    and tools
+  - Debug agent traces, diagnose where agents get stuck, and build shared solutions
+  - Set and promote engineering standards for agent reliability, permissions, and
+    evaluation
+  use_cases:
+  - Automated collections
+  - Reconciliation
+  - Month-end close
+  - Revenue recognition and entity consolidation for finance teams
+  - Agent platform for accounting workflows with human-in-the-loop review
+  skills:
+    genai: [AI Agents, Agentic Workflows, Prompt Engineering, LLM Evaluation]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: []
+    domains: []
+    other: [Microservices]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13669588'
+  location: New York, USA
+  extracted_at: '2026-12-17T18:03:02.125672'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

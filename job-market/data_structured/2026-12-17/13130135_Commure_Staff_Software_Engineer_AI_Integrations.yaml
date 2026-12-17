@@ -1,0 +1,57 @@
+company:
+  name: Commure
+  stage: $70M raise at $7B valuation
+  focus: AI operating system for healthcare
+position:
+  title: Staff Software Engineer, AI Integrations
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly involves utilizing LLM technology to
+      automate the reverse-engineering of EHRs, meaning the
+      engineer applies LLMs themselves to shape automated output
+      quality. Beyond that, the bulk of the work is integration
+      engineering, but the LLM-driven automation responsibility is
+      direct model usage, so the role is classified ai-first.
+  responsibilities:
+  - Design and implement complex integration solutions between the platform and third-party
+    healthcare systems (EHRs, insurance providers) with high performance, reliability,
+    and scalability
+  - Use LLM technology to automate reverse-engineering of electronic health records
+  - Collaborate with cross-functional product, engineering, and healthcare teams to
+    gather integration requirements and define technical approaches
+  - Own end-to-end integration workflows from design through deployment and post-launch
+    monitoring
+  - Troubleshoot integration issues, resolve performance bottlenecks, and improve
+    production reliability
+  - Ensure integrations comply with healthcare compliance and security standards (HIPAA,
+    HL7, FHIR)
+  - Mentor junior engineers and drive best practices for integration development including
+    testing, error handling, and version control
+  - Collaborate with DevOps and QA to implement monitoring and alerting for integration
+    reliability
+  use_cases:
+  - Healthcare data interoperability between platform and 40+ EHRs via HL7
+  - Automating revenue cycle management workflows processing claims
+  - Ambient AI clinical documentation at the point of care
+  - Automated reverse-engineering of electronic health records using LLMs
+  - Intelligent agents automating patient and revenue workflows
+  skills:
+    genai: [LLMs]
+    ml: []
+    web: [HTML, CSS]
+    databases: [Relational Databases, NoSQL]
+    data: []
+    cloud: [GCP, AWS]
+    ops: [Git, Docker, Kubernetes, Monitoring, Continuous Integration]
+    languages: [Python, Go, C++, JavaScript]
+    domains: []
+    other: [Agile, HIPAA Compliance, HL7, FHIR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13130135'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:48:05.866055'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

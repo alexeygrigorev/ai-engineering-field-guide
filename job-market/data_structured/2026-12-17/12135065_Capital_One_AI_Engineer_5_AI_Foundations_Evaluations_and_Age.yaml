@@ -1,0 +1,65 @@
+company:
+  name: Capital One
+  stage: null
+  focus: |-
+    Banking and financial services with AI/ML-powered customer
+    experiences
+position:
+  title: 'AI Engineer 5 (AI Foundations: Evaluations and Agentic Workflows)'
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model behavior: designing agents
+      and multi-agent workflows, guardrails, model evaluation, LLM
+      inference, and foundation model optimization techniques.
+      LLM/agent components are explicitly central, so it is ai-
+      first.
+  responsibilities:
+  - Partner with cross-functional teams of engineers, scientists, and product managers
+    to deliver AI-powered products
+  - Design, develop, test, deploy, and support AI software components including foundation
+    model training, LLM inference, agents, guardrails, model evaluation, governance,
+    and observability
+  - Invent and apply foundation model optimization techniques to improve scalability,
+    cost, latency, and throughput of production AI systems
+  - Design, implement, and optimize multi-model orchestration pipelines integrating
+    LLMs, vector search, and domain-specific models
+  - Establish and lead cost-performance governance reviews across AI systems, tracking
+    GPU utilization, model throughput, and inference cost efficiency
+  - Lead team design councils and design review boards to ensure compliance with AI
+    engineering standards
+  - Contribute to the technical vision and long-term roadmap of foundational AI systems
+  - Mentor Principal and Manager-level AI engineers
+  use_cases:
+  - AI-powered banking products for customer interactions
+  - Real-time personalized customer experiences
+  - Notifying customers about unusual charges
+  - Real-time customer question answering
+  - Internal AI platforms enabling teams to add AI capabilities to their products
+  skills:
+    genai: [LLMs, Agentic Workflows, AI Agents, Guardrails, LLM Evaluation, Multi-Agent
+        Systems, Fine-Tuning]
+    ml: [Foundation Model Training, Model Training, PyTorch, Hugging Face, Machine
+        Learning, CUDA, Model Evaluation, Quantization, Similarity Search, LLM Inference]
+    web: []
+    databases: [Vector Databases, Vector Search]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Observability, Monitoring]
+    languages: [Python, Go, Scala, Java, C++, C#]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12135065'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - Cambridge, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:32:50.331033'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

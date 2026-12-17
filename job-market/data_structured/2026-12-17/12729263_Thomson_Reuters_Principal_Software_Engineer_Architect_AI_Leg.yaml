@@ -1,0 +1,65 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal information, AI solutions for legal professionals
+position:
+  title: Principal Software Engineer / Architect – AI – Legal FDE
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      This role personally designs RAG pipelines, multi-agent
+      orchestration, and agentic workflows, and owns LLM
+      evaluation and red-teaming - directly shaping LLM behavior.
+      As a Forward Deployed Engineer role adapting AI solutions
+      for clients, it is ai-first.
+  responsibilities:
+  - Define and drive the long-term technical vision, strategy, and roadmap for the
+    Forward Deployed Engineering team
+  - Lead complex, high-risk AI initiatives from concept through production, staying
+    hands-on in design and code
+  - Architect scalable, secure AI systems integrating with client document management
+    systems, enterprise platforms, and legal technology ecosystems
+  - Design RAG pipelines, multi-agent orchestration, event-driven backends, and agentic
+    workflows
+  - Own LLM evaluation including accuracy, hallucination risk, citation quality, A/B
+    testing, and red-teaming
+  - Set standards for MLOps/LLMOps, Infrastructure as Code, and CI/CD across the team
+  - Act as senior technical voice in client discovery, scoping use cases and shaping
+    architectures with legal executives
+  - Mentor and coach Staff, Senior, and Lead engineers on complex problems
+  use_cases:
+  - Bespoke AI solutions for law firms and corporate legal departments
+  - Legal research and professional reasoning workflows powered by CoCounsel, Westlaw,
+    and Practical Law
+  - Agentic AI systems integrating with document management systems and legal technology
+    ecosystems
+  - AI output quality assurance for legal work including citation accuracy and hallucination
+    mitigation
+  - Secure enterprise AI deployment in regulated legal environments
+  skills:
+    genai: [LangChain, LangGraph, AutoGen, RAG, MCP, Agentic Workflows, Multi-Agent
+        Systems, LLMs, Fine-Tuning, Claude Code, Cursor, GitHub Copilot]
+    ml: [Machine Learning]
+    web: [FastAPI, REST APIs, OAuth, Event-Driven Architecture]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Infrastructure as Code, Terraform, CI/CD, MLOps, LLMOps, Datadog, Grafana,
+      Prometheus, LangSmith, Langfuse, Docker, Kubernetes, Observability]
+    languages: [Python, PydanticAI]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12729263'
+  location: Frisco, USA
+  locations:
+  - Frisco, USA
+  - Eagan, USA
+  - Toronto, CAN
+  - New York, USA
+  - Washington, USA
+  extracted_at: '2026-12-17T17:43:20.051353'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

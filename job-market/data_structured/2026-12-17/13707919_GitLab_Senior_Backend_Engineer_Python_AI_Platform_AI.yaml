@@ -1,0 +1,61 @@
+company:
+  name: GitLab
+  stage: null
+  focus: DevSecOps platform with AI-powered GitLab Duo features
+position:
+  title: 'Senior Backend Engineer (Python), AI Platform: AI Model Services'
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behaviour and output quality: it
+      decides which models customers use, uses evaluation results
+      to guide model selection and releases, and includes checks
+      on model and prompt outputs as well as prompt management.
+      These are LLM-centric activities, so ai-first.
+  responsibilities:
+  - Design, ship, and maintain secure backend features for the AI Gateway and Duo
+    Workflow Service in Python
+  - Build systems that make models available, route requests, and keep models isolated,
+    using evaluation results to guide model selection and releases including self-hosted
+    models
+  - Build Duo Health Check diagnostics and fix setup, configuration, and connectivity
+    problems across GitLab services and model providers
+  - Expand automated testing with pytest, including checks on model and prompt outputs
+  - Lead larger projects by defining scope, breaking work into small releases, and
+    sharing weekly written updates
+  - Mentor engineers through code review and share practices for building and evaluating
+    model features
+  - Respond to customer and Solution Architect requests in the group's support rotation
+  - Participate in on-call rotation to restore GitLab Duo availability and investigate
+    incident causes
+  use_cases:
+  - Model layer powering GitLab Duo AI features
+  - Model availability, routing, and isolation across providers including self-hosted
+    models
+  - AI Gateway usage measurement and billing
+  - Diagnostics for AI feature setup, configuration, and connectivity issues
+  - Availability and reliability of GitLab Duo across GitLab.com, Self-Managed, and
+    Dedicated
+  skills:
+    genai: [LLMs, Prompt Engineering, Model Evaluation]
+    ml: [Model Evaluation]
+    web: [APIs, Ruby on Rails]
+    databases: []
+    data: []
+    cloud: [GCP, AWS]
+    ops: [Kubernetes, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [pytest, Event-Driven Architecture, Incident Response, Code Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13707919'
+  location: POL
+  locations:
+  - POL
+  - GBR
+  remote: true
+  extracted_at: '2026-12-17T17:53:40.636723'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

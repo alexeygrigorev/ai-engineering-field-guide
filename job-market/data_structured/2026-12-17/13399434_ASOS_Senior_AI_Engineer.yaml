@@ -1,0 +1,50 @@
+company:
+  name: ASOS
+  stage: null
+  focus: Online fashion retailer building AI shopping experiences
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and tunes prompts, builds agent workflows
+      and MCP tool integrations, runs agent evaluations, and fine-
+      tunes LLMs — all direct shaping of LLM/agent behavior. The
+      product is a conversational LLM shopping assistant, so ai-
+      first.
+  responsibilities:
+  - Design, build and improve conversational AI agents for shopping experiences
+  - Own prompt design, tuning and optimisation, bringing agent configuration in-house
+  - Build and operate agent workflows, exposing tools and MCP integrations to ASOS
+    products, data and services
+  - 'Run and extend evaluations: automated testing, benchmarking and quality metrics'
+  - Take ownership of data pipelines and build scalable pipelines with Spark
+  - Deploy AI systems to production on Azure with CI/CD, monitoring and observability
+  - Fine-tune or adapt pre-trained models to improve quality, relevance or cost
+  - Create reusable patterns and tooling to scale AI Stylist and launch new agents
+  use_cases:
+  - AI Stylist conversational shopping assistant
+  - Helping customers find their style and get outfit inspiration
+  - Customer-facing agents at high volume
+  - MCP integrations connecting agents to ASOS products, data and services
+  - Scaling multiple agents across the customer experience
+  skills:
+    genai: [LLMs, Generative AI, Prompt Engineering, Agentic Workflows, AI Agents,
+      MCP, Fine-Tuning, Conversational AI, Function Calling, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: [Spark, Data Pipelines]
+    cloud: [Azure]
+    ops: [CI/CD, Monitoring, Observability, Docker, Kubernetes, MLflow, MLOps]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13399434'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:51:09.420004'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

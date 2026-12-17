@@ -1,0 +1,54 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU and AI computing hardware and software
+position:
+  title: Machine Learning Engineer, AI Safety
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: developing datasets
+      and models for training/evaluating content safety,
+      implementing bias detection and mitigation in LLMs and RAG
+      systems, and aligning/fine-tuning LLMs and VLMs. This is
+      judging and improving model output quality on LLM targets,
+      which makes it ai-first.
+  responsibilities:
+  - Develop datasets and models for training and evaluating end-to-end systems for
+    Content Safety, Product Security, Robustness, and ML Fairness
+  - Research and implement bias detection and mitigation techniques in LLMs and systems
+    using LLMs like RAGs
+  - Define and track key metrics for responsible LLM behavior and usage
+  - Follow MLOps best practices of automation, monitoring, scale, and safety
+  - Contribute to the MLOps platform and develop safety tools to help ML teams be
+    more effective
+  - Collaborate with engineers, data scientists, and researchers on content safety
+    and ML fairness solutions
+  use_cases:
+  - Content safety for multimodal LLMs (hate/harassment, sexualized, harmful/violent
+    content)
+  - Bias detection and mitigation in LLMs and RAG systems
+  - ML fairness, robustness, and responsible model behavior tracking
+  - AI model security including prompt stability, model extraction, and adversarial
+    robustness
+  - Hallucination and generative misinformation mitigation
+  skills:
+    genai: [LLMs, RAG, Fine-Tuning]
+    ml: [PyTorch, Keras, Deep Learning, Machine Learning, Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [MLOps]
+    languages: [Python]
+    domains: [NLP]
+    other: [Content Safety, ML Fairness, Robustness]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13056361'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:29.920337'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

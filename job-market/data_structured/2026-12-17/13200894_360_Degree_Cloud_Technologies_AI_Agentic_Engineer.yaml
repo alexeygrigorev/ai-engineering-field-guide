@@ -1,0 +1,51 @@
+company:
+  name: 360 Degree Cloud Technologies
+  stage: null
+  focus: Cloud technologies and voice AI agent infrastructure
+position:
+  title: AI Agentic Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs the agentic LLM dialogue layer itself —
+      tool calling, routing, multi-step reasoning, prompt-driven
+      flow — so the person shapes model behavior. The LLM/agent
+      component is central to the pipeline, so it is ai-first
+      despite heavy STT/TTS serving work.
+  responsibilities:
+  - Design and build the full voice agent pipeline including VAD, streaming STT, LLM-driven
+    agentic dialogue flow, streaming TTS, and barge-in handling
+  - Own end-to-end latency including turn detection tuning, streaming at every stage,
+    and GPU serving optimization
+  - Integrate the voice pipeline with existing telephony infrastructure
+  - Design and implement agentic flow logic including routing, tool calling, escalation/handoff,
+    and multi-step reasoning within live conversations
+  - Deploy and serve models on self-hosted GPU infrastructure rather than third-party
+    inference APIs
+  - 'Instrument and own production metrics: WER, latency percentiles, concurrency,
+    and conversation success/failure rates'
+  use_cases:
+  - Production voice AI agents handling real customer calls over telephony
+  - Real-time conversational automation with STT, LLM reasoning, and TTS
+  - Agentic routing, tool calling, and escalation/handoff within live conversations
+  - Low-latency multilingual voice automation including Indic languages
+  skills:
+    genai: [AI Agents, Function Calling, LangGraph, CrewAI]
+    ml: [Quantization, DeepFilterNet]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [vLLM, Triton, TensorRT]
+    languages: []
+    domains: [Speech Processing]
+    other: [Voice AI, Telephony Integration, LiveKit Agents, Pipecat, VAD, STT, TTS,
+      Barge-in Handling, Turn Detection]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13200894'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:49:14.185814'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

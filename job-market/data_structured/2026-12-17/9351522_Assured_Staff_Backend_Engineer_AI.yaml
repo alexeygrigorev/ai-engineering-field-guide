@@ -1,0 +1,59 @@
+company:
+  name: Assured
+  stage: null
+  focus: Claims processing and fraud detection software for insurers
+position:
+  title: Staff Backend Engineer, AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds autonomous AI agents, multi-
+      modal conversational AI systems, and agentic workflows for
+      insurance claims, directly shaping agent behaviour and
+      reasoning within deterministic guardrails. LLM/agent
+      components are central, so it is ai-first.
+  responsibilities:
+  - Build backend systems that enable AI agents to handle complex insurance workflows
+    safely and at scale
+  - Develop autonomous agents that inspect data, gather missing information, and suggest
+    decisions across the claims lifecycle
+  - Build real-time, multi-modal conversational AI text and voice agents that adapt
+    dynamically
+  - Design agentic AI systems with deterministic controls to guarantee compliance
+    in regulated environments
+  - Build pipelines that process unstructured data (audio, documents, images, text)
+    at enterprise scale
+  - Solve adversarial fraud and trust problems including manipulated media detection
+    and identity resolution
+  - Evolve high-traffic production systems through staged migrations and parallel
+    processing
+  - Create shared services and APIs used across the product ecosystem
+  - Improve testing, observability, automation, and operational practices for production
+    reliability
+  use_cases:
+  - Autonomous agents that complete insurance claims workflows end to end
+  - Real-time conversational text and voice agents for claims intake
+  - Fraud detection including manipulated media and identity resolution
+  - Coverage validation and liability determination in regulated insurance decisions
+  - Unstructured claims data (audio, documents, images, text) extraction at enterprise
+    scale
+  skills:
+    genai: [LangGraph, LangChain, AI Agents, Agentic Workflows, LLMs]
+    ml: []
+    web: [Node.js, GraphQL]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [AWS]
+    ops: [Kubernetes, Distributed Systems]
+    languages: [TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '9351522'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:52:53.854417'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: i2e1
+  stage: null
+  focus: Building AI products for real users
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG architectures, fine-tunes and evaluates
+      LLMs, and builds eval frameworks — directly shaping model
+      behavior and output quality with LLM components involved.
+  responsibilities:
+  - Build and productionize AI/ML systems including LLM applications, RAG pipelines,
+    and model-serving infrastructure
+  - 'Design and implement RAG architectures: chunking, embeddings, vector store selection,
+    retrieval and re-ranking, and grounding to reduce hallucination'
+  - Fine-tune, adapt, and evaluate models using PyTorch, TensorFlow, and Hugging Face
+    ecosystem
+  - Develop evaluation frameworks including offline benchmarks, human-in-the-loop
+    review, and online metrics
+  - Optimize inference for performance and cost (quantization, batching, caching,
+    GPU utilization)
+  - Write clean, well-tested, maintainable code and contribute to shared libraries
+    and services
+  - Collaborate with product and design to scope AI features and communicate trade-offs
+  - Monitor deployed systems for drift, regressions, and reliability
+  use_cases:
+  - LLM applications served to real users at scale
+  - Retrieval-augmented generation for grounded, low-hallucination responses
+  - Production AI features built with product and design teams
+  - Model quality, latency, and cost monitoring for deployed systems
+  skills:
+    genai: [RAG, Embeddings, Fine-Tuning, Prompt Engineering, LLM Evaluation, LangChain,
+      LlamaIndex, Function Calling, LLMs]
+    ml: [PyTorch, TensorFlow, Hugging Face, Transformers, PEFT, LoRA]
+    web: [APIs]
+    databases: [Vector Databases, FAISS, Pinecone, Weaviate, pgvector]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Quantization, vLLM, TensorRT, ONNX, MLflow, Weights & Biases, Kubeflow,
+      CI/CD, Infrastructure as Code]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12737699'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:52:59.782575'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,49 @@
+company:
+  name: 3M
+  stage: null
+  focus: Diversified technology and manufacturing innovation
+position:
+  title: Lead Software Developer (AI - Full Stack Developer)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG pipelines (chunking, embeddings, vector
+      search), builds agentic AI workflows with MCP integrations,
+      and optimizes prompts and agent outputs themselves. These
+      are LLM-shaping responsibilities, so it is ai-first.
+  responsibilities:
+  - Design, develop, and deliver AI-powered full-stack web applications
+  - Build and integrate Agentic AI and Generative AI solutions with enterprise data
+    sources
+  - Implement scalable semantic search and RAG with vector databases and embedding
+    strategies
+  - Translate business requirements into secure, production-ready cloud-native architectures
+  - Validate AI agent outputs and optimize prompts, workflows, and application performance
+  - Collaborate with stakeholders, product owners, and architects
+  use_cases:
+  - AI-powered enterprise web applications
+  - Agentic AI and intelligent automation with enterprise data sources
+  - Semantic search and RAG over large-scale document collections
+  - Enterprise knowledge retrieval via vector databases
+  skills:
+    genai: [AWS Bedrock, LLMs, Generative AI, RAG, AI Agents, Agentic Workflows, MCP,
+      Embeddings, Prompt Engineering, Multi-Agent Systems, Function Calling, Semantic
+        Search]
+    ml: []
+    web: [React, REST APIs, Microservices]
+    databases: [Pinecone, Chroma, OpenSearch, Vector Search, Vector Databases, Relational
+        Databases, NoSQL]
+    data: []
+    cloud: [AWS, Azure]
+    ops: [Distributed Systems, Infrastructure as Code, Git, CI/CD, Docker]
+    languages: [Python, TypeScript, .NET, JavaScript]
+    domains: []
+    other: [Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12232131'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:29:01.696517'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

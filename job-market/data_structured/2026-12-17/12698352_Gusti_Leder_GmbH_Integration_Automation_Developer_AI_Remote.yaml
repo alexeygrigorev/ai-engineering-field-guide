@@ -1,0 +1,61 @@
+company:
+  name: Gusti Leder GmbH
+  stage: null
+  focus: Natural leather goods retail brand
+position:
+  title: Integration & Automation Developer (AI) | Remote (India)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role centers on integrations, data sync, and automation;
+      AI appears as a tool (LLM APIs called inside scripts for
+      automations and AI coding assistants), not as something the
+      person shapes through prompts, retrieval, or model behaviour
+      design. No model training or output-quality work, so it is
+      ai-support.
+  responsibilities:
+  - Connect online shop, ERP, POS, and HR systems via REST APIs and webhooks
+  - Maintain incremental sync jobs into the MySQL data warehouse and reconcile records
+  - Build and maintain product feeds for Google, Meta, Pinterest, and TikTok
+  - Automate reports from Klaviyo and ad platforms for marketing tracking
+  - Replace repetitive manual work with scheduled scripts, Google Apps Script, and
+    AI-powered automations
+  - Build small internal web apps for warehouse operations
+  - Document integrations, feeds, and tools in the Outline knowledge base
+  use_cases:
+  - ERP, POS, and e-commerce system integrations and data sync
+  - Data warehousing for a multi-channel retail business
+  - Product feeds for marketing platforms (Google, Meta, Pinterest, TikTok)
+  - Automated reports for marketing performance tracking
+  - LLM-powered automations for product texts and ad/feed operations
+  - Internal warehouse web apps (picking and tray apps)
+  skills:
+    genai: [OpenAI API, Anthropic API, Gemini, GitHub Copilot, Cursor, Claude Code,
+      Structured Outputs]
+    ml: []
+    web: [REST APIs, Webhooks, Google Apps Script, Flask, FastAPI, Laravel]
+    databases: [MySQL, Relational Databases, PostgreSQL]
+    data: [Data Warehousing]
+    cloud: []
+    ops: [Git, GitLab CI, Linux, Cron]
+    languages: [Python, PHP, SQL, JSON, HTML, CSS]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12698352'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Gurugram, IND
+  - Ahmedabad, IND
+  - Mumbai, IND
+  - Chennai, IND
+  - Kolkata, IND
+  - Coimbatore, IND
+  - Bengaluru, IND
+  remote: true
+  extracted_at: '2026-12-17T17:52:24.458943'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

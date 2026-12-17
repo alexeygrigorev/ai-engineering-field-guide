@@ -1,0 +1,54 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: |-
+    Platform for launching direct-to-consumer telehealth
+    businesses
+position:
+  title: Forward Deployed Engineer, AI & Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements LLM-powered applications
+      directly: structured outputs, tool calling, validation,
+      prompt design, and human-review workflows for LLM apps.
+      Forward Deployed Engineers adapting AI solutions are ai-
+      first.
+  responsibilities:
+  - Build and deploy AI-powered tools and automated workflows across the platform
+  - Develop backend services and APIs using TypeScript and Node.js
+  - Integrate large language models and external AI services into software workflows
+  - Connect internal and third-party systems via APIs, webhooks, and event-driven
+    processes
+  - Develop structured outputs, tool calling, and validation for LLM-powered applications
+  - Build human-review and approval steps plus reliable error handling for automations
+  - Monitor automation performance, failures, and operational reliability
+  - Write automated tests and document workflow logic and integration requirements
+  use_cases:
+  - Automating merchant onboarding and platform configuration tasks
+  - Internal workflow automation for telehealth operations
+  - LLM-assisted administrative and operational task completion
+  - Data processing, validation, transformation, and routing between systems
+  - Human-in-the-loop approval workflows for sensitive automated processes
+  skills:
+    genai: [LLMs, Prompt Engineering, Function Calling, Structured Outputs, OpenAI
+        API, Anthropic API, LangChain, LangGraph, AI Agents, RAG]
+    ml: []
+    web: [REST APIs, Webhooks, React, Next.js, tRPC, APIs]
+    databases: [Vector Databases, Relational Databases]
+    data: []
+    cloud: [AWS Lambda, AWS SQS, AWS EventBridge]
+    ops: [Git, Monitoring]
+    languages: [TypeScript, JavaScript, Node.js, SQL]
+    domains: []
+    other: [n8n, Zapier, Event-Driven Architecture, Make, Prisma, Drizzle ORM, Code
+        Review, Cursor, Claude Code, Multi-Tenant SaaS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12235634'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:19.771538'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: Alpaca
+  stage: Backed by $400 million in funding from top-tier global investors
+  focus: Agent-first brokerage and trading API infrastructure
+position:
+  title: AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements guardrails for AI
+      applications and agents, defines agent identity/tool-access
+      behavior, and shapes AI tool security controls - all
+      directly shaping LLM/agent behavior and safety. This is
+      guardrail and eval design for LLM systems, not just serving
+      or governance paperwork.
+  responsibilities:
+  - Define how AI agents, bots, and automations authenticate, what they access, and
+    how their actions are attributed and audited
+  - Own security requirements for AI tool integrations, including least-privilege
+    access and credential handling
+  - Design and implement guardrails for AI applications and agents
+  - Review new AI applications and integrations for security risks and give builders
+    clear requirements
+  - Assist Security Operations in developing AI-powered security tooling for detection,
+    investigation, and response
+  - Define security logging/telemetry requirements for AI systems and monitor approved
+    AI tool usage
+  - Lead AI-specific aspects of security incidents such as agent misuse or data exposure
+    through AI tools
+  - Turn AI security standards into technical controls and partner with GRC on AI
+    governance
+  use_cases:
+  - Identity and access management for AI agents and automations
+  - Guardrails and security controls for internal AI applications
+  - Security telemetry and detection for AI tool usage
+  - AI-powered security detection, investigation, and response tooling
+  - AI governance and control design for a brokerage platform
+  skills:
+    genai: [LLMs, AI Agents, Guardrails, Prompt Injection, OWASP Top 10 for LLM Applications]
+    ml: []
+    web: [OAuth]
+    databases: []
+    data: []
+    cloud: [Cloud-Native Deployments]
+    ops: [CI/CD, Kubernetes, Policy-as-Code, Security Telemetry, Incident Response]
+    languages: [Python]
+    domains: []
+    other: [Secrets Management, NIST AI Risk Management Framework, ISO 42001]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12404010'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:28.939826'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

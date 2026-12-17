@@ -1,0 +1,61 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: |-
+    Platform for launching direct-to-consumer telehealth
+    businesses
+position:
+  title: Software Engineer, AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds the shared services that shape model
+      behaviour: prompt configuration and versioning systems,
+      embeddings/retrieval services supporting RAG applications,
+      and APIs supporting AI agents — not merely consuming an
+      externally-designed AI API. With LLMs and agent-based
+      applications as the target, this is ai-first.
+  responsibilities:
+  - Design, build, and maintain shared infrastructure for AI-powered applications
+    across the platform
+  - Develop backend services and APIs for centralized model integration, inference
+    request handling, and multi-provider routing
+  - Implement authentication, rate limiting, retries, timeouts, and fallback mechanisms
+    for model API requests
+  - Build usage tracking and cost monitoring for AI services
+  - Develop infrastructure for prompt configuration, versioning, and controlled updates
+  - Create shared services for embeddings, retrieval, and knowledge-grounded AI applications,
+    plus APIs supporting AI agents
+  - Build observability systems with structured logging and distributed tracing for
+    model requests
+  - Ensure AI services respect tenant isolation, access controls, and healthcare privacy
+    requirements
+  use_cases:
+  - AI infrastructure powering merchant tools for telehealth businesses
+  - AI-enhanced patient experiences and clinical workflows
+  - AI capabilities for pharmacy operations and internal systems
+  - Centralized model access and routing for engineering teams
+  - Retrieval and knowledge-grounded AI applications
+  - AI agent and workflow automation support
+  skills:
+    genai: [LLMs, OpenAI API, Anthropic API, Embeddings, RAG, AI Agents, Prompt Engineering,
+      Structured Outputs]
+    ml: []
+    web: [Node.js, tRPC, APIs, REST APIs]
+    databases: [Prisma, Drizzle, Relational Databases, Vector Databases]
+    data: []
+    cloud: [AWS, AWS Lambda, AWS SQS, AWS EventBridge, Infrastructure as Code]
+    ops: [SST, Docker, Git, CI/CD, Observability, Monitoring, Distributed Tracing,
+      Code Review, Distributed Systems]
+    languages: [TypeScript, JavaScript, Python]
+    domains: []
+    other: [Cursor, Claude Code, HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12235472'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:30:50.392573'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,63 @@
+company:
+  name: S&P Global
+  stage: null
+  focus: Financial data, ratings, market intelligence
+position:
+  title: Lead Software Engineer – AI Platform Engineering
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds an autonomous AI agent platform (Project
+      Aegis) with hands-on agent orchestration, tool/function-
+      calling design, RAG, prompt engineering, and Bedrock
+      Guardrails — directly shaping LLM agent behavior, so it's
+      ai-first. Lead is technical leadership, no people-management
+      evidence.
+  responsibilities:
+  - Design and build tool integrations for the Aegis agent ecosystem, including AWS
+    SDK tools, ServiceNow connectors, cost governance checks, and network topology
+    tracing
+  - Extend Amazon DocumentDB inventory schema and aggregation pipelines covering EC2,
+    RDS, Lambda, ECS/EKS, cost, and VPC flow data across AWS accounts
+  - Deepen incident synthesis correlation across CloudWatch Logs/Metrics, X-Ray traces,
+    deployment history, and ServiceNow records to reduce time to root cause
+  - Build proactive automation for cost, security, patch compliance, and IAM posture
+    including auto-remediation via SSM Runbooks and Terraform PRs
+  - Own the AI Operations triage pipeline (L1 to L2 board automation) and maintain
+    Amazon Bedrock Guardrails coverage
+  - Define and track engineering success metrics and present roadmap and architecture
+    decisions to senior stakeholders
+  use_cases:
+  - Autonomous enterprise infrastructure management across a global AWS estate
+  - Incident synthesis and correlation to reduce mean time to root cause for P1/P2
+    incidents
+  - Proactive governance automation for cost, security, patch compliance, and IAM
+    posture
+  - Automated remediation of infrastructure findings via SSM Runbooks and Terraform
+    PRs
+  - AI-powered triage pipeline automation for operational tickets (L1 to L2 boards)
+  - Enterprise cloud inventory intelligence across AWS accounts
+  skills:
+    genai: [AI Agents, Agentic Workflows, Function Calling, RAG, Prompt Engineering,
+      Guardrails, AWS Bedrock, LLMs, Chatbots]
+    ml: []
+    web: []
+    databases: [Amazon DocumentDB]
+    data: []
+    cloud: [AWS, AWS Lambda, AWS S3, Azure, GCP]
+    ops: [Terraform, CI/CD, GitHub Actions, OpenTelemetry]
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: [ServiceNow, Distributed Tracing, AWS Certified Solutions Architect, AWS
+        Certified DevOps Engineer]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12741061'
+  location: Hyderabad, IND
+  locations:
+  - Hyderabad, IND
+  - Sector 62, IND
+  extracted_at: '2026-12-17T17:43:47.060371'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

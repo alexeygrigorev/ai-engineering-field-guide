@@ -1,0 +1,66 @@
+company:
+  name: DataSite
+  stage: null
+  focus: |-
+    M&A infrastructure: virtual data rooms and dealmaking
+    software
+position:
+  title: Staff Software Engineer, AI Agent Platform & Runtime
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes agent behavior: designing the agent
+      harness (reasoning loops, planning, tool selection,
+      structured outputs), layered memory/retrieval,
+      orchestration, evals, and guardrails. LLM/agent components
+      are central, so ai-first.
+  responsibilities:
+  - Lead architecture and evolution of the custom agent harness covering reasoning
+    and execution loops, planning, tool selection, state transitions, structured outputs,
+    and runtime controls
+  - Design layered agent memory with retrieval, consolidation, compaction, provenance,
+    retention, and access controls
+  - Architect isolated containerized agent execution environments with tenant boundaries,
+    resource quotas, restricted networking, and secure credential handling
+  - Build resilient agent orchestration with async tasks, subagents, delegation, checkpoints,
+    resumability, retries, and human approvals
+  - Create secure tool integrations using MCP with authentication, least-privilege
+    permissions, and prompt injection safeguards
+  - Establish agent evaluation, tracing, observability, and regression testing for
+    quality, correctness, reliability, latency, and cost
+  - Make technical tradeoffs between probabilistic model behavior and deterministic
+    application logic or human review
+  - Partner with Product, ML, Security, and platform teams to deliver production-grade
+    agent experiences and mentor engineers
+  use_cases:
+  - AI agents for M&A diligence and deal workflows
+  - Deal sourcing and private-company intelligence
+  - AI-assisted due diligence on transaction documents
+  - Secure virtual data room automation
+  - Enterprise agent platform for high-stakes business workflows
+  skills:
+    genai: [MCP, Function Calling, Agentic Workflows, Multi-Agent Systems, Context
+        Engineering, Structured Outputs, Prompt Engineering, RAG, LLM Evaluation,
+      LLMs, AI Agents]
+    ml: []
+    web: [APIs]
+    databases: [Caching]
+    data: []
+    cloud: []
+    ops: [Docker, Kubernetes, Monitoring, Observability, Distributed Systems]
+    languages: [Python, TypeScript, Java, Go, Kotlin, Rust]
+    domains: []
+    other: [Microservices, Event-Driven Architecture, Multi-Tenancy, Secure Code Execution,
+      Model Routing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12377866'
+  location: Grata, ITA
+  locations:
+  - Grata, ITA
+  - New York, USA
+  - Minneapolis, USA
+  extracted_at: '2026-12-17T17:32:58.885452'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,60 @@
+company:
+  name: Material (materialplus.io)
+  stage: null
+  focus: |-
+    Insights-driven marketing, design, and digital experience
+    consultancy
+position:
+  title: Senior Architect / AI Context Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs MCP servers, agent architectures, prompt
+      harnesses, and RAG pipelines, directly shaping LLM/agent
+      behavior. This is clearly shaping LLM-driven systems, so it
+      is ai-first.
+  responsibilities:
+  - Design, author, and maintain MCP server architectures including knowledge/memory
+    servers, platform API bridge servers, and event/webhook-triggered agents
+  - Build and curate reusable agent skills, system prompts, scoring rubrics, and harness
+    configurations for governed agent archetypes
+  - Author enterprise governance documentation such as ADRs, security review checklists,
+    and architecture review templates
+  - Design an enterprise context engineering layer with repo-level context file standards
+    and harness engineering patterns
+  - Drive a governed internal agent platform pilot including agent archetypes, scoped
+    tool access, and audit trail validation
+  - Develop an accelerator solution map with toolkit pattern definitions and capability
+    gap analysis
+  - Support Enterprise Knowledge Graph scoping including ontology design and schema
+    governance
+  - Author SDLC standards and EA leadership artifacts, acting as technical liaison
+    between architecture and service line teams
+  use_cases:
+  - Governed internal agent platform with scoped tool access and audit trails
+  - Enterprise knowledge and memory servers exposing organizational context to AI
+    agents
+  - Knowledge graph and data catalog for enterprise context retrieval
+  - Reusable agent accelerators across consulting service lines
+  - AI-native SDLC and engineering operating model
+  skills:
+    genai: [MCP, AI Agents, Prompt Engineering, RAG, Function Calling, LangChain,
+      LangGraph, Claude Code, OpenAI API, Anthropic API, Context Engineering, Structured
+        Outputs, Knowledge Graphs]
+    ml: []
+    web: []
+    databases: [Knowledge Graphs]
+    data: []
+    cloud: [Azure]
+    ops: [GitHub, CI/CD]
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: [Jira, Salesforce, TOGAF]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13215737'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:51:47.016552'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

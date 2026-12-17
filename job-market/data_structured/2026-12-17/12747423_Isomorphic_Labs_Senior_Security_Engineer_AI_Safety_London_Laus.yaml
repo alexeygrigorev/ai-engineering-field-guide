@@ -1,0 +1,62 @@
+company:
+  name: Isomorphic Labs
+  stage: null
+  focus: AI-driven drug discovery and life sciences
+position:
+  title: Senior Security Engineer (AI Safety), London, Lausanne
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and deploys guardrails, sandboxing, and
+      real-time monitoring controls for the LLM ecosystem,
+      including ADK/MCP-based agentic workflows — building
+      guardrails and output-quality monitoring is shaping model
+      behaviour, with LLM/agent components, so ai-first. Red-
+      teaming and adversarial LLM threat research also count as
+      judging/repairing model output.
+  responsibilities:
+  - Conduct adversarial threat modeling focused on AI/ML vulnerabilities and engineer
+    a tailored risk management framework
+  - Establish inventory, classification, and protection frameworks for ML model weights,
+    code, and training data
+  - Design and deploy guardrails, sandboxing, and real-time monitoring for the LLM
+    ecosystem including ADK, MCP, and autonomous agentic workflows
+  - Partner with ML researchers and platform engineers to implement security controls
+    across the ML lifecycle from training pipelines to inference runtimes
+  - Lead AI-specific incident response using ML techniques for automated threat hunting,
+    anomaly detection, and LLM-specific mitigation
+  - Automate risk posture monitoring and continuous compliance metrics bridging AI
+    architectures and regulations such as the EU AI Act
+  - Implement AI Safety standards in coordination with Legal, Compliance, and external
+    partners such as Google DeepMind
+  - Build custom security tooling and telemetry automation in production-grade Python
+  use_cases:
+  - Securing autonomous agentic workflows for drug discovery pipelines
+  - Protecting ML model artifacts (weights, code, training data) and intellectual
+    property
+  - Threat hunting and mitigation specific to LLM-based systems
+  - Automated compliance and governance monitoring for AI in life sciences
+  - AI safety implementation for AI-first drug design platform
+  skills:
+    genai: [LLMs, Guardrails, MCP, Agentic Workflows, Google ADK]
+    ml: [JAX, PyTorch, TensorFlow]
+    web: []
+    databases: []
+    data: []
+    cloud: [GCP]
+    ops: [Container Security, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Adversarial ML, Threat Modeling, Incident Response, Anomaly Detection,
+      AI Red Teaming, OWASP Top 10 for LLMs, MITRE ATLAS, EU AI Act, GxP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12747423'
+  location: Lausanne, CHE
+  locations:
+  - Lausanne, CHE
+  - London, GBR
+  extracted_at: '2026-12-17T17:44:33.599790'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

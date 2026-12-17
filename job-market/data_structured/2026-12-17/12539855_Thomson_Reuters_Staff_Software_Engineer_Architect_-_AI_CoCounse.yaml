@@ -1,0 +1,59 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal, tax, accounting, and compliance information services
+position:
+  title: Staff Software Engineer / Architect - AI, CoCounsel FDE
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG pipelines, multi-agent workflows, and
+      evaluation frameworks for LLM-powered legal AI systems
+      (CoCounsel), which is direct shaping of model behaviour via
+      retrieval and agent design. Forward deployed engineers
+      adapting AI solutions for customers are also explicitly ai-
+      first.
+  responsibilities:
+  - Lead end-to-end architecture, design, and delivery of AI-powered solutions for
+    law firms and corporate legal departments from concept through production deployment
+  - Review and guide system design, architecture, and code from AI Solution Engineers
+    to ensure quality, scalability, security, and maintainability
+  - Build legal AI solutions including RAG pipelines, multi-agent workflows, event-driven
+    services, and enterprise integrations
+  - Establish observability, evaluation, and trust frameworks including monitoring,
+    logging, tracing, model evaluation, and quality benchmarking
+  - Lead technical discovery with clients and legal stakeholders, translating legal
+    workflows into scalable technical architectures
+  - Mentor engineers and advance reusable solution patterns and emerging AI capabilities
+    across the team
+  use_cases:
+  - Contract review automation for legal professionals
+  - Litigation support and discovery workflows
+  - Regulatory analysis for corporate legal departments
+  - Bespoke legal AI solutions with RAG and multi-agent workflows for law firms
+  - Production AI trust and quality benchmarking for high-stakes legal outputs
+  skills:
+    genai: [RAG, Multi-Agent Systems, LLMs, MCP, Agentic Workflows]
+    ml: []
+    web: [REST APIs, Event-Driven Architecture]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Infrastructure as Code, CI/CD, Datadog, Grafana, Prometheus, LangSmith,
+      Langfuse, Distributed Systems, Monitoring]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12539855'
+  location: Frisco, USA
+  locations:
+  - Frisco, USA
+  - Eagan, USA
+  - Toronto, CAN
+  - New York, USA
+  extracted_at: '2026-12-17T17:37:40.887820'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

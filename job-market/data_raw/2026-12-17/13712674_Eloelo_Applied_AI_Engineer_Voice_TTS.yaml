@@ -1,0 +1,178 @@
+job_id: 13712674
+title: "Applied AI Engineer, Voice & TTS"
+company: Eloelo
+location: Bengaluru, IND
+work_type: FULL_TIME
+company_size: 181 Employees
+description: |
+  Applied AI Engineer, Voice & TTS
+
+  Eloelo Group · Job description
+
+  Team: Applied AI (Voxy and Multi-character AI)
+
+  Location: Bengaluru
+
+  Experience: 1 to 5 years
+
+  About Eloelo Group
+
+  Eloelo Group builds consumer AI and entertainment products
+  for the next billion users: Story TV (micro-dramas), Master
+  (micro-learning), Dolphin AI (AI video studio), and Voxy (AI
+  companion). We are based in Bengaluru and have raised $130
+  million from technology, media, and entertainment investors.
+
+  The products you will work on
+
+  - Voxy is an AI companion app: text chat, voice notes, images,
+    and live voice calls with a character that has moods and
+    remembers you.
+  - Multi-character AI is our platform of many AI characters,
+    each with its own persona, voice, and memory, holding live
+    voice calls with users.
+
+  The role
+
+  You will build the voice of our AI companions and
+  characters: live calls where a user talks and the AI answers
+  in real time, and the speech that makes each character sound
+  like a person. You own the whole loop, from the microphone
+  to the speaker, including the agent harness around the model
+  and the service it runs in.
+
+  Our callers speak Hinglish, Hindi, and regional languages,
+  often over noisy connections. The work is making that
+  conversation feel natural: knowing when the caller has
+  finished, when they are interrupting, and answering before
+  the silence gets awkward.
+
+  What you will build
+
+  - The real-time voice engine. A Python asyncio service in
+    which an agent joins the caller’s LiveKit room and runs
+    streaming speech-to-text, a streaming LLM, and streaming
+    text-to-speech. Voxy calls and Multi-character AI run on
+    the same engine.
+  - Turn-taking. End of turn decided from a Silero VAD gate, the
+    speech-to-text provider’s VAD signals, and a Smart Turn
+    model on ONNX Runtime, with hold logic for unfinished
+    sentences and merging of fragmented transcripts.
+  - Interruption handling. Barge-in that stops for a real
+    interruption and ignores a “haan” or “hmm”, using audio
+    energy, timing, and transcript signals together.
+  - Latency. Time to first audio measured on every turn and
+    published to Kafka. You cut it with speculative LLM
+    starts, cached filler audio, shared connection pools, and
+    warm-up.
+  - Character voices. Text-to-speech across ElevenLabs, Google’s
+    Gemini TTS, and Veena, with voice design, voice
+    replication and cloning, emotion tags, prosody, and
+    pronunciation for Indian languages.
+  - Multilingual calls. Hinglish by default, with Hindi, Tamil,
+    Telugu, Bengali, Punjabi, Gujarati, and Odia. The reply
+    language follows the caller without flapping.
+  - Voice notes. Kafka workers that transcribe and synthesise
+    voice notes in Voxy chat.
+  - Per-character behaviour. In Multi-character AI, each
+    character runs from its own versioned configuration of
+    prompts, voice, turn-taking, and interruption settings,
+    with memory from earlier calls loaded at call start.
+  - Capacity and reliability. Rooms per pod, occupancy-based
+    routing at call start, CPU-bound inference beside an event
+    loop, provider failover, call-time budgets, and Redis
+    switches that change a provider or model without a deploy.
+  - Voice quality measurement. Per-call analytics and judge
+    models over call transcripts.
+
+  Our stack
+
+  - Languages and frameworks: Python 3.12 with asyncio, FastAPI,
+    and Gunicorn with Uvicorn workers; pytest. Java with
+    Spring Boot for the services around the voice engine.
+  - Real-time media: LiveKit (WebRTC) for AI calls, with
+    optional noise cancellation.
+  - Speech-to-text: Sarvam streaming in code-mix mode, with
+    ElevenLabs realtime as the alternative.
+  - LLM: our Gemma models on hosted OpenAI-compatible endpoints,
+    streaming.
+  - Text-to-speech: ElevenLabs, Google Gemini TTS with voice
+    replication, and Veena.
+  - On-pod models: Silero VAD on PyTorch and Smart Turn on ONNX
+    Runtime.
+  - Data: Postgres (SQLAlchemy async, asyncpg), Redis, Kafka
+    (aiokafka) on AWS MSK, and S3 for audio.
+  - Infrastructure: AWS, Kubernetes on EKS with Argo CD, and
+    OpenTelemetry with SigNoz.
+
+  What we are looking for
+
+  - You have built or worked on a streaming voice or real-time
+    media system, and you know where its milliseconds go.
+  - You have built the harness around a model, not only called
+    it: streaming inference, context engineering, memory,
+    fallbacks, and evals.
+  - Strong Python with asyncio. You can reason about an event
+    loop, threads, and backpressure.
+  - Hands-on experience with at least one of: streaming speech-
+    to-text or text-to-speech, VAD or turn detection, WebRTC
+    or telephony media, or speech model training and
+    inference.
+  - Solid backend engineering: Kafka, Redis, Postgres, and
+    services that keep running when a dependency does not.
+  - Comfort with infrastructure: containers, Kubernetes,
+    autoscaling, monitoring, and debugging in production.
+  - You test what is hard to test. Our voice engine has tests
+    for turn-taking, interruptions, limits, and provider
+    switches, and we want that to continue.
+
+  Skills and keywords
+
+  The terms we search for. You do not need all of them, and
+  equivalent tools count.
+
+  - Voice AI: voice agents, conversational AI, real-time voice
+    pipeline (cascaded STT, LLM, TTS), speech-to-speech, ASR,
+    STT, TTS, VAD, endpointing, turn detection, barge-in,
+    interruption handling, full duplex, time to first audio
+    (TTFA), time to first byte (TTFB), speaker diarization,
+    noise suppression, echo cancellation.
+  - TTS and speech models: neural TTS, voice cloning, zero-shot
+    voice cloning, voice design, prosody and emotion control,
+    SSML, phonemes and pronunciation lexicons, multilingual
+    and code-switched speech, Indic languages, Whisper,
+    Silero, speech model fine-tuning, PyTorch, ONNX Runtime.
+  - Real-time media: WebRTC, LiveKit, LiveKit Agents, Pipecat,
+    Agora, SIP and telephony, audio codecs (Opus, PCM),
+    resampling, jitter buffers, WebSockets, streaming.
+  - AI harnessing: agent harness, agent orchestration, streaming
+    LLM inference, speculative generation, tool calling,
+    function calling, context engineering, prompt caching,
+    model routing and fallbacks, agent memory, guardrails, LLM
+    evals, LLM-as-judge.
+  - Backend and infrastructure: Python, asyncio, FastAPI, low-
+    latency systems, concurrency, Kafka, Redis, PostgreSQL,
+    Docker, Kubernetes, AWS, autoscaling, OpenTelemetry.
+
+  Good to have
+
+  - LiveKit, Pipecat, or a similar voice-agent stack in
+    production.
+  - Speech work in Hindi, Hinglish, or other Indian languages.
+  - Text-to-speech fine-tuning, voice cloning, or audio signal
+    processing.
+  - Java, for the services around the voice engine.
+
+  The bar
+
+  We hire for depth over years. One or two years with real
+  ownership counts for more than five without it. We would
+  rather keep a seat open than fill it with an average hire,
+  so the process is demanding. Expect to walk us through a
+  system you built, in detail.
+
+  The values we hire for are Innovation, Hustle, Going above
+  and beyond, Ownership, and Collaboration.
+posted_date: 2026-12-17
+url: "https://builtin.com/job/applied-ai-engineer-voice-tts/13712674"
+source: Built In

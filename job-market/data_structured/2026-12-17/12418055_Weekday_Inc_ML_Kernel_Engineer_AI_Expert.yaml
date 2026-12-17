@@ -1,0 +1,55 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing/recruiting firm placing AI contractor roles
+position:
+  title: ML Kernel Engineer, AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The core work is evaluating AI-generated kernel code with
+      structured rubrics and providing corrective feedback, which
+      is judging and shaping LLM output quality. The role also
+      shapes classical ML systems by assessing kernel
+      optimizations, and a role shaping both LLM and classical
+      components is ai-first.
+  responsibilities:
+  - Evaluate NKI kernel implementations for code quality, correctness, efficiency,
+    and hardware compatibility
+  - Assess fidelity and completeness of CUDA-to-NKI kernel migrations
+  - Review Trainium-specific performance optimizations including memory management
+    and hardware resource utilization
+  - Analyze tile-based computation, SBUF/PSUM/HBM memory hierarchy, partition-dimension
+    constraints, and DMA orchestration
+  - Evaluate performance bottlenecks involving NeuronCore pipeline utilization, tensor-engine
+    throughput, and memory bandwidth
+  - Assess numerical consistency across GPU and Trainium platforms including accumulation
+    order and mixed-precision semantics
+  - Provide structured, rubric-based feedback on AI-generated kernel code
+  - Help establish standards for kernel correctness, performance, and cross-platform
+    reliability
+  use_cases:
+  - Evaluation of AI-generated kernel code quality and correctness
+  - CUDA-to-NKI kernel migration assessment for AWS Trainium hardware
+  - Cross-platform numerical consistency between GPU and Trainium platforms
+  - Performance optimization of ML training workloads on AWS Trn1/Trn2 instances
+  skills:
+    genai: []
+    ml: [NKI, CUDA, Triton, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Triton]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12418055'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:02.067478'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

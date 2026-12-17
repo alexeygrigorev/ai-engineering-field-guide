@@ -1,0 +1,52 @@
+company:
+  name: Booz Allen Hamilton
+  stage: null
+  focus: AI and consulting services for government
+position:
+  title: Artificial Intelligence Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires building full-stack LLM solutions
+      including RAG implementation, model selection, embedding
+      models, and vector databases, which directly shapes LLM
+      output quality. It also involves LLM framework usage
+      (LangChain, LlamaIndex), so it is ai-first rather than ml-
+      first.
+  responsibilities:
+  - Create and implement end-to-end AI and machine learning solutions that modernize
+    AI-driven digital engineering capability
+  - Design, develop, and implement software programming applications using Agile methods
+  - Build full-stack LLM solutions including RAG implementation, model selection,
+    and registry management
+  - Ensure solutions consider the broader ecosystem, operating environment, and future
+    enhancements
+  - Build DevSecOps CI/CD pipelines with tools such as GitHub Actions
+  - Apply leading-edge principles and concepts to provide innovative solutions for
+    the nation's toughest problems
+  use_cases:
+  - AI-driven digital engineering modernization
+  - Systems engineering transformation for government and mission-critical systems
+  - Organizational efficiency and decision-making solutions
+  - Model interoperability and context management via MCP
+  skills:
+    genai: [RAG, LangChain, LlamaIndex, Embeddings, Vector Databases, LLM Inference
+        Engines, MCP]
+    ml: [llama.cpp]
+    web: [REST APIs, React]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [DevSecOps, GitHub Actions, CI/CD, vLLM]
+    languages: [Node.js, JavaScript]
+    domains: []
+    other: [Cursor, Agile, Model-Based Systems Engineering, Cameo, MagicDraw, SparxEA,
+      DOORS, IBM Rhapsody, Teamwork Cloud, MATLAB, STK, ModelCenter, TeamCenter]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13344433'
+  location: El Segundo, USA
+  extracted_at: '2026-12-17T18:01:06.834797'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

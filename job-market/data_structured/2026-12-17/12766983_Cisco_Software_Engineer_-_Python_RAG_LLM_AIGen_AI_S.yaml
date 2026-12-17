@@ -1,0 +1,49 @@
+company:
+  name: Cisco
+  stage: null
+  focus: Networking and supply chain IT systems
+position:
+  title: Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires hands-on experience building GenAI
+      applications including LLMs, RAG, AI agents, tool/function
+      calling, and prompt engineering, so the engineer shapes
+      model behavior and output quality. LLM/agent components are
+      central, making it ai-first.
+  responsibilities:
+  - Develop high-quality, scalable backend software aligned with Cisco Design Thinking
+    principles, secure coding, and UX focus
+  - Provide technical leadership for small-to-medium features with threat modeling
+    and operational reliability
+  - Build REST APIs and backend services integrating with enterprise applications
+    and data sources such as Snowflake
+  - Develop AI/GenAI applications including LLMs, RAG, agents, and tool/function calling
+  - Debug production issues, manage incidents, and conduct post-mortem analysis
+  - Partner with design, product management, data engineers, and business stakeholders
+  - Create technical design documentation and contribute to user documentation
+  use_cases:
+  - Supply chain planning IT systems
+  - GenAI applications over enterprise data in Snowflake
+  - RAG and agentic AI with tool-based enterprise integrations
+  - Backend services and APIs supporting global supply chain operations
+  skills:
+    genai: [LLMs, RAG, AI Agents, Function Calling, Prompt Engineering, MCP]
+    ml: []
+    web: [REST APIs, Microservices, Event-Driven Architecture]
+    databases: [Snowflake, SQL, Vector Search, Snowflake Cortex]
+    data: [Data Pipelines, Data Modeling]
+    cloud: []
+    ops: [Kubernetes, Docker]
+    languages: [Python]
+    domains: []
+    other: [Agile, Threat Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12766983'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:42:41.020951'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

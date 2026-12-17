@@ -1,0 +1,53 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU and accelerated computing hardware and software
+position:
+  title: Senior AI and ML HPC Cluster Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds, operates, and optimizes GPU compute
+      clusters for HPC and deep learning workloads — hosting and
+      scaling infrastructure that other teams use. The person does
+      not shape model behavior through prompts, retrieval,
+      training, or evals; performance tuning and cluster capacity
+      are the deliverable, so this is ai-support.
+  responsibilities:
+  - Provide leadership and strategic guidance on managing large-scale HPC systems
+    including compute, networking, and storage deployment
+  - Design and implement GPU compute clusters for deep learning, HPC, and compute-intensive
+    workloads
+  - Build and maintain AI and ML heterogeneous clusters on-premises and in the cloud
+  - Develop scalable automation solutions for the GPU-accelerated computing ecosystem
+  - Support researchers running workloads, including performance analysis and optimization
+  - Conduct root cause analysis and proactively resolve cluster issues
+  - Handle capacity modeling, growth planning, and private/public cloud strategy across
+    the global computing environment
+  use_cases:
+  - Large-scale GPU compute clusters for demanding deep learning and HPC workloads
+  - Heterogeneous on-premises and cloud AI/ML cluster infrastructure
+  - Scalable automation for GPU-accelerated computing ecosystems
+  - Performance analysis and optimization of AI/HPC research workloads
+  - Capacity modeling and growth planning across a global computing environment
+  skills:
+    genai: []
+    ml: [CUDA, Machine Learning, Deep Learning, PyTorch, TensorFlow]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, Linux, Ansible, Docker]
+    languages: [Python, Bash]
+    domains: []
+    other: [Slurm, PBS, LSF, Puppet, Salt, Singularity, Podman, Charliecloud, MPI,
+      NCCL, MLPerf, InfiniBand, RDMA, Lustre, GPFS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13164174'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:41.254585'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

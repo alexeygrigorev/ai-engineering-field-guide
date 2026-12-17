@@ -1,0 +1,58 @@
+company:
+  name: eClerx LLC
+  stage: null
+  focus: |-
+    Business process management, automation, and analytics
+    services
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and evaluates agentic workflows
+      (tool use, orchestration, human-in-the-loop) and moves AI
+      demos to production, which is directly shaping LLM/agent
+      behavior. It also evaluates AI application outputs and
+      failure modes, confirming shaping. No purely classical ML
+      focus is present.
+  responsibilities:
+  - Design, build, and evaluate agentic workflows and integrations, moving demonstrations
+    toward production
+  - Assess demos and MVPs against client deployment requirements and lead full-stack
+    work to close gaps
+  - Design production architecture for resilience, including retries, idempotency,
+    queues, and scaling, with performance and load testing
+  - 'Build in identity and security: SSO (SAML/OIDC), OAuth2, access control, secrets
+    management, and auditability'
+  - Own infrastructure as code and CI/CD, including environment promotion and repeatable
+    deployments
+  - Build observability with structured logging, metrics, tracing, alerting, and runbooks
+  - Coordinate with domain specialists and product teams, documenting decisions for
+    operational handoff
+  - Guide junior engineers on design decisions and conduct code review
+  use_cases:
+  - AI-enabled software for financial services and other industry clients
+  - Agentic workflow demonstrations scaled to production for enterprise rollout
+  - Enterprise deployments with SSO, security, auditability, and regulated-industry
+    compliance
+  - Financial crime and compliance use cases (KYC, AML, FCC)
+  - Client discovery, technical presentations, and solution design
+  skills:
+    genai: [AI Agents, Agentic Workflows, Function Calling, Fine-Tuning, LLM Evaluation]
+    ml: []
+    web: [APIs, OAuth, Full-Stack Development]
+    databases: [Snowflake]
+    data: [Databricks]
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, DevOps, CI/CD, Infrastructure as Code, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13351985'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:51:02.137238'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

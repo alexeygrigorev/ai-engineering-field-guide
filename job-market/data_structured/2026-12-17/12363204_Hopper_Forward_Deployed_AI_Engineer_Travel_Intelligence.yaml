@@ -1,0 +1,55 @@
+company:
+  name: Hopper
+  stage: Well-funded pre-IPO startup
+  focus: Travel technology, fintech and B2B travel booking platform
+position:
+  title: Forward Deployed AI Engineer, Travel Intelligence
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role runs the full post-training loop on open-weight
+      LLMs for partner use cases: supervised fine-tuning,
+      preference optimization/RL, LoRA, building benchmarks and
+      graders, and judging model output quality. This is shaping
+      model behavior on LLM targets in a forward-deployed
+      capacity, which is ai-first.
+  responsibilities:
+  - Build frozen held-out benchmarks and automated graders with partner teams for
+    their priority use cases
+  - Prepare partner training data inside their environment via extraction, redaction,
+    deduplication, labelling and train/test splits
+  - Run post-training and fine-tuning in partnership with Research on partner cloud
+    and GPUs
+  - Design experiments and establish baselines to demonstrate what drives results
+  - Take models from evaluation into production and monitor quality, latency and cost
+  - Present results, methods and trade-offs to partner data and technology leaders
+  - Feed field learnings back to the Research team
+  - Build reusable deployment tooling and support partner model-risk, security and
+    compliance reviews
+  use_cases:
+  - Travel servicing and customer support model deployments at partner companies
+  - Loyalty and travel commerce use cases for banks and airlines
+  - Fine-tuning open-weight models on partner data inside secure partner environments
+  - Evaluation and benchmarking of model quality, cost and latency for partner decisions
+  - Production deployment and monitoring of travel-specialized models
+  skills:
+    genai: [Fine-Tuning, LoRA, LLM Evaluation, Supervised Fine-Tuning, Preference
+        Optimization]
+    ml: [Reinforcement Learning, PyTorch, Hugging Face, Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [vLLM, Model Deployment, Model Monitoring, Docker]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12363204'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:10.649456'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

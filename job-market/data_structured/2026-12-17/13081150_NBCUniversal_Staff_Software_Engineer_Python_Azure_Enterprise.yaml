@@ -1,0 +1,58 @@
+company:
+  name: NBCUniversal
+  stage: null
+  focus: Media and entertainment company with film, TV, and streaming
+position:
+  title: Staff Software Engineer (Python, Azure, Enterprise AI Agents)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds intelligent agents, RAG, MCP
+      integrations, and AI evaluation/guardrails directly, shaping
+      LLM/agent behavior. Step 1 yes, Step 2 LLM/agent components
+      -> ai-first. AI coding assistants are also present but
+      secondary to building agentic systems.
+  responsibilities:
+  - Lead architecture, design, development, and operation of secure, scalable enterprise
+    applications
+  - Design and develop AI-powered applications, intelligent agents, and automated
+    workflows integrated with enterprise systems
+  - Address AI-specific challenges including hallucinations, prompt injection, tool
+    reliability, and security risks
+  - Architect and deploy applications and AI workloads on Azure with secure identity
+    and access controls
+  - Provision cloud infrastructure using Terraform and Infrastructure as Code
+  - Build CI/CD pipelines with GitHub Actions including automated testing and security
+    scanning
+  - Develop evaluation strategies, regression testing, and observability for AI applications
+    and agents
+  - Provide hands-on technical leadership and mentor engineers across complex initiatives
+  use_cases:
+  - Autonomous AI agents integrated with enterprise systems
+  - Enterprise automation and agentic workflows
+  - Microsoft 365 Copilot integrations
+  - AI-powered business solutions and prototypes
+  - Enterprise platform enhancements and system maintenance
+  skills:
+    genai: [LLMs, RAG, MCP, AI Agents, Agentic Workflows, LangGraph, LangChain, OpenAI
+        API, Anthropic API, Guardrails, Function Calling, LLM Evaluation, Generative
+        AI]
+    ml: []
+    web: [REST APIs]
+    databases: [Vector Databases, NoSQL, Relational Databases]
+    data: []
+    cloud: [Azure]
+    ops: [Terraform, Infrastructure as Code, CI/CD, GitHub Actions, Docker, Observability,
+      Distributed Systems]
+    languages: [Python, Java, C#, TypeScript, Go]
+    domains: []
+    other: [OAuth, Microsoft Entra ID, Jira, Code Review, PydanticAI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13081150'
+  location: Los Angeles, USA
+  remote: true
+  extracted_at: '2026-12-17T17:46:16.806230'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

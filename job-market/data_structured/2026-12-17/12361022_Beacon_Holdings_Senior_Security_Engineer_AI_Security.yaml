@@ -1,0 +1,63 @@
+company:
+  name: Beacon Holdings
+  stage: null
+  focus: |-
+    Holdings company managing security across a portfolio of
+    companies
+position:
+  title: Senior Security Engineer, AI Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs guardrails and adversarial tests for LLM
+      agents directly: threat modeling agents, testing prompt
+      injection, unsafe tool use, excessive agency, and turning
+      findings into regression tests and release gates. Building
+      evals and guardrails for LLM/agent systems is shaping model
+      behavior, and the targets are LLM agents, so ai-first.
+  responsibilities:
+  - 'Define security controls for AI agents: ownership, scoped credentials, least
+    privilege, approvals, and lifecycle tracking from creation to offboarding'
+  - Own security requirements for AI integrations including MCP connections, OAuth
+    grants, memory, and retrieval, and set tenant defaults and approved connectors
+  - Maintain a live inventory of AI tools, agents, and vendor-enabled AI features
+    across the company and portfolio
+  - Enforce limits on tool calls, network access, data egress, and resource use for
+    agents
+  - Threat model and adversarially test the internal AI platform and agents, covering
+    prompt injection, data disclosure, unsafe tool use, and unauthorized actions;
+    turn findings into regression tests and release gates
+  - Define AI system logging, build detections for risky grants and sensitive data
+    entering AI tools, and lead AI security incidents including on-call rotation
+  - Establish pre-cleared patterns and approval workflows for new AI tools, and extend
+    AI security baselines to acquisitions
+  use_cases:
+  - Securing internal AI agents and non-human identities across a portfolio of companies
+  - Protecting AI integrations, MCP connections, and OAuth grants from misuse
+  - Detecting and preventing prompt injection, data disclosure, and unsafe tool use
+    in agents
+  - Limiting agent tool calls, network access, and data egress
+  - Monitoring AI tool usage and sensitive data flows for risky grants and incidents
+  skills:
+    genai: [MCP, LLMs, AI Agents, Prompt Injection]
+    ml: []
+    web: [OAuth]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [SSO, SCIM, AI Gateways, SSPM, CASB, DLP, NIST AI Risk Management Framework,
+      ISO 42001]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12361022'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:33:50.131823'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

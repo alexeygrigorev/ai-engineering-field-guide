@@ -1,0 +1,62 @@
+company:
+  name: ActiveProspect
+  stage: null
+  focus: Consent-based marketing and lead certification platform
+position:
+  title: Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, agentic workflows,
+      RAG, MCP connectors, prompts, and evaluation/guardrails for
+      agent output quality — core model-behavior shaping of LLM-
+      based systems. No management role despite broad partner
+      engagement.
+  responsibilities:
+  - Design and build a trusted, AI-accessible knowledge layer consolidating product,
+    data, policy, and training content across multiple sources with ownership and
+    review dates
+  - Expose curated, read-only Snowflake views and shared metric definitions so agents
+    answer from standard report numbers
+  - Build, deploy, and maintain internal AI agents and background agentic workflows
+    with human-in-the-loop approval
+  - Build connectors and integrations (MCP servers, APIs, automation tools) with least-privilege
+    access, approval gates, and audit logs
+  - Develop automated pipelines that detect documentation and system changes and update
+    the knowledge layer and workflows
+  - 'Structure content for AI retrieval: taxonomy, metadata, chunking, tagging, and
+    RAG'
+  - Build evaluations and quality checks to measure agent accuracy and reduce hallucinations
+  - Manage permissions, security review, and a registry of approved connectors, prompts,
+    and workflows
+  use_cases:
+  - Support ticket triage automation
+  - Renewal research workflows
+  - Accounts payable intake
+  - Software review automation
+  - Customer-facing product knowledge and help content for TrustedForm, LeadConduit,
+    SuppressionList and data products
+  - Internal knowledge retrieval to reduce repeat questions for Support, Customer
+    Success, and Finance teams
+  skills:
+    genai: [AI Agents, Agentic Workflows, RAG, GraphRAG, MCP, Anthropic API, OpenAI
+        API, Gemini, Prompt Engineering, Vector Databases, Embeddings, LLM Evaluation,
+      LLMs, Function Calling]
+    ml: []
+    web: [APIs]
+    databases: [Snowflake]
+    data: [Data Pipelines, dbt]
+    cloud: []
+    ops: []
+    languages: [Python, JavaScript, SQL]
+    domains: []
+    other: [Zapier, n8n, Confluence, Jira, Salesforce, Zendesk, HubSpot, Notion]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13171016'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:29.778749'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

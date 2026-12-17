@@ -1,0 +1,53 @@
+company:
+  name: Custom Software Systems Inc.
+  stage: null
+  focus: Custom software and IT consulting services
+position:
+  title: Senior Databricks AI Platform Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates Databricks infrastructure
+      (Terraform IaC, CI/CD, networking, governance) that supports
+      other teams' ML/AI workloads. It does not shape model
+      behavior via prompts, retrieval, fine-tuning, or evals; the
+      deliverable is platform capacity and compliance, so it is
+      ai-support.
+  responsibilities:
+  - Design and implement secure, scalable, automated Databricks environments for AI/ML
+    workloads
+  - Develop Infrastructure as Code with Terraform to provision Databricks environments,
+    cloud resources, and networks
+  - Build automation and self-service platform capabilities using Python, Java, and
+    APIs
+  - Collaborate with ML and Data Science teams to define compute requirements, governance
+    policies, and workflows across dev, QA, and production
+  - Integrate Databricks with Azure and AWS cloud-native services
+  - Implement CI/CD and GitOps practices for ML infrastructure and configurations
+  - Enforce compliance via RBAC, audit controls, encryption, and network isolation
+  - Monitor platform performance, reliability, and cost utilization
+  use_cases:
+  - Enterprise-scale ML and AI workload platform on Databricks
+  - Self-service platform onboarding and workspace provisioning
+  - ML infrastructure governance and security compliance across dev, QA, and production
+  - ML infrastructure cost and utilization optimization
+  skills:
+    genai: []
+    ml: [Machine Learning]
+    web: [APIs]
+    databases: [Unity Catalog]
+    data: [Databricks, Delta Lake]
+    cloud: [Azure, AWS, GCP, IAM]
+    ops: [Terraform, Infrastructure as Code, CI/CD, GitOps, GitHub Actions, Prometheus,
+      Grafana, MLflow, MLOps, Distributed Systems, Monitoring, Linux, Docker, DevOps]
+    languages: [Python, Java]
+    domains: []
+    other: [Mosaic AI, Agile, RBAC]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12769585'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:45:15.990075'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

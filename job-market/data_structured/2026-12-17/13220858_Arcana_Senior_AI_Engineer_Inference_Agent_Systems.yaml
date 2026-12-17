@@ -1,0 +1,56 @@
+company:
+  name: Arcana
+  stage: null
+  focus: |-
+    AI agents synthesizing heterogeneous sources into real-time
+    reasoned answers
+position:
+  title: Senior AI Engineer — Inference & Agent Systems
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM/agent behavior: designing agent
+      pipelines, prompt compression, multi-provider routing,
+      structured output enforcement, tool call schema design, and
+      building LLM evals and LLM-as-judge harnesses. These are
+      shaping activities on LLM/agent systems, so ai-first.
+  responsibilities:
+  - Drive TTFT below 400ms for multi-step agent pipelines
+  - Optimize streaming with partial sub-agent output handling
+  - Manage KV cache strategy, prompt compression, and dynamic context windows
+  - Route requests across multiple model providers by latency, cost, and task type
+  - Design and implement Plan-Execute-Synthesize agent pipelines running sub-agents
+    in parallel DAGs
+  - Build reliable orchestration on Temporal with retries, timeouts, and idempotency
+  - Enforce structured outputs with JSON schema validation and retry loops
+  - Own the eval framework end to end including ground truth datasets, regression
+    detection, and LLM-as-judge pipelines
+  - Optimize model serving, cold starts, and async worker architecture with full observability
+  use_cases:
+  - Real-time AI agents synthesizing heterogeneous sources into structured, reasoned
+    answers
+  - Multi-step agent pipelines with sub-400ms time-to-first-token latency
+  - Streaming synthesis across partial sub-agent results
+  - Regression detection and evaluation for non-deterministic multi-step agent systems
+  - Multi-provider model routing by latency, cost, and task type
+  skills:
+    genai: [AI Agents, OpenAI API, Anthropic API, Gemini, Structured Outputs, Function
+        Calling, LLM Evaluation, Prompt Engineering, Fine-Tuning, LangChain, LlamaIndex]
+    ml: [Fine-Tuning]
+    web: []
+    databases: [PostgreSQL]
+    data: [Kafka]
+    cloud: []
+    ops: [Temporal, Docker, Model Deployment, Observability]
+    languages: [Go, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13220858'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:54.396052'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

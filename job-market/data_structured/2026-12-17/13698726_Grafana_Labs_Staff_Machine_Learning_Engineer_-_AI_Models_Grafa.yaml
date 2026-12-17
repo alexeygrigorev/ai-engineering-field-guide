@@ -1,0 +1,55 @@
+company:
+  name: Grafana Labs
+  stage: null
+  focus: Observability platform and Grafana Cloud
+position:
+  title: Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains and fine-tunes LLMs (Grafana O11y Qwen,
+      Gavel) for tool use, telemetry querying, and agent
+      evaluation, which is directly shaping model behavior.
+      LLM/agent components dominate, so it's ai-first.
+  responsibilities:
+  - Train and fine-tune specialized models for observability tasks and agent evaluation,
+    selecting base models and running training experiments
+  - Build pipelines to generate, curate, and validate synthetic datasets, including
+    multi-step agent sessions with tool calls
+  - Design reproducible evaluations with held-out data, investigating regressions
+    and measuring reliability, latency, and cost
+  - Own models end-to-end from training to production, shaping infrastructure and
+    tooling for repeatable model shipping
+  - Partner with product managers, engineers, and observability experts to identify
+    valuable problems and iterate
+  - Shape the modeling approach, share findings, and support other engineers through
+    technical guidance and code review
+  use_cases:
+  - Training specialized models for observability tasks like telemetry querying and
+    incident investigation
+  - Evaluating whether AI agents performed the tasks users asked in observability
+    workflows
+  - Improving agent capabilities for tool use, dashboard creation, and telemetry analysis
+  - Open-weight model releases for the observability community
+  skills:
+    genai: [Tool Use, Structured Outputs, Agentic Workflows, LLM Evaluation]
+    ml: [PyTorch, Hugging Face, Fine-Tuning, LoRA, QLoRA, Model Evaluation, Knowledge
+        Distillation, Reinforcement Learning, Quantization, Model Training, Distributed
+        Training, Preference Optimization]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [vLLM, GPU Training Workloads]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13698726'
+  location: DEU
+  remote: true
+  extracted_at: '2026-12-17T17:53:52.437180'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

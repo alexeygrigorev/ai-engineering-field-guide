@@ -1,0 +1,55 @@
+company:
+  name: Mind Moves
+  stage: null
+  focus: |-
+    Consulting firm deploying human-in-the-loop AI for
+    government and business
+position:
+  title: Machine Learning/AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires production-level RAG implementation,
+      prompt engineering, guardrails, structured outputs, and
+      designing agentic AI workflows — directly shaping LLM
+      behavior. This makes it ai-first.
+  responsibilities:
+  - Guide cross-functional NIH teams from idea to MVP on medical research and public
+    health use cases
+  - Deliver knowledge sessions to familiarize teams with AI/ML technologies
+  - Assist in data engineering and preparation tasks for teams lacking engineering
+    resources
+  - Rapidly develop proof-of-concept AI prototypes and functional demos to validate
+    use cases
+  - Design solutions with defined requirements and demonstrate iterative value creation
+  - Collaborate with cross-functional teams across federal agencies and supporting
+    partners
+  - Design AI governance, human-in-the-loop workflows, and RBAC-compliant solutions
+    for federal environments
+  use_cases:
+  - Medical research and public health AI use cases at NIH
+  - Human-in-the-loop AI solutions for government and enterprise
+  - RAG-based retrieval over access-controlled health and research data
+  - Knowledge graph entity modeling for biomedical data
+  - AI prototypes and demos for scientific discovery and public health
+  skills:
+    genai: [RAG, Prompt Engineering, LLMs, Structured Outputs, Guardrails, Agentic
+        Workflows, LangChain, AutoGen, Semantic Kernel, MCP]
+    ml: [PyTorch, Model Evaluation]
+    web: [APIs]
+    databases: [Azure Cosmos DB, Neo4j, Knowledge Graphs]
+    data: [Databricks, ETL, Data Engineering]
+    cloud: [Azure, Azure AI Foundry, Azure OpenAI]
+    ops: [Microsoft 365]
+    languages: [Python, SQL]
+    domains: []
+    other: [NIST AI RMF, RBAC]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12863651'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:54:56.306802'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

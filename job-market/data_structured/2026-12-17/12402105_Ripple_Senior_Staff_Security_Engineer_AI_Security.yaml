@@ -1,0 +1,62 @@
+company:
+  name: Ripple
+  stage: null
+  focus: |-
+    Crypto payments and blockchain solutions for financial
+    institutions
+position:
+  title: Senior Staff Security Engineer, AI Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements security controls
+      (guardrails, sandboxing, runtime monitoring, containment)
+      directly for LLM and agentic AI systems, which counts as
+      shaping model behaviour via guardrails and agent flow
+      controls. The targets are explicitly LLMs, agents, and MCP-
+      based workflows, so it is ai-first.
+  responsibilities:
+  - Drive the AI security technical strategy and roadmap, embedding security controls
+    into the AI development lifecycle
+  - Design and implement security controls for LLM-integrated and agentic AI systems,
+    including sandboxing, permission scoping, runtime monitoring, and containment
+    of out-of-scope agent actions
+  - Own AI security across the Controlled Agentic SDLC, establishing guardrails, provenance
+    standards, dual-review requirements, and audit trail controls
+  - Lead security review and risk assessment of AI integrations entering production,
+    including LLM APIs, copilots, AI code editors, agentic workflows, MCP servers,
+    and vendor-embedded AI
+  - Build and scale Shadow AI detection to surface unsanctioned AI usage and enforce
+    the AI acceptable use policy
+  - Serve as the technical expert on agentic AI risks such as tool poisoning, prompt
+    injection, and excessive agency, translating threats into mitigations
+  - Contribute to industry standards, regulatory discussions, and published AI security
+    research
+  use_cases:
+  - Securing LLM-integrated and agentic AI systems against prompt injection, tool
+    poisoning, and excessive agency
+  - Governance of the agentic SDLC including AI-assisted code development
+  - Detection of unsanctioned Shadow AI usage across the organization
+  - Security review and risk assessment of third-party AI integrations and MCP servers
+  - AI-powered security tooling to scale the security function
+  - External AI security posture via standards, regulation, and published research
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, MCP, Prompt Injection, Guardrails,
+      RAG, Multi-Agent Systems]
+    ml: []
+    web: [API Security]
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure, IAM]
+    ops: [CI/CD, Kubernetes, Threat Modeling, Container Security]
+    languages: []
+    domains: []
+    other: [STRIDE, MITRE ATLAS, OWASP LLM Top 10, SOC 2]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12402105'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:35:50.720981'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

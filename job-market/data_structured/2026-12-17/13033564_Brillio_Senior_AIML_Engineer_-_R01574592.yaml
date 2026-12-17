@@ -1,0 +1,59 @@
+company:
+  name: Brillio
+  stage: null
+  focus: Digital technology consulting and analytics services
+position:
+  title: Senior AI/ML Engineer - R01574592
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds, trains, and evaluates classical ML and deep
+      learning models (classification, forecasting, regression) on
+      GCP with no LLM or agent component in core responsibilities;
+      GenAI/Agentic AI is only a preferred/bonus skill. Model
+      behaviour shaping with only classical ML means ml-first.
+  responsibilities:
+  - Design, develop, and deploy end-to-end machine learning pipelines on Google Cloud
+    Platform using Python, PySpark, and BigQuery
+  - Implement and monitor MLOps workflows for model lifecycle management and performance
+    monitoring
+  - Conduct exploratory data analysis, hypothesis testing, and advanced statistical
+    analysis on large datasets
+  - Develop, validate, and optimize machine learning and deep learning models using
+    TensorFlow, PyTorch, and scikit-learn
+  - Automate data workflows and orchestrate tasks using Airflow and Composer DAGs
+  - Build advanced data visualization, reporting, and BI solutions using Google Datalooker
+    and Kairos
+  - Collaborate with data engineers and business stakeholders to define requirements
+    and validate model outputs
+  - Ensure data quality and compliance with validation frameworks such as Great Expectations
+    and Evidently AI
+  use_cases:
+  - Advanced analytics and statistical insight extraction from large datasets
+  - Time-series forecasting for business planning
+  - Classification and predictive modelling
+  - ML pipeline deployment and lifecycle management on cloud
+  - Data quality validation and compliance monitoring
+  - Business intelligence reporting and visualization
+  skills:
+    genai: [Generative AI, AI Agents]
+    ml: [Hypothesis Testing, Regression, Probabilistic Graph Models, Forecasting,
+      Model Evaluation, TensorFlow, PyTorch, scikit-learn, Keras, Neural Networks,
+      Machine Learning, Deep Learning, Model Training, Exploratory Data Analysis,
+      Evidently AI]
+    web: []
+    databases: [BigQuery, SQL]
+    data: [PySpark, Data Pipelines, Airflow, Spark, Great Expectations]
+    cloud: [GCP, Vertex AI]
+    ops: [MLOps, Kubeflow, MLflow, Model Monitoring, Docker]
+    languages: [Python, R]
+    domains: []
+    other: [SAS, SPSS, Google Datalooker, Kairos]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13033564'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:48:33.451048'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

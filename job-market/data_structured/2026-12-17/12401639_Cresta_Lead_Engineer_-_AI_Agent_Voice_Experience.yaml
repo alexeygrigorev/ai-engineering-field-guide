@@ -1,0 +1,59 @@
+company:
+  name: Cresta
+  stage: Backed by $270M+ from investors including a16z, Greylock, and Sequoia
+  focus: AI platform for contact center conversation intelligence
+position:
+  title: Lead Engineer - AI Agent Voice Experience
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic workflows, LLM reasoning, prompt
+      brittleness mitigation, and LLM-as-a-judge style voice
+      evaluation for contact-center voice agents, directly shaping
+      model behavior and output quality. Although speech
+      components (TTS, ASR, speech-to-speech) are classical, the
+      agentic/LLM components make it ai-first.
+  responsibilities:
+  - Design, train, evaluate, and deploy ML systems powering real-time voice experiences
+    including ASR, turn detection, TTS, speech-to-speech, reasoning and structured
+    insight generation
+  - Improve voice AI quality through error analysis, data curation, metric design,
+    benchmarking, and iterative model improvement
+  - Build evaluation frameworks for voice and agentic systems measuring accuracy,
+    robustness, latency, faithfulness, naturalness, task completion, and cost
+  - Diagnose and mitigate failure modes including transcription errors, hallucinations,
+    tool misuse, prompt brittleness, context drift, and multi-step reasoning breakdowns
+  - Design and optimize low-latency ML systems for caller experience including backchanneling
+    and empathetic responses
+  - Partner with platform and backend engineers to productionize real-time inference,
+    streaming pipelines, and quality monitoring
+  - Mentor engineers and help shape the roadmap for Cresta's voice AI systems
+  use_cases:
+  - Real-time AI voice agents for contact centers
+  - Real-time human agent augmentation in live conversations
+  - Conversation intelligence and structured insight generation from calls
+  - Low-latency empathetic voice responses to callers
+  - Voice AI quality evaluation and failure mode mitigation in production
+  skills:
+    genai: [RAG, Agentic Workflows, LLMs, LLM Evaluation, Prompt Engineering, Generative
+        AI, Multi-Step Reasoning]
+    ml: [Machine Learning, Model Training, Model Evaluation, Embeddings, Transformers,
+      NLP, Fine-Tuning, Text to Speech, Speech-to-Speech Models, ASR Quality Metrics,
+      Streaming Inference, Benchmarking, Error Analysis]
+    web: []
+    databases: []
+    data: [Data Pipelines, Data Curation]
+    cloud: []
+    ops: [Real-Time Inference, Model Monitoring, Observability, Model Deployment]
+    languages: []
+    domains: [Speech Recognition, Speech Processing, Voice AI]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12401639'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:53.308123'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

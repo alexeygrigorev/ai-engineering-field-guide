@@ -1,0 +1,53 @@
+company:
+  name: Marrina Decisions
+  stage: null
+  focus: SaaS platform (Sootra) with AI-driven content and compliance
+position:
+  title: 'REMOTE (INDIA):   AI Engineer- SaaS Platform'
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behaviour: designs prompt engineering
+      strategies, builds LLM/VLM evaluation and feedback loops
+      (human-in-the-loop, reinforcement), and integrates LLM
+      routing for cost/latency/quality. LLM/VLM components are
+      central, so ai-first.
+  responsibilities:
+  - Maintain and optimize LLM/VLM-powered services for content generation, compliance
+    scoring, and campaign testing
+  - Manage and scale Flask/FastAPI microservices with high uptime and low latency
+  - Maintain Dramatiq queues for async AI workflows, campaign generation, and pipeline
+    orchestration
+  - Deploy, monitor, and debug Uvicorn/Gunicorn-based production hosting
+  - Integrate with OpenRouter and equivalent LLM routing tools to balance cost, latency,
+    and quality
+  - Design and refine prompt engineering strategies for reliability and compliance
+  - Build feedback pipelines for AI model evaluation including human-in-the-loop scoring
+    and automated quality checks
+  - Expose and maintain secure, versioned REST APIs for AI services
+  use_cases:
+  - Content generation
+  - Compliance scoring
+  - Campaign testing and generation
+  - Cost/latency/quality-balanced LLM routing
+  - AI output quality evaluation via feedback loops
+  skills:
+    genai: [Prompt Engineering, LLMs]
+    ml: [Fine-Tuning, Model Evaluation]
+    web: [Flask, FastAPI, REST APIs, Microservices]
+    databases: []
+    data: [Dramatiq, Celery]
+    cloud: [AWS, GCP]
+    ops: [Docker, CI/CD, Monitoring, Uvicorn, Gunicorn]
+    languages: [Python]
+    domains: []
+    other: [OpenRouter]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12996881'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:56:35.648547'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

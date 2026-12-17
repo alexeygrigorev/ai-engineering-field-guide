@@ -1,0 +1,54 @@
+company:
+  name: Relanto
+  stage: null
+  focus: Cloud-hosted application security platform
+position:
+  title: Lead Software Engineer - Java (AI-Assisted Development)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role uses AI coding assistants (Claude Code, Cursor,
+      Copilot) as engineering workflow accelerators and consumes
+      LLM APIs that the AI/ML team designs. There is no prompt,
+      retrieval, agent, or eval design that shapes a model's
+      output quality as the deliverable, so per the tool-usage
+      rule this is ai-support.
+  responsibilities:
+  - Design and develop scalable, reliable, secure cloud-native applications and services
+    using Java and Spring Boot
+  - Use AI-assisted development tools (Claude Code, Cursor, GitHub Copilot) to accelerate
+    design, implementation, testing, refactoring, and code review
+  - Design and implement integrations with GitHub, GitLab, Bitbucket, and other SCM
+    platforms including webhooks, repository APIs, PR/MR workflows, and CI/CD integrations
+  - Embed application security capabilities into developer workflows and the SDLC
+  - Work with AI/ML engineers to expose and consume AI-powered services from the core
+    platform
+  - Provide technical leadership and mentorship to engineers across teams
+  - Conduct design and code reviews including review of AI-generated code
+  - Collaborate with product managers, security experts, and stakeholders to translate
+    requirements into technical solutions
+  use_cases:
+  - Application security scanning and analysis embedded in developer workflows
+  - SCM platform integrations for repository and pull request workflows
+  - Security testing in CI/CD pipelines
+  - AI-powered capabilities integrated into the application security platform
+  skills:
+    genai: [Claude Code, Cursor, GitHub Copilot, Anthropic API, OpenAI API, LLMs]
+    ml: []
+    web: [Spring Boot, REST APIs, gRPC, Microservices, Webhooks]
+    databases: [PostgreSQL, MySQL, MongoDB, Cassandra, Relational Databases, NoSQL]
+    data: [RabbitMQ, Kafka]
+    cloud: [GCP, AWS, Azure]
+    ops: [Docker, Kubernetes, CI/CD, Distributed Systems, JUnit, Mockito, TDD, Git,
+      Maven, Linux]
+    languages: [Java]
+    domains: []
+    other: [SAST, SCA, SSDLC, SaaS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12765659'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:45:10.055764'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

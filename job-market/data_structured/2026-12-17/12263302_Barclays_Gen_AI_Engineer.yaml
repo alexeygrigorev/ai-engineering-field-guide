@@ -1,0 +1,50 @@
+company:
+  name: Barclays
+  stage: null
+  focus: Global financial services and banking
+position:
+  title: Gen AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires designing agentic architectures with
+      LangChain/LangGraph/CrewAI and prompt engineering to shape
+      LLM output quality, which is shaping LLM behaviour. No
+      classical-ML-only component dominates; the AI agent/LLM
+      focus makes it ai-first.
+  responsibilities:
+  - Design, develop, and improve software solutions using industry-aligned languages,
+    frameworks, and tools
+  - Build GenAI solutions with agentic architectures using frameworks such as LangChain,
+    LangGraph, and CrewAI
+  - Refine and optimize prompts to enhance LLM outcomes
+  - Develop solutions on AWS cloud platform including the AWS ML ecosystem
+  - Collaborate cross-functionally with product managers, designers, engineers, and
+    business stakeholders
+  - Participate in code reviews and promote code quality and knowledge sharing
+  - Adhere to secure coding practices and implement effective unit testing
+  - Advise and influence decision making, lead complex tasks, and mentor team members
+  use_cases:
+  - Agentic GenAI solutions for Barclays' digital offerings
+  - Customer and colleague-facing technology capabilities in financial services
+  - LLM and conversational AI applications on the AWS ML ecosystem
+  skills:
+    genai: [LangChain, LangGraph, CrewAI, AI Agents, Agentic Workflows, Generative
+        AI, LLMs, Conversational AI, Prompt Engineering]
+    ml: []
+    web: [REST APIs, JSON]
+    databases: [SQL, NoSQL, Vector Databases, DynamoDB, pgvector, Chrom, FAISS]
+    data: []
+    cloud: [AWS, AWS Bedrock, SageMaker, AWS Lambda, API Gateway]
+    ops: [Langfuse, CI/CD, Jenkins]
+    languages: [Python]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12263302'
+  location: Bengaluru East, IND
+  extracted_at: '2026-12-17T17:31:08.485044'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

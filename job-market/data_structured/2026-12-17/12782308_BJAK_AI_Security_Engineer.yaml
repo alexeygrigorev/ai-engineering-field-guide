@@ -1,0 +1,61 @@
+company:
+  name: BJAK
+  stage: null
+  focus: |-
+    Southeast Asian mobile-first insurance and financial
+    platform
+position:
+  title: AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds guardrails and output validation
+      for LLM agents themselves: permission controls for agent
+      tools and actions, tenant isolation across
+      prompts/retrieval/memory, and threat modeling plus security
+      tests for prompt injection on untrusted model inputs. This
+      is shaping model behaviour quality and safety for LLM/agent
+      systems, so it is ai-first rather than ai-support.
+  responsibilities:
+  - Assess customer data shared with third-party model vendors covering minimization,
+    retention, logging, and approved use
+  - Design least-privilege controls limiting AI agent permissions, tools, actions,
+    and system access
+  - Implement and test tenant and user data isolation across prompts, conversation
+    history, retrieval, memory, and AI-connected services
+  - Threat model and test prompt injection and indirect injection through untrusted
+    inputs such as uploaded documents and retrieved content
+  - Partner with Product and Engineering on safe document ingestion, output validation,
+    and approval for sensitive actions
+  - Support SC TRM and BNM RMiT compliance for AI technology risks including assessments
+    and control evidence
+  - Build security tests, monitoring, and response procedures for AI misuse, data
+    exposure, and vendor incidents
+  use_cases:
+  - Securing AI agent workflows that use third-party LLM vendors
+  - Protecting customer data shared with external model providers
+  - Preventing prompt injection through uploaded documents and untrusted retrieved
+    content
+  - Tenant and user data isolation across prompts, history, retrieval, and memory
+  - Mitigating excessive AI agent permissions and unauthorized actions
+  - Regulatory technology risk management for AI systems under SC TRM and BNM RMiT
+  skills:
+    genai: [LLMs, AI Agents, RAG]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS, GCP]
+    ops: []
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: [Threat Modeling, Prompt Injection, Application Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12782308'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:31.722523'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

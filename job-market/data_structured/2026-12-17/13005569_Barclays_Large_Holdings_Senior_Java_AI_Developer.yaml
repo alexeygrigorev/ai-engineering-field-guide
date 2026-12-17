@@ -1,0 +1,53 @@
+company:
+  name: Barclays
+  stage: null
+  focus: Global investment banking and financial services
+position:
+  title: Large Holdings Senior Java AI Developer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      Despite the "AI Developer" title, the description contains
+      no responsibilities involving LLMs, model training, prompts,
+      RAG, or any AI/ML work at all. The role is a senior Java
+      backend engineer building enterprise applications,
+      infrastructure, and deployment pipelines. Per the edge case
+      rules, AI named only in the title with no shaping work makes
+      this ai-support.
+  responsibilities:
+  - Design, develop and improve software providing business, platform and technology
+    capabilities
+  - Deliver high-quality, scalable, maintainable and performance-optimized software
+    solutions
+  - Collaborate cross-functionally with product managers, designers and engineers
+    to define requirements and solution strategies
+  - Participate in code reviews and promote a culture of code quality and knowledge
+    sharing
+  - Adhere to secure coding practices to protect sensitive data
+  - Implement effective unit testing practices for code design and reliability
+  - Evolve infrastructure and deployment pipelines for robust, scalable and secure
+    delivery
+  - Advise stakeholders, manage risks and guide technical direction as a subject matter
+    expert
+  use_cases: []
+  skills:
+    genai: []
+    ml: []
+    web: [Spring Boot, Spring Framework, REST APIs, Microservices, Spring Batch]
+    databases: [Oracle, Hibernate, JPA]
+    data: [RabbitMQ]
+    cloud: []
+    ops: [JUnit, Mockito, Git, Maven, Gradle, CI/CD, Docker, Kubernetes, Monitoring,
+      DevOps]
+    languages: [Java, SQL]
+    domains: []
+    other: [Event-Driven Architecture, Jira, Agile, Investment Banking, Regulatory
+        Reporting]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13005569'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:45:46.289269'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

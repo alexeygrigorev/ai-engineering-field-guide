@@ -1,0 +1,57 @@
+company:
+  name: Experian
+  stage: null
+  focus: Global data and technology company
+position:
+  title: Principal Platform Engineer, AI Native SDLC
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs SDLC AI agents, multi-agent orchestration
+      (LangGraph), agent grounding via knowledge subgraphs, agent
+      evaluation, and an MCP-based agent marketplace - all
+      directly shaping LLM agent behaviour and output quality. No
+      direct reports, individual contributor, so shaping is hands-
+      on.
+  responsibilities:
+  - Define the reference architecture and capability map for the AI-native SDLC, including
+    where agents act and where people approve
+  - Develop the engineering knowledge subgraph grounding AI agents in services, APIs,
+    standards, architecture decisions and incident history
+  - Build SDLC agents such as pull request review, documentation, and rollout risk
+    with evaluation, audit logging and least-privilege access
+  - Design the AI marketplace for discovering, contributing and reusing agents, MCP
+    servers and skills with trust tiers
+  - Use the Model Context Protocol as the standard interface for tool interchange
+  - Partner with security, enterprise AI, cloud and engineering teams on policy and
+    data classification
+  - Measure adoption, productivity and quality with telemetry and report outcomes
+  - Write architecture decision records and mentor engineers across the platform organization
+  use_cases:
+  - AI-native software development lifecycle for 5,000+ engineers
+  - Pull request review and documentation automation via SDLC agents
+  - Rollout risk assessment and incident response support with agents
+  - Agent marketplace for discovering and reusing agents, MCP servers and skills
+  - Grounding AI agents in enterprise engineering knowledge and architecture history
+  skills:
+    genai: [LangGraph, AI Agents, Agentic Workflows, MCP, LLMs, LLM Evaluation, Claude
+        Code]
+    ml: []
+    web: [APIs, OAuth]
+    databases: [Knowledge Graphs, Vector Search, Neo4j]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [CI/CD, OpenTelemetry, Monitoring]
+    languages: []
+    domains: []
+    other: [Event-Driven Architecture, Jira, Confluence, ServiceNow, Backstage, InnerSource,
+      DORA, SPACE Framework]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12210900'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:30:16.153251'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

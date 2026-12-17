@@ -1,0 +1,56 @@
+company:
+  name: Modular
+  stage: null
+  focus: AI infrastructure and developer frameworks
+position:
+  title: AI Framework Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role designs developer-facing APIs for MAX framework
+      (inference/training surfaces, quantization support,
+      distributed execution, API ergonomics). The deliverable is
+      API design, specifications, and reference implementations —
+      infrastructure enabling others to run models — not shaping
+      model behavior through prompts, retrieval, agent design, or
+      training. No LLM component is shaped directly, so per Step 1
+      the role is ai-support.
+  responsibilities:
+  - 'Own and evolve the MAX Framework''s developer-facing API surface: namespaces,
+    abstractions, extension points, and compatibility guarantees'
+  - Design inference APIs covering model loading, distributed inference, quantization,
+    tokenization, batching, and streaming
+  - Design training APIs scaling from single device to distributed execution with
+    device placement, parallelism, and checkpointing primitives
+  - Create a coherent programming model across Python and Mojo-adjacent surfaces
+  - Drive RFCs and technical specs, gathering feedback from internal and external
+    users
+  - Partner with compiler/runtime, kernels, cloud/serving, and documentation teams
+  - Build reference implementations, exemplar code, and architecture templates
+  - 'Set quality bars for APIs: versioning, deprecation, test strategy, and documentation
+    requirements'
+  use_cases:
+  - AI inference serving for modern applications
+  - Distributed AI model training
+  - Developer access to cutting-edge AI hardware
+  - Simplified AI development and deployment infrastructure
+  skills:
+    genai: []
+    ml: [PyTorch, JAX, TensorFlow, Quantization]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [vLLM]
+    languages: [Python, Mojo, C++, Rust, Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11196508'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:25:39.720868'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

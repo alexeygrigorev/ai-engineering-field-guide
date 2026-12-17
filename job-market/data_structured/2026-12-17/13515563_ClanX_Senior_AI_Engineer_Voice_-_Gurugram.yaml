@@ -1,0 +1,50 @@
+company:
+  name: ClanX
+  stage: null
+  focus: AI-powered personal assistant for calls and tasks
+position:
+  title: Senior AI Engineer (Voice) - Gurugram
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds and optimizes a real-time voice pipeline:
+      VAD, turn detection, barge-in, streaming STT/TTS
+      integration, and latency optimization. This shapes the
+      speech system's output quality (endpointing, TTS chunking,
+      pronunciation, first-chunk latency), but the generative
+      components are speech/audio models, so per Step 2 it is ml-
+      first rather than ai-first.
+  responsibilities:
+  - Build and own end-to-end voice calling infrastructure
+  - Develop real-time audio streaming pipelines connecting SIP trunks, speech recognition
+    and speech generation
+  - Advance conversations from half-duplex to pseudo full-duplex and eventually speech-to-speech
+  - Implement VAD, turn detection, interruption handling and barge-in
+  - Integrate and optimize streaming STT and TTS models
+  - Reduce latency across every stage of the voice pipeline
+  - Build reliable systems handling 100+ concurrent calls
+  - Own the voice experience across telephony, Android and iOS integrations
+  use_cases:
+  - Real-time AI voice calling
+  - Voice-based personal assistant handling calls, bookings and follow-ups
+  - Conversational voice interactions with low latency and barge-in
+  - Telephony, Android and iOS voice experiences
+  skills:
+    genai: [LLMs, Deepgram, ElevenLabs]
+    ml: [TTS, Speech-to-Text, Voice Activity Detection, Self-Hosted Models]
+    web: [WebSockets]
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: []
+    languages: [Python, asyncio]
+    domains: []
+    other: [SIP, WebRTC, Real-Time Audio Streaming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13515563'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:50:24.820840'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

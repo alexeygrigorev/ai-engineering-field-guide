@@ -1,0 +1,47 @@
+company:
+  name: RADcube LLC
+  stage: null
+  focus: Data quality and intelligent automation software
+position:
+  title: AI/ML Engineer - Data Quality & Intelligent Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role writes prompts, integrates LLMs for validation-rule
+      suggestions and plain-language explanations, and builds
+      evaluation criteria and confidence scoring for model output
+      — all direct shaping of LLM behavior and output quality.
+      LLMs are central, so ai-first.
+  responsibilities:
+  - Integrate approved LLMs to suggest validation rules and column mappings for human
+    review
+  - Generate plain-language explanations of data quality and validation errors
+  - Develop anomaly detection for volume, freshness and value distributions
+  - Create correction and enrichment suggestions supported by confidence scores
+  - Implement evaluation criteria, accuracy thresholds and alert tuning
+  - Integrate approval flows and decision logs while retaining rule-based upload pass/fail
+    decisions
+  use_cases:
+  - Data quality insights and validation error explanation
+  - Anomaly detection for volume, freshness and value distributions
+  - Suggested validation rules and column mappings for feed configuration
+  - Reviewable correction and enrichment recommendations with confidence scores
+  skills:
+    genai: [LLMs, Prompt Engineering, Azure OpenAI, LangChain, LangGraph]
+    ml: [Machine Learning, Anomaly Detection, Model Evaluation, Model Monitoring]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock]
+    ops: []
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12752181'
+  location: Bengaluru South, IND
+  extracted_at: '2026-12-17T17:53:22.229435'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

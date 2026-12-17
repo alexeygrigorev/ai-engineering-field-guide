@@ -1,0 +1,56 @@
+company:
+  name: Graphcore
+  stage: null
+  focus: AI compute hardware and software infrastructure
+position:
+  title: Staff AI Research Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs model architectures, evaluates models, and
+      researches efficient training and numerics for frontier
+      language models, which is directly shaping model behavior
+      and quality. LLM training is explicitly the desired
+      experience, so it is ai-first rather than ml-first.
+  responsibilities:
+  - Shape complex research projects from hypothesis to evaluation
+  - Build implementations and algorithms that scale across efficient training and
+    inference
+  - Explore how model design and execution choices affect hardware efficiency
+  - Turn research results into actionable recommendations for silicon and software
+    engineers
+  - Explain trade-offs and bottlenecks as models grow to various internal groups
+  - Prepare papers and present findings at AI conferences and specialist workshops
+  - Investigate model scaling, distributed inference bottlenecks, and efficient number
+    formats for training
+  - Provide technical leadership on complex research work
+  use_cases:
+  - Efficient training and inference of frontier AI models
+  - Model scaling research to push AI models past the frontier
+  - Efficient numerics and number formats for model training
+  - Distributed training and inference on large accelerator clusters
+  - Turning model efficiency findings into AI hardware design recommendations
+  skills:
+    genai: []
+    ml: [PyTorch, JAX, Machine Learning, Deep Learning, Model Training, Model Evaluation,
+      Kernel Fusion]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: [Reinforcement Learning]
+    other: [Linear Algebra, Probability, Calculus]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12550117'
+  location: Bristol, GBR
+  locations:
+  - Bristol, GBR
+  - London, GBR
+  - Cambridge, GBR
+  extracted_at: '2026-12-17T17:39:52.845823'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

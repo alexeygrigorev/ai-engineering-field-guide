@@ -1,0 +1,57 @@
+company:
+  name: Dynatrace
+  stage: null
+  focus: Observability and software intelligence platform
+position:
+  title: Lead Marketing AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic workflows, tool calling,
+      MCP, retrieval, evaluations, guardrails and model selection
+      for LLM agents in Marketing — squarely shaping model
+      behaviour, with LLM/agent components involved. Explicitly an
+      individual contributor, so ai-first, not management.
+  responsibilities:
+  - Design, build and run multi-step agentic workflows across campaigns, content,
+    events and lead management, connected via APIs and MCP
+  - Ground agents in approved brand, messaging and product content and test them with
+    domain experts before launch
+  - Set and maintain standards for how AI workflows are built, covering orchestration
+    patterns, model selection, retrieval, documentation and release process
+  - Review new AI workflows against standards before launch and give pass/fix verdicts
+    to workflow owners
+  - Own evaluation and production monitoring for agents, including test sets, quality
+    scoring, escalation rates and cost per run
+  - Turn Marketing's AI governance policy into technical guardrails with IT, Security,
+    Legal and Privacy
+  - Score intake requests on value, feasibility and risk and recommend build priorities
+  - Report time saved, cycle time and adoption for each workflow
+  use_cases:
+  - Automating repetitive marketing work across campaigns, content, events and lead
+    management
+  - Connecting AI agents to marketing systems such as Salesforce, Marketo and Asana
+  - Grounding agent outputs in approved brand, messaging and product content
+  - Monitoring agent output quality, escalation rates and cost per run
+  - Enforcing AI governance policy as technical guardrails for marketing agents
+  skills:
+    genai: [Agentic Workflows, LLMs, MCP, Anthropic API, Function Calling, Prompt
+        Engineering, Guardrails, LLM Evaluation, RAG]
+    ml: []
+    web: [APIs]
+    databases: [Snowflake]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript, SQL]
+    domains: []
+    other: [Salesforce, Marketo, GitHub Copilot, n8n, Power Automate, Power BI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12362702'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:23.427242'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

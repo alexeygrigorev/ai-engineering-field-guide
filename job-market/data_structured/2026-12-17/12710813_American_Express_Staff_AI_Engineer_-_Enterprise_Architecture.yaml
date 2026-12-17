@@ -1,0 +1,60 @@
+company:
+  name: American Express
+  stage: null
+  focus: Global payments and financial services
+position:
+  title: Staff AI Engineer - Enterprise Architecture
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent frameworks, orchestration, RAG
+      pipelines, planning/tool use/memory strategies, and
+      evaluation tooling for autonomous systems, directly shaping
+      LLM/agent behavior. It is a senior IC with no people
+      management despite the Staff title.
+  responsibilities:
+  - Drive technical direction for agentic AI initiatives, including architecture patterns,
+    autonomy boundaries, and system design
+  - Design, build, and operate production-grade agentic AI systems across multiple
+    products
+  - 'Own and evolve shared agentic AI capabilities: agent frameworks, orchestration
+    layers, planning, tool use, memory, RAG pipelines, LLM infrastructure, and model
+    gateways'
+  - Build evaluation, observability, and safety tooling for autonomous systems
+  - Lead technical design reviews and help teams navigate tradeoffs involving autonomy,
+    safety, reliability, scalability, and cost
+  - Partner across teams to deliver complex, cross-cutting agentic AI initiatives
+    from concept to production
+  - Evaluate emerging models, techniques, and agentic patterns and translate them
+    into enterprise-ready improvements
+  - Mentor senior engineers and raise the technical bar for agentic AI development
+  use_cases:
+  - Autonomous agentic workflows across the enterprise
+  - Decision support systems for commercial customers and card members
+  - Customer-facing AI experiences in financial services
+  - Retrieval and grounding for enterprise knowledge
+  - Compliant, safe, and observable autonomous AI in a regulated industry
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, LangChain, LlamaIndex, Semantic Kernel,
+      CrewAI, Embeddings, Fine-Tuning]
+    ml: [PyTorch, Hugging Face, TensorFlow]
+    web: [REST APIs, gRPC, tRPC]
+    databases: []
+    data: [Kafka]
+    cloud: [AWS, GCP]
+    ops: [Kubernetes]
+    languages: [Python, Go, TypeScript]
+    domains: []
+    other: [Event-Driven Architecture, Pydantic, Zod, LLM Evaluation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12710813'
+  location: Phoenix, USA
+  locations:
+  - Phoenix, USA
+  - Sunrise, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:38:42.320023'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

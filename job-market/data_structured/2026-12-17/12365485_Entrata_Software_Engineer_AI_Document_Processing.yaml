@@ -1,0 +1,47 @@
+company:
+  name: Entrata
+  stage: null
+  focus: AI-driven property management technology platform
+position:
+  title: Software Engineer (AI Document Processing)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role works with AI models, prompts, schemas, structured
+      outputs, and OCR, and builds extraction-quality evaluations
+      — directly shaping LLM output quality for a document
+      ingestion product. LLM components are central, so it is ai-
+      first.
+  responsibilities:
+  - Design, build, test, deploy, and support accurate document ingestion features
+  - Develop Python APIs and services using FastAPI and Pydantic
+  - Build document ingestion workflows for PDFs, DOCX, and image files
+  - Work with AI models, prompts, schemas, structured outputs, and OCR
+  - Build asynchronous processing using S3, SQS, DynamoDB, and worker services
+  - Create automated tests and extraction-quality evaluations
+  - Troubleshoot production issues using logs, metrics, traces, and New Relic
+  - Contribute to Docker, Terraform, Helm, and Amazon EKS deployments
+  use_cases:
+  - Document ingestion converting PDFs, DOCX, and images into structured data
+  - AI/OCR-powered extraction for property management workflows
+  - Automated extraction-quality evaluation and testing
+  skills:
+    genai: [LLMs, Prompt Engineering, Structured Outputs, Function Calling, OpenAI
+        API, LLM Evaluation]
+    ml: [OCR]
+    web: [FastAPI, REST APIs, Vue, Tailwind CSS]
+    databases: [DynamoDB]
+    data: [SQS]
+    cloud: [AWS, AWS S3, EKS, AWS Textract]
+    ops: [Docker, Terraform, Helm, New Relic, Langfuse]
+    languages: [Python]
+    domains: []
+    other: [Pydantic, pytest, PyMuPDF, JWT]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12365485'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:32:36.300911'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

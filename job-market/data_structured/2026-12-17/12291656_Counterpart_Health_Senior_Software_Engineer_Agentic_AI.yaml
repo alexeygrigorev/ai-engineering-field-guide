@@ -1,0 +1,54 @@
+company:
+  name: Counterpart Health
+  stage: null
+  focus: |-
+    AI-enabled value-based healthcare and clinical decision
+    support
+position:
+  title: Senior Software Engineer, Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns an end-to-end production agentic system
+      including retrieval, tool-calling loops, prompts, and
+      evaluations, which is clearly shaping LLM/agent behavior. It
+      therefore classifies as ai-first.
+  responsibilities:
+  - Build and maintain customer-facing agentic AI software with ownership from data
+    ingestion through to the user interface
+  - Design and protect PHI and tenant boundaries across data, prompts, retrieval,
+    tools, and outputs in a HIPAA-regulated environment
+  - Use customer feedback and failure analysis to improve answers and tool execution
+  - Measure and improve quality, reliability, latency, and cost of the agentic system
+  - Own data pipelines, backend services, and model behavior end to end
+  - Help define development practices supporting fast iteration and quality, including
+    tests and documentation
+  - Work with Product Managers and operational staff to choose workflows, define success,
+    and deliver features
+  use_cases:
+  - Agentic AI assistant for healthcare users on a customer-facing clinical platform
+  - Retrieval of relevant clinical information and tool calling to complete healthcare
+    work
+  - Supporting physicians with earlier diagnosis and management of chronic conditions
+    in value-based care
+  - Protecting PHI and tenant boundaries in a HIPAA-regulated agentic system
+  skills:
+    genai: [LangGraph, LLM Evaluation, Agentic Workflows]
+    ml: []
+    web: [APIs]
+    databases: [pgvector, OpenSearch]
+    data: [Data Pipelines, ETL]
+    cloud: [GCP, AWS]
+    ops: [Langfuse]
+    languages: [Python, TypeScript, JavaScript, SQL]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12291656'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:30:44.450184'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

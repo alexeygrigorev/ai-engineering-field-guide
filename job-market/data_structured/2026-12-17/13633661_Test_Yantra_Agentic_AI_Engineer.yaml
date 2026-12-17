@@ -1,0 +1,46 @@
+company:
+  name: Test Yantra
+  stage: null
+  focus: IT services and software testing
+position:
+  title: Agentic AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agent orchestration, MCP servers, RAG, and
+      eval pipelines, directly shaping LLM/agent behavior, so it
+      is ai-first per Step 1/2.
+  responsibilities:
+  - Build agent execution loops, supervisor/worker routing, task decomposition, and
+    sandboxed environments for long-running or interactive agents
+  - Integrate APIs, MCP servers, RAG/agentic RAG, knowledge graphs, and persistent
+    short- and long-term memory
+  - Implement RBAC, OAuth/identity propagation, policy enforcement, audit trails,
+    and escalation thresholds
+  - Instrument tracing/observability, continuous evaluation pipelines, failure recovery,
+    latency tuning, and token/compute cost controls
+  use_cases:
+  - Long-running or interactive autonomous agents
+  - Tool-calling agents with supervisor/worker orchestration
+  - Context and memory management for agents via RAG and knowledge graphs
+  - Agent security, governance, and cost control
+  skills:
+    genai: [MCP, RAG, AI Agents, LangGraph, CrewAI, AutoGen]
+    ml: []
+    web: [REST APIs, gRPC]
+    databases: [Vector Databases, SQL, NoSQL, Knowledge Graphs]
+    data: [Kafka]
+    cloud: [AWS]
+    ops: [Kubernetes, OAuth, Observability, Distributed Systems]
+    languages: [Python, TypeScript, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13633661'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:07.554011'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

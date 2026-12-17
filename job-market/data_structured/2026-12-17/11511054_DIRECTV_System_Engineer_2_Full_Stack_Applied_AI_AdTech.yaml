@@ -1,0 +1,57 @@
+company:
+  name: DIRECTV
+  stage: null
+  focus: Satellite TV and advertising technology
+position:
+  title: System Engineer 2, Full Stack Applied AI, AdTech
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, RAG, context assembly, guardrails,
+      agents, and evaluations for LLM-based applications, directly
+      shaping model behavior and output quality. Although a full-
+      stack engineering role, the LLM/agent component makes it ai-
+      first.
+  responsibilities:
+  - Design, code, test, deploy, and operate end-to-end AI-enabled applications across
+    frontend, backend, APIs, and AI orchestration
+  - Build conversational and workflow-based interfaces for business users to act on
+    AI-generated insights
+  - Design prompts, context assembly, model routing, validation, guardrails, and human
+    review loops
+  - Create evaluation datasets and automated tests for accuracy, safety, latency,
+    and cost
+  - Set up AI cowork environments with agent and tool integration for business users
+  - Develop scalable backend services with microservice and event-driven patterns
+  - Implement CI/CD, infrastructure as code, monitoring, logging, and runbooks for
+    production reliability
+  - Partner with Ad Sales, Operations, Product, and Engineering teams to prototype
+    and iterate on solutions
+  use_cases:
+  - Conversational and workflow interfaces for ad sales and operations business users
+  - AI cowork environments where business users collaborate with AI agents and enterprise
+    knowledge
+  - Intelligent workflow automation and decision support in advertising technology
+  - Summarization, classification, and semantic search over advertising data
+  - Campaign operations and analytics automation with human review loops
+  skills:
+    genai: [LLMs, RAG, Agentic Workflows, Function Calling, Prompt Engineering, Context
+        Engineering, Structured Outputs, Guardrails, Embeddings, LLM Evaluation, Semantic
+        Search, AWS Bedrock, OpenAI API, Anthropic API, LangGraph, Semantic Kernel]
+    ml: []
+    web: [React, Next.js, FastAPI, REST APIs, GraphQL, Microservices, APIs]
+    databases: [NoSQL, Snowflake, Vector Databases, Vector Search, Snowflake Cortex]
+    data: []
+    cloud: [AWS]
+    ops: [Kubernetes, CI/CD, Infrastructure as Code]
+    languages: [TypeScript, JavaScript, Python, Node.js, Java, Go, C#]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11511054'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:26:00.462958'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

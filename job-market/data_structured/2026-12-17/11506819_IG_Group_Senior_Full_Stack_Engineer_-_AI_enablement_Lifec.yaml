@@ -1,0 +1,60 @@
+company:
+  name: IG Group
+  stage: null
+  focus: FTSE 100 fintech and online trading platform
+position:
+  title: Senior Full Stack Engineer - (AI enablement) Lifecycle
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds internal tooling that embeds AI into the
+      SDLC — rolling out LLM developer tools (Claude Code), AI-
+      assisted test generation, and automation for
+      coding/testing/triage. The deliverable is developer workflow
+      and engineering productivity, not the behaviour of a
+      product-facing LLM, so it's ai-support per the developer-
+      tooling edge case. Guardrails/responsible-AI work is mostly
+      governance.
+  responsibilities:
+  - 'Build and maintain internal tooling embedding AI into engineering work: coding
+    assistants, AI-assisted test generation, deployments, and defect triage'
+  - Contribute to observability of the AI-assisted pipeline so every stage shows what
+    the tooling is doing, catching, and missing
+  - Identify manual steps in coding, testing, and release that can run unattended
+    and build the automation to get there
+  - Evaluate and roll out LLM-based developer tools such as Claude Code, integrating
+    them safely with Jira, Confluence, and GitLab
+  - 'Bring AI into the testing pipeline: exploratory test generation, defect clustering,
+    flaky-test detection, and test prioritisation'
+  - Follow and refine standards for responsible AI use in the SDLC, including guardrails
+    around production and customer data
+  - Work with security and compliance to ensure AI tooling meets regulatory and data-handling
+    requirements
+  - Track AI tooling metrics (cycle time, defect escape rate, test coverage, delivery
+    turnaround) and iterate; mentor engineers on AI tooling use
+  use_cases:
+  - AI-assisted coding and test generation for internal engineering teams
+  - Automated defect triage and clustering in software delivery
+  - Flaky-test detection and smarter test prioritisation
+  - AI agents handling coding support, testing, and triage largely unattended
+  - Integrating LLM developer tools safely into Jira, Confluence, and GitLab workflows
+  skills:
+    genai: [LLMs, Claude Code, MCP, AI Agents, Agentic Workflows, Guardrails, Prompt
+        Engineering]
+    ml: []
+    web: [React, React Native]
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, GitLab CI, Observability, Test-Driven Development]
+    languages: [Java]
+    domains: []
+    other: [Spec Driven Development, Jira, Confluence, Atlassian APIs]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11506819'
+  location: City of London, GBR
+  extracted_at: '2026-12-17T17:25:51.781403'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

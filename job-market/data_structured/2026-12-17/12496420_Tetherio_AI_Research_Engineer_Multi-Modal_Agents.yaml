@@ -1,0 +1,58 @@
+company:
+  name: Tether.io
+  stage: null
+  focus: Stablecoin, digital finance, and peer-to-peer technology
+position:
+  title: AI Research Engineer (Multi-Modal Agents)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains, post-trains, and optimizes multimodal
+      agentic models (SFT, GRPO/PPO, distillation, quantization) —
+      clearly shaping model behaviour. The models are
+      agent/vision-language models acting across digital
+      environments, so the LLM/agent component makes it ai-first.
+  responsibilities:
+  - Conduct end-to-end research and engineering on multimodal agentic models perceiving,
+    reasoning, and acting across desktop OSes, browsers, and mobile devices
+  - Design and scale post-training and online RL pipelines (SFT, multi-turn GRPO/PPO)
+    across multi-node GPU infrastructure
+  - Architect high-concurrency interactive sandboxes (VMs, containers, emulators)
+    with fast snapshotting, deterministic resets, and reproducible evaluation frameworks
+  - Build and optimize local agentic harnesses coordinating multi-model orchestration,
+    memory, planning, and cross-device task execution
+  - Research and implement test-time adaptation and continual learning methods for
+    generalization to unseen applications and UIs
+  - Develop scalable multimodal agentic datasets including synthetic trajectory generation,
+    UI grounding, and trajectory filtering/verification
+  - Drive model efficiency and local deployability via knowledge distillation, quantization,
+    and runtime optimization
+  - Translate frontier research into production improvements, contribute to open source,
+    and publish findings
+  use_cases:
+  - Multimodal agents that operate desktop operating systems, web browsers, and mobile
+    devices
+  - Multi-step task completion and visual grounding in real-world digital environments
+  - Local deployment of agentic models on consumer hardware
+  - Generalization to unseen applications and dynamic user interfaces
+  skills:
+    genai: [AI Agents]
+    ml: [PyTorch, Fine-Tuning, Reinforcement Learning, Model Training, Model Evaluation,
+      NLP]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [vLLM, Docker]
+    languages: [Python]
+    domains: [Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12496420'
+  location: Bengaluru, IND
+  remote: true
+  extracted_at: '2026-12-17T17:37:29.729893'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

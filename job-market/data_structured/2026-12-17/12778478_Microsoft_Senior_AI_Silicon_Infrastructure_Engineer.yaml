@@ -1,0 +1,58 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Cloud infrastructure and silicon engineering
+position:
+  title: Senior AI Silicon Infrastructure Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role manages Azure cloud environments, CI/CD pipelines,
+      and DevOps methodology for silicon CAD infrastructure. No
+      LLM or model shaping work is present — it's infrastructure
+      and tooling engineering, so it is ai-support.
+  responsibilities:
+  - Own, administer and scale the Azure cloud environment for the Central FE CAD team
+    including subscriptions, resource groups, capacity management and monitoring
+  - Build and continuously improve Azure DevOps CI/CD pipelines for FE CAD flows and
+    software including regression and quality gates, artifact management and agent/pool
+    health
+  - 'Own the DevOps methodology for the group: branching and version-control strategy,
+    code review, release process, test automation standards and environment management'
+  - Develop and integrate FE CAD flows and automation, writing production-quality
+    software in Python, TCL, Perl and C++
+  - Work with stakeholders across Microsoft Silicon to collect infrastructure requirements
+    and translate them into a roadmap
+  - Partner with EDA vendors, Azure platform teams and IT/security to adopt secure
+    solutions for silicon design and verification
+  - Drive reliability and incident response for CI/CD and cloud infrastructure including
+    monitoring, dashboards and root-cause analysis
+  - Mentor team members and summer interns
+  use_cases:
+  - Cloud-hosted CAD infrastructure for silicon front-end design and verification
+  - CI/CD automation and quality gates for RTL design and verification flows
+  - Reliability, monitoring and incident response for silicon design infrastructure
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, Entra ID, Key Vault, AKS]
+    ops: [Azure DevOps, CI/CD, Git, Terraform, Docker, Kubernetes, Monitoring, Code
+        Review]
+    languages: [Python, TCL, Perl, C++]
+    domains: []
+    other: [EDA]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12778478'
+  location: Hyderabad, IND
+  locations:
+  - Hyderabad, IND
+  - Bengaluru, IND
+  - Noida, IND
+  extracted_at: '2026-12-17T17:42:53.611834'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

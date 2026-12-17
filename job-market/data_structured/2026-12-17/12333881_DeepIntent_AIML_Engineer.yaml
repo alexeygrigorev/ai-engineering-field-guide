@@ -1,0 +1,63 @@
+company:
+  name: DeepIntent
+  stage: null
+  focus: Healthcare marketing and advertising measurement platform
+position:
+  title: AI/ML Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role designs and builds classical statistical/ML models
+      — attribution, causal inference, and Bayesian media mix
+      models — and owns their training, serving, and monitoring,
+      which is shaping model behavior. There is no LLM or agent
+      component in the product itself; agentic coding tools
+      (Claude Code, Cursor, Copilot) are only used to do the
+      engineering work, which is not shaping.
+  responsibilities:
+  - Own the full lifecycle of measurement models from business question to production
+    system
+  - Build multi-touch and data-driven attribution models crediting outcomes to channels,
+    tactics, and audiences
+  - Measure incremental lift with causal inference methods (difference-in-differences,
+    synthetic control, propensity score matching, uplift modeling, double/debiased
+    ML)
+  - Build and calibrate Bayesian and econometric media mix models with adstock, saturation,
+    and seasonality effects
+  - Design and analyze experiments including power analysis, holdouts, and geo tests
+  - Build scalable data and training pipelines (Spark, Airflow, BigQuery) for claims,
+    Rx, clinical, and impression data
+  - Design model-serving services, APIs, and batch systems delivering outputs into
+    products
+  - Release, version, and monitor models with drift and performance alerts, guardrails,
+    and fail-safes
+  use_cases:
+  - Measuring advertising impact on healthcare outcomes such as new prescriptions
+    and patient starts
+  - Attributing Rx, patient starts, and HCP actions to marketing channels and audiences
+  - Media mix modeling for budget allocation and spend optimization
+  - Incrementality testing of marketing campaigns via causal inference
+  - Analyzing medical claims, Rx, clinical, and impression-level data for campaign
+    measurement
+  skills:
+    genai: [Claude Code, Cursor, GitHub Copilot, Agentic Workflows]
+    ml: [scikit-learn, statsmodels, EconML, PyMC, Stan, PyMC-Marketing, Meridian,
+      Robyn]
+    web: []
+    databases: []
+    data: [Spark, Airflow]
+    cloud: [BigQuery, GCP, AWS]
+    ops: [Docker, CI/CD, Kubernetes, Terraform, Infrastructure as Code, Code Review,
+      Model Monitoring, Model Deployment, Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: [Causal Inference, Bayesian Statistics, Attribution Modeling, Media Mix
+        Modeling, A/B Testing, Responsible AI, Healthcare Data]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12333881'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:31:38.296597'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

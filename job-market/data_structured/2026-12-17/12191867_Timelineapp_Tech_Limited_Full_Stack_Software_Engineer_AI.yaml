@@ -1,0 +1,50 @@
+company:
+  name: Timelineapp Tech Limited
+  stage: null
+  focus: |-
+    Fintech providing financial planning and investment platform
+    solutions
+position:
+  title: Full Stack Software Engineer (AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behaviour: building agent
+      loops, tool calling, and evals with AWS Bedrock, and
+      designing prompts/retrieval for adviser-facing AI features.
+      LLM components are central, so it is ai-first.
+  responsibilities:
+  - Build the AI surface of the product, turning LLMs into useful tools for financial
+    advisers
+  - Develop the chat agent advisers use to query their books
+  - Build AI-assisted meeting notes features
+  - Develop and evolve the Elm UI through which users experience AI features
+  - Design, implement, and launch major user-facing features
+  - Provide feedback and code reviews to peers
+  - Collaborate asynchronously with the Product team and wider business in a Kanban
+    workflow
+  use_cases:
+  - Chat agent for financial advisers to query their client books
+  - AI-assisted meeting notes
+  - AI tools for financial planning workflows
+  - Mobile note-taker app for adviser meetings
+  skills:
+    genai: [BAML, AI Agents, Function Calling, LLM Evaluation, LLMs, RAG, Prompt Engineering,
+      LLM Observability]
+    ml: []
+    web: [Phoenix, HTML, CSS, Flutter]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS Bedrock]
+    ops: []
+    languages: [Elixir, Elm, JavaScript, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12191867'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:28:13.992831'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,49 @@
+company:
+  name: Cresta
+  stage: null
+  focus: Conversational AI platform for customer experience
+position:
+  title: Senior Software Engineer, Backend (AI Agent)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and scales backend infrastructure that
+      serves AI Agents the person does not shape - server
+      architecture, latency, availability, and data management. No
+      prompt design, retrieval design, training, or output-quality
+      evaluation is mentioned, so Step 1 is no and the role is ai-
+      support.
+  responsibilities:
+  - Design, develop, and maintain scalable backend architectures for Cresta's AI Agent
+    solutions and proprietary models
+  - Collaborate with frontend and ML engineers to integrate AI Agents into customer
+    solutions
+  - Lead initiatives to enhance system scalability and reliability in production environments
+  - Optimize server response times, process large volumes of data efficiently, and
+    maintain high availability
+  - Implement security measures, cost-reduction strategies, and performance improvements
+    in backend systems supporting AI Agents
+  use_cases:
+  - Conversational AI agents for customer service
+  - Real-time agent augmentation in contact centers
+  - Conversation intelligence for revenue and efficiency gains
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: [gRPC, REST APIs, Microservices]
+    databases: [SQL, NoSQL]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Kubernetes, Docker]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12401641'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:32.168615'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

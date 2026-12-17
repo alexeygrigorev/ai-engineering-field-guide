@@ -1,0 +1,50 @@
+company:
+  name: ResMed
+  stage: null
+  focus: Digital health and cloud-connected medical devices
+position:
+  title: Security Engineer - Cloud Security and AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role primarily implements AWS cloud security guardrails,
+      IAM, and infrastructure automation. AI involvement is risk
+      identification for AI products (prompt injection, data
+      exposure) and using AI tools — governance/oversight of AI
+      systems rather than shaping model behavior through prompts,
+      retrieval, or training.
+  responsibilities:
+  - Implement and maintain AWS cloud security guardrails across IAM, networking, storage,
+    and encryption services
+  - Enhance cloud security posture, validate findings, and help teams resolve issues
+  - Automate cloud security operations using Python and infrastructure-as-code
+  - Integrate reusable security checks into CI/CD workflows and GitHub Actions
+  - Identify and mitigate AI-specific risks such as prompt injection and data exposure
+    in AI-enabled products
+  - Use approved AI-powered tools for configuration reviews, scripting, and risk assessments
+  - Collaborate with DevX, platform, and product teams on secure-by-default solutions
+  use_cases:
+  - Cloud security guardrails for healthcare digital health services
+  - Security of AI-enabled healthcare products
+  - Protection of patient data across ResMed's cloud ecosystem
+  - Developer self-service security automation
+  skills:
+    genai: [LLMs, Guardrails, AWS Bedrock, RAG]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, IAM, SageMaker, AWS]
+    ops: [Terraform, CloudFormation, Infrastructure as Code, CI/CD, GitHub Actions,
+      DevSecOps, Responsible AI, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: [Agile, ISO 27001]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13246705'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:48:56.538135'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

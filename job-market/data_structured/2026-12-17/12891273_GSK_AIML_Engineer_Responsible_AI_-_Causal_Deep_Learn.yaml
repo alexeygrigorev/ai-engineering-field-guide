@@ -1,0 +1,55 @@
+company:
+  name: GSK
+  stage: null
+  focus: Global biopharma developing medicines and vaccines
+position:
+  title: AI/ML Engineer, Responsible AI - Causal Deep Learning
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes model behaviour through ML research:
+      developing counterfactual generative (diffusion/flow-based)
+      models and causal deep learning methods for medical imaging
+      and biomedical data. No LLM or agent component is involved,
+      so it is ml-first.
+  responsibilities:
+  - Perform and publish ML research at the intersection of causality and deep learning,
+    focusing on counterfactual generative models
+  - Develop counterfactual generative models for medical imaging and other biomedical
+    modalities such as transcriptomics, including multimodal settings
+  - Develop and implement ML methods combining generative models, responsible AI (robustness,
+    fairness, shortcut learning) and challenging biomedical datasets
+  - Use counterfactual generative models to audit, de-bias and improve robustness
+    of ML models
+  - Support teams across AIML and GSK in building ethical ML pipelines and software
+    products
+  - Collaborate with research scientists, senior leaders, AI/ML engineers and policy
+    experts on GSK's responsible AI strategy
+  use_cases:
+  - Counterfactual image generation answering what-if questions about patient data
+  - Auditing, de-biasing and improving robustness of ML models in healthcare
+  - Causal deep learning for medical imaging and biomedical modalities such as transcriptomics
+  - Responsible and ethical use of AI in drug discovery and the clinic
+  - Development of new therapies and personalized drugs with fewer side effects
+  skills:
+    genai: [Generative AI]
+    ml: [Machine Learning, Deep Learning, PyTorch, JAX, Fine-Tuning, Model Evaluation,
+      Model Validation, Probabilistic Modeling, Predictive Modeling, Classification
+        Models]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: [Computer Vision]
+    other: [Responsible AI, Artificial Intelligence Ethics, Causal Inference, Diffusion
+        Models]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12891273'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:55:10.014586'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

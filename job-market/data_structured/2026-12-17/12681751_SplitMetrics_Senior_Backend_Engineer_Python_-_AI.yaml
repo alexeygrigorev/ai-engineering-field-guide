@@ -1,0 +1,78 @@
+company:
+  name: SplitMetrics
+  stage: null
+  focus: Mobile marketing and app growth ecosystem
+position:
+  title: Senior Backend Engineer (Python) - AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and maintains MCP servers that expose the
+      platform to third-party AI agents and develops internal AI
+      agents, plus integrates with LLM services — designing agent
+      flows and tool calling directly shapes LLM behavior.
+      Pydantic AI/agentic workflows experience reinforces this.
+  responsibilities:
+  - Design and build backend services in Python (FastAPI)
+  - Implement async job execution and status tracking (Redis/Celery/Kafka)
+  - Integrate with internal and external LLM services
+  - Store, version, and serve creative assets efficiently
+  - Develop APIs for the Creative Dashboard and internal AI agents
+  - Build and maintain external MCP servers exposing the platform to third-party AI
+    agents and clients
+  - Develop ETL pipelines and ensure data quality across ingestion, transformation,
+    and storage
+  - Ensure stability, observability, and cost-efficient inference
+  use_cases:
+  - Creative dashboard for ad marketing assets
+  - Internal AI agents for platform operations
+  - MCP servers exposing platform capabilities to third-party AI agents and clients
+  - Apple Ads and ASO automation and optimization
+  - Data ingestion and ETL for marketing analytics
+  skills:
+    genai: [MCP, AI Agents, Agentic Workflows, Pydantic AI, LLMs]
+    ml: []
+    web: [FastAPI, Microservices]
+    databases: [PostgreSQL, Redis, ClickHouse, AWS S3]
+    data: [Kafka, ETL]
+    cloud: [AWS]
+    ops: [Docker, Kubernetes, Monitoring]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12681751'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:39:50.778587'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

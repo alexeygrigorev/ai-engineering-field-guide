@@ -1,0 +1,51 @@
+company:
+  name: Gallatin AI, Inc.
+  stage: null
+  focus: AI-driven logistics planning for military operations
+position:
+  title: Principal AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role writes production code for AI-specific backend
+      features, agent and retrieval (RAG) services, and makes
+      build-versus-buy and model-selection calls with LLM system
+      experience (RAG, agents, tool use, evaluation) required.
+      This is shaping LLM/agent system behavior, so ai-first,
+      despite the heavy architecture and review emphasis.
+  responsibilities:
+  - 'Serve as quality gate for AI services: design, testing, and scalability reviews
+    before ship'
+  - Own integration of AI services with event-driven NATS backend, data models, and
+    APIs
+  - Build a scalable review culture with architecture guidelines, design review templates,
+    and AI-assisted review
+  - Prevent architectural drift across parallel engineering work and AI coding assistants
+  - Set and own latency, throughput, concurrency, and cost scalability targets
+  - Write production code on AI-specific backend features, agent and retrieval services,
+    and data pipelines
+  - Lead design reviews and RFCs and drive build-vs-buy and model-selection decisions
+  - Mentor engineers, grow technical leads, and help set the hiring bar
+  use_cases:
+  - Logistics planning and decision support for military operations
+  - Faster, smarter logistics decisions in contested environments
+  - Decision advantage for defense and disaster response missions
+  skills:
+    genai: [RAG, AI Agents, LLMs, Function Calling, LLM Evaluation]
+    ml: [Feature Stores]
+    web: [APIs, Microservices]
+    databases: [Caching]
+    data: [Data Pipelines]
+    cloud: [Cloud Infrastructure]
+    ops: [CI/CD, Docker, Observability, Event-Driven Architecture]
+    languages: [Python, TypeScript, Full-Stack Development]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12382203'
+  location: El Segundo, USA
+  extracted_at: '2026-12-17T17:34:33.293086'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

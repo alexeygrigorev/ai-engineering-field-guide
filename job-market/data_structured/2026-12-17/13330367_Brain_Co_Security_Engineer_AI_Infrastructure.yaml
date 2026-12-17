@@ -1,0 +1,58 @@
+company:
+  name: Brain Co.
+  stage: null
+  focus: AI-first transformation for institutions and enterprises
+position:
+  title: Security Engineer, AI Infrastructure
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role secures cloud, Kubernetes, identity, and networking
+      infrastructure that AI systems run on — building secure
+      execution environments and guardrails — but never shapes
+      model behaviour (no prompts, retrieval design, training, or
+      model evals). Guardrails here are infrastructure security
+      controls, not model output-quality guardrails.
+  responsibilities:
+  - 'Build security foundations of the AI platform: identity, isolation, secrets management,
+    and access control across cloud and Kubernetes environments'
+  - Harden infrastructure end-to-end from cloud networking and service meshes to CI/CD
+    and data/model pipelines
+  - 'Implement Zero Trust principles and machine identity: short-lived credentials,
+    least-privilege access, encrypted service communication'
+  - Design secure execution environments and data access pathways for agent workloads
+    and customer data
+  - Embed security guardrails in infrastructure and deployment workflows using Terraform
+  - Own threat modeling across infrastructure layers and remediate risks proactively
+  - Design and harden bespoke VPCs and customer-environment forward-deployed infrastructure
+  - Partner with platform, infra, product, and ML teams to ship secure-by-default
+    systems
+  use_cases:
+  - Securing the platform layer that AI agents run on
+  - Protecting agent workloads that write code and operate in developer/production
+    workflows
+  - Securing customer data and multi-tenant AI platform infrastructure
+  - Securing forward-deployed infrastructure in customer environments
+  - Safe-guarding data and model pipelines for AI capabilities
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure, IAM]
+    ops: [Kubernetes, Terraform, CI/CD, Linux, Infrastructure as Code, Container Security,
+      Service Mesh]
+    languages: [Go, Python]
+    domains: []
+    other: [Threat Modeling, Zero Trust, Secrets Management, Cryptography, Authentication
+        and Authorization, VPC]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13330367'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:50:21.245265'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

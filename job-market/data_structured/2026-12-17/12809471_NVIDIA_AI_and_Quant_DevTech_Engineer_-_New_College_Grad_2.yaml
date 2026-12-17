@@ -1,0 +1,56 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU and accelerated computing hardware and software
+position:
+  title: AI and Quant DevTech Engineer - New College Grad 2027
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The core work is performance engineering of parallel
+      algorithms and GPU kernels for HPC, math, and financial
+      workloads. CUDA kernel and inference optimization of model
+      internals counts as shaping, but the shaped targets are
+      classical computational and ML workloads (decision trees,
+      Monte Carlo, pricing/risk simulation); LLM-serving tooling
+      (TensorRT-LLM) appears only as a nice-to-have, so this is
+      ml-first.
+  responsibilities:
+  - Design and develop techniques to accelerate high-performance workloads at the
+    intersection of AI, math, and financial systems
+  - Analyze, optimize, and scale complex AI and HPC workloads on modern CPU and GPU
+    architectures
+  - Profile and eliminate performance bottlenecks across the stack, from algorithms
+    to kernels to system-level behavior
+  - Publish and present work at conferences, talks, and blogs to educate the developer
+    community
+  - Influence future hardware architectures, system software, libraries, and programming
+    models by collaborating with NVIDIA research, hardware, compiler, and tools teams
+  use_cases:
+  - Acceleration of high-performance workloads combining AI, math, and financial systems
+  - Performance tuning of large-scale computational and AI applications on GPUs
+  - Inference optimization and deployment of optimized AI models in production
+  - Parallelizing and optimizing ML methods such as decision trees, time series models,
+    and Monte Carlo simulations
+  - Finance applications including pricing and risk simulation and portfolio optimization
+  skills:
+    genai: []
+    ml: [CUDA, Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [TensorRT, TensorRT-LLM, cuTile]
+    languages: [C++, C]
+    domains: []
+    other: [Linear Algebra, Parallel Programming, Performance Profiling, Quantitative
+        Trading, Monte Carlo Simulation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12809471'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:52.022957'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

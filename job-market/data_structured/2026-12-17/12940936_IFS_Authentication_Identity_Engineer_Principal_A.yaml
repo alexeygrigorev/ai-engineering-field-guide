@@ -1,0 +1,56 @@
+company:
+  name: IFS
+  stage: null
+  focus: Enterprise software and AI-native cloud platform
+position:
+  title: Authentication & Identity Engineer || Principal (AI Platform)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds authentication and authorisation platform
+      services (OAuth, OIDC, SAML, SpiceDB), with no prompt
+      writing, RAG design, model training, or output-quality
+      evaluation. AI appears only as AI-assisted coding tools the
+      engineer uses and as the platform being AI-native; the
+      deliverable is identity infrastructure, not model behaviour.
+  responsibilities:
+  - Design and build shared authentication and authorisation platform services and
+    APIs
+  - Unify a fragmented authorisation landscape into one model across three hosting
+    environments
+  - Operate and extend authentication infrastructure (Curity, Keycloak) at production
+    scale
+  - Design authorisation schemas and permission models (ReBAC, RBAC, ABAC) with SpiceDB
+    backed by PostgreSQL
+  - Write and review infrastructure and automation code, including services in Go
+  - Provide documented, automated, self-service workflows for product engineering
+    teams
+  - Own services in production with observability, safe rollouts, and failure diagnosis
+  use_cases:
+  - Enterprise authentication and identity platform for AI-native software
+  - Fine-grained authorisation across multi-tenant distributed environments
+  - Enterprise federation, SSO, and external identity provider integration
+  - Migrating Keycloak estates onto a unified authentication platform
+  - Authenticating AI agents and services on the platform
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: [PostgreSQL]
+    data: [Apache Kafka, RedPanda]
+    cloud: [AKS]
+    ops: [Kubernetes, GitOps, Infrastructure as Code, Docker, Observability]
+    languages: [Go]
+    domains: []
+    other: [OAuth 2.0, OpenID Connect, SAML 2.0, SCIM, JWT, Token Introspection, SSO,
+      SpiceDB, Curity, Keycloak, OpenFGA, Ory Keto, OPA / Rego, Cedar, ReBAC, RBAC,
+      ABAC, LDAP, Active Directory, Distributed Systems, Event-Driven Architecture,
+      Secure Coding Practices, AI-Assisted Engineering]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12940936'
+  location: Staines-upon-Thames, GBR
+  extracted_at: '2026-12-17T17:45:33.510344'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

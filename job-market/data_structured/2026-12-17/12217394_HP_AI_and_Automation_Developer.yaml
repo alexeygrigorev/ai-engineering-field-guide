@@ -1,0 +1,48 @@
+company:
+  name: HP
+  stage: null
+  focus: IT hardware and technology products
+position:
+  title: AI and Automation Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops intelligent agents and AI applications
+      with agentic workflows, prompt engineering, and RAG, and
+      evaluates AI output quality — clearly shaping LLM behavior
+      (ai-first). It combines this with RPA and automation but the
+      LLM/agent component dominates.
+  responsibilities:
+  - Develop AI applications, intelligent agents, RPA bots, and automation workflows
+  - Implement document understanding, information extraction, data validation, and
+    business rule processing
+  - Integrate solutions with APIs, enterprise applications, and databases
+  - Implement exception handling and human review steps in automation workflows
+  - Support cloud deployment, application configuration, and infrastructure troubleshooting
+  - Perform unit and integration testing, evaluate AI outputs, and resolve defects
+  - Investigate production issues and improve accuracy, performance, and reliability
+  use_cases:
+  - Document understanding and information extraction
+  - Data validation and business rule processing
+  - Business process automation via RPA bots and workflows
+  - Operational efficiency and accuracy improvements in enterprise processes
+  skills:
+    genai: [Generative AI, LLMs, Agentic Workflows, Prompt Engineering, RAG]
+    ml: []
+    web: [APIs]
+    databases: [Databases]
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [Git, CI/CD, Container Fundamentals]
+    languages: [Python, SQL]
+    domains: []
+    other: [RPA, Workflow Automation, Document Processing and Information Extraction,
+      Security and Data Privacy Practices, 'Testing, Debugging, Logging, and Monitoring']
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12217394'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:28:41.215389'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,56 @@
+company:
+  name: Fluent, Inc.
+  stage: null
+  focus: Performance advertising and monetization network
+position:
+  title: Software Engineer (AI Agents)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and ships production LLM agents with tool
+      calling, retrieval, structured outputs, and evaluation, plus
+      prompt/evaluation libraries and MCP connectors — directly
+      shaping agent behaviour and output quality.
+  responsibilities:
+  - Ship production agents and automated workflows from a prioritized backlog, owning
+    them end to end
+  - 'Build the data foundation in Databricks: Unity Catalog tables and views, Lakeflow
+    pipelines, Lakeflow Connect ingestion, and Genie spaces'
+  - 'Make agent quality measurable with Data Science: evaluation sets, accuracy and
+    drift tracking, cost and latency instrumentation, and failure alerts'
+  - Integrate Fluent's systems via APIs, webhooks, MCP servers, and orchestration
+    (Databricks Workflows, n8n, GitHub Actions)
+  - Expose platform data and actions as APIs with Core Engineering so agents and business
+    teams can use them directly
+  - 'Build reusable components: Claude skills, MCP connectors, prompt and evaluation
+    libraries, and playbooks'
+  - Handle consumer data per privacy and compliance standards and work with IT & Security
+    on credentials and access
+  - Demo weekly, document in Confluence, and share learnings in brown bags and tech
+    talks
+  use_cases:
+  - Service desk agent that closes support tickets without human touch
+  - Modeled audience delivery pipeline for the advertising network
+  - Agent auditing cross-system attribution and revenue reconciliation
+  - Plain-language business intelligence via Genie spaces over trusted lakehouse data
+  - Automated business workflows replacing brittle point-to-point integrations
+  skills:
+    genai: [LLMs, AI Agents, Function Calling, RAG, Structured Outputs, LLM Evaluation,
+      MCP, Prompt Engineering, Claude Code, GitHub Copilot]
+    ml: []
+    web: [REST APIs, Webhooks, OAuth]
+    databases: [Unity Catalog, Vector Search]
+    data: [Databricks, Spark, Delta Lake, Lakeflow Pipelines]
+    cloud: [Databricks Model Serving]
+    ops: [GitHub Actions, Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: [n8n, HubSpot, Zendesk, NetSuite, Jira]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12115582'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:27:09.156870'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

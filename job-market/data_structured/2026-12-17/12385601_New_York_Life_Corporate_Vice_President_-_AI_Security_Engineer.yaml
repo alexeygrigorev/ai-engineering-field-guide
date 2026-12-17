@@ -1,0 +1,59 @@
+company:
+  name: New York Life
+  stage: null
+  focus: Insurance and financial services
+position:
+  title: Corporate Vice President - AI Security Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is an AI security governance role: the person reviews,
+      assesses, and governs AI use cases and evaluates security
+      risks of AI tools, but does not shape model behavior through
+      prompts, retrieval design, training, or output-quality evals
+      themselves. Security and governance oversight of models is
+      ai-support unless they build the evals or guardrails, which
+      is not the deliverable here.
+  responsibilities:
+  - Oversee the end-to-end AI use case security review process including risk assessments,
+    risk tiering, architecture reviews, vendor assessments, and pre-production approvals
+  - Develop and maintain AI security architecture reference patterns, standards, and
+    secure-by-design playbooks from ideation through deployment
+  - Conduct hands-on research and experimentation with AI tools, platforms, agents,
+    MCP servers, and multi-agent workflows to identify security vulnerabilities
+  - Assess AI components within application architectures including cloud infrastructure,
+    APIs, identity systems, and enterprise data platforms
+  - Collaborate with engineering, product, risk, legal, privacy, and compliance stakeholders
+    to translate security requirements into design decisions
+  - Identify opportunities to automate security processes, strengthen AI security
+    controls, and mentor engineering teams on secure AI development practices
+  - Monitor emerging AI threats and research, translating findings into recommendations
+    for security controls and governance frameworks
+  use_cases:
+  - Secure adoption of AI across a large financial services enterprise
+  - Security review and risk tiering of AI use cases from ideation through production
+  - Security risk evaluation of AI agents, MCP servers, and multi-agent workflows
+  - Security assessment of AI coding assistants for enterprise deployment
+  - AI threat modeling and vulnerability research for emerging AI technologies
+  skills:
+    genai: [LLMs, Embeddings, RAG, MCP, AI Agents, Multi-Agent Workflows, Claude Code,
+      GitHub Copilot, Cursor]
+    ml: [Machine Learning, ML Pipelines]
+    web: []
+    databases: []
+    data: []
+    cloud: [GCP, AWS, Azure]
+    ops: [DevSecOps, CI/CD, IAM, SIEM, DLP, PKI, EDR]
+    languages: [Python]
+    domains: []
+    other: [Cybersecurity, Security Architecture, API Security, Zero Trust, SPIFFE/SPIRE,
+      OWASP Top 10 for LLMs, NIST AI Risk Management Framework, OWASP Agentic AI and
+        MCP Top 10, Secure SDLC]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12385601'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:35:28.089261'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

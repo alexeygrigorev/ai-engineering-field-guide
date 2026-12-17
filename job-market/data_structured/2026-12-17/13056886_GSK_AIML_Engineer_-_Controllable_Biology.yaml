@@ -1,0 +1,54 @@
+company:
+  name: GSK
+  stage: null
+  focus: |-
+    Global biopharmaceutical company developing medicines and
+    vaccines
+position:
+  title: AI/ML Engineer - Controllable Biology
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role designs, implements, and benchmarks ML models for
+      biological networks and sequence data (genomics,
+      transcriptomics, gene regulatory networks) with no LLM/agent
+      product component; "agentic development" refers to
+      engineering workflow, not shaping agents. This is classical
+      ML model training and evaluation, so it is ml-first.
+  responsibilities:
+  - Apply machine learning and AI methods to biological networks and sequence data
+  - Deliver full AI/ML-driven solutions from sourcing training data to model design,
+    implementation, testing, and benchmarking
+  - Work on complex biological questions with modern computational methods
+  - Collaborate with machine learning engineers and colleagues across R&D
+  - Communicate clearly with mentors and engineering leads
+  - Develop deep learning, software engineering, and code review skills
+  use_cases:
+  - Drug discovery for novel therapies
+  - Control of biological networks using ML models
+  - Analysis of genetic, functional genomic, and single-cell data
+  - Personalized medicine with fewer side effects
+  skills:
+    genai: []
+    ml: [Machine Learning, Deep Learning, PyTorch, Model Evaluation, Model Validation,
+      Predictive Modeling, Probabilistic Modeling, Classification Models]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Artificial Intelligence (AI), Test Documentation, Biological Sequence
+        Data, Gene Regulatory Networks]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13056886'
+  location: London, GBR
+  locations:
+  - London, GBR
+  - Heidelberg, DEU
+  extracted_at: '2026-12-17T17:57:23.991864'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

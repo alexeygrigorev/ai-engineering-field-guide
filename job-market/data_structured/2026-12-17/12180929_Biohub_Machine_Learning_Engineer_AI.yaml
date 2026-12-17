@@ -1,0 +1,56 @@
+company:
+  name: Biohub
+  stage: null
+  focus: Frontier AI research for biology and scientific discovery
+position:
+  title: Machine Learning Engineer, AI
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role trains, fine-tunes, and evaluates biological
+      foundation models (protein language models, ESM/ESMFold,
+      imaging models) with custom training loops, which is shaping
+      model behavior. The models targeted are classical/biological
+      ML, not LLM, agent, or text-generation systems, so the
+      classification is ml-first.
+  responsibilities:
+  - Train, fine-tune, and evaluate biological foundation models and diagnose training
+    problems
+  - Evaluate and curate training and validation datasets at petabyte scale
+  - Design libraries and abstractions for researchers and engineers to build on
+  - Optimize GPU-native data loading for large tensor workloads and resolve hardware
+    utilization bottlenecks
+  - Build and maintain reliable distributed pre- and post-training systems
+  - Support production deployment with tracking of model and dataset artifacts throughout
+    the ML lifecycle
+  - Improve model and cluster monitoring, unit and integration testing, and continuous
+    integration
+  - Deploy models and supporting infrastructure in external environments with partner
+    researchers and engineers
+  use_cases:
+  - Training and evaluating biological foundation models for scientific discovery
+  - Protein language modeling and structure prediction
+  - Imaging foundation models for large microscopy datasets
+  - Petabyte-scale curation of biological training and validation datasets
+  - Distributed pre- and post-training infrastructure for frontier science models
+  - Deployment of models and infrastructure in external research environments
+  skills:
+    genai: []
+    ml: [PyTorch, CUDA, Fine-Tuning, Model Training, Model Evaluation, Neural Networks,
+      Multi-GPU Training, Checkpointing]
+    web: []
+    databases: []
+    data: [Data Pipelines, Zarr, HDF5]
+    cloud: []
+    ops: [Distributed Systems, Docker, Kubernetes, CI/CD, Monitoring, Slurm]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12180929'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:28:06.269412'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

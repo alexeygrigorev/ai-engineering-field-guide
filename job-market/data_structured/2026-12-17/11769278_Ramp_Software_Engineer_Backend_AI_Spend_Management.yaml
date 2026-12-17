@@ -1,0 +1,54 @@
+company:
+  name: Ramp
+  stage: null
+  focus: Finance automation and corporate spend management platform
+position:
+  title: Software Engineer, Backend, AI Spend Management
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds backend services, APIs, and data pipelines
+      that ingest provider usage/billing data for an AI spend
+      management product. There is no prompt design, retrieval,
+      agent work, model training, or model output evaluation — the
+      person consumes AI provider data, never shaping model
+      behavior.
+  responsibilities:
+  - Design and build backend services and APIs for AI spend visibility, attribution,
+    insights, and controls
+  - Build and improve integrations that ingest usage and billing data from supported
+    providers
+  - Convert integration data into useful structures for external customers and internal
+    consumers
+  - Create reliable data models and processing workflows making spend information
+    accurate and traceable
+  - Own projects from technical design through launch, monitoring, and iteration
+  - Improve reliability, performance, and observability as usage and provider coverage
+    grow
+  - Partner with product, design, data, and engineering teams on customer solutions
+  - Raise the engineering bar through design reviews, code reviews, and mentorship
+  use_cases:
+  - AI spend visibility and cost attribution across providers
+  - Usage metering and billing data aggregation
+  - Spend alerts, limits, and controls for finance teams
+  - Inference accounting for AI provider consumption
+  - Subscription spend management
+  skills:
+    genai: []
+    ml: []
+    web: [APIs, Microservices]
+    databases: []
+    data: [Data Modeling, Data Pipelines]
+    cloud: []
+    ops: [Monitoring, Observability, Code Review]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11769278'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:26:08.293216'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

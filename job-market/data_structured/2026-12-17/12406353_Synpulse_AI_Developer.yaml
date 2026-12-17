@@ -1,0 +1,56 @@
+company:
+  name: Synpulse
+  stage: null
+  focus: Management consulting with AI engineering services
+position:
+  title: AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds RAG pipelines (chunking,
+      embeddings, vector stores, knowledge-graph integration) and
+      orchestrates multi-step LLM agents with LangGraph/LangChain,
+      directly shaping LLM behavior. This is clearly ai-first.
+  responsibilities:
+  - Design and build end-to-end RAG pipelines combining LLMs, vector stores, and knowledge
+    graphs from proof-of-concept to production
+  - Develop agentic AI components, orchestrating multi-step LLM agents, decision loops,
+    and task execution with LangGraph/LangChain
+  - Write clean, test-driven Python code for model serving, data pipelines, and micro-services
+  - Integrate Java legacy or latency-critical services exposed via gRPC/REST
+  - Containerize services with Docker and deploy to Kubernetes clusters, handling
+    scaling, monitoring, and resilience
+  - Set up and maintain GitLab CI/CD including automated tests, security scans, Helm
+    chart promotion, and blue-green rollouts
+  - Optimize data structures and algorithms for efficient indexing, graph traversal,
+    and low-latency retrieval
+  - Mentor junior engineers and contribute to code reviews, design docs, and knowledge
+    sharing
+  use_cases:
+  - Retrieval-augmented generation with knowledge graphs for enterprise knowledge
+    access
+  - Multi-step autonomous LLM agents for task execution and decision-making
+  - Low-latency graph traversal and retrieval services
+  - Production AI microservices integrated with legacy Java systems
+  skills:
+    genai: [LLMs, Fine-Tuning, Prompt Engineering, RAG, Embeddings, LangGraph, LangChain,
+      AI Agents]
+    ml: [Model Evaluation]
+    web: [Microservices, gRPC, REST APIs, FastAPI]
+    databases: [Vector Databases, Vector Search, Knowledge Graphs]
+    data: []
+    cloud: [GCP, AWS, Azure, IAM]
+    ops: [Docker, Kubernetes, Helm, CI/CD, GitLab CI, Monitoring, MLOps, Model Deployment,
+      Prometheus, Grafana, OpenTelemetry]
+    languages: [Python, Java]
+    domains: []
+    other: [Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12406353'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:35:05.767549'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

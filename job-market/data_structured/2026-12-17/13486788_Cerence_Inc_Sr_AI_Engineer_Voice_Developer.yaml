@@ -1,0 +1,57 @@
+company:
+  name: Cerence Inc.
+  stage: null
+  focus: AI interaction layer for vehicles and intelligent devices
+position:
+  title: Sr. AI Engineer & Voice Developer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role centers on developing and evaluating neural TTS,
+      voice cloning, and speaker adaptation models — training and
+      evaluating generative speech/audio models. Per the edge
+      cases, generative speech models (TTS, voice cloning) are ml-
+      first, not ai-first.
+  responsibilities:
+  - Develop and enhance AI-based Text-to-Speech and voice-generation systems
+  - Experiment with Generative AI for speech including neural TTS, voice cloning,
+    speaker adaptation, and multilingual voice models
+  - Develop workflows for custom voice creation covering data preparation, training,
+    fine-tuning, evaluation, and release
+  - Build and maintain Python-based tools and automation pipelines for voice development,
+    dataset processing, and quality validation
+  - Prepare and validate speech datasets including audio, transcripts, phonetic information,
+    annotations, and metadata
+  - Analyze audio quality using tools such as Praat, Audacity, spectrograms, and listening
+    evaluations
+  - Evaluate voices for naturalness, intelligibility, pronunciation, prosody, and
+    speaker similarity
+  - Compare models, architectures, datasets, and training approaches to determine
+    production-suitable solutions
+  use_cases:
+  - Text-to-speech and voice generation for in-vehicle and device interfaces
+  - Custom multilingual voice creation including voice cloning and speaker adaptation
+  - Synthetic speech data generation for model training
+  - Voice quality evaluation for naturalness, intelligibility, and pronunciation across
+    languages
+  skills:
+    genai: [Generative AI, Voice Cloning, TTS, Speech Synthesis, Speaker Modeling,
+      Speech/Audio Processing]
+    ml: [Machine Learning, Deep Learning, PyTorch, TensorFlow, Fine-Tuning, Model
+        Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux, Git, CI/CD]
+    languages: [Python]
+    domains: []
+    other: [Praat, Audacity]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13486788'
+  location: Hinjawadi, IND
+  extracted_at: '2026-12-17T17:51:22.672507'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

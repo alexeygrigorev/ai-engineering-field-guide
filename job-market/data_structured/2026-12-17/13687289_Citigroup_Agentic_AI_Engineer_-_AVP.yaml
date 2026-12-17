@@ -1,0 +1,61 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services technology
+position:
+  title: Agentic AI Engineer - AVP
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs context/prompt engineering, RAG pipelines,
+      Graph RAG, and agentic workflows with LangGraph, CrewAI, and
+      MCP — directly shaping LLM and agent behavior. This is
+      clearly ai-first per Step 2.
+  responsibilities:
+  - Build and integrate generative and agentic AI applications using pre-trained and
+    hosted foundation models, managed GenAI APIs, and open-model endpoints
+  - Design context engineering and prompt engineering workflows combining system instructions,
+    retrieved knowledge, tool definitions, and conversation memory
+  - Develop and maintain RAG systems covering chunking, embedding, hybrid search,
+    and re-ranking
+  - Build knowledge graphs and Graph RAG pipelines supporting multi-hop reasoning
+    and traceable responses
+  - Create agentic workflows and tool-using AI agents using frameworks such as Google
+    ADK, LangGraph, or CrewAI, integrating external tools via MCP
+  - Support deployment, monitoring, and maintenance of generative AI and agentic applications
+    in production
+  - Perform data preprocessing, document ingestion, and API development in collaboration
+    with data scientists and engineers, including code reviews and testing
+  use_cases:
+  - Production-ready agentic AI systems grounded in retrieved enterprise knowledge
+  - Traceable, grounded question answering over enterprise documents via RAG and Graph
+    RAG
+  - Tool-using AI agents that integrate with external tools and data sources via MCP
+  - Reliable token-efficient prompting combining retrieved knowledge, tool definitions,
+    and conversation memory
+  - AI-driven features for Citi's Controls Technology (compliance/risk controls) domain
+  skills:
+    genai: [RAG, Prompt Engineering, Context Engineering, Agentic Workflows, Graph
+        RAG, Knowledge Graphs, Google ADK, LangGraph, CrewAI, OpenAI Agents SDK, MCP,
+      Guardrails, Embeddings, LLMs, Generative AI, OpenAI API, Gemini, Anthropic API,
+      LangChain, LlamaIndex, Hybrid Search]
+    ml: []
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Git, Code Review]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13687289'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Chennai, IND
+  extracted_at: '2026-12-17T18:03:26.085958'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

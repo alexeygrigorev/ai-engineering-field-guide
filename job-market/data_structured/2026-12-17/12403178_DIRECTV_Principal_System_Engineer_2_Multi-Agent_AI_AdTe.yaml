@@ -1,0 +1,62 @@
+company:
+  name: DIRECTV
+  stage: null
+  focus: Satellite TV and advertising technology services
+position:
+  title: Principal, System Engineer 2, Multi-Agent AI, AdTech
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds production multi-agent systems,
+      orchestration patterns, context engineering, retrieval
+      pipelines, evaluation, and guardrails for LLM agents -
+      directly shaping model behaviour and agent output quality,
+      with LLM/agent components throughout.
+  responsibilities:
+  - Design and build production multi-agent systems including planners, coordinators,
+    specialist agents, reviewers, human approval points, shared state, memory, and
+    recovery paths
+  - Define orchestration patterns for agent delegation, task decomposition, consensus,
+    tool selection, and deterministic workflow control
+  - Build collaborative AI work environments where business users and agents jointly
+    investigate, plan, create, review, and execute advertising workflows
+  - Design backend services, APIs, event-driven workflows, tool registries, and enterprise
+    integrations connecting agents to advertising platforms, Snowflake, and data services
+  - Design context engineering and retrieval pipelines delivering the right information
+    to agents while controlling noise, latency, cost, and data exposure
+  - Establish evaluation strategies and observability for task success, groundedness,
+    tool correctness, safety, latency, and cost; implement guardrails for prompt injection,
+    data leakage, and runaway loops
+  - Partner with business users to encode domain knowledge and improve agent behavior
+    through feedback and evaluation
+  - Lead architecture and code reviews, mentor engineers, and drive production readiness
+    through CI/CD, release controls, and runbooks
+  use_cases:
+  - Multi-agent systems for advertising and media workflows
+  - Collaborative human-agent workspaces for campaign planning, operations, analytics,
+    and incident response
+  - Agent integration with advertising platforms, data services, and enterprise systems
+  - Context engineering for business users with role-aware memory and shared case
+    files
+  - Production evaluation, observability, and guardrails for agent systems in AdTech
+  skills:
+    genai: [Multi-Agent Systems, Agentic Workflows, RAG, Context Engineering, LLMs,
+      Function Calling, Structured Outputs, Prompt Engineering, Guardrails, LLM Evaluation,
+      MCP, LangGraph, Semantic Kernel, AWS Bedrock]
+    ml: [Generative AI]
+    web: [Microservices, APIs]
+    databases: [Snowflake, Vector Databases, Graph Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Kubernetes, CI/CD, Observability]
+    languages: [Python, TypeScript, Java, Go, C#]
+    domains: []
+    other: [Distributed Systems, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12403178'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:35:22.638134'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

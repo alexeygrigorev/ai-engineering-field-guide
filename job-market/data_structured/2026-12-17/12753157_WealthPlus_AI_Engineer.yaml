@@ -1,0 +1,52 @@
+company:
+  name: WealthPlus
+  stage: null
+  focus: |-
+    Workplace financial wellness and benefits management
+    platform
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM features including RAG, agent workflows,
+      evals, and guardrails, directly shaping model behavior and
+      output quality. LLM/agent components are central to the
+      responsibilities.
+  responsibilities:
+  - Build LLM-powered features including RAG, data extraction, and conversational
+    experiences
+  - Build agent-based workflows automating operational processes
+  - Integrate AI into the core platform via APIs and services
+  - Develop evaluations to measure accuracy and catch regressions
+  - Implement guardrails for PII, access control, and audit logging
+  - Build internal tooling and MCP integrations for engineering productivity
+  - Monitor production AI systems for quality, latency, and cost
+  - Partner with Product, Operations, and Compliance on use cases
+  use_cases:
+  - Conversational AI experiences on the benefits platform
+  - Data extraction from financial documents
+  - Automating operational processes with agent workflows
+  - Employee financial wellness and plan management
+  - Internal engineering and operational productivity tooling
+  skills:
+    genai: [LLMs, RAG, Agentic Workflows, MCP, n8n, LangGraph, Anthropic API, OpenAI
+        API, Embeddings, Guardrails, LLM Evaluation]
+    ml: []
+    web: [REST APIs, Fastify]
+    databases: [Vector Search, pgvector, PostgreSQL]
+    data: []
+    cloud: [AWS]
+    ops: [Docker]
+    languages: [TypeScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12753157'
+  location: New York, USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:55.941763'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

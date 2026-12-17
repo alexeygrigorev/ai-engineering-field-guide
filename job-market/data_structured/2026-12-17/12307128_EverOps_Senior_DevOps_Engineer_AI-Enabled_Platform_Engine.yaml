@@ -1,0 +1,66 @@
+company:
+  name: EverOps
+  stage: null
+  focus: Embedded cloud operations and platform engineering services
+position:
+  title: Senior DevOps Engineer (AI-Enabled Platform Engineering)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role's core deliverable is platform capacity and
+      operations: serving, scaling, and monitoring AI/ML workloads
+      (inference endpoints, GPU scheduling, token throughput) and
+      integrating managed AI services that other teams design. AI
+      coding assistants like Claude Code and Copilot are workflow
+      accelerators, and LLM-powered automation consumes AI APIs
+      rather than shaping model behaviour, so this does not meet
+      the Step 1 bar for shaping.
+  responsibilities:
+  - Develop and use automation tools to operate, manage, and scale production and
+    development environments
+  - Design and operate platform infrastructure supporting traditional and AI/ML workloads,
+    including model serving endpoints, inference scaling, and GPU-aware scheduling
+  - Build AI-augmented operational tooling such as agentic runbook execution, AI-assisted
+    incident triage, and intelligent alerting pipelines
+  - Integrate managed AI services (AWS Bedrock, SageMaker, or equivalent) into client
+    platform architectures, including vector store infrastructure and RAG-supporting
+    patterns
+  - Automate toil reduction using LLM-powered automation for generating IaC, synthesizing
+    operational insights, and accelerating documentation
+  - Monitor environments with observability for AI workloads (inference latency, model
+    endpoint health, token throughput) and support blue-green and progressive delivery
+    migrations
+  - Contribute to multi-tenant Kubernetes platform operations and maintenance
+  - Participate in customer and internal scrums and contribute to EverOps' AI practice,
+    client AI readiness assessments, and agentic engineering methodology
+  use_cases:
+  - Enterprise cloud platform operations with AI/ML workloads as first-class citizens
+  - Model serving and inference scaling on GPU-aware infrastructure
+  - 'AI-augmented operational tooling: agentic runbooks, AI-assisted incident triage,
+    intelligent alerting'
+  - Client AI readiness and managed AI service integration on AWS
+  - Toil reduction via LLM-powered automation of IaC, insights, and documentation
+  skills:
+    genai: [Claude Code, AI Agents, RAG, LLMs]
+    ml: []
+    web: []
+    databases: [Vector Databases, Cassandra, MongoDB, DynamoDB, MySQL, PostgreSQL]
+    data: []
+    cloud: [AWS Bedrock, SageMaker, AWS, GCP, Azure, EKS]
+    ops: [MLOps, GitHub Copilot, Model Monitoring, Observability, Monitoring, Linux,
+      Kubernetes, ArgoCD, GitOps, Terraform, Atlantis, CloudFormation, Infrastructure
+        as Code, CI/CD, Jenkins, GitHub Actions, Spinnaker, Docker, Datadog, Prometheus,
+      Grafana, ELK Stack, Ansible, HashiCorp Vault]
+    languages: [Go, Python, Ruby, Bash, TypeScript, Rust]
+    domains: []
+    other: [Splunk, Chef, Packer, Guardrails, Responsible AI, FinOps, Atmos, Argo
+        Rollouts]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12307128'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:38:14.542143'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

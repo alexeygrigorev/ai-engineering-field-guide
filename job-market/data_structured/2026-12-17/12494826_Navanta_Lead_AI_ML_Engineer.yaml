@@ -1,0 +1,60 @@
+company:
+  name: Navanta
+  stage: null
+  focus: |-
+    Technology and services partner for community financial
+    institutions
+position:
+  title: Lead AI ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns retrieval/RAG design, prompt engineering, LLM
+      guardrails, the evaluation harness, and MCP tool
+      orchestration for an LLM-based banking AI platform — clearly
+      shaping model behavior and output quality, so ai-first.
+  responsibilities:
+  - Build retrieval and verification over bank data systems with shown queries and
+    citations for every answer
+  - Stand up self-hosted open-weight model serving and embeddings inside bank environments;
+    evolve RAG to a dedicated standard
+  - Design the MCP tool layer exposing audited read-only tools (metrics, documents,
+    customer 360), growing toward read/write tools
+  - Build and maintain the evaluation harness (golden-question regression, groundedness
+    metrics, 'I don't know' behavior) as a release gate
+  - 'Implement LLM guardrails: PII redaction, prompt-injection defenses, and cost/row
+    limits aligned to regulatory expectations'
+  - Partner with data teams so the model selects governed metrics from the semantic
+    layer rather than improvising SQL
+  - Document model architecture, evaluation methodology, and guardrail controls for
+    security reviews and audit readiness
+  - Track latency, cost, and quality trade-offs across model versions and deployment
+    configurations
+  use_cases:
+  - Grounded, verifiable question answering over regulated banking data with citations
+  - Self-hosted open-weight model serving and embeddings within bank environments
+  - MCP tool layer exposing audited metrics, documents, and customer 360 data to LLMs
+  - Text-to-metrics querying via governed semantic layers rather than improvised SQL
+  - PII redaction and prompt-injection defense in a regulated financial environment
+  - Evaluation harness gating releases on accuracy and groundedness
+  skills:
+    genai: [LlamaIndex, Haystack, Embeddings, MCP, Function Calling, Text-to-SQL,
+      LLM Evaluation, Guardrails, Prompt Engineering, RAG, LLMs]
+    ml: [CUDA, Fine-Tuning]
+    web: []
+    databases: [Qdrant, pgvector]
+    data: [dbt MetricFlow]
+    cloud: [NVIDIA Enterprise]
+    ops: [vLLM, Ollama]
+    languages: [Python]
+    domains: [NLP]
+    other: [Cube, NIST CSF 2.0]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12494826'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:15.514003'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

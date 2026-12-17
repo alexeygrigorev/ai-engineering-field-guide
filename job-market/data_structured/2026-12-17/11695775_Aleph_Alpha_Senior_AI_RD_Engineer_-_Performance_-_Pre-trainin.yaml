@@ -1,0 +1,48 @@
+company:
+  name: Aleph Alpha
+  stage: null
+  focus: European foundation model pre-training and sovereign AI
+position:
+  title: Senior AI R&D Engineer - Performance - Pre-training (f/m/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role engineers training systems for foundation LLMs,
+      optimizing model internals: CUDA kernels, parallelism
+      strategies, and low-precision formats that directly
+      determine model training quality and throughput. Optimizing
+      a model's own internals is shaping, and the target is LLMs,
+      so it is ai-first.
+  responsibilities:
+  - Engineer systems to train foundation models at scale on large GPU clusters
+  - Profile training loops with PyTorch Profiler and Nsight tools to identify system-
+    and kernel-level bottlenecks
+  - Configure and tune composite parallelism strategies (TP, DP, HSDP/FSDP, EP) optimizing
+    load balance and communication-to-computation trade-offs
+  - Optimize performance from the Python layer down to the GPU kernel to maximize
+    hardware utilization and training throughput
+  - Partner with AI researchers to define hardware-efficient model architectures without
+    compromising convergence
+  use_cases: []
+  skills:
+    genai: []
+    ml: [PyTorch, CUDA, LLMs, Deep Learning, DeepSpeed, Fine-Tuning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [PyTorch Profiler, Distributed Systems, NCCL, MPI]
+    languages: [Python]
+    domains: []
+    other: [Nsight Systems, Megatron-LM, Low-Precision Training]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11695775'
+  location: Berlin, DEU
+  locations:
+  - Berlin, DEU
+  - Heidelberg, DEU
+  extracted_at: '2026-12-17T17:26:04.194734'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

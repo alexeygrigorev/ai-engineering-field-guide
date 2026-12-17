@@ -1,0 +1,62 @@
+company:
+  name: Emerson
+  stage: null
+  focus: |-
+    Automation technology and software for industrial and power
+    industries
+position:
+  title: AI Agent Project Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents and agent workflows that automate
+      control logic generation, graphics configuration, reporting,
+      and engineering workflows, translating plant behavior into
+      agent use cases - directly shaping agent behavior and
+      output. Classical ML (anomaly detection, predictive
+      maintenance) is also present, but the LLM/agent component
+      makes it ai-first.
+  responsibilities:
+  - Develop hands-on AI/ML and agent-based solutions for engineering and power plant
+    operations
+  - Build intelligent tools and AI agents that automate control logic generation,
+    graphics configuration, reporting, and engineering workflows
+  - Apply AI-based anomaly detection, diagnostics, and decision-support to real power-plant
+    operational challenges
+  - Translate plant operating behavior, control logic, alarms, and historian trends
+    into AI use cases and agent workflows
+  - Work with time-series data from DCS/SCADA and plant historians to identify abnormal
+    patterns, degradation, and performance losses
+  - Integrate AI outputs into dashboards, alerts, and engineering workflows while
+    preserving plant safety and control integrity
+  - Test, validate, and monitor AI solutions in live or near-real plant environments,
+    ensuring low false-alarm rates
+  - Troubleshoot deployed analytics/AI tools and coordinate improvements with software
+    and data teams
+  use_cases:
+  - Automating control logic generation and graphics configuration for power plants
+  - Anomaly detection and diagnostics on plant operational time-series data
+  - Predictive maintenance and performance monitoring for power plant equipment
+  - Data-driven decision support for plant engineers
+  - Automating reporting and engineering workflows via AI agents
+  - Alarm and trip analysis using historian trends
+  skills:
+    genai: [AI Agents, Agentic Workflows]
+    ml: [Anomaly Detection, Model Evaluation, Model Monitoring]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: [Azure, AWS, GCP]
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: [DCS/SCADA, Emerson Ovation, Responsible AI, Predictive Maintenance, PID
+        Control, MPC, Fuzzy Logic, Time-Series Data]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12735240'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:40:36.497896'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,49 @@
+company:
+  name: NetSpeek
+  stage: growth-stage
+  focus: Agentic control plane for enterprise physical infrastructure
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior end-to-end: designing RAG
+      pipelines, building evaluation harnesses for groundedness
+      and hallucination, and setting reasoning/action boundaries
+      for the LLM-based Lena agent. Step 2 applies: an LLM/agent
+      component is central, so ai-first.
+  responsibilities:
+  - Design and improve RAG pipelines grounding Lena's diagnostic reasoning in telemetry,
+    device state, and documentation
+  - Build evaluation harnesses measuring groundedness, hallucination, refusal calibration,
+    and action accuracy
+  - Set the boundary between Lena's probabilistic reasoning and the platform's deterministic
+    action layer
+  - Own AI cost and latency budgets per workflow
+  - Partner with backend (.NET) and platform engineers to land changes safely
+  use_cases:
+  - Grounding agent diagnostic reasoning in operational telemetry and documentation
+  - Governed AI actions across enterprise physical infrastructure endpoints
+  - Hallucination and groundedness evaluation for production agent releases
+  - Cost and latency optimization for agent workflows
+  skills:
+    genai: [RAG, AI Agents, Agentic Workflows, Structured Outputs, LLM Evaluation,
+      Embeddings]
+    ml: [Machine Learning, Model Training]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, .NET]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12433427'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:27.375106'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: dotSolved System Inc.
+  stage: null
+  focus: |-
+    AI application development and enterprise integration
+    services
+position:
+  title: AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, RAG systems, agents, and
+      guardrails, directly shaping LLM behavior, so it is ai-
+      first.
+  responsibilities:
+  - Develop Generative AI applications using OpenAI, Azure OpenAI, Anthropic Claude,
+    and Gemini
+  - Design and develop AI agents, agentic workflows, and multi-agent systems with
+    tool calling and guardrails
+  - Build RAG-based applications including document ingestion, chunking, embeddings,
+    and retrieval
+  - Develop conversational AI applications, chatbots, and virtual assistants
+  - Build Python backend services and REST APIs with FastAPI, Flask, and Django
+  - Integrate AI applications with enterprise platforms such as Salesforce, Oracle,
+    NetSuite, SAP, and Microsoft Dynamics 365
+  - Deploy AI applications on AWS, Azure, or GCP with CI/CD and Docker
+  - Implement prompt engineering strategies and model selection, evaluation, and optimization
+  use_cases:
+  - Conversational AI chatbots and virtual assistants
+  - Enterprise knowledge management with document question-answering
+  - Autonomous and semi-autonomous AI agents executing multi-step business processes
+  - AI-powered enterprise automation integrated with platforms like Salesforce, SAP,
+    and Oracle
+  - AI application backend services and API integrations
+  skills:
+    genai: [Generative AI, LLMs, Prompt Engineering, Agentic Workflows, AI Agents,
+      Function Calling, Multi-Agent Systems, Guardrails, RAG, Embeddings, Semantic
+        Search, Conversational AI, LangChain, LangGraph, OpenAI API, Azure OpenAI,
+      Anthropic API, Gemini]
+    ml: [Machine Learning, Deep Learning, NLP, Feature Engineering, Model Evaluation,
+      PyTorch, TensorFlow, Hugging Face, Fine-Tuning, Vector Databases]
+    web: [Python, FastAPI, Flask, Django, REST APIs]
+    databases: [Pinecone, FAISS, Chrom, Weaviate, SQL]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, Docker]
+    languages: []
+    domains: []
+    other: [Salesforce, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12773639'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:42:48.233066'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

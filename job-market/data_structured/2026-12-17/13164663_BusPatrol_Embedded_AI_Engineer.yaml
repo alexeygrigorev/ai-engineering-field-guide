@@ -1,0 +1,59 @@
+company:
+  name: BusPatrol
+  stage: null
+  focus: |-
+    School bus stop-arm safety cameras and automated traffic
+    enforcement
+position:
+  title: Embedded AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes model behavior directly: quantization,
+      pruning, model conversion, and hardware-aware optimization
+      of computer vision models (YOLO, CNN, OCR) for edge
+      inference. These are classical CV/DL models with no LLM or
+      agent component, so the classification is ml-first.
+  responsibilities:
+  - Develop and optimize embedded software and AI model inference pipelines for real-time
+    object detection, tracking, and classification at the edge
+  - Deploy and maintain vision-based deep learning models on resource-constrained
+    devices using AI accelerators
+  - Lead cloud-to-edge transformation of AI models, including quantization, pruning,
+    conversion, and hardware-aware optimization
+  - Collaborate with AI/ML researchers to integrate trained models into embedded applications
+    and validate edge inference accuracy
+  - Optimize performance, latency, and power efficiency in vehicle-mounted edge environments
+  - Design and implement robust, fault-tolerant inference pipelines using GStreamer,
+    OpenCV, or FFmpeg
+  - Contribute to system architecture for scalable edge AI, real-time event capture,
+    and safety-critical decision support
+  use_cases:
+  - Real-time object detection, tracking, and classification on school bus fleets
+  - Automated traffic safety enforcement via intelligent video analytics
+  - Edge-based license plate and text recognition (OCR) for enforcement evidence
+  - Student safety monitoring and stop-arm violation capture
+  - Real-time safety decisions on vehicle-mounted edge devices across public transportation
+    environments
+  skills:
+    genai: []
+    ml: [PyTorch, CNNs, Deep Learning, Quantization, Model Evaluation, Model Training,
+      Hugging Face]
+    web: [gRPC, REST APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [TensorRT, vLLM, Triton, Model Deployment, Docker, MLOps]
+    languages: [C++, Python, C]
+    domains: [Computer Vision]
+    other: [ONNX, TFLite, OpenVINO, Hailo, NVIDIA Jetson, Intel Movidius, ARM Ethos-U,
+      Google Coral, GStreamer, OpenCV, FFmpeg, YOLO, OCR, Yocto, CMake, MQTT, ZeroMQ,
+      Linux, IoT]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13164663'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:48:23.195733'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

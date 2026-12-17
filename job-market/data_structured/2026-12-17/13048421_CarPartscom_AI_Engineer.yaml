@@ -1,0 +1,53 @@
+company:
+  name: CarParts.com
+  stage: null
+  focus: Online auto parts and accessories retail
+position:
+  title: AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds end-to-end ML solutions (training,
+      evaluation, deployment) using classical ML, deep learning,
+      and NLP with no LLM/agent component mentioned. This is
+      shaping model behavior, but the model types are classical
+      ML/DL, so it is ml-first.
+  responsibilities:
+  - Design, develop, and deploy machine learning solutions end-to-end, from data ingestion
+    to training, evaluation, and production deployment
+  - Apply advanced ML techniques including NLP, predictive modeling, and deep learning
+  - Develop custom algorithms and conduct statistical analysis, experimental design,
+    and data mining
+  - Build and maintain scalable ML pipelines and APIs, including real-time and batch
+    inference pipelines
+  - Deploy and monitor models on cloud platforms and create dashboards to track model
+    performance
+  - Collaborate with cross-functional stakeholders to identify AI/ML opportunities
+    and present insights to technical and non-technical audiences
+  - Ensure robustness, efficiency, and reliability of production ML systems
+  use_cases:
+  - Predictive modeling for e-commerce auto parts business
+  - NLP applications for business problems
+  - Data mining and statistical analysis to drive business value
+  - Real-time and batch model inference in production
+  - Custom algorithms for complex business problems
+  skills:
+    genai: []
+    ml: [Machine Learning, scikit-learn, PyTorch, TensorFlow, Deep Learning, Predictive
+        Modeling, Pandas, NumPy, Model Training, Model Evaluation]
+    web: []
+    databases: [NoSQL]
+    data: [Spark, Pandas, NumPy]
+    cloud: [AWS, GCP, Azure]
+    ops: []
+    languages: [Python, SQL]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13048421'
+  location: Long Beach, USA
+  extracted_at: '2026-12-17T17:46:22.593275'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

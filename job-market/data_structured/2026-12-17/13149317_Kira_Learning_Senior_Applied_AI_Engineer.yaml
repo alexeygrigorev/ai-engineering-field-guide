@@ -1,0 +1,56 @@
+company:
+  name: Kira Learning
+  stage: Backed by New Enterprise Associates, AI Fund, and Primavera
+  focus: AI-powered education platform for personalized learning
+position:
+  title: Senior Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, context, evals, tool-calling
+      agents, and guardrails for LLM-based education products
+      (lesson generation, AI tutor, grading), so the person shapes
+      model behavior. LLM/agent components are central, making it
+      ai-first.
+  responsibilities:
+  - Own AI systems for lesson generation, AI tutor, and AI-assisted grading from prompt
+    and model design through production quality
+  - Design rigorous evals measuring student learning outcomes and catching regressions
+  - Build tool-calling agents, structured outputs, and streaming backends using LangSmith
+    for tracing and evals
+  - Own latency, cost, observability, and safety including K-12 guardrails and FERPA/COPPA-compliant
+    student data handling
+  - Build data pipelines and feedback loops for future post-training work
+  - Gather feedback from teachers and customer-facing teammates to improve systems
+  - Lead AI projects end to end with design docs aligning engineering, product, and
+    research
+  - Raise the AI engineering bar via design reviews, code reviews, and mentorship
+  use_cases:
+  - Automated lesson generation for K-12 education
+  - AI tutoring personalized to each student
+  - AI-assisted grading and feedback
+  - Personalized learning activity selection
+  - Student learning data platform for schools and governments
+  skills:
+    genai: [Prompt Engineering, AI Agents, Structured Outputs, LangChain, LLM Evaluation,
+      OpenAI API, Anthropic API, Gemini, Guardrails, Fine-Tuning]
+    ml: [Machine Learning, Reinforcement Learning]
+    web: [FastAPI, React, Spring Boot]
+    databases: [Vector Databases]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [LangSmith, Observability]
+    languages: [Python, Kotlin, TypeScript]
+    domains: []
+    other: [A/B Testing, FERPA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13149317'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:48:35.653639'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Kaltura
+  stage: null
+  focus: |-
+    Video experience platform for enterprise, education and
+    media
+position:
+  title: AI Professional Services Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds stateful agent workflows, tool/function
+      calling, RAG pipelines, structured outputs, and automated
+      evaluation suites for LLM agents—directly shaping model
+      behavior. It is a forward-deployed engineer role with
+      customer-facing technical ownership.
+  responsibilities:
+  - Own technical delivery for priority enterprise customers from discovery and prototyping
+    through stable production
+  - Build production skills and AI agents delivering operational value to customers
+  - Build automated evaluation suites with ground-truth scenarios, golden datasets,
+    and regression suites
+  - Implement observability and continuous tuning for agent systems
+  - Conduct architecture reviews and design agentic systems
+  - Extract technical requirements from complex enterprise environments and rapidly
+    design working systems
+  - Author or consume MCP servers and clients for agent tool interoperability
+  use_cases:
+  - Customer-specific AI agent capabilities embedded with enterprise customers
+  - Automated evaluation of semantic correctness and tool-call fidelity of agents
+  - Production RAG search over customer content
+  - Agent tool interoperability via MCP
+  - Speech pipelines with ASR vocabulary biasing and TTS pronunciation tuning
+  skills:
+    genai: [AI Agents, Agentic Workflows, Function Calling, Structured Outputs, RAG,
+      Semantic Search, MCP, LLMs]
+    ml: [ASR]
+    web: [Microservices]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: [Python, TypeScript, Node.js, Go]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13135815'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:49:43.945071'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

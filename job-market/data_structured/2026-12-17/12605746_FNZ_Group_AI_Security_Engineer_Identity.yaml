@@ -1,0 +1,61 @@
+company:
+  name: FNZ Group
+  stage: null
+  focus: |-
+    Global end-to-end wealth management platform for financial
+    institutions
+position:
+  title: AI Security Engineer – Identity
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role engineers identity, secrets, and access-management
+      controls for AI agents and workloads, but does not shape
+      model behaviour — no prompt design, retrieval, agent flow
+      logic, or model training/evaluation. AI components are
+      consumed infrastructure secured by this role.
+  responsibilities:
+  - Design and engineer identity security patterns for AI agents, agentic applications,
+    and AI services
+  - Develop controls covering the full identity lifecycle for humans, applications,
+    and autonomous AI agents
+  - Build engineering patterns supporting least privilege, zero trust, and Just-in-Time
+    access
+  - Work with cloud and AI engineering teams on patterns for AI workloads, secrets,
+    and machine identities
+  - Replace static credentials with managed identities and workload identity federation
+  - Automate identity and secrets controls and privileged access (JIT, revocable agent
+    permissions)
+  - Design logging and detection for identity and secrets controls
+  use_cases:
+  - Identity and access management for humans, applications, and autonomous AI agents
+  - Least-privilege, zero-trust access control for AI workloads and agentic applications
+  - Secrets management and credential hygiene in cloud and AI environments
+  - Just-in-time privileged access with auditable, revocable agent permissions
+  - Detection and monitoring of identity and secrets misuse
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: [OAuth 2.0, OIDC, SAML, SSO, MFA, APIs]
+    databases: []
+    data: []
+    cloud: [Microsoft Entra ID, Azure, Azure AI Foundry, Copilot Studio, Azure Policy,
+      Microsoft Graph, Microsoft 365, Managed Identities, Service Principals, Azure
+        Key Vault]
+    ops: [Terraform, Azure DevOps, GitHub Actions]
+    languages: [Python, PowerShell]
+    domains: []
+    other: [Infisical, Idera, Keycloak, RBAC, Conditional Access, Entra Agent ID,
+      Entra PIM, CyberArk, Delinea, Workload Identity Federation, Passwordless Authentication,
+      Secrets Management]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12605746'
+  location: London, GBR
+  locations:
+  - London, GBR
+  - Edinburgh, GBR
+  extracted_at: '2026-12-17T17:37:33.553765'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

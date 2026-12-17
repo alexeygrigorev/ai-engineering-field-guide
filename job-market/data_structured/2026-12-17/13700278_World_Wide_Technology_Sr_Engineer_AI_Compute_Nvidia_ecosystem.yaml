@@ -1,0 +1,63 @@
+company:
+  name: World Wide Technology
+  stage: null
+  focus: |-
+    Global systems integrator delivering AI, cloud and
+    infrastructure solutions
+position:
+  title: Sr. Engineer – AI Compute (Nvidia ecosystem)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds, provisions, and validates GPU
+      infrastructure (racking, imaging, drivers, fabric
+      configuration, benchmark validation) but never shapes model
+      behavior — no prompts, retrieval, agents, training, or
+      evals. Hosting/serving models others build is explicitly ai-
+      support.
+  responsibilities:
+  - Verify GPU platforms are racked, cabled, and powered to rack elevations across
+    NVIDIA DGX, HGX, MGX, and NVL72 systems
+  - Establish firmware and BMC baselines across the fleet using Redfish and NVIDIA
+    Base Command Manager or vendor tooling
+  - Image nodes with BCM or client provisioning stacks and install the NVIDIA software
+    stack (drivers, CUDA, NCCL, OFED, Fabric Manager)
+  - Configure host networking for InfiniBand or RoCEv2 fabrics and integrate parallel
+    storage and identity per design
+  - Apply kernel and OS tuning captured as Ansible for reproducible node builds
+  - Run node-level and cluster-level validation (DCGM, nvbandwidth, HPL, NCCL tests,
+    GPUDirect RDMA) and troubleshoot gaps against baselines
+  - Deploy scheduler and platform layer (Slurm or Kubernetes with NVIDIA GPU Operator
+    and Run:ai) and stand up monitoring
+  - Deliver as-builts, acceptance evidence packs, and day-2 handoff documentation
+    to clients and managed services
+  use_cases:
+  - Purpose-built high-scale AI factories / GPU cluster buildouts for enterprises
+    and NVIDIA Cloud Partners
+  - Rack-scale GPU cluster provisioning, bring-up, and validation
+  - Cluster acceptance testing and benchmark validation (NCCL, HPL, DCGM)
+  - Scheduler and platform stand-up for AI compute fleets
+  - Day-2 operations handoff to client teams and managed services
+  skills:
+    genai: []
+    ml: [CUDA]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux, Ansible, Kubernetes, Docker, Prometheus, Grafana]
+    languages: [Python]
+    domains: []
+    other: [PXE, MAAS, Foreman, InfiniBand, RoCEv2, GPUDirect RDMA, NVIDIA DCGM, NVIDIA
+        Base Command Manager, NVIDIA Mission Control, Slurm, NVIDIA GPU Operator,
+      'NVIDIA Run:ai', NCCL, HPL, nvbandwidth, Redfish, Lustre, GPFS, WEKA, VAST,
+      DDN, OFED, Fabric Manager, Ubuntu, RHEL]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13700278'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T18:03:45.103822'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

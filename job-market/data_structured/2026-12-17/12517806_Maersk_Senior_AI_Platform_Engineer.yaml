@@ -1,0 +1,54 @@
+company:
+  name: Maersk
+  stage: null
+  focus: Global container shipping and integrated logistics
+position:
+  title: Senior AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly builds LLM applications using RAG,
+      prompt engineering, and AI agents, which is directly shaping
+      model behavior and output quality. Although it has heavy
+      platform/MLOps responsibilities, the specialized GenAI/LLM
+      work plus multi-agent orchestration makes it ai-first.
+  responsibilities:
+  - Design and implement scalable machine learning solutions and data systems with
+    end-to-end workflows and large-scale analytics
+  - Build AI platform capabilities including model serving, inference orchestration,
+    and governance frameworks
+  - Implement feature engineering, ML pipelines, and deploy models to production
+  - Automate the end-to-end AI model lifecycle including deployment, monitoring, governance,
+    and optimization
+  - Operate secure, scalable cloud-native platforms on AWS with Kubernetes, Terraform,
+    and CI/CD
+  - Mentor team members through code reviews, pairing, and knowledge-sharing sessions
+  - Communicate infrastructure and deployment decisions to technical and non-technical
+    stakeholders
+  - Drive cross-team initiatives to optimize workflows and share best practices
+  use_cases:
+  - Enterprise AI/ML platform enabling internal teams to build, deploy, and operate
+    AI solutions
+  - Generative AI and LLM applications including RAG and agentic AI
+  - Predictive analytics and automation across logistics and supply chain operations
+  - Self-service model lifecycle management with MLOps, serving, and governance
+  skills:
+    genai: [Generative AI, LLMs, RAG, Prompt Engineering, AI Agents, Agentic Workflows]
+    ml: [Machine Learning, Feature Engineering, Model Training]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS, EKS, AWS Lambda, AWS Bedrock, API Gateway, AWS S3, IAM]
+    ops: [MLOps, Model Deployment, CI/CD, DevSecOps, Kubernetes, Docker, Terraform,
+      Infrastructure as Code, Monitoring, Observability, CloudWatch]
+    languages: [Python, Java, SQL]
+    domains: []
+    other: [Distributed Systems, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12517806'
+  location: Yelahanka, IND
+  extracted_at: '2026-12-17T17:38:33.965918'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

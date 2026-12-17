@@ -1,0 +1,56 @@
+company:
+  name: Suki
+  stage: Backed by Venrock, First Round Capital and others; raised more than $250M
+  focus: AI voice assistant for healthcare clinical documentation
+position:
+  title: Senior Site Reliability Engineer - AI Infrastructure & Cloud Platform
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role operates and scales LLM/model-serving
+      infrastructure (gateway routing, rate limiting, GPU pools,
+      GKE) rather than shaping model behavior or output quality.
+      AI coding assistants are used as a tool, not as the product.
+      Per the edge case rules, serving and hosting models someone
+      else builds is ai-support.
+  responsibilities:
+  - Architect and operate a centralized LLM Gateway with unified routing, fallback
+    handling, rate limiting, quota management, and latency optimization across model
+    providers
+  - Automate onboarding pipelines for new models and rapid version migrations
+  - Design, scale, and maintain fault-tolerant multi-region GKE clusters with strict
+    SLA/SLO adherence
+  - Optimize workload scheduling, networking, GPU node pools, and autoscaling across
+    regions
+  - Maintain modular infrastructure-as-code with Terraform and Terragrunt
+  - Build zero-touch CI/CD and GitOps workflows for automated infrastructure and model
+    configuration rollouts
+  - Build internal tooling and automation in Python or Go and embed AI-assisted engineering
+    into daily workflows
+  - Lead incident response, root cause analyses, and maintain SLIs/SLOs with observability
+    tooling; mentor other SREs
+  use_cases:
+  - Ambient clinical documentation for healthcare clinicians
+  - Distributed ASR inference orchestration
+  - LLM serving infrastructure with routing, fallback, and quota management
+  - Multi-region cloud platform for healthcare voice AI products
+  skills:
+    genai: [Gemini, OpenAI API, LiteLLM, Prompt Engineering, OpenAI, Baseten]
+    ml: [Quantization]
+    web: [FastAPI]
+    databases: []
+    data: []
+    cloud: [GCP, Cloud Build, IAM, KMS, Vertex AI]
+    ops: [Kubernetes, Terraform, Terragrunt, CI/CD, GitOps, GitHub Actions, ArgoCD,
+      OpenTelemetry, SRE, vLLM, Docker, NVIDIA Triton, GPU, Monitoring, DevOps]
+    languages: [Python, Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12422546'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:35:35.420323'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,52 @@
+company:
+  name: Raydar
+  stage: null
+  focus: Financial services technology company
+position:
+  title: Software Engineer, Applied AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds autonomous agents, orchestration layers
+      connecting LLMs, tools and retrieval, plus evaluation
+      infrastructure for model output quality - directly shaping
+      LLM behavior and agent flows. Therefore ai-first.
+  responsibilities:
+  - Build autonomous software agents handling multi-step tasks using planning, code
+    execution, search and retrieval
+  - Develop background agents that triage communications, process meetings and draft
+    messages for users
+  - Create the orchestration layer connecting language models, context, tools, retrieval
+    and business logic
+  - Design interactive interfaces where users and agents collaborate in real time
+  - Build evaluation infrastructure measuring factual accuracy and judgment-based
+    quality
+  - Design memory and context systems that model individual users over time
+  - Account for auditability, compliance and fast-changing datasets in system design
+  use_cases:
+  - Autonomous agents performing multi-step tasks with planning, code execution, and
+    retrieval
+  - Background agents triaging communications, processing meetings, and drafting messages
+  - Human-agent collaboration through real-time interactive interfaces
+  - Personalized memory and context systems tracking individual users over time
+  - Quality measurement and evaluation of agent output accuracy
+  skills:
+    genai: [AI Agents, RAG, Function Calling, Prompt Engineering, LLMs, LLM Evaluation,
+      Agentic Workflows]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Data Modeling, System Design]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12823492'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:43:21.787299'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

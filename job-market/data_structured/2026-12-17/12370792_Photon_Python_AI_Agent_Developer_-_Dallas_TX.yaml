@@ -1,0 +1,54 @@
+company:
+  name: Photon
+  stage: null
+  focus: Digital technology consulting firm
+position:
+  title: Python AI Agent Developer - Dallas, TX
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core deliverable is Python framework/SDK architecture;
+      Agentic AI (LangChain, LlamaIndex, Google ADK) is explicitly
+      "nice to have" and integration happens by collaborating with
+      AI engineers, not by shaping model behavior directly. Per
+      the edge-case rules, AI named as a nice-to-have makes this
+      ai-support.
+  responsibilities:
+  - Design, develop, and maintain Python frameworks providing reusable components
+    and structure for applications
+  - Architect modular, scalable, extensible frameworks for APIs, data processing,
+    or AI integrations
+  - Develop APIs and SDKs for framework adoption across teams
+  - Collaborate with AI engineers to integrate Agentic AI systems (AI agents, LLM
+    orchestration frameworks)
+  - Ensure security, reliability, and observability of framework components
+  - Write unit/integration tests and maintain CI/CD pipelines
+  - Document frameworks, APIs, and libraries for developer adoption
+  - Participate in code reviews, mentor junior developers, and contribute to technical
+    design discussions
+  use_cases:
+  - Python frameworks powering AI-driven agents that perform complex workflows securely
+    and efficiently
+  - Reusable framework components and SDKs adopted across engineering teams
+  - API and data processing infrastructure supporting AI integrations
+  skills:
+    genai: [Agentic AI, LangChain, LlamaIndex, Google ADK, AutoGen, Fine-Tuning, Prompt
+        Engineering, Guardrails]
+    ml: []
+    web: [FastAPI, Flask, Django, REST APIs, GraphQL, APIs, OAuth, JSON]
+    databases: [Redis]
+    data: [Kafka, Event-Driven Architecture]
+    cloud: [GCP, Azure, AWS, IAM]
+    ops: [CI/CD, Prometheus, OpenTelemetry]
+    languages: [Python, asyncio, SQL, PyTest]
+    domains: []
+    other: [Design Patterns, Dependency Injection]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12370792'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:40:12.447534'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,45 @@
+company:
+  name: Refine.ink
+  stage: Seed stage, fewer than 10 people, $5–10M raised
+  focus: AI review infrastructure that verifies high-stakes documents
+position:
+  title: AI Engineer (LLM systems)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and improves LLM systems (Refine 5) that
+      coordinate many frontier model calls to beat them at review
+      tasks, directly shaping model behavior through system/prompt
+      design. This is squarely ai-first.
+  responsibilities:
+  - Design and improve AI systems that beat frontier models at specific tasks such
+    as document review
+  - Coordinate many LLM calls within a system to maximize frontier model performance
+  - Prototype and test experimental approaches for working with LLMs
+  - Tune review systems on documents seeded with errors frontier models miss
+  - Build pipelines, harnesses, or domain-specific tools with LLMs
+  use_cases:
+  - AI review of high-stakes documents checking maths, data, logic and argument
+  - Verification infrastructure for economics papers and academic research
+  - Review used by central banks, hedge funds, litigation consultancies, and public
+    tender bidders
+  skills:
+    genai: [LLMs, MCP, Function Calling, OpenAI API]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12334030'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:30.788776'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

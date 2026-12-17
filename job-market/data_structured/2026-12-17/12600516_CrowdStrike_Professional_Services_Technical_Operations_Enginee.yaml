@@ -1,0 +1,52 @@
+company:
+  name: CrowdStrike
+  stage: null
+  focus: AI-native cybersecurity platform and services
+position:
+  title: Professional Services Technical Operations Engineer- Agentic AI (Remote)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and operates agentic AI systems
+      (multi-agent architecture, agent lifecycle, tool use,
+      orchestration, agent performance benchmarks), directly
+      shaping LLM/agent behavior. LLM and agent components are
+      central, so ai-first.
+  responsibilities:
+  - 'Lead agentic AI systems end-to-end: design, security hardening, phased deployment,
+    and ongoing maintenance'
+  - Translate stakeholder requirements into technical solutions for technical and
+    non-technical audiences
+  - Architect multi-agent systems with interoperability, security, scalability, and
+    cost constraints
+  - Define benchmarks for agent performance, accuracy, cost, and reliability
+  - Deliver within the approved service portfolio, navigating approval gates and existing
+    infrastructure
+  - Advise leadership on AI strategy and mentor team members
+  - Own production incident response, runbook maintenance, and 24/7 on-call rotation
+  use_cases:
+  - Agentic AI systems amplifying consulting and internal operations teams
+  - Production AI tooling delivered via Slack for professional services workflows
+  - Multi-agent orchestration for internal automation and knowledge sharing
+  - Automated incident response and operational support tooling
+  skills:
+    genai: [AI Agents, Multi-Agent Systems, Agentic Workflows, LLMs, CrewAI, LangGraph,
+      Google ADK, Function Calling]
+    ml: []
+    web: [REST APIs, Slack Bots, React]
+    databases: [DynamoDB]
+    data: [Data Pipelines]
+    cloud: [AWS, AWS S3, IAM]
+    ops: [CI/CD]
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12600516'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:17.272848'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

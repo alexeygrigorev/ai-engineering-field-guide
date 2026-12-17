@@ -1,0 +1,68 @@
+company:
+  name: AT&T
+  stage: null
+  focus: Telecommunications and network services
+position:
+  title: Sr Specialist Software Engineering (AI Forward Deployed Engineer)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds Generative AI, RAG, and Agentic
+      AI applications directly - prompt/context engineering,
+      retrieval pipeline design, agent orchestration, MCP servers,
+      evals, and guardrails. This is an LLM-focused Forward
+      Deployed Engineer role, so it is ai-first.
+  responsibilities:
+  - Work with business and technical stakeholders to identify high-value AI use cases
+    and turn ambiguous requirements into production solutions
+  - Design and build Generative AI, RAG, Advanced RAG, and Agentic AI applications
+  - Engineer retrieval pipelines including ingestion, parsing, chunking, embeddings,
+    hybrid retrieval, reranking, grounding, and response generation
+  - Build single-agent and multi-agent systems with planning, tool calling, workflow
+    orchestration, memory, and human-in-the-loop approvals
+  - Develop and integrate MCP servers and clients to connect AI agents with enterprise
+    tools, APIs, and data sources
+  - Develop AI-enabled backend services and microservices using Python, FastAPI, Flask,
+    and REST APIs
+  - Build automated evaluation pipelines and implement LLMOps/GenAIOps practices for
+    versioning, monitoring, and deployment
+  - Implement AI security guardrails against prompt injection, jailbreaks, and excessive
+    agency
+  use_cases:
+  - Enterprise RAG and grounded question answering over document repositories
+  - Agentic AI workflows connecting to enterprise tools, APIs, and data sources via
+    MCP
+  - AI-enabled backend services and microservices for business applications
+  - Automated evaluation and monitoring of retrieval quality, faithfulness, and hallucination
+  - AI security and guardrails for prompt injection and excessive agency
+  - AI applied to cybersecurity, DevSecOps, and security automation use cases
+  skills:
+    genai: [Generative AI, RAG, AI Agents, Multi-Agent Systems, Agentic Workflows,
+      MCP, Function Calling, Prompt Engineering, Context Engineering, Structured Outputs,
+      LLMs, Azure OpenAI, OpenAI API, Embeddings, Semantic Search, Semantic Kernel,
+      LangChain, LangGraph, AutoGen, LLM Evaluation, Fine-Tuning, Guardrails, Graph
+        RAG, Model Routing]
+    ml: [OCR, Pytest, Distillation]
+    web: [FastAPI, Flask, REST APIs, Microservices, JSON, OAuth, Playwright]
+    databases: [Azure AI Search, PostgreSQL, pgvector, Redis, Pinecone, Qdrant, Weaviate,
+      Vector Search, Cosmos DB, Knowledge Graphs, Graph Databases]
+    data: []
+    cloud: [Azure, Azure AI Foundry, Azure ML]
+    ops: [LLMOps, MLOps, Docker, Kubernetes, CI/CD, GitHub Actions, Azure DevOps,
+      Git, GitHub, Code Review, MLflow, OpenTelemetry, LangSmith, Terraform, Observability]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI, GitHub Copilot, OWASP Top 10 for LLM Applications]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12159097'
+  location: Hyderabad, IND
+  locations:
+  - Hyderabad, IND
+  - Bengaluru, IND
+  - CHN
+  remote: true
+  extracted_at: '2026-12-17T17:28:31.413021'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

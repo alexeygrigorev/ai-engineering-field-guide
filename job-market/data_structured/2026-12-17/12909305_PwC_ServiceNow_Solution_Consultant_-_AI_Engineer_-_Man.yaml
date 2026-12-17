@@ -1,0 +1,53 @@
+company:
+  name: PwC
+  stage: null
+  focus: Professional services and advisory firm
+position:
+  title: ServiceNow Solution Consultant - AI Engineer - Manager
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      ai-support: the role designs ServiceNow solutions with "AI-
+      enabled workflows" but never shapes model behaviour itself
+      (no prompts, RAG, agents, training, or evals). AI is a
+      platform capability being configured and adopted, not a
+      model being shaped.
+  responsibilities:
+  - Lead client discovery to translate governance, risk, and compliance needs into
+    ServiceNow solution requirements
+  - Design ServiceNow application architectures and AI-enabled workflows aligned with
+    enterprise systems and application security
+  - Manage Agile delivery of ServiceNow configurations and integrations including
+    change control, testing, release planning, and budgets
+  - Configure ServiceNow Customer Service Management, HR service delivery, and ticketing
+    workflows
+  - Develop ServiceNow risk, compliance, controls tracking, and reporting capabilities
+  - Guide IT change management, user training, and adoption of AI-human collaboration
+    solutions
+  - Coach consultants, assign tasks, and support inclusive team communication
+  - Build client relationships and coordinate post-implementation support
+  use_cases:
+  - Governance, risk, and compliance workflow automation on ServiceNow
+  - IT change and controls management
+  - Customer service and ticketing workflow improvement
+  - HR service delivery workflows
+  - Human-AI collaboration in client operations
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [ServiceNow, Agile, Application Security, Change Management]
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '12909305'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:46:43.405065'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

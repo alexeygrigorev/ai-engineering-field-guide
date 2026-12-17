@@ -1,0 +1,49 @@
+company:
+  name: SpaceX
+  stage: null
+  focus: Space exploration and national security technology
+position:
+  title: AI Security Software Engineer (Starshield)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, prompts, and secures agents that
+      perform long-running autonomous tasks for network defense,
+      directly shaping agent behaviour and AI system quality.
+      Agents are LLM-driven, so it is ai-first despite the
+      security focus.
+  responsibilities:
+  - Design and build security-critical agents for Starshield that automate network
+    and systems defense
+  - Leverage AI to discover and fix security issues in Starshield infrastructure and
+    systems
+  - Guide and test AI integrations into new and existing Starshield systems
+  - Identify program areas where security improvements can be gained via automation
+    and AI
+  - Maintain existing production systems and improve security posture via direct implementation
+    and recommendations to other teams
+  use_cases:
+  - Automated network and systems defense for national security
+  - AI-powered discovery and remediation of security vulnerabilities
+  - Real-time threat detection, investigation, and response
+  - Securing AI agents themselves against malicious inputs
+  - Security automation across Starshield infrastructure
+  skills:
+    genai: [AI Agents, Prompt Engineering]
+    ml: [Machine Learning]
+    web: [Microservices]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, CI/CD, Monitoring]
+    languages: [Python, C++, Go]
+    domains: []
+    other: [Network Security, Cryptography, Operating System Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12368674'
+  location: Hawthorne, USA
+  extracted_at: '2026-12-17T17:34:00.646873'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

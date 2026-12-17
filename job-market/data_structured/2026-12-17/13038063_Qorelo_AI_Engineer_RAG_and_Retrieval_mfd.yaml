@@ -1,0 +1,49 @@
+company:
+  name: Qorelo
+  stage: Raised $3.5M from HPI Ventures and other backers
+  focus: AI platform for SAP S/4HANA transformation analysis
+position:
+  title: AI Engineer – RAG and Retrieval (m/f/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and tunes RAG pipelines (chunking,
+      embeddings, reranking, query rewriting), does prompting,
+      structured outputs, tool use, model selection, and builds
+      evals for LLM outputs. This is squarely shaping LLM
+      behavior, so ai-first.
+  responsibilities:
+  - 'Design, build and tune retrieval pipelines: chunking, embeddings, hybrid search,
+    reranking, and query rewriting on PostgreSQL with pgvector'
+  - 'Work with frontier and self-hosted models: prompting, structured outputs, tool
+    use, context management and model selection'
+  - Build evaluation sets and automated evals to measure whether changes improve answers
+  - Ground generated content in its sources so every answer is traceable to evidence
+  - Balance quality, latency and cost across model providers
+  - Ship production code in Python and TypeScript together with product engineers
+  use_cases:
+  - Answering questions over large messy enterprise sources (SAP system data, process
+    models, project documents, meeting transcripts)
+  - Generating fit-to-standard analysis and deliverables for SAP S/4HANA transformation
+  - Making legacy SAP landscapes transparent through grounded, traceable answers
+  skills:
+    genai: [RAG, Embeddings, Prompt Engineering, Structured Outputs, Function Calling,
+      Context Engineering, LLMs, Agentic Workflows, Fine-Tuning, Reranking, LLM Evaluation,
+      OpenAI API]
+    ml: []
+    web: []
+    databases: [PostgreSQL, pgvector]
+    data: []
+    cloud: [AWS, ECS]
+    ops: [GitHub Actions]
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13038063'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:46:12.138839'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

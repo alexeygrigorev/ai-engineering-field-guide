@@ -1,0 +1,49 @@
+company:
+  name: Raydar
+  stage: Series D
+  focus: AI inference platform for open models
+position:
+  title: AI Field Engineer - Enterprise
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role runs evaluations, selects models, and advises on
+      fine-tuning strategies (SFT, DPO, RFT) for customers' GenAI
+      systems, which directly shapes model behaviour and output
+      quality. All targets are LLMs served on an inference
+      platform, so it is ai-first. It is also customer-facing
+      forward-deployment work, which supports rather than changes
+      the classification.
+  responsibilities:
+  - Lead technical discovery calls and scope proofs of concept for enterprise customers
+  - Run load tests and evaluations to choose model architecture and deployment configurations
+  - Build end-to-end POCs and production integrations hands-on inside customer environments
+  - Guide customers on model selection and fine-tuning strategy (SFT, DPO, RFT)
+  - Manage multi-stakeholder enterprise relationships and drive deals forward
+  - Feed recurring customer pain points back into the product roadmap
+  use_cases:
+  - Production deployment of GenAI workloads on open models
+  - Model selection and evaluation for enterprise AI systems
+  - Fine-tuning open models (SFT, DPO, RFT) for customer use cases
+  - Load testing and capacity planning for LLM inference
+  - End-to-end POC and production integration inside customer infrastructure
+  skills:
+    genai: [LLMs, Generative AI]
+    ml: [Fine-Tuning]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [vLLM, TensorRT, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12673419'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:14.942810'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

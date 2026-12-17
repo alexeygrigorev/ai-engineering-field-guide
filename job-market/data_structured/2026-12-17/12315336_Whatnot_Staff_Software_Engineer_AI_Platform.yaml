@@ -1,0 +1,52 @@
+company:
+  name: Whatnot
+  stage: null
+  focus: |-
+    Live shopping marketplace for buying and selling
+    collectibles
+position:
+  title: Staff Software Engineer, AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/RAG systems, MCP servers, LLM
+      evaluation frameworks, and human-in-the-loop feedback
+      pipelines that shape LLM behaviour, making it ai-first. It's
+      a platform/infrastructure role, but the deliverables
+      directly determine model grounding and output quality.
+  responsibilities:
+  - Own the infrastructure powering LLMs across critical business surfaces including
+    growth, recommendations, trust and safety, fraud, and seller tooling
+  - Build backbone infrastructure and tooling for live content understanding at scale
+  - Create robust LLM evaluation frameworks to measure model performance, guide iteration,
+    and prevent regressions via CI/CD
+  - Deploy RAG systems and MCP servers to ground LLM responses in business context
+    while enforcing PII controls
+  - Design efficient human-in-the-loop feedback pipelines to inform scalable LLM evaluation
+  - Bridge research and production, transforming experimental ideas into scalable
+    solutions
+  use_cases:
+  - Grounding LLM responses in business context via RAG for growth, recommendations,
+    trust and safety, fraud, and seller tooling
+  - Live content understanding for a live shopping marketplace
+  - Scalable LLM evaluation and regression prevention in production
+  - Human-in-the-loop feedback to improve LLM quality with PII controls
+  skills:
+    genai: [RAG, MCP, LLMs, AI Agents, LLM Evaluation, Function Calling]
+    ml: []
+    web: []
+    databases: [PostgreSQL, DynamoDB, Elasticsearch, Redis]
+    data: [Kafka, Flink]
+    cloud: [AWS S3, ECS, EKS]
+    ops: [Datadog, Grafana, CI/CD]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12315336'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:32:53.026689'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

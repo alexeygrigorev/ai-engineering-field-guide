@@ -1,0 +1,53 @@
+company:
+  name: Reelo Technologies Private Limited
+  stage: null
+  focus: Customer data and marketing platform for F&B and retail
+position:
+  title: AI Full Stack Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-powered features with agentic flows,
+      tool use, structured outputs, agent orchestration
+      (LangGraph/LangChain), memory design, and evals/guardrails -
+      clearly shaping LLM behavior. Classic full-stack/data work
+      surrounds it but LLM shaping is core, so ai-first.
+  responsibilities:
+  - Build LLM-powered features with agentic flows, tool use, structured outputs, and
+    streaming, grounded in merchant data
+  - Design agent orchestration including state, retries, and tool routing
+  - Build long-term memory so the assistant remembers merchant context across sessions
+  - Set up evaluation, guardrails, and monitoring for AI features
+  - Design data pipelines turning orders, customers, and campaign events into insights
+    and recommendations
+  - Model data and write optimized queries in ClickHouse
+  - Build services and background jobs on AWS that scale reliably and control costs
+  - Build frontend and APIs for chat-based AI experiences, dashboards, and campaign
+    flows in React
+  use_cases:
+  - AI assistant for F&B and retail merchants grounded in real merchant data
+  - Long-term memory of merchant context across sessions
+  - Customer insights and recommendations from orders, customers, and campaign events
+  - Chat-based AI experiences, dashboards, and campaign flows
+  - Automated smart customer engagement for restaurants and retail brands
+  skills:
+    genai: [LLMs, Agentic Workflows, Function Calling, Structured Outputs, Anthropic
+        API, OpenAI API, LangGraph, LangChain, LLM Evaluation, Guardrails, AI Agents,
+      Prompt Engineering]
+    ml: []
+    web: [React, Node.js, React Native]
+    databases: [ClickHouse, MongoDB, Queues]
+    data: [Data Pipelines]
+    cloud: [AWS, AWS Lambda, AWS S3, IAM, AWS Bedrock]
+    ops: [Monitoring, Claude Code, Cursor, GitHub Copilot]
+    languages: [TypeScript, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12484684'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:35:49.452689'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

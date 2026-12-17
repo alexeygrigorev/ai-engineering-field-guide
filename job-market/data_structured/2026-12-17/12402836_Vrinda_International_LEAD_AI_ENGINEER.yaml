@@ -1,0 +1,56 @@
+company:
+  name: Vrinda International
+  stage: null
+  focus: IT services and AI solutions
+position:
+  title: LEAD AI ENGINEER
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role engineers prompts, designs tool calling, builds
+      guardrails and evaluation frameworks, and optimizes LLM
+      cost/latency — directly shaping model behavior and output
+      quality of LLM-based systems. Hence ai-first.
+  responsibilities:
+  - Design, develop, and maintain scalable microservices architectures using Python,
+    Redis, and Pydantic for high-performance AI applications
+  - Engineer sophisticated prompts and advanced prompt engineering techniques for
+    LLMs such as GPT-4o, GPT-5, and Claude
+  - Integrate and manage APIs from OpenAI, Gemini, and Hugging Face via OpenAI SDK,
+    LangChain, and LlamaIndex
+  - Develop and enforce AI guardrails and safety protocols using MCP AI Guardrails
+  - Build comprehensive AI evaluation frameworks to test model outputs, accuracy,
+    and alignment
+  - Optimize AI systems for cost-efficiency and reduced latency via token management
+    and inference speed strategies
+  - Implement prompt and AI configuration versioning for production reproducibility
+  - Utilize structured outputs and function/tool calling to connect AI models with
+    external systems
+  - Lead JavaScript/TypeScript implementations bridging backend AI logic and frontend
+    interfaces
+  use_cases:
+  - AI-driven products leveraging LLMs and generative AI
+  - Cost- and latency-optimized LLM inference in production
+  - Responsible and secure AI deployment with guardrails
+  - AI evaluation and alignment with business objectives
+  - Structured interaction between AI models and external systems
+  skills:
+    genai: [Prompt Engineering, LLMs, OpenAI API, Anthropic API, Gemini, LangChain,
+      LlamaIndex, Guardrails, MCP, LLM Evaluation, Structured Outputs, Function Calling]
+    ml: [Hugging Face, Machine Learning]
+    web: [Microservices]
+    databases: [Redis]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, Pydantic, JavaScript, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12402836'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:34:58.962032'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

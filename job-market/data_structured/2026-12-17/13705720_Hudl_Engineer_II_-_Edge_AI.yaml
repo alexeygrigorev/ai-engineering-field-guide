@@ -1,0 +1,51 @@
+company:
+  name: Hudl
+  stage: null
+  focus: Sports video capture and analysis technology
+position:
+  title: Engineer II - Edge AI
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds and optimizes computer vision algorithms
+      (image quality, stitching, object detection/tracking) and
+      integrates edge AI models on embedded hardware — shaping
+      classical ML/CV model output quality with no LLM or agent
+      component, so it is ml-first.
+  responsibilities:
+  - Contribute to core camera technologies including image quality optimization, multi-camera
+    calibration and stitching, 3D projection, object detection and tracking, and video
+    rendering and encoding
+  - Integrate edge AI models on NVIDIA Jetson for the AI-powered Focus cameras
+  - Build and optimize computer vision algorithms and embedded software components
+    for smart cameras
+  - Collaborate with Machine Learning, hardware engineering, and QA teams to bring
+    reliable features to production
+  - Take ownership of specific features from development through delivery on real
+    hardware
+  use_cases:
+  - Automated sports video capture with AI-powered smart cameras
+  - Object detection and tracking of players and gameplay on the field
+  - Multi-camera video stitching and 3D projection for game footage
+  - Image quality optimization and video rendering/encoding on edge devices
+  - Highlight capture and video analysis for coaches and athletes
+  skills:
+    genai: []
+    ml: [NVIDIA Jetson, JetPack, DeepStream, Image Processing, Object Detection and
+        Tracking, Machine Learning, Multi-Camera Calibration, Video Encoding]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Embedded Linux, GStreamer]
+    languages: [C++]
+    domains: [Computer Vision]
+    other: [Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13705720'
+  location: London, GBR
+  extracted_at: '2026-12-17T18:03:55.014276'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

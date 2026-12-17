@@ -1,0 +1,54 @@
+company:
+  name: HASH
+  stage: null
+  focus: |-
+    Knowledge graph platform and AI infrastructure for decision
+    simulation
+position:
+  title: AI Research Engineer (RL)
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The core work is designing, training, and evaluating
+      reinforcement learning algorithms on simulation environments
+      — shaping model behaviour, but with no LLM/agent component
+      in the primary responsibilities. RL fine-tuning of LLMs is
+      only listed as nice-to-have, so the deciding work is
+      classical RL, making this ml-first.
+  responsibilities:
+  - Formulate sequential decision-making problems on process models, defining observations,
+    actions, rewards, constraints and evaluation criteria
+  - Build simulation environments for reinforcement learning, connecting policy decisions
+    to process execution and computing rewards from simulated outcomes
+  - Develop and evaluate reinforcement learning methods that learn control policies
+    through interaction with simulation environments
+  - Compare learned policies with baselines including heuristics, optimisation methods
+    and model predictive control
+  - Own experiments end to end, from research hypotheses through training and evaluation
+  - Work across data, systems, and product to turn research into deployed capability
+  - Contribute to research direction, technical strategy, and long-term model roadmap
+  use_cases:
+  - Graph-backed simulations for hybrid/ensemble AI systems
+  - Reinforcement learning control policies for process execution
+  - Sequential decision-making on process models
+  - World models as simulation environments for training RL agents
+  - Process performance optimization and automation
+  skills:
+    genai: []
+    ml: [Fine-Tuning, LLMs, Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: [Reinforcement Learning, RL, Simulations]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12374569'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:32:46.400410'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

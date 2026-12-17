@@ -1,0 +1,52 @@
+company:
+  name: Aleph Alpha
+  stage: null
+  focus: European foundation model pre-training
+position:
+  title: Senior AI R&D Engineer – Model Training  (f/m/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and improves the training pipeline for Aleph
+      Alpha's foundation models, including enabling large-scale
+      reinforcement learning and evaluation infrastructure.
+      Optimizing custom training loops and eval throughput for an
+      LLM foundation model is shaping model behaviour, and since
+      the targets are LLMs, it is ai-first.
+  responsibilities:
+  - Build and improve the model training pipeline used to train foundation models
+  - Optimize how training loads are scheduled on the cluster and make the pipeline
+    more robust and performant
+  - Enable large-scale code execution for reinforcement learning
+  - Improve the evaluation codebase and lift inference throughput on evals
+  - Strengthen software engineering in research-heavy teams through tests, design,
+    and architecture changes
+  - Collaboratively decide working mode, design decisions, and priorities within the
+    team using mob and pair programming
+  use_cases:
+  - Foundation model pre-training for European customers
+  - German-language models for finance, manufacturing, and public administration
+  - High-stakes, regulation-compliant AI for European requirements
+  - Large-scale reinforcement learning training
+  skills:
+    genai: []
+    ml: [Reinforcement Learning, Foundation Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, CI/CD]
+    languages: [Python, Rust]
+    domains: []
+    other: [Test Driven Development, Domain Driven Design, Extreme Programming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13023151'
+  location: Berlin, DEU
+  locations:
+  - Berlin, DEU
+  - Heidelberg, DEU
+  extracted_at: '2026-12-17T17:44:56.449730'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

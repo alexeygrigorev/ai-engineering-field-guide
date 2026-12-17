@@ -1,0 +1,45 @@
+company:
+  name: Embitel
+  stage: null
+  focus: Automotive software and engineering services (VW Group)
+position:
+  title: AI Developer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role develops deep-learning CV algorithms and fine-tunes
+      foundation models (image, video, VLM), which is shaping
+      model behaviour but through classical ML/DL training and
+      fine-tuning rather than prompting or agent design.
+      Foundation models in vision and VLM fine-tuning are model
+      training work, so the classification is ml-first.
+  responsibilities:
+  - Develop deep-learning based computer vision algorithms
+  - Work with foundation models for image, video, and vision-language tasks
+  - Apply and fine-tune foundation models for target applications
+  - Build solutions using Python, OpenCV, TensorFlow, and PyTorch
+  - Work on cloud platforms, preferably Azure
+  use_cases:
+  - Computer vision algorithm development for automotive applications
+  - Image and video understanding using foundation models
+  - Vision-language model applications in automotive systems
+  skills:
+    genai: []
+    ml: [Deep Learning, Fine-Tuning, PyTorch, TensorFlow, Foundation Models, Vision-Language
+        Models]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: []
+    languages: [Python]
+    domains: [Computer Vision]
+    other: [OpenCV]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13057279'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:46:30.253107'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

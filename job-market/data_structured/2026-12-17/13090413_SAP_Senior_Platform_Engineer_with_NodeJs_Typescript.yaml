@@ -1,0 +1,49 @@
+company:
+  name: SAP
+  stage: null
+  focus: Enterprise applications and business AI software
+position:
+  title: Senior Platform Engineer with Node.Js, Typescript and AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates Postgres-as-a-service backing
+      infrastructure on the SAP Business AI Platform. There is no
+      shaping of model behavior — no prompts, RAG, evals, or fine-
+      tuning; AI is only in the platform name and employer focus.
+      This is a generic platform/cloud engineering role at an AI
+      company.
+  responsibilities:
+  - Design, code, test, and ensure quality of complex product features for Postgres-as-a-service
+    backing service
+  - Run and develop services in a multi-cloud environment (AWS, Azure, GCP, Ali Cloud,
+    private cloud)
+  - Automate and manage infrastructure using Infrastructure as Code
+  - Work with microservices and backend technologies in container-based platforms
+  - Resolve complex issues within area of expertise and support team members
+  - Define coding best practices and perform self and peer code review
+  - Collaborate with architects on robust, secure cloud-native applications
+  - Mentor and promote positive development practices in an agile team
+  use_cases:
+  - Postgres-as-a-service backing service on SAP Business AI Platform
+  - Multi-cloud foundation for running applications across public and private clouds
+  - Automated, scalable cloud-native backing services for enterprise applications
+  skills:
+    genai: []
+    ml: []
+    web: [Node.js, Microservices]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [Cloud Foundry, AWS, Azure, GCP]
+    ops: [Kubernetes, Linux, CI/CD, Infrastructure as Code, Distributed Systems]
+    languages: [TypeScript, JavaScript, Go, Bash, Python]
+    domains: []
+    other: [Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13090413'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:49:31.597591'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

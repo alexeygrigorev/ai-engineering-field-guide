@@ -1,0 +1,61 @@
+company:
+  name: Danaher Corporation
+  stage: null
+  focus: Life sciences filtration, separation and purification
+position:
+  title: Senior Software Engineer - AI & Agent Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and operates AI agents, MCP
+      services, RAG architectures, prompt engineering,
+      tool/function calling, and multi-agent orchestration,
+      directly shaping LLM behavior. Step 1 is satisfied with
+      LLM/agent components, so it is ai-first.
+  responsibilities:
+  - Design, build, test, deploy, and operate AI agents and MCP services on Modal with
+    secure access to governed enterprise data and tools
+  - Develop agentic AI solutions combining LLMs, enterprise context, semantic retrieval,
+    tool use, workflow orchestration, and state management
+  - Build reusable AI and MCP platform capabilities including agent/tool interfaces,
+    context management, grounding, auth, and Redis-based runtime projections
+  - Implement and optimize LLM solutions, RAG architectures, prompt engineering, function
+    calling, and multi-agent orchestration
+  - Implement responsible AI practices, security controls, monitoring, and guardrails
+    for enterprise AI deployments
+  - Integrate AI agents with enterprise applications, APIs, databases, and business
+    workflows for end-to-end automation
+  - Establish engineering patterns for reliable enterprise AI including automated
+    evaluation, testing, tracing, human-in-the-loop controls, and versioning
+  - Collaborate with engineering, architecture, data, security, and business teams
+    to integrate MCP and agents with Snowflake-governed data
+  use_cases:
+  - Digital agents and chatbots for enterprise business use cases
+  - Pattern recognition applications (image, text, speech recognition)
+  - Secure enterprise AI agents accessing governed data via MCP platform
+  - End-to-end automation of business workflows via agent integrations
+  - Semantic retrieval and RAG over Snowflake-governed customer data
+  skills:
+    genai: [AI Agents, MCP, LLMs, RAG, Prompt Engineering, Function Calling, Agentic
+        Workflows, Embeddings, Context Engineering, Guardrails]
+    ml: [TensorFlow, Torch]
+    web: [REST APIs, Microservices]
+    databases: [Vector Databases, Redis, Snowflake]
+    data: []
+    cloud: [Modal]
+    ops: [CI/CD, Observability]
+    languages: [C++, Go, Java, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13612032'
+  location: IND
+  locations:
+  - IND
+  - Pune, IND
+  remote: true
+  extracted_at: '2026-12-17T17:51:51.831788'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,62 @@
+company:
+  name: F5
+  stage: null
+  focus: Application security and delivery solutions
+position:
+  title: Senior Security Engineer, AI & Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and operates agentic/AI-assisted
+      workflows with guardrails, output validation, and safeguards
+      for security operations - directly shaping agent behavior
+      and output quality. LLM/agent components are central, so it
+      is ai-first.
+  responsibilities:
+  - Design and develop production-grade automation and AI capabilities that reduce
+    toil and scale security operations workflows
+  - Review and approve CI/CD pipelines, automation workflows, and AI-enabled systems
+    interacting with production security platforms
+  - Build and maintain API-driven integrations across security technologies, cloud
+    services, AI platforms, and operational tooling
+  - Lead implementation of agentic and AI-assisted workflows for investigation, enrichment,
+    correlation, triage, and response with guardrails and human oversight
+  - Establish engineering standards for automation development, testing, code review,
+    change management, and operational safety
+  - Partner with Incident Response, Detection Engineering, Threat Intelligence, and
+    Threat Hunting teams to deliver scalable automation and AI solutions
+  - Evaluate and recommend AI, automation, and orchestration technologies balancing
+    innovation, risk, and maintainability
+  use_cases:
+  - Security operations automation to reduce toil and scale workflows
+  - Agentic AI-assisted incident investigation, enrichment, triage, and response
+  - API-driven integrations across security platforms and cloud services
+  - Detection-as-Code and CI/CD-driven security content pipelines
+  - Automated workflow orchestration supporting Incident Response and Threat Hunting
+    teams
+  skills:
+    genai: [AI Agents, LLMs, Google ADK, LangGraph, LangChain, Semantic Kernel, AutoGen,
+      CrewAI]
+    ml: []
+    web: [REST APIs, OAuth]
+    databases: []
+    data: []
+    cloud: [Vertex AI]
+    ops: [CI/CD, GitLab CI, Infrastructure as Code]
+    languages: [Python]
+    domains: []
+    other: [Tines, SOAR Platforms, ServiceNow, CrowdStrike, SIEM Platforms, Secrets
+        Management]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13225515'
+  location: Cork, IRL
+  locations:
+  - Cork, IRL
+  - Dublin, IRL
+  - Guadalajara, MEX
+  - Hyderabad, IND
+  extracted_at: '2026-12-17T17:50:03.966126'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

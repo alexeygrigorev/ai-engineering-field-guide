@@ -1,0 +1,65 @@
+company:
+  name: SS&C Technologies
+  stage: null
+  focus: |-
+    AI-powered technology and services for financial services
+    and healthcare
+position:
+  title: Lead Software Engineer – Generative AI & Data Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, RAG pipelines, agent workflows,
+      fine-tunes LLMs (SFT, LoRA, DPO), and builds LLM evals and
+      guardrails — all shaping LLM behavior, so it is ai-first.
+  responsibilities:
+  - Lead development of scalable web applications, backend services, microservices,
+    and REST/GraphQL APIs
+  - Build LLM/SLM-powered applications, AI agents, and multi-agent workflows with
+    tool calling, agent memory, and human-in-the-loop mechanisms
+  - Develop advanced RAG pipelines with hybrid search, semantic search, reranking,
+    GraphRAG, and multimodal retrieval
+  - Work with embedding models, cross-encoders, and reranking architectures, optimizing
+    chunking and vector indexing
+  - Design prompts, context strategies, structured outputs, and fine-tune/optimize
+    LLMs with SFT, LoRA, QLoRA, PEFT, DPO, quantization, and distillation
+  - Design scalable distributed systems with event-driven architectures, caching,
+    and performance optimization
+  - Build CI/CD pipelines and deploy with Docker, Kubernetes, Terraform, and GPU-based
+    model serving on cloud platforms
+  - Implement model evaluation, tracing, monitoring, and AI guardrails using MLflow,
+    Langfuse, LangSmith, Ragas, and DeepEval
+  - Mentor developers, conduct code reviews, and drive architecture decisions
+  use_cases:
+  - Enterprise document intelligence with PDF extraction, OCR, and vision-language
+    models for complex documents and financial reports
+  - AI agents and multi-agent workflows for workflow automation
+  - RAG-based search and retrieval over enterprise documents
+  - AI-powered workflow automation for financial services and healthcare
+  - LLM application development with evaluation and hallucination monitoring
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, LangGraph, LangChain, LlamaIndex,
+      CrewAI, Function Calling, MCP, RAG, Semantic Search, GraphRAG, Embeddings, Fine-Tuning,
+      Prompt Engineering, Structured Outputs, Few-Shot Learning, LoRA, QLoRA, PEFT,
+      DPO]
+    ml: [OCR, Hugging Face, PyTorch, Quantization, Knowledge Distillation, Tesseract,
+      PaddleOCR]
+    web: [FastAPI, Django, Flask, REST APIs, GraphQL, Microservices, Webhooks]
+    databases: [Redis, PostgreSQL, SQL Server, MongoDB, Snowflake, Qdrant, Milvus,
+      Weaviate, FAISS, Elasticsearch, Vector Search]
+    data: [Kafka, RabbitMQ, Databricks]
+    cloud: [AWS, Azure, GCP]
+    ops: [Docker, Kubernetes, Helm, Terraform, GitHub Actions, CI/CD, vLLM, KServe,
+      Triton, MLflow, Langfuse, LangSmith, Ragas, DeepEval, Argo CD, Prometheus, Grafana,
+      OpenTelemetry]
+    languages: [Python]
+    domains: []
+    other: [Data Governance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12746154'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:42:44.970836'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

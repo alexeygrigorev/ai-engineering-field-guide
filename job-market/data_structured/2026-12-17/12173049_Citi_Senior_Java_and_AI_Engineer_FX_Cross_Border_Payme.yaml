@@ -1,0 +1,50 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global banking and FX payments technology
+position:
+  title: Senior Java and AI Engineer (FX Cross Border Payments) - AVP
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a senior Java engineer building FX cross-border
+      payment systems. AI appears only as coding assistants
+      (Devin, Claude Code, Codex) used to write production
+      applications, which the edge-case rules classify as ai-
+      support. No model shaping, prompt design, or retrieval work
+      is described.
+  responsibilities:
+  - Implement cross-border FX payments and custody solutions using cloud-native technologies
+    and CI/CD workflows
+  - Drive design and development of system architecture and enhance quality of deliverables
+  - Design, develop, and test new application features
+  - Collaborate with stakeholders across sales, trading, Quants, and product teams
+    to deliver data-driven solutions
+  - Provide 3rd line production support
+  - Mentor junior team members
+  - Contribute to defining and implementing best practices and processes across teams
+  - Improve the software development lifecycle and product quality
+  use_cases:
+  - Cross-border FX payments processing
+  - FX custody solutions
+  - Legacy system replacement and modernization
+  - Production payment systems with 24h support
+  skills:
+    genai: [Claude Code, Codex, Devin]
+    ml: []
+    web: [Spring]
+    databases: [Relational Databases, KDB]
+    data: [Kafka, Solace]
+    cloud: []
+    ops: [CI/CD, Kubernetes, OpenShift]
+    languages: [Java, SQL]
+    domains: []
+    other: [Messaging Systems, Caching Technologies, Ultra-Low-Latency Development]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12173049'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:27:47.806335'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

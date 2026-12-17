@@ -1,0 +1,75 @@
+company:
+  name: Esko
+  stage: null
+  focus: Packaging and printing workflow software solutions
+position:
+  title: Senior AI Platform Engineer - Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds guardrails and policy-
+      enforcement controls for LLM-based agent and retrieval
+      systems — securing tool use against prompt injection,
+      scoping agent permissions, and building
+      monitoring/guardrails for AI outputs — which is shaping
+      model and agent behavior. LLM/agent components are central,
+      so ai-first.
+  responsibilities:
+  - Shape the AI Platform's security architecture and own substantial security components
+    end-to-end
+  - Design identity, authorization, delegated-access, and policy-enforcement controls
+    for AI systems, including tenant-, user-, document-, and tool-level permissions
+  - Secure retrieval, tool use, and execution against prompt injection, unauthorized
+    actions, data leakage, and other AI-specific threats
+  - Design risk-proportionate controls including approval gates, isolation, execution
+    limits, and recovery mechanisms
+  - Build audit and monitoring capabilities for tracing and detecting high-risk agent
+    behavior
+  - Conduct threat modelling and adversarial testing, translating findings into shared
+    platform controls and secure defaults
+  - Collaborate with cloud platform, security, compliance, and product engineering
+    teams to integrate reusable controls
+  use_cases:
+  - Security foundations for an AI platform supporting agentic workflows
+  - Permission-aware, multi-tenant retrieval and tool calling over sensitive customer
+    content
+  - Guardrails and approval gates for consequential agent actions
+  - Audit, monitoring, and detection of high-risk AI behavior
+  - Threat modeling and adversarial testing of AI systems
+  skills:
+    genai: [LLMs, RAG, AI Agents, Function Calling, MCP]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Monitoring]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Threat Modelling, Multi-Tenant Isolation, Authentication, Authorization,
+      Sandboxing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12609647'
+  location: Iași, ROU
+  locations:
+  - Iași, ROU
+  - Prague, CZE
+  - Budapest, HUN
+  - Bucharest, ROU
+  - Constanța, ROU
+  - Timișoara, ROU
+  - Lodz, POL
+  - Gdańsk, POL
+  - Cracow, POL
+  - York, GBR
+  - Poznań, POL
+  - Sint-Denijs-Westrem, BEL
+  - London, GBR
+  - Wroclaw, POL
+  - Warsaw, POL
+  remote: true
+  extracted_at: '2026-12-17T17:38:58.867954'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

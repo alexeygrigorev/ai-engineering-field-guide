@@ -1,0 +1,55 @@
+company:
+  name: Kaizen Labs
+  stage: Raised $35 million from NEA, a16z, Accel, 776, and Carpenter Capital
+  focus: Modern software platform for federal government agencies
+position:
+  title: AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role fine-tunes, distills, and adapts open-weight
+      language models, builds evals, and shapes model behavior for
+      code generation and requirements interpretation — clearly
+      shaping LLMs, so ai-first.
+  responsibilities:
+  - Fine-tune, adapt and distill open-weight models for requirements interpretation,
+    code generation, repository understanding, structured output and software validation
+  - Curate datasets and build training pipelines, iterating until promising ideas
+    become working models
+  - Build evaluations on real software engineering tasks to set baselines and expose
+    failure modes
+  - Collaborate with platform engineers to identify model gaps and ship new capabilities
+    into production
+  - Experiment with supervised fine-tuning, synthetic data, preference optimization
+    and reinforcement learning
+  - Deliver applications without frontier-model token spend
+  - Lay groundwork (datasets, evals, research practices) for eventually training models
+    from scratch
+  use_cases:
+  - Turning requirements into working applications automatically
+  - Code generation and program synthesis
+  - Repository understanding for software engineering tasks
+  - Requirements interpretation for public-sector software
+  - Software validation and structured output generation
+  - Cost-efficient specialized models replacing frontier models for government software
+  skills:
+    genai: [Structured Outputs, Fine-Tuning]
+    ml: [PyTorch, Model Training, Transformers, Distillation, Synthetic Data, Preference
+        Optimization, Quantization, Model Evaluation, Reinforcement Learning, LLMs,
+      Fine-Tuning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12245922'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:30:10.533088'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

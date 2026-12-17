@@ -1,0 +1,61 @@
+company:
+  name: PwC
+  stage: null
+  focus: |-
+    Professional services advisory in cybersecurity, privacy and
+    forensics
+position:
+  title: Cybersecurity, Privacy and Forensics - Agentic AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly designs agentic AI workflows for threat
+      intelligence and vulnerability assessment, and
+      develops/tests AI-assisted threat detection tools with
+      evaluation of their findings — shaping agent behavior and
+      output quality, with LLM/agent components. Customer-facing
+      advisory work at PwC.
+  responsibilities:
+  - Design agentic AI workflows supporting threat intelligence gathering, vulnerability
+    assessment, and human review of security findings
+  - Analyze open-source intelligence, IDS alerts, and network forensics to identify
+    threats and produce client-facing intelligence reports
+  - Investigate malware through research, sandboxing, and reverse engineering to inform
+    detection and cyber defense recommendations
+  - Assess cloud environments, network security platforms, Active Directory, and encryption
+    controls to identify and prioritize vulnerabilities
+  - Develop and test digital tools for AI-assisted threat detection, evaluating findings
+    and documenting where analyst judgment is needed
+  - Manage assigned client workstreams in threat monitoring and vulnerability management,
+    coordinating with IT operations
+  - Review associates' work and provide feedback and mentoring on investigative methods
+    and professional standards
+  - Communicate complex findings to clients and colleagues, adapting recommendations
+    as security needs change
+  use_cases:
+  - AI-assisted threat intelligence gathering and analysis
+  - Vulnerability assessment and remediation prioritization
+  - AI-assisted threat detection with human review
+  - Malware investigation and signature-based detection
+  - Client-facing intelligence reports for cyber defense
+  skills:
+    genai: [AI Agents, Agentic Workflows]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: [Cybersecurity]
+    other: [Threat Intelligence, Vulnerability Assessment, Network Forensics, Malware
+        Analysis, Incident Response, Open Source Intelligence, Cloud Security, Intrusion
+        Detection Systems, Reverse Engineering, Microsoft Active Directory, Encryption]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13024290'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:56:55.213751'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

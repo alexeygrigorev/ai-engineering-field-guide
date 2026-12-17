@@ -1,0 +1,62 @@
+company:
+  name: Ecolab
+  stage: null
+  focus: Water, hygiene and infection prevention solutions
+position:
+  title: AI engineer-Databricks Data Platform
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core role is a Databricks platform engineer who builds,
+      configures, and operationalizes the platform that others (AI
+      engineers, data scientists) use. LLMs, agents, and vector
+      databases are integration targets and preferred
+      qualifications, not model behaviour the person shapes.
+      Serving/hosting models and enabling AI workloads without
+      designing prompts, retrieval, or agent flows makes this ai-
+      support.
+  responsibilities:
+  - Design, build, configure, and maintain Databricks workspaces across development,
+    testing, and production environments
+  - Manage Unity Catalog, clusters, SQL Warehouses, compute policies, and access controls
+  - Build scalable data pipelines using Databricks Lakehouse, Delta Lake, Structured
+    Streaming, and medallion architecture
+  - Enable ML and Generative AI workloads, implementing MLflow, model lifecycle management,
+    feature stores, and model serving
+  - Integrate Databricks with LLMs, vector databases, AI gateways, Snowflake, SAP,
+    Oracle, Kafka, and cloud storage
+  - Establish CI/CD pipelines, automated testing, deployment, monitoring, and rollback
+    mechanisms using Terraform
+  - Implement enterprise security controls, RBAC, data masking, encryption, and Unity
+    Catalog governance policies
+  - Provide platform observability, monitoring, and operational support; mentor junior
+    engineers
+  use_cases:
+  - Enterprise data and AI platform on Databricks
+  - Scalable data pipeline ingestion (batch, streaming, API, file-based)
+  - Enabling ML and Generative AI workloads including model serving and lifecycle
+    management
+  - Enterprise integration with Snowflake, SAP, Oracle, and Kafka
+  - Platform security, governance, and compliance at enterprise scale
+  skills:
+    genai: [LLMs, Generative AI, Agentic Workflows, Embeddings]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases, Snowflake, Oracle, SQL Server]
+    data: [Delta Lake, PySpark, Structured Streaming, Spark SQL, Databricks Lakehouse,
+      Azure Data Factory, Kafka]
+    cloud: [Databricks, Unity Catalog, Azure, AWS, GCP]
+    ops: [MLflow, MLOps, DataOps, Infrastructure as Code, Terraform, CI/CD, GitHub
+        Actions, Azure DevOps, Kubernetes, Docker, Model Serving, DevOps, Monitoring,
+      Model Deployment]
+    languages: [Python, SQL]
+    domains: []
+    other: [Medallion Architecture, RBAC]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12113300'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:32:27.046059'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

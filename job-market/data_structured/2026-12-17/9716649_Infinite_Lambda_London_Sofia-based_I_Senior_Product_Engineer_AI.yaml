@@ -1,0 +1,55 @@
+company:
+  name: Infinite Lambda
+  stage: null
+  focus: Data and AI consultancy with data-modernisation platform
+position:
+  title: London/ Sofia-based I Senior Product Engineer (AI Engineer)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role runs multiple coding agents in parallel and
+      writes/maintains the skills, rules, and eval cases those
+      agents depend on, plus reviews and rejects agent-authored
+      output that drifts from spec. Writing agent rules/evals and
+      judging agent output quality is shaping agent behaviour, and
+      the agents are LLM/code-generation components, so ai-first.
+  responsibilities:
+  - Own a Flowline subsystem end to end (e.g. source-vendor extractor, BI conversion
+    path, or IDE extension), accountable for correctness on client estates
+  - Write subsystem and cross-cutting specs with acceptance criteria
+  - Run several agents in parallel and asynchronously on the subsystem, maintaining
+    the skills, rules and eval cases they depend on
+  - Review agent-authored and associate PRs, rejecting code that drifts from spec
+    or cannot be explained
+  - 'Support delivery teams on live migrations: triage conversion defects at UAT,
+    fix root causes in the converter, update the runbook'
+  - Mentor associate engineers on spec writing, code review and modernisation patterns,
+    and take part in hiring
+  use_cases:
+  - Automated migration of legacy ETL estates to dbt, Fivetran and cloud data warehouses
+  - Agent-generated code conversion with spec-driven quality control
+  - BI tool conversion and source-vendor extraction for client data estates
+  - Live client migration delivery support and defect remediation
+  skills:
+    genai: [Claude Code, Cursor]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: [dbt, ETL, Fivetran, Informatica PowerCenter, SSIS, Talend, IICS]
+    cloud: []
+    ops: []
+    languages: [Java, Python, Golang]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '9716649'
+  location: GBR
+  locations:
+  - GBR
+  - Sofia, BGR
+  remote: true
+  extracted_at: '2026-12-17T17:54:03.735480'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

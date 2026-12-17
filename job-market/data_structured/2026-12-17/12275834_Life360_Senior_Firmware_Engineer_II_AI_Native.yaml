@@ -1,0 +1,57 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location sharing and GPS tracking devices
+position:
+  title: Senior Firmware Engineer II (AI Native)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a low-level embedded firmware role: drivers, RF
+      control, security, OTA, hardware bring-up. The person never
+      shapes model behaviour — no prompts, RAG, training, or
+      evals. AI is mentioned only as coding tooling (Claude Code,
+      Cursor) used to accelerate firmware work, which is ai-
+      support per the edge cases.
+  responsibilities:
+  - Develop and maintain low-level drivers, DMA pipelines, and peripheral interfaces
+    (GPIO, I2C, SPI, UART) across RTOS and bare-metal environments
+  - Implement on-device storage architectures, flash wear-leveling, and IPC
+  - Partner with EE on schematic reviews, hardware validation, and HIL stress test
+    rigs
+  - Architect device security pipelines including AWS IoT authentication, key storage,
+    encryption, and signed rollback-protected OTA updates
+  - Implement low-level RF control, GNSS assistance pipelines, and BLE/Wi-Fi coexistence
+    mitigation
+  - Write RF compliance firmware and manage FCC/CE compliance testing
+  - Use AI development tools daily for prototyping, code review, documentation, and
+    root-cause analysis
+  - Participate in on-call rotations, field triage, and team code reviews for shipped
+    products
+  use_cases:
+  - Firmware for Tile and Pet GPS tracker devices shipping at scale
+  - On-device processing of continuous multi-sensor telemetry within tight power and
+    memory budgets
+  - Secure signed OTA updates and device authentication for a connected device fleet
+  - RF regulatory compliance and wireless coexistence for multi-radio consumer devices
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS IoT]
+    ops: [Zephyr, FreeRTOS, ThreadX]
+    languages: [C/C++]
+    domains: []
+    other: [RTOS, Bare-Metal Embedded, DMA, I2C, SPI, UART, GPIO, BLE, Wi-Fi, GNSS,
+      OTA Updates, FCC/CE Compliance, Claude Code, Cursor, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12275834'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:35.620306'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

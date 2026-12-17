@@ -1,0 +1,64 @@
+company:
+  name: PwC
+  stage: null
+  focus: 'Professional services: advisory for banking compliance'
+position:
+  title: AML and Sanctions - AI Developer - Senior Associate
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds Python data pipelines, dashboards, and BI
+      tools around AML/sanctions data, and reviews AI outputs with
+      human reviewers. There is no evidence the person designs
+      prompts, retrieval, or agent flows, or trains/evaluates
+      model behavior; they consume and apply AI tools as part of
+      compliance analytics, making this ai-support.
+  responsibilities:
+  - Develop Python-based AI and business intelligence solutions turning AML and sanctions
+    monitoring data into insights
+  - Build data pipelines to collect, prepare, and integrate monitoring, investigation,
+    and customer identification data
+  - Apply data science and qualitative analysis to identify patterns and support investigations
+    and regulatory remediation
+  - Design dashboards and reports using BIRT and Business Intelligence Development
+    Studio
+  - Review AI outputs with human reviewers, test data quality, and refine digital
+    tools for compliance workflows
+  - Assess geopolitical and economic developments for AML and sanctions analysis context
+  - Manage assigned development workstreams and build business cases for process improvements
+  - Engage client stakeholders and guide junior colleagues on analytical methods and
+    standards
+  use_cases:
+  - Anti-money laundering monitoring and suspicious transaction review
+  - Sanctions compliance and regulatory reporting for banking clients
+  - Transaction data pattern analysis to support investigation priorities
+  - Data quality assessment and dashboards for compliance operations
+  - Financial crime risk analysis informed by geopolitical and macroeconomic trends
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: [Data Pipelines, Data Science, Data Quality]
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Business Intelligence, BIRT, Business Intelligence Development Studio,
+      Dashboards, AML, Sanctions Compliance]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13615093'
+  location: Dallas, USA
+  locations:
+  - Dallas, USA
+  - Chicago, USA
+  - New York, USA
+  - Boston, USA
+  - Charlotte, USA
+  - Philadelphia, USA
+  - Washington, USA
+  extracted_at: '2026-12-17T17:50:47.411794'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: Infopro Learning, Inc
+  stage: null
+  focus: Learning and workforce performance solutions company
+position:
+  title: AI Developer, Internal Tools & Systems | Onsite - Noida, India | Open to
+    India-based candidates only
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM agents, RAG, tool calling, and prompts
+      that triage, route, and draft responses, and defines
+      evaluation sets for output quality - direct shaping of LLM
+      behaviour. Microsoft Agent Framework, MCP servers, and
+      structured prompting confirm an LLM/agent focus.
+  responsibilities:
+  - Build AI triage for the service desk to classify requests, filter no-action notices,
+    catch duplicates, and route issues
+  - Build agents and assistants that draft responses, answer questions from internal
+    knowledge, and complete routine requests
+  - Build agent workflows on Microsoft Agent Framework deployed on Azure AI Foundry,
+    exposing internal tools via MCP servers and APIs
+  - Connect AI to Power Automate, REST APIs, and webhooks for end-to-end workflows
+  - Summarize ticket and operational data with AI, surface exceptions, and feed Power
+    BI dashboards
+  - Define correctness criteria, build evaluation sets from real tickets, and measure
+    accuracy and cost before go-live
+  - Design approvals, audit trails, and fallbacks so AI never acts silently on payments
+    or vendor data
+  - Document builds and track latency, token cost, and reliability in production
+  use_cases:
+  - Service desk ticket triage, classification, and routing
+  - Automated response drafting and routine request completion (invoice queries, onboarding,
+    timesheets)
+  - Internal knowledge question answering for staff
+  - Summarization of ticket and operational data for dashboards
+  - End-to-end automation of invoice, vendor, and finance workflows
+  skills:
+    genai: [Microsoft Agent Framework, MCP, RAG, AI Agents, Function Calling, Prompt
+        Engineering, LLMs, LLM Evaluation]
+    ml: [Hugging Face, scikit-learn, PyTorch, TensorFlow, Machine Learning]
+    web: [REST APIs, Webhooks, APIs]
+    databases: []
+    data: []
+    cloud: [Azure AI Foundry, Azure]
+    ops: [Git, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Power Automate, Power BI, AI Coding Tools, Service Desk, ERP, CRM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13622507'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:54:03.956368'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

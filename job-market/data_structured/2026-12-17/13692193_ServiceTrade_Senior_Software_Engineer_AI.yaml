@@ -1,0 +1,57 @@
+company:
+  name: ServiceTrade
+  stage: null
+  focus: Field service management software for commercial contractors
+position:
+  title: Senior Software Engineer, AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents (Stella
+      Invoice/Collect), the ServiceTrade MCP Server, tool calling,
+      LLM pipelines, prompts, and evals — directly shaping model
+      behavior and agent flows, with LLM/agent components
+      throughout.
+  responsibilities:
+  - Design, build, and operate backend services, AI/LLM pipelines, and data flows
+    behind Stella Invoice, Stella Collect, and future agents
+  - Take agent features from spec to launch, shaping requirements and tradeoffs between
+    automation and customer control
+  - Design and build the ServiceTrade MCP Server's tools with permissions, data boundaries,
+    and audit trails
+  - Build a general-purpose agent on the MCP Server with safe read and limited write
+    actions
+  - Build evaluations, test coverage, and regression checks for AI features and monitor
+    agent behavior in production
+  - Build integrations with ServiceTrade platform and third-party systems such as
+    accounting, payments, and customer portals
+  - Improve infrastructure, CI, and deployment speed
+  - Support customer launches and early access programs, sometimes joining customer
+    calls and onsite visits
+  use_cases:
+  - AI agents automating commercial service job lifecycle tasks
+  - Automated invoicing from completed jobs (Stella Invoice)
+  - Payment collection acceleration (Stella Collect)
+  - MCP server connecting field service data and capabilities to AI agents
+  - Integration with accounting, payments, and customer portal systems
+  - Technician productivity and field service management
+  skills:
+    genai: [AI Agents, LLMs, MCP, Prompt Engineering, Function Calling, LLM Evaluation]
+    ml: []
+    web: [React]
+    databases: [MySQL, MongoDB]
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD]
+    languages: [Python, PHP, TypeScript]
+    domains: []
+    other: [B2B SaaS]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13692193'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:53:14.524304'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

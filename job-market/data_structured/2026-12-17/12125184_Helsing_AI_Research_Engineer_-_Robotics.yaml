@@ -1,0 +1,54 @@
+company:
+  name: Helsing
+  stage: null
+  focus: Defence AI capabilities for perception and autonomy
+position:
+  title: AI Research Engineer - Robotics
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role trains, deploys, and evaluates RL-based controllers
+      for real robots, directly shaping model behaviour, but the
+      models are classical RL/control systems with no LLM or agent
+      component, so it is ml-first.
+  responsibilities:
+  - Design, train, and deploy reinforcement learning-based controllers for robots
+    in complex real-world environments
+  - Fuse rich sensory inputs including vision, IMU, and proprioception to inform robust
+    and adaptive control
+  - Own the full pipeline from simulation through deployment on physical hardware
+  - Ensure learned policies are robust, efficient, and operable under tight hardware
+    constraints
+  - Combine learned approaches with classical control methods where appropriate
+  - Re-implement and extend state-of-the-art research
+  - Report and present research findings internally and externally
+  use_cases:
+  - Autonomous robotic control in unstructured, dynamic environments
+  - Robot perception via fusion of vision and other sensor inputs
+  - Sim-to-real deployment of learned control policies on physical hardware
+  - Defence applications of AI and robotics
+  skills:
+    genai: []
+    ml: [Reinforcement Learning, PPO, SAC, TD3, Model-Based RL, Hierarchical RL, Sim-to-Real
+        Transfer, Domain Randomisation, Curriculum Learning, Meta-Learning, MuJoCo,
+      Isaac Gym, Isaac Lab, PyBullet, Gazebo, Deep Learning, Depth Estimation, Visual
+        Odometry, Sensor Fusion]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Deployment, Monitoring, Distributed Systems]
+    languages: [Python, Rust, C++]
+    domains: [Robotics, Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12125184'
+  location: Barcelona, ESP
+  locations:
+  - Barcelona, ESP
+  - London, GBR
+  extracted_at: '2026-12-17T17:27:06.850648'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

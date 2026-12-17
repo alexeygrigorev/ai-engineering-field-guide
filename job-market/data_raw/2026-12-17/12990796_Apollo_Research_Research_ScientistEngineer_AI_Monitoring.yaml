@@ -1,0 +1,202 @@
+job_id: 12990796
+title: Research Scientist/Engineer, AI Monitoring
+company: Apollo Research
+location: San Francisco, USA
+locations:
+  - San Francisco, USA
+  - London, GBR
+work_type: FULL_TIME
+company_size: 45000 Employees
+description: |
+  THE OPPORTUNITY
+
+  Coding agents now write and run code inside real companies,
+  often with broad permissions. They leak credentials,
+  introduce security holes, and take actions nobody asked for.
+  As models get more capable, some of these failures could be
+  deliberate. We want to catch them before they cause real
+  harm. Our monitoring team works on this from two sides.
+
+  Red-teaming: We evaluate frontier monitoring, both
+  internally and at frontier AI labs. Examples of our work
+  include red-teaming Watcher and synchronous monitors like
+  Codex auto-review and Claude Code auto mode, threat
+  modelling of rogue internal deployments and high stakes
+  misalignment risks, generating control settings and
+  automated red-teaming pipelines, preparing monitoring
+  standards for embedded evaluations and preparing the
+  embedded evaluation first pilot with OpenAI.
+
+  Blue-teaming: We are building Watcher, a security product
+  for coding agents. We design, train and evaluate the
+  monitors which watch what coding agents do and flag harmful
+  actions. Our monitoring research agenda aims to turn compute
+  into safety at scale.
+
+  We’re hiring for Research Scientists/Engineers on both sub-
+  teams. Our team is small and moves fast. You'll have a lot
+  of say over how we build things, and you can take on
+  responsibility quickly. You will like this opportunity if
+  you want your research to directly impact real-world AI
+  safety. You'll work closely with other researchers, product
+  engineers and Marius (CEO), who advises the team.
+
+  RESPONSIBILITIES
+
+  - Red teaming
+  - Take ambiguous research questions and build the methodology
+    to answer them, e.g. how far we can trust a monitor, how
+    to measure whether agent behaviour can be monitored, how
+    monitoring scales with compute, and how to monitor agent
+    swarms
+  - Design attack strategies that try to get AI agents past our
+    monitors and control protocols, and measure how well our
+    defences hold up
+  - Design, build and maintain control settings: realistic
+    software environments where AI agents attempt tasks,
+    including hidden harmful side tasks, so we can test
+    whether our monitors catch them
+  - Build automated red-teaming pipelines that generate and run
+    attacks at scale
+  - Threat-model how AI agents could cause serious harm inside a
+    frontier AI company, e.g. rogue internal deployments
+  - Evaluate the monitors used at frontier AI labs, and help set
+    monitoring standards
+  - Blue teaming
+  - Design and implement control protocols (see e.g. Greenblatt
+    et al., 2023) and test them on real-world production
+    systems at scale.
+  - Build and maintain evaluation frameworks to measure progress
+    on monitoring capabilities
+  - Build and maintain high-quality datasets to train and test
+    monitors on
+  - Iterate on monitoring approaches based on empirical results,
+    balancing detection accuracy with computational efficiency
+  - Fine-tune open-source models to create efficient monitors
+    for high-volume production environments
+  - Design and build agentic monitoring systems that
+    autonomously investigate logs to identify both known and
+    novel failure modes
+  - Incorporate adversarial findings from red-teaming campaigns
+    into monitor design and evaluation, closing the loop
+    between attack and defense
+
+  REQUIREMENTS
+
+  REPRESENTATIVE PROJECTS
+
+  - Red-team our control protocols: Design attack strategies
+    that try to get an AI agent past our monitors without
+    being caught, and measure how often our defences stop
+    them.
+  - Build a control setting for coding agents: Create realistic
+    software environments where an agent gets a normal task
+    plus a hidden harmful side task (e.g. leaking a secret).
+    Make it easy to run thousands of attempts and score which
+    ones our monitors catch.
+  - Hierarchical monitoring for coding agent security: Design a
+    multi-layer monitoring system for detecting security
+    vulnerabilities introduced by coding agents. Start by
+    cataloging common security failure modes (e.g., hardcoded
+    credentials, SQL injection vulnerabilities, insecure API
+    calls). Build specialized monitors for each category, then
+    create a hierarchical system where fast, efficient first-
+    pass monitors flag potentially problematic code for deeper
+    investigation by more sophisticated monitors.
+  - Fine-tune an open-source model to be a great monitor: Fine-
+    tune a model on our large dataset of coding agent failures
+    with high-quality labels. Compare techniques, measure how
+    well they generalise to held-out data, and compare against
+    prompted monitors on accuracy, cost and latency.
+
+  BENEFITS
+
+  LOGISTICS
+
+  ABOUT THE TEAM
+
+  The product team consists of research scientists/engineers,
+  product engineers and the GTM team. Marius Hobbhahn (CEO)
+  advises the team. You will also work with our other SWEs and
+  researchers, since we aim to be "our own customer" by using
+  our products internally. You can find our full team here.
+
+  ABOUT APOLLO RESEARCH
+
+  The rapid rise in AI capabilities offers tremendous
+  opportunities, but also presents significant risks. At
+  Apollo Research, we're primarily concerned with risks from
+  Loss of Control, i.e. risks coming from the model itself
+  rather than e.g. humans misusing the AI. We're particularly
+  concerned with deceptive alignment / scheming, a phenomenon
+  where a model appears to be aligned but is, in fact,
+  misaligned and capable of evading human oversight.
+
+  We work on the science of scheming, detection of scheming
+  (e.g. building evaluations), and scheming mitigations (e.g.
+  anti-scheming). We also work on control and monitoring
+  research (see our scalable monitoring agenda). We work
+  closely with many frontier AI companies, such as OpenAI,
+  Anthropic, Google, Meta, Thinking Machines and others, e.g.
+  to test their models and collaborate on the science of
+  scheming. At Apollo, we aim for a culture that emphasizes
+  truth-seeking, being goal-oriented, giving and receiving
+  constructive feedback, and being friendly and helpful. If
+  you're interested in more details about what it's like
+  working at Apollo, you can find more information here.
+
+  We also build a coding agent security product called Watcher
+  that secures agent deployments in companies. Our goal is to
+  reduce the probability of catastrophic incidents by securing
+  coding agents, learning about their real-world risks, and
+  publishing our research on how to build these control
+  systems most effectively.
+
+  Equality Statement: Apollo Research is an Equal Opportunity
+  Employer. We value diversity and are committed to providing
+  equal opportunities to all, regardless of age, disability,
+  gender reassignment, marriage and civil partnership,
+  pregnancy and maternity, race, religion or belief, sex, or
+  sexual orientation.
+
+  HOW TO APPLY
+
+  Please complete the application form with your CV, and tell
+  us which team interests you most. The provision of a cover
+  letter is neither required nor encouraged. Please also feel
+  free to share links to relevant work samples, e.g. research,
+  code or tools you've built.
+
+  About the interview process: Our multi-stage process
+  includes a screening interview, a take-home test (3 hours),
+  3 technical interviews, and a final interview with Marius
+  (CEO). There are no leetcode-style general coding
+  interviews. You may use AI tools on the take-home; we judge
+  the result the way we'd judge any contributor's work, so you
+  are responsible for the quality of everything you submit. If
+  you want to prepare, we suggest building simple monitors for
+  coding agents and running them on your own Claude Code /
+  Cursor / Codex / etc. traffic. You could also try getting a
+  coding agent to do something harmful without your monitor
+  noticing.
+
+  Your Privacy and Fairness in Our Recruitment Process: We are
+  committed to protecting your data, ensuring fairness, and
+  adhering to workplace fairness principles in our recruitment
+  process. To enhance hiring efficiency, we use AI-powered
+  tools to assist with tasks such as resume screening. These
+  tools are designed and deployed in compliance with
+  internationally recognized AI governance frameworks. Your
+  personal data is handled securely and transparently. All
+  resumes are screened by a human and final hiring decisions
+  are made by our team. If you have questions about how your
+  data is processed or wish to report concerns about fairness,
+  please contact us at info@apolloresearch.ai.
+industries:
+  - Artificial Intelligence
+  - Machine Learning
+  - Security
+  - Software
+posted_date: 2026-12-08
+url: "https://builtin.com/job/research-scientist-engineer-ai-monitoring/12990796"
+source: Built In

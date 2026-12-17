@@ -1,0 +1,60 @@
+company:
+  name: Bristlecone
+  stage: null
+  focus: |-
+    AI-powered application transformation for connected supply
+    chains
+position:
+  title: Cloud Platform & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly requires hands-on experience building
+      LLM-based applications, AI Agents, Agentic Workflows, MCP
+      servers, and RAG, along with Prompt Engineering — these
+      directly shape model behavior and output quality. The
+      cloud/infra work is significant but the GenAI
+      responsibilities are core requirements, not a bonus, so it
+      classifies as ai-first.
+  responsibilities:
+  - Build and operate cloud platform infrastructure on AWS using Terraform Infrastructure
+    as Code
+  - Develop Python-based automation, APIs, platform tooling, and data processing
+  - Develop, troubleshoot, and optimize Apache Spark and PySpark workloads on EMR
+    clusters
+  - Build LLM-based applications with AI Agents, Agentic Workflows, MCP servers, and
+    AI tool integrations
+  - Implement Retrieval-Augmented Generation (RAG) and prompt engineering for AI automation
+    frameworks
+  - Run CI/CD pipelines with Jenkins, GitHub, GitLab, or Bitbucket and manage containerized
+    platforms on Docker, Kubernetes, and Amazon EKS
+  - Support JupyterHub/JupyterLab AI/ML and data science development environments
+  - Ensure cloud security, access management, vulnerability remediation, and secure
+    software development practices
+  use_cases:
+  - Enterprise AI platform enablement with agentic workflows and LLM applications
+  - AI tool integrations via MCP servers
+  - Retrieval-Augmented Generation for AI automation frameworks
+  - Large-scale data processing pipelines on Spark/EMR
+  - Cloud platform automation and infrastructure provisioning for AI/ML workloads
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, MCP, RAG, Prompt Engineering, Embeddings,
+      Fine-Tuning, Generative AI, GitHub Copilot, Cursor, Claude Code]
+    ml: []
+    web: [REST APIs, Microservices]
+    databases: [Vector Databases, Amazon Q]
+    data: [Spark, PySpark, EMR]
+    cloud: [AWS, AWS Lambda, AWS S3, IAM, EKS, ECS]
+    ops: [CloudWatch, Linux, Terraform, Infrastructure as Code, CI/CD, Jenkins, GitLab
+        CI, GitHub, Docker, Kubernetes, Monitoring, Observability, Model Gateway]
+    languages: [Python]
+    domains: []
+    other: [JupyterHub]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12261246'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:30:02.571822'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

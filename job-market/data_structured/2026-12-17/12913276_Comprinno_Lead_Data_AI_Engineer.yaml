@@ -1,0 +1,63 @@
+company:
+  name: Comprinno
+  stage: null
+  focus: Cloud transformation, DevOps, and AI consulting on AWS
+position:
+  title: Lead Data & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG systems, prompt engineering strategies,
+      AI orchestration workflows, and GenAI/Agentic applications
+      with LangChain/LangGraph/CrewAI directly, which is shaping
+      LLM behavior. It also covers classical ML and data
+      engineering, but LLM involvement makes it ai-first.
+  responsibilities:
+  - Lead design and implementation of scalable data platforms, pipelines, and analytics
+    solutions including data lakes, lakehouses, and real-time streaming
+  - Design and develop Generative AI applications with LLMs, including RAG systems,
+    AI assistants, copilots, and knowledge discovery platforms
+  - Develop prompt engineering strategies, evaluation frameworks, and AI orchestration
+    workflows using LangChain, LangGraph, and CrewAI
+  - Design, develop, and operationalize machine learning solutions including feature
+    engineering, training, evaluation, and deployment
+  - Architect and implement cloud-native Data & AI solutions on AWS including SageMaker,
+    Bedrock, Glue, Redshift, and Kinesis
+  - Design and implement MLOps frameworks for model lifecycle management, monitoring,
+    and retraining
+  - Lead customer discovery workshops, present architecture recommendations, and support
+    presales and proposal development
+  - Mentor Data & AI Engineers, conduct architecture and code reviews, and contribute
+    to hiring and capability development
+  use_cases:
+  - Cloud governance and observability for AWS workloads
+  - Enterprise AI assistants, copilots, and knowledge discovery platforms
+  - Predictive, prescriptive, and recommendation systems for enterprise use cases
+  - Scalable data platforms supporting analytics and AI workloads
+  - Intelligent automation via Agentic AI architectures
+  skills:
+    genai: [LangChain, LangGraph, CrewAI, Hugging Face, OpenAI API, Anthropic API,
+      RAG, Prompt Engineering, LLMs, Generative AI, AI Agents, Agentic Workflows,
+      Conversational AI]
+    ml: [Machine Learning, TensorFlow, PyTorch, scikit-learn, Feature Engineering,
+      Model Training, Model Evaluation, Model Deployment]
+    web: []
+    databases: [Snowflake, BigQuery, Amazon Redshift, Pinecone, Weaviate, Chroma,
+      Vector Databases]
+    data: [Apache Spark, Kafka, Airflow, ETL/ELT, Data Lakes, Data Lakehouses, Data
+        Warehousing, Data Modeling, Data Mesh, Data Governance, Data Pipelines, Real-Time
+        Streaming, Databricks]
+    cloud: [AWS, Amazon SageMaker, AWS Bedrock, AWS Glue, Amazon Athena, Amazon EMR,
+      Amazon Kinesis, AWS Lake Formation, Amazon OpenSearch, SageMaker Data Wrangler]
+    ops: [MLOps, MLflow, Kubeflow, SageMaker Pipelines, CI/CD, Model Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12913276'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:42:39.706710'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

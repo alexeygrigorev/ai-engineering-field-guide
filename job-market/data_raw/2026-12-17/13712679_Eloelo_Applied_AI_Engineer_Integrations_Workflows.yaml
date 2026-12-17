@@ -1,0 +1,175 @@
+job_id: 13712679
+title: "Applied AI Engineer, Integrations & Workflows"
+company: Eloelo
+location: Bengaluru, IND
+work_type: FULL_TIME
+company_size: 181 Employees
+description: |
+  Applied AI Engineer, Integrations & Workflows
+
+  Eloelo Group · Job description
+
+  Team: Applied AI (Voxy and Multi-character AI)
+
+  Location: Bengaluru
+
+  Experience: 1 to 5 years
+
+  About Eloelo Group
+
+  Eloelo Group builds consumer AI and entertainment products
+  for the next billion users: Story TV (micro-dramas), Master
+  (micro-learning), Dolphin AI (AI video studio), and Voxy (AI
+  companion). We are based in Bengaluru and have raised $130
+  million from technology, media, and entertainment investors.
+
+  The products you will work on
+
+  - Voxy is an AI companion app: text chat, voice notes, images,
+    and live voice calls with a character that has moods and
+    remembers you.
+  - Multi-character AI is our platform of many AI characters,
+    each with its own persona, voice, and memory, holding live
+    voice calls with users.
+
+  The role
+
+  You will build the layer that connects our AI to everything
+  else: model and speech providers on one side, and the
+  product on the other, including chat, calls, notifications,
+  billing, experiments, and analytics. When a new model,
+  voice, or character goes live without a deploy and without
+  an incident, that is this role’s work.
+
+  It suits an engineer who is strong on backend and
+  infrastructure, has built agent harnesses and LLM
+  integrations in production, and likes making other engineers
+  and operators faster.
+
+  What you will build
+
+  - Provider integrations. Reliable connections to Vertex AI,
+    Amazon Bedrock, Sarvam, ElevenLabs, Google speech, and our
+    self-hosted models, with timeouts, retries, fallbacks,
+    rate-limit handling, and key rotation through AWS Secrets
+    Manager.
+  - A model gateway. One place for routing, limits, cost
+    tracking, and observability across every model both
+    products call.
+  - Character and prompt configuration. On Voxy, prompts and
+    model parameters live in Postgres and are edited through
+    CMS APIs. In Multi-character AI, each character is a
+    versioned configuration of prompts, voice, turn-taking,
+    and schedule. You build the services and dashboards that
+    let the team create a character, test it, and roll it out
+    or back.
+  - AI inside Voxy’s product flows. Chat over an API Gateway
+    WebSocket, reply pacing, push notifications, voice notes,
+    and image delivery.
+  - Multi-character AI inside product flows. A character’s call
+    has to be set up, metered, ended, and settled correctly
+    across the call-lifecycle, billing, wallet, and feed
+    services.
+  - Service contracts. The APIs between the voice engine, the
+    memory service, character configuration, and call
+    management, written down and treated as the contract.
+  - Event and evaluation pipelines. Kafka events for every
+    reply, call turn, and memory job, landing in the data
+    lake, with dashboards and scheduled judge-model jobs on
+    top.
+  - Experiment and switch plumbing. Our A/B services and Redis
+    runtime switches, so any model, prompt, or parameter can
+    go behind an experiment or be changed safely in
+    production.
+  - Agent tooling and workflows. Tool-calling interfaces for our
+    agents, and internal agentic workflows that take manual
+    work off the team.
+
+  Our stack
+
+  - Languages and frameworks: Java 17 and 21 with Spring Boot 3
+    (Spring MVC, Spring Cloud Gateway, OpenFeign, WebClient).
+    Python with FastAPI, and AWS Lambda with SAM. Node for
+    WebSocket chat. React with TypeScript for dashboards.
+  - Data and messaging: Postgres, MongoDB, Redis, Kafka (AWS MSK
+    and Confluent), SQS, S3 with CloudFront, and Athena.
+  - AI and media providers: Vertex AI, Amazon Bedrock, Sarvam,
+    ElevenLabs, and hosted open models; LiveKit and Agora;
+    Firebase Cloud Messaging; payment gateways.
+  - Infrastructure: AWS. Voxy and the AI services run on
+    Kubernetes (EKS) with Helm and Argo CD; other platform
+    services run on ECS, deployed from GitHub Actions.
+    OpenTelemetry, SigNoz, and Prometheus for observability.
+
+  What we are looking for
+
+  - Strong backend engineering in Java (Spring Boot) or Python,
+    with services you have owned in production.
+  - You have built the harness around a model, not only called
+    it: tool calling, provider abstraction, context
+    engineering, guardrails, and evals.
+  - You have integrated LLM or other AI APIs into a real
+    product, and handled what goes wrong: timeouts, rate
+    limits, partial failures, and cost.
+  - Solid distributed-systems habits: idempotency, retries,
+    state machines, event-driven design with Kafka or similar,
+    and Redis and Postgres under load.
+  - Strong on infrastructure: containers, Kubernetes or ECS,
+    CI/CD, observability, and autoscaling.
+  - You design APIs and contracts that other teams can build on,
+    and you write them down.
+  - You care about the operator: a feature is not finished until
+    someone can configure, monitor, and roll it back.
+
+  Skills and keywords
+
+  The terms we search for. You do not need all of them, and
+  equivalent tools count.
+
+  - AI harnessing and agents: agent harness, agent
+    orchestration, tool calling, function calling, Model
+    Context Protocol (MCP) servers and clients, agent tools
+    and skills, agent SDKs, workflow agents, multi-agent
+    systems, sub-agents, context engineering, prompt caching,
+    structured outputs, guardrails, human-in-the-loop.
+  - Integrations and platform: LLM gateway, AI gateway, model
+    routing, provider abstraction, OpenAI-compatible APIs,
+    LiteLLM, API design, REST, gRPC, webhooks, OAuth, secrets
+    management, rate limiting, retries with backoff, circuit
+    breakers, idempotency, SDK design.
+  - Workflows and data: workflow orchestration (Temporal,
+    Airflow, Step Functions), event-driven architecture,
+    Kafka, SQS, batch and streaming pipelines, data lake,
+    Athena, feature flags, A/B testing, configuration
+    management, CMS and admin tooling.
+  - Evaluation and observability: LLM evals, LLM-as-judge,
+    tracing (Langfuse, LangSmith, OpenTelemetry), token and
+    cost tracking, dashboards, alerting.
+  - Backend and infrastructure: Java, Spring Boot, Spring Cloud
+    Gateway, Python, FastAPI, Node.js, microservices,
+    distributed systems, PostgreSQL, MongoDB, Redis, Docker,
+    Kubernetes, ECS, AWS Lambda, CI/CD, GitHub Actions, Argo
+    CD.
+
+  Good to have
+
+  - Experience building an LLM gateway, an agent or tool
+    platform, or Model Context Protocol servers.
+  - Workflow or orchestration systems, and data pipelines for
+    analytics.
+  - Internal tools or admin dashboards used by non-engineers.
+  - Payments, metering, or other correctness-critical systems.
+
+  The bar
+
+  We hire for depth over years. One or two years with real
+  ownership counts for more than five without it. We would
+  rather keep a seat open than fill it with an average hire,
+  so the process is demanding. Expect to walk us through a
+  system you built, in detail.
+
+  The values we hire for are Innovation, Hustle, Going above
+  and beyond, Ownership, and Collaboration.
+posted_date: 2026-12-17
+url: "https://builtin.com/job/applied-ai-engineer-integrations-workflows/13712679"
+source: Built In

@@ -1,0 +1,45 @@
+company:
+  name: Test Yantra
+  stage: null
+  focus: Software testing and technology services
+position:
+  title: AI Infrastructure / Runtime Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agent runtimes, orchestration, tool routing,
+      and agentic RAG/memory systems, directly shaping LLM agent
+      behavior. This is ai-first.
+  responsibilities:
+  - Build agent execution loops, supervisor/worker routing, task decomposition, and
+    sandboxed environments
+  - Integrate APIs, MCP servers, agentic RAG, knowledge graphs, and persistent memory
+  - Implement RBAC, OAuth identity propagation, policy enforcement, audit trails,
+    and escalation thresholds
+  - Instrument tracing and observability, continuous evaluation pipelines, failure
+    recovery, latency tuning, and token/compute cost controls
+  use_cases:
+  - Autonomous and human-in-the-loop agent execution
+  - Multi-agent orchestration with supervisor/worker routing
+  - Agentic RAG and persistent memory for long-running agents
+  - Secure identity propagation and governance across agent tool calls
+  - Reliability, evaluation, and cost control for agent systems
+  skills:
+    genai: [LangGraph, CrewAI, AutoGen, MCP, RAG]
+    ml: []
+    web: [REST APIs, gRPC, OAuth]
+    databases: [Vector Databases, NoSQL, SQL, Knowledge Graphs]
+    data: [Kafka]
+    cloud: [AWS]
+    ops: [Kubernetes, Observability, Monitoring]
+    languages: [Python, TypeScript, JavaScript]
+    domains: []
+    other: [Distributed Systems Debugging, RBAC]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13633655'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:52:27.683760'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

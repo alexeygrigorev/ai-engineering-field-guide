@@ -1,0 +1,49 @@
+company:
+  name: BIT Capital GmbH
+  stage: null
+  focus: Quantitative asset management and investment firm
+position:
+  title: Research Engineer - AI Systems for Investing (m/f/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs multi-agent systems, LLM pipelines, and
+      evals for investment research, directly shaping model
+      behavior and output quality. This is clearly ai-first work
+      on LLM/agent systems.
+  responsibilities:
+  - Design multi-agent systems for the investment process, including harnesses, context
+    and checks
+  - Build LLM pipelines turning text and data into scores, signals and insights about
+    companies
+  - Help agents find, read and weigh information from the web, news, events and proprietary
+    datasets
+  - Build evals, observability and tests for output correctness
+  - Run empirical experiments on investment data with analysts and ship what works
+    to production
+  - Explore new frontier models and techniques and deploy the useful ones
+  use_cases:
+  - Investment idea generation and company research
+  - Portfolio monitoring and risk management
+  - Turning large volumes of text and data into company scores and signals
+  - Information retrieval and weighing across web, news, events and proprietary data
+  - Evaluation and validation of agent outputs for correctness
+  skills:
+    genai: [LLMs, Multi-Agent Systems, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: [Databricks]
+    cloud: [AWS]
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12844308'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:43:45.799658'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,60 @@
+company:
+  name: Intel
+  stage: null
+  focus: Semiconductor and GPU/accelerator hardware design
+position:
+  title: GPU Architecture and AI Performance Simulation Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role models and simulates AI workload performance on
+      GPU/SoC hardware to inform architectural decisions; it never
+      shapes a model's behavior through prompts, retrieval,
+      training, or output-quality evaluation. The deliverable is
+      silicon design guidance, not model behaviour, so it is ai-
+      support.
+  responsibilities:
+  - Analyze AI workload behavior on GPU architectures to distinguish compute-bound,
+    memory-bound, and cache-bound behavior and identify bottlenecks
+  - Build and maintain roofline analytical models and cycle-accurate performance models
+    for hardware what-if studies
+  - Analyze Transformer and Mixture-of-Experts workloads for inference and training,
+    including kernel-level optimizations such as Flash Attention and speculative techniques
+  - Model multi-GPU and at-scale AI systems covering workload distribution, synchronization
+    overhead, and communication-compute overlap
+  - Drive workload and architectural bottleneck analysis for early architecture definition
+    of Intel's future AI GPU accelerator roadmap
+  - Guide and mentor the team in delivering analytical models and system-level performance
+    projections, reviewing modeling methodology for consistency
+  - Propose data-backed architectural enhancements grounded in quantitative modeling
+    and workload evidence
+  - Track the AI GPU and accelerator market, competitive roadmaps, and research to
+    translate trends into architectural requirements
+  use_cases:
+  - Performance analysis of AI training and inference workloads on GPU and SoC architectures
+  - Hardware what-if studies and microarchitectural decision support for future AI
+    accelerators
+  - Multi-GPU and at-scale AI system performance modeling including communication-compute
+    overlap
+  - Roadmap definition for Intel's future AI GPU accelerator products
+  skills:
+    genai: [KV-Cache Management, Speculative Decoding]
+    ml: [Transformers, Mixture-of-Experts, Distributed Training, PyTorch, JAX, TensorFlow,
+      CUDA, SYCL, HIP, Triton, Quantization]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Performance Profiling]
+    languages: []
+    domains: []
+    other: [GPU Microarchitecture, Roofline Models, Cycle-Accurate Simulation, Flash
+        Attention, NVLink, PCIe, CXL, SoC Design, Cache Hierarchy Design]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12425230'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:36:40.290252'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,71 @@
+company:
+  name: Humana
+  stage: null
+  focus: Health insurance and healthcare services
+position:
+  title: Senior AI Identity Security Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is an identity/security engineering role, not model-
+      shaping: the engineer secures AI agents, non-human
+      identities, OAuth/token flows, and authorization, but never
+      writes prompts, designs retrieval, trains, or evaluates
+      model output quality. The AI components are secured and
+      governed rather than shaped, so Step 3 applies.
+  responsibilities:
+  - Design and implement secure identity patterns for AI agents, non-human identities,
+    MCP services, APIs, and Agentic AI solutions
+  - Engineer and troubleshoot OAuth 2.0/OIDC, JWT, scopes, claims, OBO, and token-exchange
+    flows
+  - Implement Microsoft Entra ID, Agent Identity, workload identities, and Federated
+    Identity Credentials
+  - Design Workload Identity Federation and secretless authentication between Microsoft
+    Entra and Google Cloud
+  - Implement PBAC/dynamic authorization using PlainID or comparable technologies
+  - Develop secure REST API integrations and automate identity processes using Microsoft
+    Graph, Python, PowerShell, or Infrastructure as Code
+  - Automate Agent Identity onboarding, provisioning, governance, and decommissioning
+  - Evaluate identity threats including privilege escalation, credential exposure,
+    and agent-to-agent risks
+  use_cases:
+  - Secure identity and access management for Agentic AI applications and AI agents
+  - Non-human identity lifecycle for AI agents, MCP services, APIs, and multi-cloud
+    workloads
+  - Secretless authentication between Microsoft Entra and Google Cloud
+  - Dynamic authorization and least-privilege access for enterprise AI adoption
+  - Threat detection for agent-to-agent risks and privilege escalation
+  - Automated identity provisioning, governance, and auditability for enterprise AI
+  skills:
+    genai: [MCP, Agentic AI, AI Agents]
+    ml: []
+    web: [OAuth 2.0, OIDC, JWT, REST APIs, API Security, Apigee, Kong, Microservices]
+    databases: []
+    data: []
+    cloud: [Microsoft Entra ID, Workload Identity Federation, GCP IAM, Azure API Management,
+      Microsoft Graph]
+    ops: [Terraform, GitHub, CI/CD, Infrastructure as Code]
+    languages: [Python, PowerShell]
+    domains: []
+    other: [PBAC, PlainID, Federated Identity Credentials, Agent-to-Agent Security,
+      Secretless Authentication, Zero Trust]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12397091'
+  location: Tampa, USA
+  locations:
+  - Tampa, USA
+  - Dallas, USA
+  - Atlanta, USA
+  - Chicago, USA
+  - New York, USA
+  - Arlington, USA
+  - Boston, USA
+  - Louisville, USA
+  - Nashville, USA
+  - Charlotte, USA
+  - Fort Lauderdale, USA
+  extracted_at: '2026-12-17T17:33:19.872409'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,246 @@
+job_id: 12486566
+title: Senior Specialist Field Engineer - AI Training and HPC
+company: CoreWeave
+location: Bellevue, USA
+locations:
+  - Bellevue, USA
+  - New York, USA
+  - Livingston, USA
+  - Sunnyvale, USA
+work_type: FULL_TIME
+company_size: 1,450 Employees
+description: |
+  CoreWeave is The Essential Cloud for AI™. Built for pioneers
+  by pioneers, CoreWeave delivers a platform of technology,
+  tools, and teams that enables innovators to build and scale
+  AI with confidence. Trusted by leading AI labs, startups,
+  and global enterprises, CoreWeave combines superior
+  infrastructure performance with deep technical expertise to
+  accelerate breakthroughs and turn compute into capability.
+  Founded in 2017, CoreWeave became a publicly traded company
+  (Nasdaq: CRWV) in March 2025. Learn more at
+  www.coreweave.com.
+
+  What You’ll Do:
+
+  The Customer Experience (CX) Organization at CoreWeave is
+  dedicated to ensuring every client running AI workloads at
+  scale has a seamless, reliable, and high-performance
+  experience. This team supports the infrastructure that
+  powers the AI revolution—working across data centers,
+  hardware systems, and customer workloads to maintain the
+  integrity of our cloud platform. The CX organization aligns
+  closely with the internal and customer engineering teams,
+  offering valuable insights from the field and having the
+  chance to contribute to the CoreWeave product roadmap and
+  development.
+
+  About the role:
+
+  CoreWeave runs some of the largest GPU clusters in the world
+  for the AI labs and enterprises that train models on them.
+  As a Senior Specialist Field Engineer for AI Training and
+  HPC, you'll help customers get the most out of those
+  clusters across the whole training lifecycle: pre-training
+  runs on thousands of GPUs, fine-tuning and reinforcement
+  learning, evaluation, and the HPC workloads that share the
+  same schedulers and fabrics. You'll work closely with the
+  HPC and AI platform product and engineering teams, and what
+  you learn in the field will help shape what they build.
+
+  In this role, you will:
+
+  - Lead technical discovery with customers: understand their
+    models, training pipelines, and scale, and turn that into
+    a design they can run on CoreWeave.
+  - Agree on POC success criteria with the customer, run the
+    POC, and turn its results into a production deployment
+    plan.
+  - Design how customers run training on CoreWeave: Slurm and
+    Kubernetes scheduling, partition and QoS policy, topology-
+    aware placement, and shared storage for datasets and
+    checkpoints.
+  - Design fine-tuning and RL pipelines: SFT and RL jobs,
+    rollout generation, reward and verifier execution,
+    evaluation gates for model promotion, and the handoff to
+    serving.
+  - Troubleshoot problems that span the scheduler, the container
+    runtime, NCCL, NVLink, the InfiniBand or RoCE fabric, the
+    GPU driver stack, and storage, across jobs that run on
+    thousands of GPUs for weeks.
+  - Adapt and migrate customer training, fine-tuning, and
+    evaluation pipelines to CoreWeave. Integrate and
+    troubleshoot their frameworks, data loading, checkpoint
+    and resume paths, experiment tracking, and job
+    observability. Build reusable integrations and reference
+    implementations from recurring patterns.
+  - Design and tune GPU-accelerated HPC workloads on the same
+    platform: MPI applications, simulation, and scientific
+    computing codes.
+  - Find where the product falls short for real training
+    workloads and help the engineering teams fill those gaps.
+  - Lead customer technical overviews and workshops, with
+    occasional travel.
+
+  Who You Are:
+
+  - B.S. in Computer Science or a related technical discipline,
+    or equivalent experience.
+  - 7+ years building, operating, or supporting large-scale
+    distributed systems, ML training infrastructure, or HPC
+    environments, as a systems, platform, ML, or research
+    engineer, or in a deeply technical field role.
+  - Have run, supported, or troubleshot large multi-node GPU
+    jobs in production on Slurm or Kubernetes, for training or
+    HPC, and understand scheduling policy, preemption, and how
+    jobs fail at scale.
+  - Hands-on with the stack under a distributed job: NCCL or
+    MPI, the NVIDIA driver and CUDA stack, RDMA over
+    InfiniBand or RoCE, and the tools for finding a bad link,
+    a bad GPU, or a bad kernel version in a thousand-node job.
+  - Deep in at least one of the following, with working
+    knowledge of the other two:
+  - Have led technical work directly with customers or internal
+    platform users: gathered requirements, set success
+    criteria, and delivered against them.
+  - Comfortable reading and writing code: reading source, from a
+    Slurm plugin to a PyTorch distributed backend to an RL
+    framework, to answer a question rather than waiting for
+    the owning team, and writing the tools, reproductions, and
+    reference implementations customers need.
+  - Able to explain technical problems clearly to engineers and
+    executives, building trust with customers.
+
+  Preferred:
+
+  - Rack-scale systems such as GB200 and GB300 NVL72: IMEX,
+    multi-rack NVLink domains, and the scheduling and failure
+    modes they introduce.
+  - Slurm internals: have written or modified plugins, prolog
+    and epilog logic, or accounting integrations.
+  - Contributions to Slurm, NCCL, Kueue, TRL, verl, OpenRLHF, or
+    similar open-source scheduling or training projects.
+  - Kueue, Topology-Aware Scheduling, Volcano, or Run:ai on
+    Kubernetes.
+  - Experience with experiment tracking and model registry
+    systems at team scale, and with the governance around them
+    (lineage, approval, rollback, audit).
+  - Capacity planning for large multi-tenant deployments.
+  - Published work or conference talks (SC, MLSys, HPDC, NSDI)
+    on large-scale training systems, RL infrastructure, or LLM
+    evaluation.
+
+  Wondering if you’re a good fit? We believe in investing in
+  our people, and value candidates who can bring their own
+  diversified experiences to our teams – even if you aren't a
+  100% skill or experience match. Here are a few qualities
+  we’ve found compatible with our team. If some of this
+  describes you, we’d love to talk.
+
+  - You'd rather read the NCCL trace than guess why the step
+    time doubled.
+  - You're comfortable saying "I don't know yet," and then you
+    go find out.
+  - You like working on a hard problem alongside the customer
+    and the engineering team, and you share the credit.
+
+  Why CoreWeave?
+
+  At CoreWeave, we work hard, have fun, and move fast!  We’re
+  in an exciting stage of hyper-growth that you will not want
+  to miss out on. We’re not afraid of a little chaos, and
+  we’re constantly learning. Our team cares deeply about how
+  we build our product and how we work together, which is
+  represented through our core values:
+
+  - Be Curious at Your Core
+  - Act Like an Owner
+  - Empower Employees
+  - Deliver Best-in-Class Client Experiences
+  - Achieve More Together
+
+  We support and encourage an entrepreneurial outlook and
+  independent thinking. We foster an environment that
+  encourages collaboration and provides the opportunity to
+  develop innovative solutions to complex problems. As we get
+  set for take off, the growth opportunities within the
+  organization are constantly expanding. You will be
+  surrounded by some of the best talent in the industry, who
+  will want to learn from you, too. Come join us!
+
+  The base salary range for this role is $165,000 to $220,000.
+  The starting salary will be determined based on job-related
+  knowledge, skills, experience, and market location. We
+  strive for both market alignment and internal equity when
+  determining compensation. In addition to base salary, our
+  total rewards package includes a discretionary bonus, equity
+  awards, and a comprehensive benefits program (all based on
+  eligibility).
+
+  What We Offer
+
+  In addition to a competitive salary, we offer a variety of
+  benefits to support your needs. The benefits below reflect
+  our US-based offerings for full-time employees; for roles in
+  other locations, benefits vary and are shared during the
+  hiring process. These include:
+
+  - Medical, dental, and vision insurance - 100% paid for by
+    CoreWeave
+  - Company-paid Life Insurance
+  - Voluntary supplemental life insurance
+  - Short and long-term disability insurance
+  - Flexible Spending Account
+  - Health Savings Account
+  - Tuition Reimbursement
+  - Ability to Participate in Employee Stock Purchase Program
+    (ESPP)
+  - Mental Wellness Benefits through Spring Health
+  - Family-Forming support provided by Carrot
+  - Paid Parental Leave
+  - Flexible, full-service childcare support with Kinside
+  - 401(k) with a generous employer match
+  - Flexible PTO
+  - Catered lunch each day in our office and data center
+    locations
+  - A casual work environment
+  - A work culture focused on innovative disruption
+
+  California Applicants
+
+  California Consumer Privacy Act
+
+  Equal Opportunity & Accommodations
+
+  CoreWeave is an equal opportunity employer, committed to
+  fostering an inclusive and supportive workplace. All
+  qualified applicants and candidates will receive
+  consideration for employment without regard to race, color,
+  religion, sex, disability, age, sexual orientation, gender
+  identity, national origin, veteran status, or genetic
+  information.
+
+  As part of this commitment and consistent with the Americans
+  with Disabilities Act (ADA), CoreWeave will ensure that
+  qualified applicants and candidates with disabilities are
+  provided reasonable accommodations for the hiring process,
+  unless such accommodation would cause an undue hardship. If
+  reasonable accommodation is needed, please contact:
+  careers@coreweave.com.
+
+  Export Control Compliance
+
+  This position requires access to technology and/or source
+  code subject to U.S. export control laws. Any such access
+  will be provided only in compliance with applicable U.S.
+  export control requirements. As part of the recruitment
+  process, CoreWeave may request limited information
+  reasonably necessary to assess applicable export-control
+  requirements.
+industries:
+  - Cloud
+  - Information Technology
+  - Machine Learning
+posted_date: 2026-11-26
+url: "https://builtin.com/job/senior-specialist-field-engineer-ai-training-and-hpc/12486566"
+source: Built In

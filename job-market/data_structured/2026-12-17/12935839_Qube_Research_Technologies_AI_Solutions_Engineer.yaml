@@ -1,0 +1,52 @@
+company:
+  name: Qube Research & Technologies
+  stage: null
+  focus: Global quantitative and systematic investment management
+position:
+  title: AI Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds GenAI applications with agent features (tool
+      calls, structured outputs, retrieval, MCP integrations) and
+      writes LLM regression tests, evaluation datasets, and
+      prompt/model/tool change evaluation - directly shaping LLM
+      behaviour. This is clearly ai-first.
+  responsibilities:
+  - Develop Python APIs, data integrations and internal tools connecting LLMs to approved
+    data sources and business workflows
+  - Build and test agent features such as tool calls, structured outputs and retrieval;
+    contribute to MCP integrations
+  - Write unit, integration and LLM regression tests; build evaluation datasets and
+    review traces to check prompt, model or tool changes
+  - Package services with Docker, contribute to CI/CD pipelines, and deploy to cloud
+    and Kubernetes environments
+  - Use logs, metrics and traces to investigate production issues
+  - Participate in code reviews, document work, and follow internal standards for
+    confidential data, secrets and access
+  use_cases:
+  - GenAI applications streamlining day-to-day work across investment research, technology
+    and business teams
+  - Connecting LLMs to approved data sources and business workflows
+  - Agent features with tool calling, structured outputs and retrieval
+  - Internal tools and data integrations for an investment firm
+  skills:
+    genai: [LLMs, Function Calling, Structured Outputs, RAG, MCP, LangChain, OpenAI
+        Agents SDK, Claude Agent SDK, Generative AI]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Git, Docker, CI/CD, Kubernetes, Langfuse]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12935839'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:45:38.084637'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

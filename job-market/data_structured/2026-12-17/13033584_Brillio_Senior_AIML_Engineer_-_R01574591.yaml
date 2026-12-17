@@ -1,0 +1,57 @@
+company:
+  name: Brillio
+  stage: null
+  focus: Digital technology consulting and engineering services
+position:
+  title: Senior AI/ML Engineer - R01574591
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role develops, trains, and validates classical ML and
+      deep learning models (TensorFlow, PyTorch, scikit-learn),
+      with no LLM/agent shaping work. GenAI/Agentic AI is listed
+      only as a preferred skill, not a core responsibility. Model
+      behaviour is shaped via classical ML, so it is ml-first.
+  responsibilities:
+  - Design, develop, and deploy end-to-end machine learning pipelines on GCP using
+    Python, PySpark, and BigQuery
+  - Implement and monitor MLOps workflows for model lifecycle management and performance
+    monitoring
+  - Conduct exploratory data analysis, hypothesis testing, and advanced statistical
+    analysis on large datasets
+  - Develop, validate, and optimize classic machine learning and deep learning models
+  - Automate data workflows and orchestrate tasks using Airflow and Composer DAGs
+  - Leverage Google Datalooker and Kairos for data visualization, reporting, and business
+    intelligence
+  - Ensure data quality and compliance using Great Expectations and Evidently AI
+  - Collaborate with data engineers and business stakeholders to define requirements
+    and validate model outputs
+  use_cases:
+  - Advanced analytics and statistical insight extraction from large datasets
+  - Classical ML and deep learning model development and validation
+  - Time-series forecasting
+  - Scalable ML pipeline deployment on cloud infrastructure
+  - Data quality, validation, and business intelligence reporting
+  skills:
+    genai: [Generative AI, Agentic Workflows]
+    ml: [Hypothesis Testing, Linear Regression, Logistic Regression, PyTorch, TensorFlow,
+      scikit-learn, Keras, Forecasting, Model Evaluation, Probabilistic Graphical
+        Models, Neural Networks, Deep Learning, Machine Learning, Statistical Analysis,
+      R, SAS, SPSS, Classification Models, Exploratory Data Analysis, CNTK, MXNet]
+    web: []
+    databases: [BigQuery, SQL, Great Expectations]
+    data: [PySpark, Spark, Airflow, Data Pipelines]
+    cloud: [GCP, Vertex AI]
+    ops: [MLOps, Kubeflow, MLflow, Model Deployment, Model Monitoring, BentoML, Evidently
+        AI]
+    languages: [Python]
+    domains: []
+    other: [Google Composer, Google Datalooker, Kairos]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13033584'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:47:04.708819'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

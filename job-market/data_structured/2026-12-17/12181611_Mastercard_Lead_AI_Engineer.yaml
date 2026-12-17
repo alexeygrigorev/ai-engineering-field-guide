@@ -1,0 +1,60 @@
+company:
+  name: Mastercard
+  stage: null
+  focus: Digital payments technology and financial services
+position:
+  title: Lead AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic platform patterns (MCP gateways,
+      registries, tool exposure to agents) and builds evaluation
+      and benchmarking tooling that determines which open weight
+      models are adopted, directly shaping model behavior and
+      output quality. LLM/agent components are central, making it
+      ai-first.
+  responsibilities:
+  - Design and build Mastercard's enterprise MCP deployment components (security gateway,
+    MCP registry, reference server implementations) from design to production
+  - Implement identity, authentication, and authorization patterns for MCP across
+    the estate
+  - Set and apply standards for internal and external MCP servers covering tool/data
+    exposure, versioning, inspection, data protection, rate limiting, and kill-switch
+    controls
+  - 'Build and operate open weight model serving: stand up, scale, and package self-hosted
+    inference with workload switching across models and providers'
+  - Build evaluation and testing tooling that benchmarks open weight models for quality,
+    cost, latency, and safety with reproducible evidence
+  - 'Apply MLOps practices: CI/CD, infrastructure-as-code, observability, and model/service
+    monitoring'
+  - Partner with central security, privacy, legal, and AI governance teams and the
+    MCP SIG and OW working group
+  - Track the evolving agentic landscape (new MCP developments, frontier open weight
+    releases) and advise on adoption
+  use_cases:
+  - Enterprise-scale MCP platform for exposing tools and data to AI agents securely
+  - Governed serving of open weight models across the enterprise with cost, flexibility,
+    and resilience switching
+  - Benchmarking and evaluating open weight models for quality, cost, latency, and
+    safety
+  - Agent authentication, authorization, and auditability across the MCP estate
+  skills:
+    genai: [MCP, LLMs, AI Agents, Function Calling]
+    ml: [Model Evaluation, Fine-Tuning]
+    web: [OAuth]
+    databases: []
+    data: [Databricks]
+    cloud: [AWS, Azure, GCP]
+    ops: [MLOps, CI/CD, Infrastructure as Code, Monitoring, Observability, Model Deployment,
+      Docker]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12181611'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:28:45.948802'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

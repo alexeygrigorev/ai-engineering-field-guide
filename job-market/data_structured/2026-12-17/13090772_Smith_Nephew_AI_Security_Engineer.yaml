@@ -1,0 +1,68 @@
+company:
+  name: Smith & Nephew
+  stage: null
+  focus: |-
+    Medical technology manufacturing (wound care and
+    orthopaedics)
+position:
+  title: AI Security Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a security engineer who reviews, advises on, and
+      validates security controls for AI solutions rather than
+      shaping model behaviour themselves. They guide
+      implementation of protections (Prompt Shields, AI gateways,
+      agent permissions) and perform oversight/governance (threat
+      modelling, reviews, pen test coordination) rather than
+      building evals or guardrails directly. Per the rules,
+      safety/governance oversight of models is ai-support unless
+      the person builds the evals or guardrails themselves.
+  responsibilities:
+  - Serve as dedicated security engineer on enterprise AI projects from design through
+    deployment and operation
+  - Perform threat modelling and security design reviews for web applications, AI
+    agents, copilots, and enterprise integrations
+  - Define and validate security requirements for AI solutions on Microsoft platforms
+    (Azure, Microsoft Foundry, Copilot Studio, Microsoft 365 Copilot, Power Platform)
+  - Identify and mitigate AI-specific risks such as prompt injection, data leakage,
+    insecure tool and plugin use, MCP risks, and excessive agent permissions
+  - Guide implementation of identity, access, data protection, and AI runtime protection
+    controls
+  - Define and validate agent identity and permission models with least-privilege
+    access
+  - Support secure development via code and configuration reviews, security testing,
+    and remediation tracking
+  - Coordinate penetration testing for AI applications and own AI incident response
+    runbooks
+  - Monitor AI workloads with Microsoft security tooling and document security assessments
+    and risk decisions
+  use_cases:
+  - Enterprise AI project security for web applications, AI agents, and copilots
+  - Agentic AI security including prompt injection, tool/plugin misuse, and agent
+    permission risks
+  - Security of AI integrations with enterprise data and systems
+  - AI workload monitoring and incident response
+  - Penetration testing and secure design validation for AI applications
+  skills:
+    genai: [MCP, AI Agents, LLMs, Generative AI]
+    ml: [Machine Learning]
+    web: [APIs, REST APIs]
+    databases: []
+    data: []
+    cloud: [Azure, Microsoft 365, Azure OpenAI, Copilot Studio, Azure AI Foundry]
+    ops: [Azure API Management]
+    languages: []
+    domains: []
+    other: [Microsoft Defender for Cloud, Microsoft Sentinel, Microsoft Entra ID,
+      Azure Key Vault, Microsoft Purview, Azure AI Content Safety, Threat Modelling,
+      OWASP Top 10 for LLM Applications, NIST AI RMF, CISSP, Penetration Testing,
+      Secure Code Review, Agile, Application Security, Cloud Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13090772'
+  location: Kharadi, IND
+  extracted_at: '2026-12-17T17:58:05.535386'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

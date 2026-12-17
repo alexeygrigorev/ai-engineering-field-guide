@@ -1,0 +1,56 @@
+company:
+  name: Headway
+  stage: Series D with $325M+ in funding (a16z, Accel, Spark Capital)
+  focus: Mental healthcare platform for providers and patients
+position:
+  title: Senior Applied AI Engineer, AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent flows, tool/MCP integrations,
+      subagents, evals, and guardrails on an LLM agent platform
+      (Eddy) end to end, which is directly shaping model behavior.
+      An LLM/agent platform is involved, so it is ai-first.
+  responsibilities:
+  - Embed with internal functions to find the real bottleneck and define success in
+    operational terms
+  - 'Build vertical products on Eddy: skills, MCP integrations, subagents, scheduled
+    and event-driven agents, artifact apps'
+  - Ship rough v1s quickly to real users and harden them over weeks
+  - 'Own systems in production: evals, tracing, cost, latency, and failure modes'
+  - Extract generalizable primitives and land them in Eddy as first-class platform
+    capabilities
+  - Identify and eliminate work that should not exist via workarounds or process changes
+  - Design for PHI and HIPAA compliance from the start
+  use_cases:
+  - AI agent platform for internal workflows and scheduled automations
+  - Contract redline review and escalation for legal and payer amendments
+  - Credentialing and claims exception automation
+  - Customer support triage automation
+  - Turn agent conversations into shareable apps, workflows, Slack teammates, and
+    webhook automations
+  skills:
+    genai: [Claude Agent SDK, Anthropic API, Claude Code, MCP, LLM Evaluation, AI
+        Agents]
+    ml: []
+    web: [React, FastAPI, Tailwind, Radix, TanStack Query]
+    databases: [SQLAlchemy, Alembic, Postgres, Redis, DynamoDB, Snowflake]
+    data: [Kafka]
+    cloud: [AWS Bedrock, AWS, EKS]
+    ops: [LangSmith, Temporal, Datadog, Sentry, GitHub Actions, Cursor]
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12243631'
+  location: Seattle, USA
+  locations:
+  - Seattle, USA
+  - New York, USA
+  - San Francisco, USA
+  remote: true
+  extracted_at: '2026-12-17T17:30:05.225263'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

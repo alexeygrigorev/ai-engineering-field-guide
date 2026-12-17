@@ -1,0 +1,363 @@
+job_id: 12757529
+title: Senior Security Engineer, AI and Cloud
+company: SimSpace
+location: USA
+remote: true
+work_type: FULL_TIME
+description: |
+  The weaponization of AI is driving a paradigm shift in the
+  cyber security industry from proactive to preemptive
+  security: clients must now invest more intelligence and
+  effort in understanding their vulnerabilities before their
+  adversaries do (Open AI). The only way to achieve this is to
+  simulate future attack scenarios at scale, and to run them
+  in high fidelity digital replicas of production environments
+  (Gartner/Forrester). SimSpace serves as the AI Proving
+  Grounds to generate hypersynthetic data which pressure tests
+  controls, tools, teams, and agentic capabilities in full
+  kill chain attacks hidden in realistic environmental traffic
+  and patterns of life.
+
+  Founded in 2015 by experts from U.S. Cyber Command and MIT
+  Lincoln Laboratory, the platform was initially conceived to
+  assist in Offensive Cyber Operations (OCO), to quickly
+  replicate target environments to conduct mission rehearsal
+  of human operators and their tools to deny (disrupt,
+  degrade, destroy) or deceive (manipulate or exfiltrate data)
+  adversaries. The company has since expanded to serve over a
+  dozen allied governments in OCO/DCO as well as critical
+  infrastructure enterprises around the world. The company is
+  actively investing in the Americas, Asia Pacific, Europe and
+  the Middle East through direct sales and channel partners.
+  SimSpace has launched the AI Proving Grounds Consortium,
+  leading the revolution by creating an open platform for the
+  InfoSec ecosystem to train, validate and operationalize
+  their agentic capabilities before committing to production.
+
+  Why join SimSpace?
+
+  We are a team united by a shared purpose and four core
+  values: Serve to Protect, Acquire Understanding, Teamwork
+  without Borders, and Operate as Innovators. We value candid,
+  constructive feedback and create opportunities for personal,
+  professional, and financial growth. Our vision, “Defend the
+  Free World,” drives our mission: “Defeat Any Adversary in
+  Any Cyber Terrain at Machine Speed.”
+
+  How Do We Work?
+
+  We listen to customers and colleagues, challenge
+  assumptions, and turn ideas into meaningful results. We
+  expect everyone to embrace emerging technologies, simplify
+  and automate work, and use AI to learn, solve problems, and
+  help deliver quality with speed. We apply human judgment and
+  take responsibility for outcomes. Whether remote or office-
+  based, we collaborate across teams and time zones.
+
+  We invite you to apply today!
+
+  We are looking for:
+
+  The Senior Security Engineer will be responsible for
+  strengthening the security of SimSpace’s internal AI
+  capabilities, cloud environments, information systems, and
+  data under the guidance of the Director of IT Security. This
+  role requires an individual with strong technical expertise
+  in AI and cloud security, particularly Google Cloud Platform
+  (GCP), supported by a broad background in security
+  engineering, incident response, and security operations. The
+  Senior Security Engineer will collaborate with Security, IT,
+  Infrastructure, and Engineering to implement security
+  controls, drive the secure adoption of AI technologies, and
+  improve existing security processes. The role will also
+  partner with AIPG teams to secure the infrastructure used
+  for AI development, testing, and evaluation.
+
+  The successful candidate will have strong analytical and
+  problem-solving skills, sound technical judgment, and the
+  ability to independently design and deliver practical
+  security solutions. They will understand how AI interacts
+  with software development workflows and infrastructure,
+  identify security risks across systems, and work with
+  technical owners to implement safeguards. Familiarity with
+  Infrastructure as Code technologies such as Terraform,
+  including the ability to review configurations and identify
+  security considerations, is important to success in this
+  role.
+
+  Effective communication and collaboration with colleagues,
+  business stakeholders, and customers are essential. The
+  Senior Security Engineer will serve as a technical subject
+  matter expert in customer security discussions, addressing
+  architectural questions and explaining SimSpace’s security
+  posture and controls to customers’ security engineers,
+  architects, and other technical stakeholders.
+
+  What will you be doing as a Senior Security Engineer at
+  SimSpace?
+
+  AI security
+
+  - Assess and secure internal AI services, agents, tools, and
+    integrations, including Model Context Protocol (MCP)
+    servers and connections, and reassess safeguards as
+    capabilities and threats evolve.
+  - Design and implement safeguards for AI access to company
+    systems and data, including authentication, authorization,
+    least privilege, credential management, and audit logging.
+  - Evaluate risks such as prompt injection, sensitive data
+    exposure, excessive agent permissions, misuse of connected
+    tools, and attempts to escape isolated environments; work
+    with system owners to validate practical mitigations.
+  - Define safety requirements for AI testing and evaluation
+    environments, including isolation from production,
+    controlled data transfers, DLP and egress restrictions,
+    and mechanisms to stop unsafe agent activity or revoke
+    access. Test that safeguards prevent unauthorized data
+    access, enforce isolation boundaries, and stop agent
+    activity when access is revoked.
+  - Assess how AI-enabled threats could affect our
+    infrastructure and strengthen preventive controls,
+    detection, and response capabilities.
+  - Assess how AI is used across software development workflows
+    and infrastructure, including identity, networking,
+    storage, and compute. Identify risks involving data
+    exposure, excessive permissions, automated actions, and
+    connections between systems, and partner with technical
+    owners to implement appropriate safeguards.
+  - Apply AI and automation to improve security investigations,
+    workflows, and operational efficiency.
+
+  Cloud and infrastructure security
+
+  - Assess and improve security across GCP and, as needed, AWS,
+    including identity and access management, networking,
+    workload protection, encryption, secrets management,
+    logging, and organization-level security policies and
+    guardrails.
+  - Conduct architecture reviews and threat modeling across
+    cloud and on-premises environments, identifying data
+    flows, trust boundaries, and access paths between systems.
+    Assess risks with the relevant technical owners and
+    recommend controls.
+  - Assess the security of cloud sandboxes, emulated services,
+    and isolated environments used for AI testing, and partner
+    with Engineering and Infrastructure to implement
+    restrictions on identities, connectivity, and access to
+    production credentials and data.
+  - Assess how AI workloads interact with networks, storage, and
+    compute, including shared resources, management
+    interfaces, snapshots, and backups. Work with system
+    owners to address risks involving access, isolation, and
+    data exposure.
+  - Investigate and help remediate cloud vulnerabilities,
+    misconfigurations, and unnecessary access in partnership
+    with system owners.
+  - Review Infrastructure as Code (IaC), including Terraform
+    configurations, to identify security concerns and
+    recommend improvements.
+  - Partner with Engineering and Infrastructure to incorporate
+    security into infrastructure designs, configuration
+    changes, and deployment workflows, including appropriate
+    review and approval of AI-driven changes.
+
+  Security engineering and operations
+
+  - Participate in incident response, including investigation,
+    containment, recovery, and lessons learned; develop and
+    exercise procedures to stop unsafe AI activity, isolate
+    affected environments, preserve evidence, and escalate
+    incidents.
+  - Develop and improve detections, conduct threat hunting, and
+    investigate suspicious activity across cloud, AI,
+    endpoint, identity, and network environments, including
+    unauthorized egress, isolation failures, and agent
+    activity outside approved boundaries.
+  - Validate that security telemetry and alerting remain
+    available during containment, and partner with
+    Infrastructure to test safe restoration or reset of AI
+    testing environments after incidents.
+  - Independently implement, administer, and tune controls
+    within Security’s scope, and partner with system owners on
+    changes to their environments.
+  - Support vulnerability management through technical analysis,
+    prioritization, and coordination of remediation.
+  - Automate recurring work and maintain clear technical
+    documentation, security standards, architecture diagrams,
+    control validation records, and response procedures.
+  - Share technical knowledge with teammates and support their
+    development in AI, cloud, and general security operations.
+
+  Customer security engagement
+
+  - Serve as a technical subject matter expert in selected
+    customer and prospect discussions about SimSpace’s
+    internal security posture, architecture, and controls.
+  - Explain security designs, implementation details, and risk
+    mitigation approaches to customers’ security engineers,
+    architects, and other technical stakeholders.
+  - Partner with the Compliance Analyst to address complex
+    technical questions arising from RFPs, security
+    assessments, and customer reviews.
+  - Provide accurate, clear responses that reflect implemented
+    controls, coordinating with internal system owners when
+    additional validation is needed.
+
+  What are the qualifications to apply?
+
+  - Six or more years of relevant experience in security
+    engineering or closely related technical roles, with
+    demonstrated ownership of complex security initiatives.
+  - Hands-on experience securing GCP environments, including
+    cloud IAM, networking, logging, organization policies, and
+    security configuration.
+  - Practical experience assessing or securing internal AI
+    services, agents, or integrations, with an understanding
+    of LLM and agent security risks.
+  - Broad understanding of how AI tools and agents interact with
+    enterprise systems and software development workflows,
+    with the ability to identify potential misuse, ask
+    informed technical questions, and recommend appropriate
+    access, data protection, isolation, and approval controls.
+  - Hands-on experience implementing, assessing, or securing MCP
+    integrations, including authentication, permissions,
+    connected tool access, and data exposure risks.
+  - A strong foundation in incident response, security
+    operations, vulnerability management, and threat
+    investigation.
+  - Strong knowledge of identity and access management, network
+    security, encryption, secrets management, and security
+    monitoring, with an understanding of security
+    considerations across storage, compute, and
+    virtualization.
+  - Understanding of how to contain AI activity by restricting
+    agent permissions and connectivity, separating
+    environments, and stopping unsafe actions, including the
+    limitations of logical isolation.
+  - Experience engaging directly with external technical
+    stakeholders, including explaining security architectures
+    and answering detailed questions about controls and
+    implementation.
+  - A working understanding of IaC technologies such as
+    Terraform, including how configurations are managed and
+    deployed, and the ability to review them for security
+    concerns.
+  - Ability to use scripting, APIs, or automation tools to
+    support security investigations and recurring workflows.
+  - Working knowledge of security frameworks such as NIST, SOC
+    2, or ISO 27001, and the ability to connect requirements
+    to technical controls.
+  - Sound technical judgment, clear written and verbal
+    communication, and the ability to independently prioritize
+    and deliver work across teams.
+  - A bachelor’s degree in a related discipline or equivalent
+    practical experience.
+
+  Additional experience that would be valuable:
+
+  - Familiarity with Git, code review, and CI/CD workflows.
+  - Writing and maintaining Terraform configurations, reusable
+    modules, or IaC deployment workflows.
+  - Implementing policy as code or automated infrastructure
+    security checks.
+  - Deeper experience in application security, software supply
+    chain security, storage security, or securing compute
+    infrastructure, including security checks in build and
+    deployment pipelines.
+  - Securing retrieval-augmented generation (RAG), AI-connected
+    data sources, or other AI application architectures.
+  - Conducting adversarial testing of AI applications and agent
+    workflows.
+  - Securing containers, Kubernetes, hypervisors, or hybrid
+    cloud and on-premises environments, including VMware
+    vSphere/NSX or microsegmentation.
+  - Securing cloud emulation, local API mocks, or sandbox
+    environments across GCP, AWS, or Azure, including safe use
+    of synthetic or sanitized production data.
+  - Designing or assessing air-gapped environments, data diodes,
+    cross-domain isolation, or hardware-in-the-loop testing
+    environments.
+  - Applying CMMC, NIST SP 800-171, or NERC CIP requirements to
+    infrastructure security.
+
+  We’re proud to offer a competitive and comprehensive package
+  designed to support your well-being, growth, and success:
+
+  - Compensation. Base salary range: $110,000 – $170,000,
+    reflecting our confidence in your expertise and impact,
+    with the opportunity for annual bonuses tied to company
+    performance and individual contributions.
+  - Health & Wellness. Comprehensive medical, dental, and vision
+    benefits, plus savings plans—coverage starts on day one!
+  - Mental Health Support. Access to company-paid counseling,
+    coaching, and resources for you and your family through
+    Spring Health.
+  - Financial Well-Being. Plan for your future with a
+    401(k)-retirement savings plan featuring a company match.
+  - Flexible Time Off. Take the time you need with unlimited
+    vacation and dedicated health & wellness days. SimSpace
+    provides flexible solutions to meet the diverse work-life
+    needs of team members.
+  - Parental Leave. Paid leave plans to support you and your
+    loved ones during life’s most important moments.
+  - Ownership Opportunities: Equity stock options at hire, with
+    annual performance-based grants—become an invested
+    stakeholder in our shared success.
+  - Referral Rewards: Earn $1,500–$3,500 for every qualified
+    hire through our employee referral program.
+  - Peloton Interactive Wellness Program: Full- and partial-
+    subsidized membership plans and equipment discounts to
+    help you reach your personalized fitness goals.
+  - Continuous Learning: Access a LinkedIn Learning membership
+    to prioritize your personal and professional development.
+  - Social Connections: Monthly reimbursements for meaningful
+    connections with teammates through our SocialSpace
+    Community.
+  - Extra Perks: Legal plan coverage, pet insurance, wellness
+    reimbursements, and more to simplify life’s details.
+
+  SimSpace is an Equal Opportunity Employer:
+
+  In compliance with federal law, all persons hired will be
+  required to verify identity and eligibility to work in the
+  United States and to complete the required employment
+  eligibility verification document form upon hire.
+
+  SimSpace is an Equal Opportunity Employer. All qualified
+  applicants will receive consideration for employment without
+  regard to race, color, religion, sex, sexual orientation,
+  gender identity, national origin, age, pregnancy, genetic
+  information, disability, status as a protected veteran, or
+  any other protected category under applicable federal,
+  state, and local laws. We are committed to providing an
+  inclusive and welcoming environment for all members of our
+  staff, clients, volunteers, subcontractors, vendors, and
+  clients.
+
+  Research shows that women and people from underrepresented
+  groups only apply to jobs if they meet all of the
+  qualifications. However, no one ever meets 100% of the
+  qualifications. SimSpace encourages you to break that
+  statistic and to apply. We look forward to your application!
+
+  We also consider qualified applicants regardless of criminal
+  histories, in accordance with applicable law. We are
+  committed to providing reasonable accommodations for
+  qualified individuals with disabilities in our job
+  application procedures. If you need assistance or
+  accommodation due to a disability, please contact
+  careers@simspace.com.
+
+  SimSpace does not accept unsolicited resumes from employment
+  agencies.
+
+  Actual compensation for the position is based on a variety
+  of factors, including, but not limited to affordability,
+  skills, qualifications and experience, and may vary from the
+  range.
+industries:
+  - Information Technology
+  - Security
+posted_date: 2026-12-03
+url: "https://www.builtinla.com/job/senior-security-engineer-ai-and-cloud/12757529"
+source: Built In

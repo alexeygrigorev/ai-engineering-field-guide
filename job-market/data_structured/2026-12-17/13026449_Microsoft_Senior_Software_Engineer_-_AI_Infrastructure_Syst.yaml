@@ -1,0 +1,56 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Software and cloud computing; AI accelerator infrastructure
+position:
+  title: Senior Software Engineer - AI Infrastructure, System Software
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates Kubernetes/AKS infrastructure
+      to host GPUs and AI accelerators — capacity, reliability,
+      and lifecycle work, not shaping model behaviour. AI appears
+      only as AI-assisted engineering workflows (coding,
+      debugging, documentation), which is a tool the engineer
+      uses, explicitly ai-support.
+  responsibilities:
+  - Design and develop scalable AKS/Kubernetes infrastructure for GPU and AI accelerator
+    environments
+  - Build services and automation for cluster provisioning, configuration, upgrades
+    and lifecycle management
+  - Develop solutions for node lifecycle, health monitoring, failure detection and
+    automated recovery
+  - Build Kubernetes integrations for accelerator discovery, resource management,
+    scheduling and workload enablement
+  - Improve telemetry, observability, diagnostics and operational readiness of distributed
+    infrastructure
+  - Diagnose complex issues across Kubernetes, containers, Linux, networking and accelerator
+    infrastructure
+  - Collaborate with control plane, systems software, hardware and platform teams
+    on end-to-end solutions
+  - Apply AI-assisted engineering workflows to coding, testing, debugging and automation
+  use_cases:
+  - Cluster lifecycle and node management for AI accelerator fleets
+  - Accelerator discovery, resource management and scheduling in Kubernetes
+  - Health monitoring, failure detection and automated recovery for accelerator infrastructure
+  - Telemetry, observability and diagnostics for cloud-scale distributed infrastructure
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, Azure Kubernetes Service]
+    ops: [Kubernetes, Docker, CI/CD, Monitoring, Observability, Distributed Systems]
+    languages: [C, C++, C#, Go, Python]
+    domains: []
+    other: [Linux, Containers, GPU Infrastructure, Accelerator Virtualization]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13026449'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:46:43.875989'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

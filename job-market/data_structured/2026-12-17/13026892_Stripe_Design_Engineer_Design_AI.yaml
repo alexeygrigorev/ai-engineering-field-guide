@@ -1,0 +1,53 @@
+company:
+  name: Stripe
+  stage: null
+  focus: Financial infrastructure platform for business payments
+position:
+  title: Design Engineer, Design AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a front-end design engineer on a Design AI team,
+      building prototypes and interfaces for AI-assisted design
+      tools. There is no evidence of writing prompts, designing
+      retrieval or agent flows, or evaluating model output
+      quality; the AI components appear to be consumed via model
+      APIs and AI-assisted development tools configured elsewhere.
+      Per the edge cases, using AI coding assistants and
+      integrating model APIs another team designed is ai-support.
+  responsibilities:
+  - Build functional prototypes and front-end features to test ideas with real interactions,
+    data, and constraints
+  - Work directly with designers to refine how interfaces feel and behave across loading,
+    error, and recovery states
+  - Make pragmatic decisions about what to build for quick experiments versus production-ready
+    features
+  - Partner with engineers to ship accessible, responsive, and performant interfaces
+  - Write maintainable code and test user-critical behaviors
+  - Turn successful experiments into reusable components or tools and improve them
+    based on usage
+  use_cases:
+  - AI tools for designers to explore ideas and build prototypes
+  - Prototyping with production components
+  - Automated design review with inspectable results
+  - AI-assisted design workflows at Stripe
+  skills:
+    genai: [Model APIs, AI-Assisted Workflows]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [HTML, CSS, JavaScript, TypeScript]
+    domains: []
+    other: [Component-Based Frameworks, UI Testing, Accessibility, Design Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13026892'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:05.295033'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

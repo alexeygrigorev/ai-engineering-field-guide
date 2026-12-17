@@ -1,0 +1,52 @@
+company:
+  name: PointClickCare
+  stage: null
+  focus: Cloud healthcare software for long-term and post-acute care
+position:
+  title: Intermediate AI-Enabled DevOps Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role runs, hosts, scales, and monitors AI/ML workloads
+      built by others and integrates AI-assisted tooling into
+      DevOps workflows. The deliverable is infrastructure capacity
+      and developer workflow, not model behaviour, so it is ai-
+      support.
+  responsibilities:
+  - Design, implement, and operate cloud-native infrastructure for production workloads
+  - Build and maintain CI/CD pipelines for applications and ML systems
+  - Develop and manage infrastructure-as-code for consistency and scalability
+  - Support AI/ML workloads including model deployment, scaling, and monitoring
+  - Integrate AI-assisted tools into DevOps workflows for alert quality, incident
+    triage, and capacity planning
+  - Design and maintain observability solutions using metrics, logs, and traces
+  - Participate in on-call rotations and lead incident response
+  - Provide technical guidance and code reviews, and document standards and runbooks
+  use_cases:
+  - Reliable cloud infrastructure and developer platforms for healthcare applications
+  - Bringing ML models into production with deployment, scaling, and monitoring
+  - AI-assisted alert noise reduction and incident triage
+  - AI-assisted capacity planning and performance optimization
+  - Observability across production systems in a regulated healthcare SaaS environment
+  skills:
+    genai: []
+    ml: []
+    web: [Microservices]
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [CI/CD, Terraform, Docker, Kubernetes, GitHub Actions, GitLab CI, Jenkins,
+      ArgoCD, GitOps, Prometheus, Grafana, ELK Stack, Datadog, DevSecOps, DevOps,
+      Model Deployment, Infrastructure as Code]
+    languages: [Python, Bash, Go]
+    domains: []
+    other: [AIOps]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11681104'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:13.418327'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

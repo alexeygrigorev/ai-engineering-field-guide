@@ -1,0 +1,53 @@
+company:
+  name: Infoya
+  stage: null
+  focus: Enterprise AI solution deployment and cloud services
+position:
+  title: Senior AI & MLOps Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role deploys and manages Agentic AI/GenAI solutions,
+      builds CI/CD pipelines, and runs MLOps/LLMOps practices. It
+      does not itself design prompts, retrieval, agent flows, or
+      shape model behaviour — it runs, hosts, and scales AI
+      products others build, which is ai-support.
+  responsibilities:
+  - Deploy and manage Agentic AI/GenAI solutions across AWS, Azure and GCP, including
+    private and hybrid cloud environments
+  - Design and implement scalable, secure cloud architectures for AI applications
+  - Build and manage CI/CD pipelines, containerization and deployment automation
+  - Implement MLOps/LLMOps practices, AI monitoring, observability and performance
+    optimization
+  - Integrate AI platforms with enterprise applications, APIs, databases and authentication
+    systems
+  - Work directly with client cloud, infrastructure and security teams to manage deployments
+    and resolve technical challenges
+  - Own end-to-end technical implementation from POC to production go-live
+  use_cases:
+  - Enterprise deployment of Agentic AI/GenAI products across multi-cloud and hybrid
+    environments
+  - Scalable and secure cloud infrastructure for AI applications
+  - CI/CD, containerization and deployment automation for AI systems
+  - AI monitoring, observability and performance optimization in production
+  - Integration of AI platforms with enterprise applications, APIs and databases
+  skills:
+    genai: [LLMs, AI Agents, RAG, LangChain, LangGraph]
+    ml: []
+    web: [OAuth, APIs]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP, Vertex AI, Azure ML, SageMaker, IAM]
+    ops: [Docker, Kubernetes, Terraform, Helm, CI/CD, MLOps, LLMOps, MLflow, Prometheus,
+      Grafana, OpenTelemetry, Observability]
+    languages: [Python]
+    domains: []
+    other: [RBAC]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12244973'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:29:17.893161'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: Guardian Life
+  stage: null
+  focus: Insurance and financial services, enterprise technology
+position:
+  title: Ai Engineer M365 & Power Platform– Digital Workplace
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds Power Platform and M365 automation solutions
+      and only "supports" AI-enabled workflows tied to Copilot
+      capabilities configured elsewhere. There is no evidence of
+      shaping model behavior through prompts, RAG, agents, or
+      training, so it falls to ai-support.
+  responsibilities:
+  - Design and develop Power Automate workflows including cloud flows and RPA scenarios
+  - Build Power Apps (canvas and model-driven) for business use cases
+  - Integrate Power Platform solutions with M365 services, data sources, and external
+    systems
+  - Support AI-enabled workflows and automation patterns tied to Copilot and related
+    capabilities
+  - Align development with governance standards including DLP policies and environment
+    strategy
+  - Partner with business stakeholders to translate requirements into scalable solutions
+  - Monitor, maintain, and optimize deployed applications and automations
+  use_cases:
+  - Employee workflow automation and RPA
+  - Custom business applications on Power Platform
+  - Integrating M365 and enterprise systems
+  - Embedding AI-enabled Copilot workflows into business processes
+  - Governed low-code solution delivery at scale
+  skills:
+    genai: []
+    ml: []
+    web: [API Integrations]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Power Automate, RPA, Power Apps, Microsoft 365, Copilot, DLP, Data Connectors]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13209890'
+  location: Holmdel, USA
+  locations:
+  - Holmdel, USA
+  - New York, USA
+  - Bethlehem, USA
+  extracted_at: '2026-12-17T17:48:31.557306'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

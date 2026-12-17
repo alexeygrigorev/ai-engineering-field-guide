@@ -1,0 +1,59 @@
+company:
+  name: Salesforce
+  stage: null
+  focus: AI-native IT service management platform
+position:
+  title: Product Management Director, AI SRE and Event Intelligence
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role sets product strategy for an AI-first agent product
+      and directly drives decisions on agent orchestration, tool
+      use, model selection, retrieval, evals, and guardrails for
+      agents acting in production. LLM/agent components are
+      central, making it ai-first despite the PM title.
+  responsibilities:
+  - Own product vision, strategy and roadmap for AI SRE and Event Intelligence, focusing
+    on a few outcome-based bets
+  - Turn ideas into working prototypes and agent skills quickly and gather customer
+    reaction in weeks
+  - Invent agentic workflows for incident triage, root-cause investigation, and automated
+    remediation
+  - Define evaluation sets, quality bars, and guardrails (approvals, blast-radius
+    limits, rollback, audit trails) for agents acting in production
+  - Drive architecture and AI trade-off decisions on agent orchestration, tool use,
+    model selection, and retrieval over runbooks and incident history
+  - Run customer discovery and continuous design-partner pilots with enterprise IT
+    operations leaders
+  - Own integration strategy with observability, monitoring, cloud platforms, and
+    ITSM systems
+  - Lead, coach, and hire a team of product managers in India, including talent assessment
+    and demo rhythm
+  use_cases:
+  - Alert correlation and noise reduction for IT operations
+  - Alert-to-incident conversion and automated triage
+  - Root-cause investigation and hypothesis testing across metrics, logs, traces and
+    changes
+  - Change-risk analysis and automated remediation with guardrails
+  - Postmortem writing after incidents
+  - Human-in-the-loop incident collaboration across Slack, Teams and mobile
+  skills:
+    genai: [Agentic Workflows, AI Agents, Guardrails, LLM Evaluation, Function Calling]
+    ml: [Model Evaluation, Embeddings]
+    web: []
+    databases: []
+    data: [Data Pipelines, Pandas]
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [AIOps, Observability, Incident Management, SRE, CMDB, Change Management,
+      Slack, Root-Cause Analysis]
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '13293294'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:52:07.309206'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

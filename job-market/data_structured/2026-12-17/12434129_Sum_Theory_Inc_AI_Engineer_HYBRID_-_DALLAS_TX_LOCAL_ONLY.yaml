@@ -1,0 +1,57 @@
+company:
+  name: Sum Theory, Inc.
+  stage: null
+  focus: Consulting providing AI/ML engineering solutions
+position:
+  title: AI Engineer (HYBRID - DALLAS, TX LOCAL ONLY)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM chatbots, implements RAG,
+      prompt engineering, guardrails, and fine-tunes foundation
+      models for conversational AI, so the person directly shapes
+      model behavior. LLM/agent components are central, making it
+      ai-first.
+  responsibilities:
+  - Architect, build, and maintain internal enterprise chatbots integrating with CRM,
+    GIS, Snowflake, and case management systems
+  - Design and deploy internal and public-facing chatbots including informational
+    assistants, service triage bots, and multilingual support
+  - Implement RAG, orchestration pipelines, prompt engineering, and guardrails for
+    accuracy, compliance, and safe responses
+  - Fine-tune foundation models or train custom models for classification, summarization,
+    and conversational AI
+  - Evaluate models for bias, hallucination, safety, and performance with monitoring
+    and observability dashboards
+  - Integrate chatbots with APIs, databases, enterprise apps, and cloud services using
+    secure authentication
+  - Develop CI/CD workflows and testing frameworks for model deployment and guardrail
+    validation
+  - Support data preparation, labeling, feature engineering, and synthetic data creation
+    for training conversational agents
+  use_cases:
+  - Internal enterprise chatbots for employee support and workflow automation
+  - Public-facing informational assistants and service triage bots for residents/customers
+  - Multilingual customer support chatbots
+  - Classification, summarization, and conversational NLP model development
+  - AI-driven decision-making and automation across business processes
+  skills:
+    genai: [LLMs, RAG, Conversational AI, Prompt Engineering, Fine-Tuning, Guardrails]
+    ml: [NLP, PyTorch, TensorFlow, Feature Engineering]
+    web: [React, REST APIs, Microservices]
+    databases: [Vector Databases, Snowflake]
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD, DevOps]
+    languages: [Python, JavaScript, TypeScript]
+    domains: []
+    other: [GIS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12434129'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:44.728141'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

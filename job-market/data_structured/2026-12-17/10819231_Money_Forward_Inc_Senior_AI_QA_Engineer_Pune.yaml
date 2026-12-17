@@ -1,0 +1,56 @@
+company:
+  name: Money Forward, Inc.
+  stage: null
+  focus: Fintech and financial management software
+position:
+  title: Senior AI QA Engineer (Pune)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role validates AI model outputs, performs prompt testing
+      and response evaluation, and defines quality benchmarks and
+      evaluation metrics for AI-driven features — judging and
+      shaping model output quality, which is shaping behavior. LLM
+      applications and prompt evaluation are explicitly involved,
+      making it ai-first.
+  responsibilities:
+  - Design and execute test strategies for AI/ML-powered applications and features
+  - Validate AI model outputs for accuracy, reliability, and consistency, including
+    prompt testing, response evaluation, and edge case validation
+  - Identify issues such as hallucinations, bias, incorrect reasoning, or unstable
+    responses and define acceptance criteria and quality benchmarks
+  - Validate ETL/ELT data pipelines, verify data integrity between source systems,
+    data warehouses, and AI models, and create automated data quality checks
+  - Validate training datasets and monitor dataset quality to detect data drift
+  - Define and track AI model evaluation metrics such as accuracy, precision, recall,
+    and response quality
+  - Develop automated tests for AI APIs, workflows, and data pipelines, integrating
+    them into CI/CD
+  - Contribute to AI testing standards, data quality guidelines, and QA best practices
+  use_cases:
+  - Validating accuracy and reliability of AI model outputs and AI-powered product
+    features
+  - Detecting hallucinations, bias, and unstable responses in AI systems
+  - Ensuring integrity of datasets and data pipelines used for model training and
+    inference
+  - Automated regression testing for AI outputs and data validation
+  skills:
+    genai: [LLMs, Prompt Engineering, Generative AI]
+    ml: [Machine Learning, Model Evaluation, Feature Engineering]
+    web: [API Testing]
+    databases: []
+    data: [ETL, Data Pipelines]
+    cloud: [AWS]
+    ops: [CI/CD, DevOps]
+    languages: [Python, TypeScript, Java, SQL]
+    domains: []
+    other: [Test Automation, Data Quality Validation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '10819231'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T18:05:41.593432'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

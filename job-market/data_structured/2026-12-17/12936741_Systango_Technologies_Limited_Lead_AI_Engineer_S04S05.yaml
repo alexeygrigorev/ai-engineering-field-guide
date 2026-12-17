@@ -1,0 +1,53 @@
+company:
+  name: Systango Technologies Limited
+  stage: null
+  focus: Digital engineering and IT product engineering services
+position:
+  title: Lead AI Engineer (S04/S05)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds GenAI applications: RAG
+      pipelines, AI agents/multi-agent workflows, prompt
+      engineering, and output-quality evaluation. LLM components
+      are central, so it is ai-first.
+  responsibilities:
+  - Design, build, and deploy end-to-end AI applications powered by commercial and
+    open-source LLMs
+  - Develop scalable RAG pipelines using enterprise data sources and vector databases
+  - Design and implement AI agents and multi-agent workflows for business automation
+  - Integrate AI capabilities with backend services, APIs, databases, and enterprise
+    applications
+  - Build scalable Python services and APIs to serve AI workloads
+  - Evaluate and optimize AI applications for quality, latency, reliability, and cost
+  - Deploy, monitor, and continuously improve AI applications in production
+  - Mentor engineers and contribute to AI architecture and engineering standards
+  use_cases:
+  - Enterprise business automation via AI agents
+  - Intelligent decision-making using multi-agent workflows
+  - Enterprise knowledge retrieval over company data via RAG
+  - Production AI applications integrated with enterprise systems
+  skills:
+    genai: [LLMs, RAG, AI Agents, Agentic Workflows, OpenAI API, Anthropic API, Gemini,
+      Llama, Mistral, LangGraph, OpenAI Agents SDK, Google ADK, Pydantic AI, A2A Protocols,
+      Prompt Engineering, Structured Outputs, Function Calling, Fine-Tuning, LoRA,
+      PEFT, AWS Bedrock, Generative AI]
+    ml: [Hugging Face, PyTorch, TensorFlow, QLoRA]
+    web: [FastAPI, APIs]
+    databases: [Vector Databases, Pinecone, Weaviate, pgvector, Chrom, FAISS, PostgreSQL,
+      MySQL, MongoDB, DynamoDB]
+    data: []
+    cloud: [Vertex AI, Azure AI Foundry, AWS, Azure, GCP]
+    ops: [LLM Evaluation, LangSmith, RAGAS, DeepEval, TruLens, Distributed Systems,
+      Docker, Kubernetes, CI/CD]
+    languages: [Python, Java, Node.js]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12936741'
+  location: Indore, IND
+  extracted_at: '2026-12-17T17:44:57.030684'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

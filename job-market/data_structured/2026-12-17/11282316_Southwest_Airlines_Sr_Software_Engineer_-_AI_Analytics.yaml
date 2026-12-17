@@ -1,0 +1,51 @@
+company:
+  name: Southwest Airlines
+  stage: null
+  focus: Airline providing passenger air travel
+position:
+  title: Sr Software Engineer - AI & Analytics
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires GenAI evaluation frameworks and prompt
+      engineering as preferred experience, and builds platform
+      capabilities for evaluations - judging model output quality
+      is shaping, which makes this ai-first. However, these are
+      preferred, not core; core work is cloud platform/backend.
+      Given the evals and prompt engineering requirements,
+      classify as ai-first.
+  responsibilities:
+  - Drive the technical direction and feature roadmap of large-scale cloud systems
+  - Serve as technical lead directing development teams including internal and external
+    members
+  - Build core platform capabilities for telemetry ingestion, evaluations, recommendation
+    engines, and observability
+  - Develop scalable services, APIs, integrations, and reusable platform components
+  - Define feature requirements through discussions with product managers and customers
+  - Perform observability, monitoring, logging, tracing, and production support
+  - Mentor Software Engineers through advice, coaching, and training
+  - Uphold software engineering best practices including testing, CI/CD, code reviews,
+    and DevOps
+  use_cases:
+  - Telemetry ingestion platform for AI/ML systems
+  - GenAI evaluations and recommendation engines
+  - Observability and monitoring for production cloud services
+  skills:
+    genai: [GenAI Evaluation Frameworks, Prompt Engineering, Agentic Workflows]
+    ml: []
+    web: [APIs, Microservices, Event-Driven Architecture, React]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [OpenTelemetry, Monitoring, CI/CD, DevOps, Observability]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11282316'
+  location: Choudwar, IND
+  extracted_at: '2026-12-17T17:25:36.373653'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

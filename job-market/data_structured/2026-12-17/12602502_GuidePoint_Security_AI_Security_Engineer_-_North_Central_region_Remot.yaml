@@ -1,0 +1,62 @@
+company:
+  name: GuidePoint Security
+  stage: null
+  focus: Cybersecurity consulting, solutions, and services
+position:
+  title: AI Security Engineer - North Central region (Remote in the U.S.)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and deploys AI agent workflows,
+      evaluates guardrails and security controls for LLM/agent
+      platforms, and performs threat modeling and architecture
+      reviews of agentic systems — this is shaping model behavior
+      and output quality on LLM/agent components, so ai-first. The
+      work is heavily customer-facing security consulting.
+  responsibilities:
+  - Conduct security assessments and secure configuration reviews of enterprise AI
+    platforms against control domains and industry frameworks such as OWASP LLM Top
+    10 and MITRE ATLAS
+  - Lead threat modeling for AI workloads covering prompt injection, data poisoning,
+    excessive agency, and tool chaining risks
+  - Assess AI coding tools and development environments (Claude Code, Codex, Cursor,
+    MCP servers) for sandbox isolation, secrets access, egress controls, and CI/CD
+    pipeline security
+  - Advise client teams on securely integrating SaaS AI services and APIs into enterprise
+    applications
+  - Evaluate data security and privacy controls for data ingestion pipelines, RAG
+    architectures, and vector databases
+  - Conduct shadow AI discovery engagements to inventory unsanctioned AI tool usage
+    and data exposure risks
+  - Design, build, and deploy AI agent workflows including agent architecture and
+    integration with security tooling
+  - Deliver client-facing engagement artifacts including assessment reports, control
+    matrices, reference architectures, and security roadmaps
+  use_cases:
+  - Security assessments and governance of enterprise generative AI platforms
+  - Threat modeling and adversarial testing of LLM and agent workloads
+  - Shadow AI discovery and data exposure risk inventory
+  - Secure design and deployment of AI agent workflows
+  - Data protection and privacy controls for RAG architectures and vector databases
+  - Secure integration of SaaS AI services into enterprise applications
+  skills:
+    genai: [LLMs, Generative AI, AI Agents, Agentic Workflows, RAG, Context Engineering,
+      MCP, Guardrails, Anthropic API, OpenAI API, Claude Code, Codex, Cursor, Fine-Tuning]
+    ml: [Machine Learning]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS Bedrock, SageMaker, Azure AI Foundry, Vertex AI, Azure OpenAI]
+    ops: [CI/CD, Terraform, Infrastructure as Code, CloudFormation]
+    languages: [Cedar, Rego]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12602502'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:39:00.971678'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

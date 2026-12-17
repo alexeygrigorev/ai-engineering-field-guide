@@ -1,0 +1,53 @@
+company:
+  name: Attuned Intelligence
+  stage: null
+  focus: Web applications helping people navigate healthcare
+position:
+  title: Senior Full-Stack Engineer, AI Applications
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The engineer directs AI coding agents (Cursor-style agent
+      fleet) as the engineering team, but the deliverable is
+      developer workflow and product/UX quality, not shaping an
+      LLM product's behaviour through prompts, retrieval, or
+      evals. The AI agents are a build tool the person manages, so
+      this is ai-support.
+  responsibilities:
+  - Own the patient-facing web experience end to end, from first interaction to records
+  - Direct AI coding agents that investigate, design, build, test, and release the
+    applications
+  - Set architectural and product standards for the team, including database, APIs,
+    model context and tools, and frontend state
+  - Use the type system to enforce guarantees across stack boundaries
+  - Define which product outcomes the AI agent team can own and progressively delegate
+    responsibility to it
+  - Have the team build telemetry, replay tools, and simulations to diagnose failures
+    and catch regressions
+  - Refine layout, language, timing, and interaction so voice and screen feel like
+    one product
+  use_cases:
+  - Helping patients navigate healthcare services
+  - Conversational chat and voice interactions to find clinics and reschedule appointments
+  - Walking patients through financial benefits applications on screen
+  - Patient access to lab results and appointment records
+  skills:
+    genai: []
+    ml: []
+    web: [Full-Stack Development, APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Rust]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12398572'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:04.937638'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

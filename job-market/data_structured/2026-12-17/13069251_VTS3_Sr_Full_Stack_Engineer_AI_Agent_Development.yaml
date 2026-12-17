@@ -1,0 +1,58 @@
+company:
+  name: VTS3
+  stage: null
+  focus: IT staffing and consulting services
+position:
+  title: Sr. Full Stack Engineer | AI Agent Development
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds conversational AI agents:
+      architecting flows, intents, agent orchestration, prompt
+      engineering, and agent evaluation standards on Dialogflow
+      CX/Google ADK. This is directly shaping LLM-driven agent
+      behavior, so it is ai-first.
+  responsibilities:
+  - Design and develop enterprise conversational AI agents using GCP, Dialogflow CX,
+    and LLM-powered capabilities
+  - Architect conversational flows, intents, route groups, agent orchestration, and
+    intelligent handoffs
+  - Design Contact Center AI solutions integrated with IVR platforms such as Genesys
+    and Amazon Connect
+  - Define prompt engineering, intent classification, and AI agent evaluation standards
+  - Develop REST APIs, webhooks, and backend services primarily in Python, integrating
+    with ServiceNow, Azure, and GCP
+  - Lead development of responsive web front-ends using TypeScript, React, or Angular
+    for agent analytics and admin dashboards
+  - Build CI/CD pipelines and infrastructure-as-code with Azure DevOps and Terraform
+  - Monitor agent performance, lead production incident investigations, and mentor
+    developers
+  use_cases:
+  - Enterprise conversational AI agents for contact center operations
+  - Contact Center AI with IVR integration (Genesys, Amazon Connect) including human-agent
+    escalation
+  - Conversational analytics and agent testing/administration dashboards
+  - Enterprise integrations between AI agents, ServiceNow, and cloud services
+  - Automated testing and observability of AI agent reliability in production
+  skills:
+    genai: [LLMs, Dialogflow CX, Conversational AI, Prompt Engineering, MCP, Google
+        ADK, Agentic Workflows, AI Agents]
+    ml: [Model Evaluation]
+    web: [REST APIs, Webhooks, React, Angular, JSON, HTML, CSS, OAuth]
+    databases: [SQL]
+    data: []
+    cloud: [GCP, Azure, Azure Functions, Cloud Run]
+    ops: [Azure DevOps, Git, CI/CD, Terraform, Docker, Kubernetes, Observability,
+      Site Reliability Engineering]
+    languages: [Python, TypeScript, JavaScript, C#, .NET, SQL, Node.js, YAML]
+    domains: []
+    other: [PyTest, Jest, xUnit, Playwright, Cypress, Selenium, ServiceNow, Genesys,
+      Amazon Connect, AIOps, SAFe, Jira, Code Review, Visual Studio Code]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13069251'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:57:44.378200'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

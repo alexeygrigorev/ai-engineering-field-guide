@@ -1,0 +1,56 @@
+company:
+  name: Ericsson
+  stage: null
+  focus: Telecommunications equipment and networks
+position:
+  title: Senior UX - Full-Stack AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds the operator-facing investigation UI around
+      agent decisions, evidence, and approvals, but does not
+      itself shape model behavior via prompts, retrieval, agent
+      design, or evals. It consumes an AI/agent system another
+      team built, so it is ai-support.
+  responsibilities:
+  - Design and implement the investigation workspace, agent status, evidence panels
+    and context timelines
+  - Expose agent decisions, source evidence, uncertainty and operator review points
+    transparently
+  - Implement streaming updates, resilient frontend sessions and enterprise application
+    patterns
+  - Build approval, feedback and action-confirmation interactions with clear outcome
+    presentation
+  - Integrate API contracts, identity/session states and responsive UX for operational
+    users
+  - Drive usability, accessibility, automated UI tests and iterative feedback from
+    field users
+  use_cases:
+  - Operator investigation workspace for network operations
+  - Transparent presentation of agent decisions and evidence
+  - Approval and action-confirmation workflows for operators
+  - Agent status and context timeline visualization
+  skills:
+    genai: []
+    ml: []
+    web: [React, Streaming APIs, APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Automated UI Testing]
+    languages: [TypeScript]
+    domains: []
+    other: [Accessibility Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12969908'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Gurugram, IND
+  - Noida, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:47:47.226250'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

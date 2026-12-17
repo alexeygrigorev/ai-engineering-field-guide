@@ -1,0 +1,56 @@
+company:
+  name: Elastic
+  stage: null
+  focus: Search AI platform for search, security, observability
+position:
+  title: Senior Software Engineer, AI Observability
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes agent behaviour: designing prompts and
+      context agents reason over, building tools agents call,
+      deciding when agents conclude, and building offline/online
+      evals for the LLM multi-agent SRE system. LLM/agent
+      components are central, so ai-first.
+  responsibilities:
+  - Design and deliver Kibana UI surfaces for signals, investigations, and findings
+    that SREs use to follow, inspect, and act on agent reasoning
+  - 'Own parts of the multi-agent system for autonomous root cause investigation:
+    build tools agents call, shape context and prompts, and decide when agents have
+    enough evidence'
+  - Keep token cost and latency in check and guard against agent failure modes such
+    as unsupported conclusions, looping, and failed tool calls
+  - Own detection and signal generation components that establish baselines across
+    high-cardinality telemetry and generate detection queries
+  - Build context and detection pipelines that turn raw telemetry into structured
+    signals
+  - Lead projects from scoping through delivery, review code, and mentor other engineers
+  - Collaborate with UX, product managers, data scientists, and adjacent engineering
+    teams
+  use_cases:
+  - Autonomous AI SRE that monitors logs, metrics, and traces and investigates anomalies
+  - Root cause analysis driven by a multi-agent system with autonomous remediation
+  - Baseline learning and generated detection queries over high-cardinality telemetry
+  - Legible agent reasoning in Kibana UI so SREs can trust, challenge, and act on
+    findings
+  skills:
+    genai: [LLMs, Agentic Workflows, Function Calling, RAG, MCP, LLM Evaluation, Multi-Agent
+        Systems]
+    ml: []
+    web: [React, Node.js, Kibana]
+    databases: [Elasticsearch]
+    data: []
+    cloud: []
+    ops: []
+    languages: [TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13682752'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T18:03:18.953295'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

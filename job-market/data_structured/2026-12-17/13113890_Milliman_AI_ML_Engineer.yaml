@@ -1,0 +1,59 @@
+company:
+  name: Milliman
+  stage: null
+  focus: Actuarial, insurance, and financial consulting services
+position:
+  title: AI ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM applications: prompt
+      engineering, RAG architectures, agents/tool calling,
+      evaluating LLM responses, and safeguarding outputs — direct
+      model-behavior shaping. It also includes classical ML
+      (supervised/unsupervised, fraud, graph analytics), and roles
+      spanning both LLM and classical ML are ai-first.
+  responsibilities:
+  - Design, develop, deploy, and monitor machine learning and analytics solutions
+    for business problems
+  - Build supervised and unsupervised models for classification, regression, clustering,
+    anomaly detection, and segmentation
+  - Develop predictive models for forecasting, risk assessment, fraud detection, and
+    business intelligence
+  - Integrate and operationalize LLMs into enterprise workflows and AI-driven applications
+  - Implement RAG architectures, prompt engineering, and AI agents with tool-calling
+    workflows
+  - Work with embeddings and vector databases for semantic search and intelligent
+    document processing
+  - Establish model monitoring processes for performance tracking, drift detection,
+    and reliability
+  - Ensure adherence to responsible AI, data governance, and security standards
+  use_cases:
+  - Fraud detection and anomaly detection
+  - Forecasting and risk assessment
+  - Business intelligence and segmentation
+  - Intelligent document processing and question-answering
+  - Semantic search over enterprise data
+  - Network and relationship analysis via graph analytics
+  skills:
+    genai: [Generative AI, LLMs, OpenAI API, RAG, Prompt Engineering, Embeddings,
+      AI Agents, Function Calling, LLM Evaluation]
+    ml: [Machine Learning, Supervised Learning, Unsupervised Learning, Anomaly Detection,
+      Feature Engineering, Predictive Modeling, Graph Analytics, Fraud Analytics,
+      Explainable AI]
+    web: [APIs]
+    databases: [Vector Databases, Semantic Search]
+    data: []
+    cloud: [Azure OpenAI, Azure]
+    ops: [Model Monitoring]
+    languages: []
+    domains: []
+    other: [Data Governance, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13113890'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:48:24.246870'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,59 @@
+company:
+  name: CDW
+  stage: Fortune 500
+  focus: |-
+    Technology solutions provider for business, government,
+    education, healthcare
+position:
+  title: AI Software Consulting Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer develops and integrates RAG solutions, agentic
+      AI applications, and model-serving workflows for clients,
+      which means shaping retrieval and LLM application behavior
+      directly. LLM/generative components are involved, so the
+      role is ai-first.
+  responsibilities:
+  - Develop and deploy AI applications, model-serving workflows, APIs, RAG solutions,
+    and enterprise integrations
+  - Implement NVIDIA NIM, NVIDIA Blueprints, and containerized AI services per customer
+    requirements
+  - Build and execute test plans covering functionality, performance, reliability,
+    security, and operational handoff
+  - Troubleshoot software, model, API, data, container, and platform integration issues
+    across customer environments
+  - Manage time and expense against Statements of Work and proactively escalate scope,
+    schedule, or budget issues
+  - Provide technical input for SOWs, ROMs, LOEs, implementation plans, and solution
+    validation
+  - Create and maintain project documentation, as-built configurations, test plans,
+    and client handoff materials
+  - Transfer knowledge to client technical teams and interact with leadership stakeholders
+  use_cases:
+  - Client-facing deployment of AI and ML solutions in enterprise environments
+  - Retrieval-augmented generation applications integrated with enterprise data sources
+  - Model-serving workflows and containerized AI services on customer infrastructure
+  - Agentic AI and generative AI solutions for business, government, education, and
+    healthcare clients
+  skills:
+    genai: [RAG, NVIDIA NIM, NVIDIA Blueprints, LangChain, LangGraph, Guardrails,
+      Agentic Workflows]
+    ml: [Model Deployment, Embeddings, Model Evaluation, PyTorch, Hugging Face, CUDA]
+    web: [REST APIs, APIs, Microservices]
+    databases: [Vector Search, Vector Databases]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [Kubernetes, CI/CD, Linux, Git, MLOps, Observability, Docker]
+    languages: [Python]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12245403'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:28.586684'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

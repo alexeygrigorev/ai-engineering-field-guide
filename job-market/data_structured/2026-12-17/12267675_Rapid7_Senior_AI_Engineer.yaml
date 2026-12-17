@@ -1,0 +1,52 @@
+company:
+  name: Rapid7
+  stage: null
+  focus: Cybersecurity threat detection and response platform
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, fine-tunes, distills, and post-trains
+      LLMs, builds evaluation suites as release gates, implements
+      context engineering (retrieval/memory) for agent workflows,
+      and optimizes inference quality — all direct shaping of
+      LLM/agent behavior. Hence ai-first.
+  responsibilities:
+  - Design, build, and deploy LLM and agentic AI components for security products
+  - Fine-tune, distill, and post-train open-source LLMs on security data from curation
+    through deployment
+  - Build evaluation suites and use evals as release gates for shipped AI systems
+  - Implement context engineering approaches such as retrieval and memory for long-running
+    agent workflows
+  - Optimize LLM inference for quality, latency, and cost
+  - Contribute to design reviews and recommend technical approaches
+  - Partner with Product and platform engineers to deliver shared outcomes
+  - Support less experienced engineers through code reviews, knowledge sharing, and
+    onboarding
+  use_cases:
+  - Threat detection and response
+  - Exposure and remediation of security vulnerabilities
+  - Security agent workflows with retrieval and memory
+  - Predictive AI for security platform
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Fine-Tuning, LoRA, RAG, Context Engineering,
+      LLM Evaluation]
+    ml: [PyTorch, Machine Learning, Quantization, Model Training, Model Evaluation,
+      Mixed Precision Training, Distributed Training, Transformers]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Cybersecurity]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12267675'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:31:04.224467'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

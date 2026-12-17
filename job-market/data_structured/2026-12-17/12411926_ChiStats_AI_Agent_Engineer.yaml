@@ -1,0 +1,54 @@
+company:
+  name: ChiStats
+  stage: null
+  focus: Data Science and AI engineering for BFSI compliance
+position:
+  title: AI Agent Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs multi-step agent workflows, tool calling,
+      MCP servers, RAG, and prompt tuning — direct shaping of LLM
+      behavior, so ai-first.
+  responsibilities:
+  - Design and build multi-step agentic workflows with planning, tool selection, memory,
+    and human-in-the-loop checkpoints
+  - Design and build agent tools including MCP servers connecting agents to SQL databases
+    and other data sources
+  - Integrate third-party apps and services via SDKs, function calling, and REST/GraphQL
+    APIs
+  - Set up context and memory management including RAG, session state, and user personalization
+  - Tune prompts, system instructions, and tool schemas for reliability, speed, and
+    token efficiency
+  - Set up agent evaluations and monitoring for success rates, latency, and token
+    costs
+  - Manage authentication and permissions (OAuth 2.0, API keys, scoped access) for
+    connected apps
+  - Partner with product and design to prototype and ship agent features
+  use_cases:
+  - Automated regulatory compliance for Mutual Funds, AMCs, PMS, and AIFs
+  - Agents that plan and use real tools and APIs to complete work for users
+  - RAG-powered document retrieval over financial/regulatory documents
+  - WealthTech AI products and data solutions for financial institutions
+  skills:
+    genai: [LangGraph, LangChain, MCP, RAG, Prompt Engineering, AI Agents, Multi-Agent
+        Systems, Function Calling, Context Engineering, Anthropic API, OpenAI API,
+      Gemini, Structured Outputs, LlamaIndex, CrewAI, AutoGen, Embeddings, Guardrails,
+      Claude Agent SDK, OpenAI Agents SDK]
+    ml: [LLM Evaluation]
+    web: [FastAPI, Flask, REST APIs, GraphQL, Webhooks, OAuth, Playwright, React]
+    databases: [Pinecone, Weaviate, pgvector, Chroma, Qdrant, Vector Databases, SQL]
+    data: [Docling, Unstructured]
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, CI/CD, Git, LangSmith, Langfuse, Arize]
+    languages: [Python, asyncio]
+    domains: []
+    other: [Ragas, DeepEval, Braintrust, Puppeteer, React Native]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12411926'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:34:43.387558'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

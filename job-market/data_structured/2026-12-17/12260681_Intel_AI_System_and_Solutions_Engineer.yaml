@@ -1,0 +1,50 @@
+company:
+  name: Intel
+  stage: null
+  focus: Semiconductors and data center AI accelerator platforms
+position:
+  title: AI System and Solutions Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role designs, validates, and debugs AI accelerator
+      hardware/software systems (GPU architecture, PCIe, firmware,
+      power management). It runs and validates models and
+      platforms rather than shaping model behavior via prompts,
+      retrieval, or training, so it is ai-support.
+  responsibilities:
+  - Lead system architecture design, validation, and debug for integrated AI solutions
+  - Translate business opportunities into technical use cases and product specifications
+    for hardware and software
+  - Develop and validate AI solutions using advanced methods
+  - Analyze system-level choices for performance, cost, reliability, security, and
+    scalability
+  - Define and execute systems implementation and integration plans
+  - Conduct real-world system validation, performance analyses, and prototype optimization
+  - Collaborate with cross-functional teams on design robustness and AI product roadmaps
+  - Prepare technical documentation and conduct benchmark tests with engineering recommendations
+  use_cases:
+  - Validation of AI accelerator systems for data center platforms
+  - System integration of hardware, software, firmware, and silicon components
+  - Performance, reliability, and scalability optimization of AI platforms
+  - Benchmark testing and debug of GPU-based AI systems
+  skills:
+    genai: []
+    ml: [PyTorch, TensorFlow]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux]
+    languages: [Python, C, C++]
+    domains: []
+    other: [GPU Architecture, PCIe, Firmware, Bootloader, Power Management, Machine
+        Learning, Debug Tools]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12260681'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:30:42.067014'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

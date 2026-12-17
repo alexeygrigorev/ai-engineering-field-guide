@@ -1,0 +1,56 @@
+company:
+  name: East West Bank
+  stage: null
+  focus: Commercial banking bridging U.S. and Asia markets
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM solutions directly — RAG
+      architectures, agentic workflows, function calling, prompt
+      engineering, and LLM evaluation — so the person shapes model
+      behavior. LLM/agent components dominate, making it ai-first.
+  responsibilities:
+  - Design, develop, and deploy enterprise AI and Generative AI applications for banking
+    use cases
+  - Architect LLM solutions spanning RAG, vector search, agentic workflows, MCP, and
+    function calling
+  - Build production-grade services and APIs using Python, FastAPI/Flask, Azure OpenAI,
+    Azure ML, and Databricks
+  - Establish engineering practices for CI/CD, testing, model evaluation, observability,
+    and responsible AI controls
+  - Establish reusable AI engineering frameworks, reference architectures, and governance
+    controls
+  - Partner with business, risk, compliance, cybersecurity, and legal teams for regulatory
+    and privacy expectations
+  - Evaluate LLM platforms for accuracy, latency, cost, security, and enterprise fit
+  - Support hiring, mentoring, and technical leadership of AI engineers
+  use_cases:
+  - Customer service AI applications
+  - Fraud detection
+  - Intelligent document processing
+  - Knowledge management and enterprise search
+  - Operational efficiency and employee productivity
+  - Decision support in banking workflows
+  skills:
+    genai: [RAG, Prompt Engineering, Agentic Workflows, MCP, Function Calling, LLMs,
+      Embeddings, OpenAI API, Anthropic API, Gemini, Mistral, Llama, LangChain, LlamaIndex,
+      Semantic Kernel, LLM Evaluation, Guardrails, Vector Search]
+    ml: [Model Evaluation]
+    web: [FastAPI, Flask, APIs, Microservices]
+    databases: [Vector Databases]
+    data: [Databricks, Data Pipelines]
+    cloud: [Azure, Azure OpenAI, Azure ML, AWS Bedrock, Azure AI Search, ADLS]
+    ops: [CI/CD, MLOps, LLMOps, Observability, Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12335743'
+  location: Pasadena, USA
+  extracted_at: '2026-12-17T17:31:45.153878'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

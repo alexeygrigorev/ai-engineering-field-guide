@@ -1,0 +1,58 @@
+company:
+  name: Netwrix Corporation
+  stage: null
+  focus: |-
+    Data security software with identity-based visibility and
+    control
+position:
+  title: Senior Software Developer (C#/.NET Developer with AI-Driven Development Focus)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core work is Windows C#/.NET product engineering; AI is
+      used as a development tool (coding assistants, AI-assisted
+      review) the developer consumes, with the deliverable being
+      the product, not model behavior. LLM-based feature building
+      is only listed as a bonus.
+  responsibilities:
+  - Design, implement, and maintain Windows-based product components and services
+    that monitor and collect changes from IT systems
+  - 'Apply AI tools (coding assistants, agents, AI-assisted review) across the delivery
+    lifecycle: design, coding, testing, debugging, documentation, and maintenance'
+  - Critically review and validate AI-generated output for correctness, security,
+    performance, and licensing
+  - Collaborate with Product Management and R&D teams to refine requirements and contribute
+    to architecture decisions
+  - Partner with QA to ensure quality, championing shift-left unit and integration
+    testing
+  - Optimize performance, memory usage, and reliability of multithreaded, high-volume
+    data processing
+  - Resolve customer issues and provide timely solutions
+  - Mentor developers through code reviews, pair programming, and sharing AI-assisted
+    development practices
+  use_cases:
+  - Data security products that monitor, collect, and process changes across IT infrastructure
+  - Monitoring of Active Directory, Windows Server, file storage, and databases
+  - High-volume, high-performance data processing for on-premises and cloud environments
+  - AI-assisted software development lifecycle including code review and test generation
+  skills:
+    genai: [AI Agents, MCP, LLMs]
+    ml: []
+    web: []
+    databases: [Microsoft SQL Server, SQL]
+    data: []
+    cloud: []
+    ops: [Git, CI/CD]
+    languages: [C#, C++]
+    domains: []
+    other: [.NET, Win32, COM Interop, WinAPI, Windows Services, Active Directory,
+      PowerShell, Client-Server Architectures, WiX, Multithreading, Asynchronous Programming,
+      Agile, Unit Testing, Integration Testing, Windows]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12289411'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:32:26.458678'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

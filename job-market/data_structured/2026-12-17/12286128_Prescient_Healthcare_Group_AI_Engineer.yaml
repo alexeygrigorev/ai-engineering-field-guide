@@ -1,0 +1,53 @@
+company:
+  name: Prescient Healthcare Group
+  stage: null
+  focus: |-
+    Competitive intelligence consulting for pharma and life
+    sciences
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic AI systems, RAG stacks, prompts,
+      structured outputs, and LLM evaluation harnesses, directly
+      shaping model behaviour. LLM/agent components dominate, so
+      it is ai-first.
+  responsibilities:
+  - Design and implement agentic AI systems that query external data sources and process
+    pharmaceutical and biotech information
+  - Develop retrieval pipelines over specialized life sciences content for competitive
+    intelligence
+  - Create and maintain evaluation harnesses to ensure accuracy, reliability, and
+    ethical AI operation
+  - Engineer production-grade prompts and structured-output parsing mechanisms
+  - Build and optimize RAG stacks for domain-specific knowledge retrieval
+  - Develop REST APIs with FastAPI to integrate AI capabilities into the product ecosystem
+  - Design and implement dashboards communicating AI-generated insights to analysts
+    and clients
+  - Write clean, typed, well-tested Python code
+  use_cases:
+  - Competitive intelligence for pharmaceutical and life sciences
+  - Agentic querying of external data sources for pharma/biotech information
+  - Retrieval over specialized life sciences content
+  - Insight delivery to analysts and clients via APIs and dashboards
+  skills:
+    genai: [AI Agents, Agentic Workflows, RAG, Prompt Engineering, LLM Evaluation,
+      Function Calling, LLMs, LangGraph, MCP, AWS Bedrock, Structured Outputs]
+    ml: []
+    web: [FastAPI, REST APIs, React, HTML]
+    databases: [Relational Databases]
+    data: []
+    cloud: []
+    ops: [Docker, Kubernetes, ECS, LangSmith]
+    languages: [Python, SQL, JavaScript, asyncio]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12286128'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:30:35.052450'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

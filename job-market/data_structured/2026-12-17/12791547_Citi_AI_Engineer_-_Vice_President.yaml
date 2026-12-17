@@ -1,0 +1,57 @@
+company:
+  name: Citi
+  stage: null
+  focus: |-
+    Global bank: Markets technology building Generative AI
+    products
+position:
+  title: AI Engineer - Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs LLM orchestration, agentic workflows, tool
+      calling (MCP), retrieval, and evaluation for production
+      Generative AI products, which is directly shaping model
+      behavior. LLM/agent components dominate, so it is ai-first.
+  responsibilities:
+  - Design, build and evolve Generative AI solutions for Markets use cases across
+    asset classes
+  - Build production services in Python and user-facing applications in TypeScript
+    and React
+  - Apply modern AI patterns including LLM orchestration, agentic workflows, tool
+    calling (MCP), retrieval and structured evaluation
+  - 'Engineer for AI in production: guardrails, hallucination mitigation, observability,
+    and cost/latency/quality trade-offs'
+  - Act as technical lead for a product area, owning design, delivery plan and production
+    quality
+  - Mentor and coach engineers through pairing, code review and design review
+  - Own risk and controls including data entitlements, model risk governance, auditability
+    and change control
+  - Work directly with Markets sales and trading users, product partners and senior
+    stakeholders to shape priorities
+  use_cases:
+  - Multi-agent conversational assistant used in production by Markets sales
+  - Generative AI products spanning multiple asset classes in Citi Markets
+  - Retrieval and evaluation for Markets use cases
+  - Production AI with guardrails and hallucination mitigation in a regulated financial
+    environment
+  skills:
+    genai: [Generative AI, LLMs, AI Agents, Agentic Workflows, MCP, Function Calling,
+      RAG, Guardrails, LLM Evaluation, Google ADK, LangSmith, GitHub Copilot]
+    ml: [Model Evaluation]
+    web: [React, FastAPI]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: [Kubernetes, Docker, CI/CD, Observability, mypy]
+    languages: [Python, TypeScript, Java, C#, Kotlin]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12791547'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:43:59.209055'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

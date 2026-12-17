@@ -1,0 +1,59 @@
+company:
+  name: Crowe Global
+  stage: null
+  focus: Global audit, tax, advisory and consulting services
+position:
+  title: Security AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role secures and governs AI systems rather than shaping
+      model behavior: it builds threat/anomaly detection security
+      models, oversees AI governance, and evaluates/deploys third-
+      party security tools (SASE, AI SSPM, Guardrails). There's no
+      indication the person writes prompts, designs RAG/agents, or
+      trains LLMs themselves; AI is a security focus, not the
+      shaped product.
+  responsibilities:
+  - Build and deploy AI security solutions for security use cases
+  - Develop models to detect threats, anomalies, and risky behaviors
+  - Secure AI systems against abuse, leakage, and adversarial attacks
+  - Evaluate, select, and implement cybersecurity technologies such as SASE, DLP,
+    AI SSPM, AI Guardrails, MCP, and AI Gateways
+  - Lead audits and support compliance efforts (SOC 2, NIST, ISO 27001) and vulnerability
+    remediation
+  - Interface with internal business clients on cloud security and cyber risk mitigation
+    across a multi-cloud environment
+  - Partner with IT, DevOps, and Data teams on AI initiatives
+  - Investigate emerging AI security tools and act as subject matter expert on AI
+    security
+  use_cases:
+  - Threat, anomaly, and risky behavior detection in security operations
+  - AI system security against abuse, data leakage, and adversarial attacks
+  - AI governance and security controls for data, endpoints, authentication, and encryption
+  - Cloud cyber risk mitigation in a multi-cloud environment
+  - Compliance and audit support for SOC 2, NIST, and ISO 27001
+  skills:
+    genai: [MCP, Guardrails]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [CI/CD, Docker, Kubernetes]
+    languages: []
+    domains: []
+    other: [SIEM, Netskope, Zenity, SailPoint Entro, CrowdStrike, Varonis, SOC 2,
+      ISO 27001, NIST CSF, Responsible AI, Threat Detection, Incident Response]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13182809'
+  location: Costa Mesa, USA
+  locations:
+  - Costa Mesa, USA
+  - Los Angeles, USA
+  remote: true
+  extracted_at: '2026-12-17T17:58:54.936899'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

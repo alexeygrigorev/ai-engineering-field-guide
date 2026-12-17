@@ -1,0 +1,60 @@
+company:
+  name: Capital Group
+  stage: null
+  focus: Global investment management firm
+position:
+  title: Lead Data & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds governed agent workflows and tool
+      integrations (profiling, pipeline generation, incident
+      response) with approval boundaries, prepares data for
+      Databricks Genie, and defines evaluation criteria for AI-
+      generated SQL and code, plus prompt injection/security for
+      agents. This is shaping agent behaviour and evaluating model
+      outputs, so ai-first despite a strong data-platform core.
+  responsibilities:
+  - Set data platform strategy and roadmap, shaping Lakehouse architecture on Databricks
+    and AWS
+  - Design and build ingestion, transformation and serving pipelines using Databricks,
+    PySpark, Delta Lake, dbt and Airflow
+  - Assess and organize structured and unstructured datasets into business data domains
+    and deliver cross-team initiatives
+  - Advance AI-first engineering by translating business outcomes into specifications
+    and providing context to coding agents
+  - Build governed agent workflows and tool integrations with approval boundaries
+    and traceable activity
+  - Prepare trusted data for AI applications through Unity Catalog metadata, lineage,
+    semantic models, and Databricks Genie; define evaluation criteria for AI-generated
+    SQL and code
+  - Establish automated testing, quality, observability, recovery and security controls
+    across the platform in CI/CD
+  - Partner with investment and product leaders; lead architecture and code reviews
+    and mentor engineers
+  use_cases:
+  - Portfolio construction, research and monitoring data platforms
+  - Fund-of-funds portfolio evaluation and investment decision support
+  - AI agents for data profiling, mapping, pipeline generation and incident response
+  - Natural-language-to-SQL data access via Databricks Genie
+  - Governed, trusted data foundations for investment professionals
+  skills:
+    genai: [Databricks Genie, Natural-Language-to-SQL, Agentic Workflows, MCP, LLMs]
+    ml: []
+    web: []
+    databases: [PostgreSQL, SQL Server]
+    data: [Databricks, PySpark, Delta Lake, dbt, Airflow, Unity Catalog, Data Modeling,
+      Data Governance, Astronomer, Data Contracts]
+    cloud: [AWS]
+    ops: [CI/CD, Datadog, Terraform, Harness, Deequ, AI Coding Agents]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11885940'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:27:36.351039'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

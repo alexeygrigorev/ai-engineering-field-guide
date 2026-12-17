@@ -1,0 +1,59 @@
+company:
+  name: Netwrix Corporation
+  stage: null
+  focus: Data security software with identity-centric visibility
+position:
+  title: Senior Software Engineer, Connectors (C#/.NET with AI-Driven Development
+    Focus)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core deliverable is building and maintaining data
+      collection connectors in C#/.NET; AI tools (coding
+      assistants, agents, AI-assisted review) are used as
+      development aids, which is explicitly not shaping model
+      behaviour. LLM-based features are only listed under optional
+      'other relevant experience', so the role remains ai-support.
+  responsibilities:
+  - Maintain, troubleshoot and improve existing on-premises and cloud connectors for
+    reliable, high-volume data collection
+  - Design and build new connectors with stable object identities, change detection,
+    secure credential handling and tenant isolation
+  - Handle source system behaviour such as pagination, delta synchronization, throttling
+    and retries without data loss or duplication
+  - Migrate existing connectors to a cloud-native platform based on Kubernetes, durable
+    workflows and event streaming
+  - Design versioned, backward-compatible data schemas and APIs in a contract-first
+    workflow
+  - Apply AI coding assistants and AI-assisted review across the development lifecycle,
+    validating AI-generated output
+  - Own automated unit, integration and performance testing and partner with QA on
+    end-to-end scenarios
+  - Resolve customer issues related to data collection and mentor developers on AI-assisted
+    development practices
+  use_cases:
+  - Identity, configuration and activity data collection from Active Directory, Windows
+    file servers, Entra ID, Microsoft 365 and SharePoint Online
+  - Multi-tenant SaaS data security platform (Netwrix 1Secure) data ingestion
+  - Reliable high-volume data synchronization with change detection and delta sync
+  - Migration of data collection services to a cloud-native, event-driven platform
+  skills:
+    genai: [MCP, AI Agents]
+    ml: []
+    web: [REST APIs]
+    databases: [Active Directory]
+    data: [Kafka]
+    cloud: [Azure]
+    ops: [Kubernetes, Docker, CI/CD, Git, Observability, Distributed Tracing]
+    languages: [C#, .NET, C++, PowerShell, Java, Go]
+    domains: []
+    other: [Windows Server, Microsoft 365, SharePoint Online, Microsoft Entra ID,
+      Multithreading, Agile, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12757298'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:43:04.029254'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: WEX Inc.
+  stage: null
+  focus: Fleet management and mobility payments solutions
+position:
+  title: Senior Agentic AI Engineer - Mobility Engineering
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI systems, including
+      agent orchestration, MCP integration, RAG, LLM-powered
+      services, guardrails, and evaluations, which is directly
+      shaping LLM/agent behavior. Backend Java work is secondary.
+  responsibilities:
+  - Design, develop, and maintain scalable object-oriented backend services
+  - Develop public REST APIs in Java and internal gRPC APIs for inter-service communication
+  - Lead system designs and drive alignment with senior engineers
+  - Write automated unit, integration, end-to-end, concurrency, and performance tests
+  - Analyze systems for bottlenecks and tech debt and implement scalability improvements
+  - Build agentic AI systems enabling autonomous workflows, reasoning, and task execution
+    across Mobility platforms
+  - Develop AI agents with orchestration, tool usage, memory, and multi-step decision-making;
+    scale multi-agent architectures
+  - Integrate systems using MCP to connect AI agents, APIs, and enterprise data sources
+  - Build and optimize LLM-powered services (OpenAI APIs, LangChain) for production
+    reliability and cost efficiency
+  - Implement evaluation frameworks, observability, and guardrails for AI-driven systems
+  - Conduct code reviews, mentor junior engineers, and provide live-site production
+    support
+  use_cases:
+  - Autonomous workflows and decision-making automation in fleet mobility platforms
+  - Multi-agent orchestration for payments and fleet ecosystems
+  - Secure interaction between AI agents, APIs, and enterprise data via MCP
+  - LLM-powered services with evaluation, guardrails, and observability
+  - Context management and retrieval-augmented generation for agent effectiveness
+  - Fleet credit issuance, spend controls, and mobility payments SaaS/API systems
+  skills:
+    genai: [MCP, Agentic Workflows, AI Agents, Multi-Agent Systems, OpenAI API, LangChain,
+      LLMs, Prompt Engineering, Embeddings, RAG, Guardrails, LLM Evaluation, Vector
+        Databases]
+    ml: []
+    web: [REST APIs, gRPC, Spring Boot, ODATA]
+    databases: [Pinecone, Weaviate, OpenSearch]
+    data: [Kafka, Event-Driven Architecture]
+    cloud: []
+    ops: [Docker, Kubernetes]
+    languages: [Java, C#, Python, SQL]
+    domains: []
+    other: [Responsible AI, PCI DSS Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12425693'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:56.965405'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

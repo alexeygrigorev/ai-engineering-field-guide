@@ -1,0 +1,58 @@
+company:
+  name: Fireworks AI
+  stage: Series D
+  focus: Inference and fine-tuning platform for specialized AI models
+position:
+  title: AI Field Engineer - Strategic Partnerships
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behavior: runs fine-tuning
+      pipelines (SFT, DPO, RFT, LoRA), designs evaluation
+      frameworks, and tunes inference/quantization/serving
+      configurations for LLM workloads. Forward-deployed partner
+      engineering with hands-on model work is ai-first.
+  responsibilities:
+  - Serve as technical lead on co-sell motions with strategic partners, including
+    joint reference architectures and POCs
+  - Build end-to-end POCs and MVPs inside partner codebases and infrastructure
+  - Run load tests to establish latency, throughput, and cost baselines and tune deployments
+    to hit targets
+  - Deploy and validate new model families on inference frameworks, choosing shapes,
+    quantization configs, and serving patterns
+  - Guide customers on model selection, fine-tuning strategy, and evaluation methodology
+  - Build and run fine-tuning pipelines with customers, balancing model family, compute
+    cost, and quality
+  - Design evaluation frameworks measuring production-quality metrics
+  - Own the partner-to-product feedback loop and ship external technical content such
+    as reference architectures and benchmark posts
+  use_cases:
+  - Low-latency LLM inference and model serving at production scale
+  - Enterprise fine-tuning of open models on customer data and workflows
+  - Agentic AI applications where inference latency and reliability shape agent behavior
+  - Production evaluation of LLM quality beyond benchmark scores
+  - Partner ecosystem integration of inference and fine-tuning layers into hyperscaler
+    AI stacks
+  skills:
+    genai: [LLMs, Fine-Tuning, LLM Evaluation, Structured Outputs, Function Calling,
+      LangChain, LlamaIndex, Generative AI]
+    ml: [LoRA, Quantization, Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure AI Foundry, Azure OpenAI, Azure ML, AKS, IAM]
+    ops: [Kubernetes, vLLM, SGLang, TensorRT]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12714197'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Mateo, PHL
+  extracted_at: '2026-12-17T17:40:10.407781'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

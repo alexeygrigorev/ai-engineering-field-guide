@@ -1,0 +1,80 @@
+company:
+  name: Sporty Group
+  stage: null
+  focus: Sports betting and gaming platform
+position:
+  title: Applied AI Engineer (LLM)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM services with open-weight models,
+      designs evaluations guiding model selection, prompts,
+      retrieval and fine-tuning, and validates output quality -
+      clearly shaping LLM behaviour. Hence ai-first.
+  responsibilities:
+  - Build internal AI services using open-weight language models for document processing,
+    customer support and employee chat, replacing external APIs
+  - Connect models to company systems and approved data through APIs, implementing
+    output validation, access controls, failure handling and fallback providers
+  - Deploy models on company-controlled infrastructure with Infra and DevOps, improving
+    response times, capacity and serving costs
+  - Compare internal models with external providers through repeatable quality, latency
+    and cost evaluations, guiding model selection, prompts, retrieval and fine-tuning
+  - Integrate internal models with coding assistants and agents that retrieve code,
+    propose changes and run tests within approved permissions
+  - Track usage and operating costs by business and service, measuring workflow time
+    saved and defect rates
+  use_cases:
+  - Document processing with internal language models
+  - Customer support and employee chat automation
+  - Coding assistants and repository-integrated agents that propose changes and run
+    tests
+  - Internal AI services replacing external provider APIs
+  skills:
+    genai: [LLMs, RAG]
+    ml: [Machine Learning, Model Evaluation, Fine-Tuning, Quantization]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [vLLM, SGLang, Model Serving]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12380171'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:33:04.057829'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

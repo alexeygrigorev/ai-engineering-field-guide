@@ -1,0 +1,63 @@
+company:
+  name: DWS Group
+  stage: null
+  focus: Asset management and banking services (DWS Group)
+position:
+  title: Lead AI Engineer - Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role hands-on designs, engineers and productionises LLM-
+      based solutions including RAG, prompt/context engineering,
+      agentic workflows, evaluation and guardrails, plus some
+      classical ML. Shaping LLM behaviour with agents and
+      retrieval makes it ai-first. It is explicitly an individual
+      contributor despite the VP title.
+  responsibilities:
+  - Design, code, test and deploy AI applications, services, agents and reusable components
+    for banking use cases
+  - Prototype AI proofs of concept to validate business value, feasibility and control
+    implications before scaling
+  - Implement generative AI solutions using LLMs, RAG, embeddings, vector search,
+    tool use, structured output and agentic workflows
+  - Develop prompt templates, context strategies, guardrails and model interaction
+    patterns with versioning and test coverage
+  - Define repeatable evaluation measures for quality, groundedness, safety, bias
+    and latency; apply classical ML where better suited
+  - Establish CI/CD, model/prompt versioning, experiment tracking, automated evaluation,
+    monitoring and release controls
+  - Embed privacy, security, responsible AI and regulatory controls into solution
+    design; maintain audit evidence
+  - Coach engineers and partner with business, product, risk and control stakeholders
+    to shape and deliver use cases
+  use_cases:
+  - Banking and Corporate Functions use cases (Finance, Risk, Compliance, Legal, HR,
+    Procurement)
+  - Document intelligence and unstructured data processing with metadata and entitlements
+  - NLP, forecasting and anomaly detection where generative AI is unsuitable
+  - Enterprise AI integration with workflow tools, document repositories and user
+    channels
+  - Secure, regulated AI deployment with model risk and auditability in financial
+    services
+  skills:
+    genai: [LLMs, RAG, Embeddings, Agentic Workflows, Function Calling, Structured
+        Outputs, Prompt Engineering, Guardrails, OpenAI API, Anthropic API, Azure
+        OpenAI, Context Engineering, Fine-Tuning, AI Agents, Multi-Agent Systems,
+      LLM Evaluation]
+    ml: [Machine Learning, NLP, Anomaly Detection, Model Evaluation]
+    web: [APIs]
+    databases: [Vector Databases]
+    data: [Data Pipelines]
+    cloud: [Enterprise AI Platforms]
+    ops: [CI/CD, Model Deployment, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12514950'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:37:44.618337'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,64 @@
+company:
+  name: GuidePoint Security
+  stage: privately-held, profitable
+  focus: Cybersecurity consulting and value-added reseller services
+position:
+  title: Senior AI Security Engineer - Mid-Atlantic region (Remote in VA, MD, PA,
+    NC, DE, NJ, or DC)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role assesses, advises on, and secures AI/ML systems for
+      customers (threat modeling, framework gap analysis, control
+      recommendations) but does not itself build, tune, or
+      evaluate model behavior — it applies security and governance
+      oversight to systems others design. Customer-facing
+      consulting on AI security, so ai-support.
+  responsibilities:
+  - Assess the security posture of AI/ML systems including LLMs, GenAI pipelines,
+    and model serving infrastructure against frameworks like OWASP LLM Top 10 and
+    MITRE ATLAS
+  - Lead threat modeling for AI workloads covering prompt injection, data poisoning,
+    model inversion, and supply chain risks
+  - Advise teams on securely integrating SaaS AI services and APIs such as OpenAI,
+    Azure OpenAI, and Bedrock into enterprise applications
+  - Evaluate and recommend data security and privacy controls for RAG architectures,
+    vector databases, and data ingestion pipelines
+  - Produce security architecture documentation, risk assessments, control frameworks,
+    and AI security roadmaps
+  - Serve as a trusted security advisor bridging business stakeholders, AI/ML engineers,
+    IT operations, and security teams
+  - Track emerging AI security research, adversarial techniques, and regulatory developments
+  - Develop and deliver AI security awareness training for technical and non-technical
+    stakeholders
+  use_cases:
+  - Security assessment and vulnerability identification for enterprise LLM and GenAI
+    pipelines
+  - Threat modeling for agentic and generative AI deployments across SaaS, self-hosted,
+    and local environments
+  - Secure integration of cloud AI services into enterprise applications
+  - Data protection and leakage prevention for RAG architectures and vector databases
+  - AI security maturity assessment, risk governance, and remediation roadmapping
+    for customers
+  skills:
+    genai: [LLMs, Generative AI, Agentic Workflows, Context Engineering, Claude Code,
+      Cursor, Codex, RAG, MCP, Fine-Tuning, Prompt Injection]
+    ml: [Machine Learning]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS Bedrock, SageMaker, Azure AI Foundry, Vertex AI]
+    ops: [Terraform, CloudFormation, Infrastructure as Code]
+    languages: [Python]
+    domains: []
+    other: [Threat Modeling, OWASP LLM Top 10, MITRE ATLAS, Red Teaming, Cedar, Rego,
+      OpenTofu]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12602496'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:50:54.977806'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

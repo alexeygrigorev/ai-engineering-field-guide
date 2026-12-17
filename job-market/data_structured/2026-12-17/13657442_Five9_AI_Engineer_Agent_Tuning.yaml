@@ -1,0 +1,61 @@
+company:
+  name: Five9
+  stage: null
+  focus: AI-powered cloud contact center software
+position:
+  title: AI Engineer, Agent Tuning
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM-based AI agent behaviour:
+      tuning prompts, RAG, tool calling, guardrails, and
+      evaluating model output quality. It also involves speech
+      (STT/TTS/ASR) tuning, but the LLM agent work makes it ai-
+      first. Customer-facing professional services role, not
+      management.
+  responsibilities:
+  - 'Run recurring AI Agent tuning cycle for customers: monitor performance, identify
+    issues, recommend and implement approved changes, and measure impact'
+  - Analyze conversation transcripts, call recordings and performance data to find
+    root causes of underperformance
+  - 'Tune AI Agents built on LLMs: refine prompts, NLU, RAG, knowledge content, tool
+    calling, guardrails and escalation logic'
+  - Test changes before and after release with scenarios, regression suites, simulated-caller
+    tests, and LLM-based and statistical evaluation
+  - Tune voice AI agents by adjusting STT and TTS services and carrying out ASR research
+    across languages and audio conditions
+  - Develop and maintain Python and SQL code for data analysis, modelling and workflow
+    automation
+  - Contribute to R&D and AI Agent tuning best practices, mentor colleagues, and document
+    tuning history
+  use_cases:
+  - Tuning and optimizing AI agents for contact center customers
+  - Improving containment, resolution, and escalation rates of virtual agents
+  - Monitoring and reducing hallucinations, sentiment issues and failure patterns
+    in conversations
+  - Voice AI agent quality via STT and TTS tuning across languages
+  - Maintaining accuracy and safety of deterministic intent-based and LLM-based customer
+    service agents
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Function Calling, Guardrails, OpenAI API,
+      Conversational AI, AI Agents]
+    ml: [Machine Learning, Neural Networks, Transformers, Model Evaluation, Bayesian
+        Statistics, Time Series]
+    web: []
+    databases: [BigQuery]
+    data: [Databricks]
+    cloud: [GCP, IAM, Vertex AI]
+    ops: []
+    languages: [Python, SQL, JavaScript]
+    domains: [NLP]
+    other: [Sentiment Analysis, Speech-to-Text, Text-to-Speech, ASR, NLU, Dialogflow,
+      Cekura, Deepgram, Data Annotation, Statistical Modelling, Regression, spaCy,
+      A/B Testing, AI Ethics, Responsible AI, Dashboards]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13657442'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:54:47.335982'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

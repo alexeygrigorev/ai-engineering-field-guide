@@ -1,0 +1,60 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: |-
+    Platform for launching and managing direct-to-consumer
+    telehealth businesses
+position:
+  title: Senior Applied AI Engineer, Patient Experience
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships LLM-powered patient-facing
+      features: prompt engineering, RAG systems, structured
+      outputs, tool calling, model selection, and
+      evaluation/monitoring of output quality. This directly
+      shapes model behaviour, with LLM components throughout, so
+      it is ai-first.
+  responsibilities:
+  - Design, develop, and deploy AI-powered features across patient-facing telehealth
+    applications
+  - Build RAG systems, structured outputs, tool calling, and workflow orchestration
+    for AI applications
+  - Design evaluation datasets and testing procedures and measure response accuracy,
+    relevance, latency, and reliability
+  - Implement safeguards, uncertainty handling, human review, and escalation mechanisms
+    for AI responses
+  - Optimize prompts, retrieval pipelines, and application logic to improve output
+    quality
+  - Evaluate AI models and providers based on performance, cost, and reliability
+  - Implement monitoring and observability and investigate model failures in production
+  - Build secure integrations between AI services and platform APIs, ensuring privacy
+    of patient data
+  use_cases:
+  - AI-assisted patient onboarding and questionnaire navigation
+  - Patient-facing information and support assistants within clinical boundaries
+  - Knowledge-grounded answers about platform workflows and treatment-related information
+  - Escalation and human review workflows for safe AI responses in healthcare
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Structured Outputs, Function Calling, Embeddings,
+      Semantic Search, Conversational AI, Agentic Workflows, LLM Evaluation, OpenAI
+        API, Anthropic API, LangChain, LangGraph, Cursor, Claude Code, Fine-Tuning]
+    ml: [Machine Learning, Model Evaluation, Vector Databases, Pinecone, Weaviate,
+      pgvector]
+    web: [APIs, React, Next.js]
+    databases: [PostgreSQL, Vector Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Monitoring, Model Deployment]
+    languages: [Python, TypeScript, JavaScript, Node.js, SQL]
+    domains: [NLP]
+    other: [HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13052296'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:57:19.708808'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

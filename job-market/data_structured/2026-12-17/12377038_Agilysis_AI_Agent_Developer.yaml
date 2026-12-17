@@ -1,0 +1,55 @@
+company:
+  name: Agilysis
+  stage: null
+  focus: AI agents automating enterprise business workflows
+position:
+  title: AI Agent Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agents with prompts, tool calling, RAG
+      (chunking, embeddings, retrieval), orchestration, and
+      evaluates agent output quality, which is directly shaping
+      LLM behavior. With LLM/agent components central, this is ai-
+      first.
+  responsibilities:
+  - Translate workflow requirements and approved architecture into agent logic and
+    technical implementation tasks
+  - Build agents using prompts, tool calling, and workflow orchestration with state
+    management, routing, retries, and fallback paths
+  - Develop connectors and tools to interact with enterprise applications and APIs
+  - Implement RAG including document ingestion, chunking, embeddings, retrieval, and
+    grounded responses with citations
+  - Create automated tests and evaluation scenarios measuring response quality, task
+    completion, latency, and cost
+  - Implement security controls including least-privilege access, prompt-injection
+    defenses, audit trails, and human approval gates
+  - Package and deploy agents through delivery pipelines with logging, tracing, monitoring,
+    and incident support
+  - Continuously improve agent reliability, performance, and cost; maintain documentation
+    and runbooks
+  use_cases:
+  - Automating defined enterprise business workflows with AI agents
+  - Enterprise knowledge retrieval and grounded Q&A with source citations
+  - Human-in-the-loop approval workflows for consequential actions
+  - Integration of agents with enterprise applications such as HR platforms
+  skills:
+    genai: [LLMs, AI Agents, Prompt Engineering, Structured Outputs, Function Calling,
+      RAG, Embeddings, LLM Evaluation]
+    ml: [Pandas]
+    web: [REST APIs, OAuth]
+    databases: [SQL, NoSQL]
+    data: []
+    cloud: []
+    ops: [CI/CD, Code Review]
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12377038'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:34:39.636600'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

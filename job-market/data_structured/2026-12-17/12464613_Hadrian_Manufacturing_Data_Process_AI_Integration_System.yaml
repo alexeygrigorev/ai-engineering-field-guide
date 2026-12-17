@@ -1,0 +1,59 @@
+company:
+  name: Hadrian
+  stage: Series D ($1.37B at $7.87B valuation)
+  focus: Autonomous factories for aerospace and defense manufacturing
+position:
+  title: Manufacturing Data & Process AI Integration System Engineer, Additive Manufacturing
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role designs, trains, validates, and deploys AI/ML
+      models on manufacturing data (build quality prediction,
+      anomaly detection, parameter optimization), which is shaping
+      model behavior. All modeling is classical ML (scikit-learn,
+      TensorFlow, PyTorch) with no LLM or agent component, so it
+      is ml-first.
+  responsibilities:
+  - Own the monitoring and analytics layer for the additive manufacturing fleet, including
+    computed metrics, surfaced data, and alert triggering
+  - Own curated analytical datasets, feature definitions, labeling, and dataset versioning
+    built on the canonical machine data model
+  - Design, develop, and deploy AI/ML models to predict build quality, detect process
+    anomalies, and identify parameter optimization opportunities
+  - Build and maintain feature engineering and model infrastructure including data
+    quality checks, labeling workflows, model versioning, and performance tracking
+  - Develop process monitoring dashboards and AI-driven alerting for real-time machine
+    and build health visibility
+  - Integrate model outputs back into OPUS and manufacturing workflows toward closed-loop
+    parameter adjustment
+  - Collaborate with Materials and Process and Application Engineering to validate
+    model outputs against physical process knowledge
+  - Apply statistical process control, control limits, and drift detection, and lead
+    structured problem-solving (8D, 5 Whys, fishbone) on process escapes
+  use_cases:
+  - Build quality prediction in metal additive manufacturing
+  - Process anomaly detection from in-situ machine and build data
+  - Process parameter optimization for AM machines
+  - Real-time machine and build health monitoring and alerting
+  - Closed-loop parameter adjustment in the manufacturing workflow
+  - Machine capability and drift detection for qualification support
+  skills:
+    genai: []
+    ml: [scikit-learn, TensorFlow, PyTorch, Model Training, Model Evaluation, Anomaly
+        Detection, Feature Engineering]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [MLOps, Model Monitoring, Model Deployment]
+    languages: [Python, SQL]
+    domains: [Computer Vision]
+    other: [Statistical Process Control]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12464613'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:35:17.920079'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: Reflow
+  stage: null
+  focus: |-
+    Workforce and workflow intelligence platform with automation
+    agents
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and owns agentic systems end to end: multi-
+      step agents, tool calling, MCP, agent loops with recovery
+      and guardrails, plus LLM evals, benchmarking, tracing and
+      model routing. This is direct shaping of LLM/agent
+      behaviour, so it is ai-first.
+  responsibilities:
+  - 'Own the AI automation project end to end: architecture, reliability, observability,
+    cost and roadmap'
+  - Build eval and benchmarking setup covering real customer workflows with regression
+    checks
+  - Improve run success rates across changing UIs and edge cases, with self-recovering
+    runs
+  - Reduce cost per run via model routing, caching and provider choice
+  - Build end-to-end tracing and observability so failed runs can be replayed and
+    diagnosed
+  - Turn live runs and human feedback into reviewed improvements to automations
+  - Track model vendor and agent product landscape and steer the automation roadmap
+  - Help shape other AI pipelines such as the AI companion and activity-data mining
+    systems
+  use_cases:
+  - Automating recorded customer workflows across browser and desktop apps
+  - Turning observed organizational workflows into intelligence and insight
+  - Self-recovering automation runs over changing UIs and edge cases
+  - Evaluating and benchmarking agent reliability on real customer workflows
+  - Reducing cost per automation run through model routing and caching
+  - Mining activity data for operational insight and an AI companion
+  skills:
+    genai: [Agentic Workflows, AI Agents, Function Calling, MCP, Guardrails, LLM Evaluation,
+      LLMs, Prompt Engineering]
+    ml: []
+    web: [Playwright, Puppeteer, Django, APIs]
+    databases: [ClickHouse]
+    data: []
+    cloud: [AWS Bedrock]
+    ops: [LangSmith, Langfuse]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [OpenRouter]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12457521'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:16.659986'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

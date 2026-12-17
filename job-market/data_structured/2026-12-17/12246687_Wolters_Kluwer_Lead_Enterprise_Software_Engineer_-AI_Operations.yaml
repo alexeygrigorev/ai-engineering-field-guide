@@ -1,0 +1,63 @@
+company:
+  name: Wolters Kluwer
+  stage: null
+  focus: Professional information services and software
+position:
+  title: Lead Enterprise Software Engineer -AI Operations
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: designs RAG
+      pipelines, multi-agent orchestration, prompt engineering
+      decisions, fine-tuning, guardrails, and owns the AI
+      evaluation framework across LLM platforms (Bedrock, Azure
+      Foundry). LLM/agent components are central, so it is ai-
+      first.
+  responsibilities:
+  - Own end-to-end architecture of cloud-native AI systems on AWS and Azure, from
+    data ingestion through LLM serving, evaluation, and monitoring
+  - Build multi-agent systems using Amazon Bedrock AgentCore and Microsoft Agent Framework,
+    with secure tool integrations to enterprise systems
+  - Design and deploy RAG pipelines using Amazon Bedrock Knowledge Bases and Azure
+    AI Search
+  - Lead cross-platform model selection, fine-tuning, and prompt engineering decisions
+    across Bedrock and Azure AI Foundry
+  - Apply Bedrock Reinforcement Fine-Tuning, Model Distillation, Intelligent Prompt
+    Routing, and Prompt Caching for optimization
+  - Define and own the organization's AI evaluation framework including red-teaming
+    and safety testing
+  - Build cloud-native AI infrastructure with IaC, EKS-based model serving, and cross-cloud
+    observability
+  - Mentor mid and junior AI engineers and lead technical hiring loops
+  use_cases:
+  - Multi-agent orchestration pipelines with enterprise tool integrations
+  - RAG-powered enterprise knowledge systems
+  - Browser-based workflow automation for form filling, data extraction, and QA testing
+  - Domain-specific model customization via reinforcement fine-tuning and distillation
+  - 'Responsible AI enforcement: content filtering, PII redaction, and hallucination
+    prevention'
+  - Cross-cloud LLM serving, evaluation, and cost-optimized inference
+  skills:
+    genai: [RAG, Multi-Agent Systems, Agentic Workflows, Fine-Tuning, Prompt Engineering,
+      Guardrails, LLMs, Generative AI, Anthropic API, Semantic Kernel, AutoGen, Semantic
+        Search, Claude Code]
+    ml: [Model Distillation, Reinforcement Learning, Model Training]
+    web: [APIs]
+    databases: [Vector Databases, Amazon S3 Vectors]
+    data: []
+    cloud: [AWS Bedrock, Azure AI Foundry, AWS, Azure, Azure OpenAI, Azure API Management,
+      Azure AI Search]
+    ops: [LLM Evaluation, Model Monitoring, MLOps, Docker, Kubernetes, EKS, Triton,
+      AWS Lambda, Terraform, Infrastructure as Code, MLflow, CloudWatch, Observability,
+      AWS X-Ray, Azure Monitor]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI, Salesforce, Slack]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12246687'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:31:18.369080'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

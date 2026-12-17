@@ -1,0 +1,55 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing/recruiting firm placing engineers with clients
+position:
+  title: Senior AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG pipelines, prompt engineering,
+      retrieval strategies, evals, and feedback loops for LLM-
+      based systems, which is directly shaping model behavior and
+      output quality with an LLM component.
+  responsibilities:
+  - Design, develop, and deploy enterprise-grade Generative AI applications and AI-powered
+    assistants, copilots, and knowledge retrieval systems
+  - Architect and implement RAG pipelines and integrate LLMs into enterprise applications
+    and workflows
+  - Design document ingestion, extraction, and processing pipelines using Google Document
+    AI
+  - Build vector database, semantic search, and contextual retrieval solutions over
+    enterprise knowledge repositories
+  - Implement Human-in-the-Loop feedback and continuous learning pipelines to improve
+    AI response quality
+  - Develop scalable AI APIs, backend services, and microservices with cloud-native
+    deployment
+  - Establish AI governance, monitoring, and performance optimization best practices
+  - Collaborate with data engineers, full-stack developers, and cross-functional teams
+  use_cases:
+  - AI-powered document intelligence platforms
+  - Enterprise knowledge assistants and copilots
+  - Semantic search over large enterprise knowledge repositories
+  - Intelligent business process automation for structured and unstructured documents
+  - Feedback-driven continuous learning to improve AI response accuracy in production
+  skills:
+    genai: [Generative AI, LLMs, RAG, Embeddings, Prompt Engineering, LLM Orchestration,
+      Human-in-the-Loop Feedback, AI Evaluation and Optimization]
+    ml: []
+    web: [Microservices, APIs]
+    databases: [Vector Databases, Vector Search, Semantic Search]
+    data: []
+    cloud: [Google Document AI, Cloud-Native AI Deployment]
+    ops: []
+    languages: []
+    domains: []
+    other: [Intelligent Document Processing, OCR, Document Classification and Data
+        Extraction, AI Governance and Monitoring]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13090817'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:47:53.382519'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

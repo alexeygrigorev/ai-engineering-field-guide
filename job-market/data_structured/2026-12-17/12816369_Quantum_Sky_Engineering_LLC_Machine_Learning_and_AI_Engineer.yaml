@@ -1,0 +1,62 @@
+company:
+  name: Quantum Sky Engineering LLC
+  stage: null
+  focus: Applied research and technology for defense mission needs
+position:
+  title: Machine Learning and AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds RAG pipelines, agentic workflows with tool
+      calling and orchestration, designs prompts, fine-tunes
+      models, and builds evaluation suites and guardrails -
+      clearly shaping LLM behavior, so ai-first despite also
+      covering classical ML/CV.
+  responsibilities:
+  - Design, develop, train, evaluate, and deploy ML and deep learning models including
+    computer vision (YOLO) with ONNX export and serving
+  - Develop applications using commercial and open-weight LLMs deployed on local hardware
+    or cloud
+  - Build and optimize RAG pipelines with document ingestion, embeddings, vector databases,
+    and hybrid retrieval
+  - Build reproducible evaluation suites for retrieval and AI workflows with held-out
+    data and regression checks
+  - Implement agentic AI workflows including tool calling, orchestration, multi-agent
+    coordination, and context management
+  - Implement AI guardrails for input validation, PII, data classification, and safe
+    failure behavior
+  - Integrate AI/ML capabilities into production applications and APIs with containers,
+    automated testing, and CI/CD
+  - Develop ETL/ELT pipelines and Power BI models, and integrate with Azure services
+    including Azure OpenAI and Entra ID/OAuth
+  use_cases:
+  - Document retrieval and question answering over enterprise documents via RAG
+  - Automated AI-driven workflows with tool calling and multi-agent coordination
+  - Computer vision model deployment (YOLO) for mission applications
+  - AI/ML capabilities embedded into digital platforms and enterprise applications
+    for defense mission needs
+  - Data analytics and reporting through ETL pipelines and embedded Power BI dashboards
+  skills:
+    genai: [LLMs, RAG, Embeddings, AI Agents, Agentic Workflows, Function Calling,
+      Multi-Agent Systems, Prompt Engineering, Fine-Tuning, Guardrails, Claude Code,
+      Codex, Cursor, GitHub Copilot, MCP, LangChain, LlamaIndex, CrewAI]
+    ml: [YOLO, Machine Learning, Deep Learning, Feature Engineering]
+    web: [Django, FastAPI, REST APIs, React, OAuth]
+    databases: [Vector Databases, Relational Databases, OpenSearch]
+    data: [Data Modeling, ETL, Data Pipelines]
+    cloud: [AWS, GCP, Azure, Azure OpenAI]
+    ops: [ONNX, CI/CD, DevOps, Infrastructure as Code, Terraform, CloudFormation,
+      Docker, Kubernetes, GitHub Actions, GitLab CI, AWS CodePipeline, CloudWatch,
+      Splunk, Datadog, New Relic]
+    languages: [Python, Go, JavaScript, TypeScript]
+    domains: [Computer Vision]
+    other: [Power BI, DAX, Microsoft Entra ID, NIST RMF, FedRAMP, FISMA, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12816369'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:15.833046'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

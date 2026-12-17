@@ -1,0 +1,49 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Cloud search services and copilot experiences
+position:
+  title: Senior Software Engineer- Backend & Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops prompt experiences and copilot features
+      for M365 Copilot, including prompt assistance, which is
+      shaping LLM behavior. There is an LLM component (M365
+      Copilot, prompt experiences, LLMs named in methods), so it
+      is ai-first despite also covering scalable backend search
+      services.
+  responsibilities:
+  - Design and develop new features for the M365 Copilot chat and copilot search experiences
+  - Build prompt assistance and Microsoft Graph entity integrations (files, emails,
+    meetings, 1P and 3P connectors) to improve enterprise productivity
+  - Design and implement scalable software services running on thousands of servers
+    in the cloud
+  - Operate and manage live site for the substrate search cloud service
+  - Collaborate on building a highly scalable and high-performance search stack
+  - Collaborate with product managers and partners to understand user requirements
+    and design rich search experiences
+  use_cases:
+  - Enterprise search across M365, Outlook, Teams, SharePoint, and Windows
+  - M365 Copilot chat and prompt assistance experiences
+  - Productivity assistance using Microsoft Graph entities such as files, emails,
+    meetings, and connectors
+  skills:
+    genai: [Prompt Engineering, LLMs]
+    ml: [Machine Learning]
+    web: [API Design]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: [C++, C#, Java]
+    domains: []
+    other: [Microsoft Graph]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13695525'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T18:03:37.723627'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

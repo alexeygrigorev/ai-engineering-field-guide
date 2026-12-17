@@ -1,0 +1,62 @@
+company:
+  name: Meltwater
+  stage: null
+  focus: Media intelligence and consumer insights SaaS platform
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents from scratch — designing reasoning
+      loops, tool calling, MCP servers/clients, multi-agent
+      orchestration, RAG, and prompt injection defenses. This
+      directly shapes LLM/agent behavior, and LLM agents are
+      involved, so it is ai-first.
+  responsibilities:
+  - Build AI Agents from scratch including reasoning loops, memory management, tool
+    calling, and state handling
+  - Design multi-agent systems with defined roles, handoffs, and coordination logic
+  - Build and maintain MCP servers and clients integrated into agent runtimes
+  - Integrate agents with enterprise tools such as Jira, Salesforce, Slack, Notion,
+    GitHub, and ServiceNow
+  - Design end-to-end agentic workflows automating complex multi-step business processes
+    with human-in-the-loop checkpoints
+  - Deploy agents as interactive Slack bots and workflow apps with conversational
+    interfaces
+  - Implement RAG architectures with vector pipelines and retrieval systems grounding
+    agents in enterprise knowledge
+  - Implement AI security, RBAC, audit logging, and prompt injection defenses for
+    agent pipelines
+  use_cases:
+  - Autonomous agents that reason, act, and collaborate across enterprise business
+    systems
+  - Automation of complex multi-step business processes with human-in-the-loop review
+  - Enterprise knowledge grounding via RAG over internal knowledge bases and Snowflake
+    data
+  - Agent-accessible enterprise tooling exposed through MCP servers and tool registries
+  - Agent accessibility and delivery through Slack bots, commands, and conversational
+    interfaces
+  - Secure governed agent access to internal systems with audit logging and RBAC
+  skills:
+    genai: [AI Agents, Agentic Workflows, Multi-Agent Systems, MCP, Function Calling,
+      RAG, Prompt Engineering, Embeddings, LLMs, Guardrails, LangGraph, AutoGen, CrewAI,
+      Semantic Kernel, Anthropic API, OpenAI API, Gemini, ReAct, AI Security & Governance]
+    ml: []
+    web: [REST APIs, Slack APIs]
+    databases: [Vector Databases, Pinecone, Weaviate, Chrom, FAISS, Snowflake, Snowflake
+        Cortex, Snowpark, SQL]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Kubernetes, Docker, CI/CD, DevOps, Git, Observability, Event-Driven Architecture]
+    languages: [Python, asyncio]
+    domains: []
+    other: [Jira, Salesforce, ServiceNow, Slack Platform, Slack Bolt SDK, Block Kit,
+      Notion, GitHub]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13626694'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:51:02.790122'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

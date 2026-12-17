@@ -1,0 +1,60 @@
+company:
+  name: CVS Health
+  stage: null
+  focus: Retail pharmacy and healthcare services
+position:
+  title: Principal AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects and delivers production GenAI and
+      agentic AI systems including RAG, vector search, tool
+      orchestration, guardrails, and evaluation - directly shaping
+      LLM/agent behavior. LLM/agent components are central, so ai-
+      first.
+  responsibilities:
+  - Architect and deliver production-grade GenAI and agentic AI solutions including
+    RAG, vector search, model integration, tool orchestration, guardrails, and evaluation
+    on AWS and/or GCP
+  - Build scalable cloud-native AI systems using serverless/event-driven architectures,
+    APIs, CI/CD, and infrastructure-as-code
+  - Own the production AI lifecycle from experimentation and deployment through monitoring,
+    observability, performance, and cost optimization
+  - Establish secure and responsible AI practices addressing privacy, governance,
+    auditability, and model risk in a regulated environment
+  - Define AI architecture, standards, and engineering best practices for agent orchestration,
+    RAG, tool/MCP integrations, and evaluation
+  - Partner with product, engineering, data, security, privacy, legal, and business
+    teams to translate strategic needs into scalable AI solutions
+  - Provide hands-on technical leadership through design reviews, mentorship, architecture
+    guidance, and build-vs-buy decisions
+  use_cases:
+  - Enterprise GenAI and agentic AI systems in a regulated healthcare environment
+  - RAG and vector search solutions for knowledge retrieval
+  - Agent orchestration and tool integration for enterprise AI workflows
+  - AI governance, guardrails, and evaluation for trustworthy healthcare AI
+  skills:
+    genai: [RAG, Generative AI, Agentic Workflows, MCP, Guardrails, LoRA, Fine-Tuning,
+      LLM Evaluation]
+    ml: [Vector Search, Model Evaluation, Distillation]
+    web: [Microservices, APIs, Node.js]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, GCP, AWS Bedrock, Vertex AI]
+    ops: [CI/CD, Infrastructure as Code, Terraform, Kubernetes, Monitoring, Observability,
+      LangSmith, Langfuse, Arize]
+    languages: [Python, TypeScript, Java]
+    domains: []
+    other: [HIPAA Compliance, Agile, Responsible AI, SAFe, NIST AI RMF]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13039394'
+  location: USA
+  locations:
+  - USA
+  - Home Junction, USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:36.638842'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

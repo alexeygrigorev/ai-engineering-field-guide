@@ -1,0 +1,61 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: |-
+    Direct-to-consumer telehealth platform for healthcare
+    businesses
+position:
+  title: Customer Engineer, AI & Integrations
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role supports and troubleshoots supported AI features
+      and AI API integrations that other teams designed; it never
+      writes prompts, designs RAG, or shapes model behavior. AI
+      experience is largely framed as a willingness to learn and a
+      nice-to-have. This is customer-facing integration
+      troubleshooting work.
+  responsibilities:
+  - Support technical onboarding and implementation of supported third-party integrations
+    for customers
+  - Investigate and troubleshoot API authentication, authorization, request formatting,
+    and response-handling issues
+  - Analyze API responses, HTTP errors, webhooks, and event-driven integration failures
+  - Support customer adoption of approved AI-enabled platform features and troubleshoot
+    AI-related configuration issues
+  - Prepare detailed bug reports, escalation summaries, and technical documentation
+    for integrations
+  - Collaborate with Engineering, Product, and Customer Success on complex integration
+    problems
+  - Validate fixes and test supported integration workflows in approved environments
+  - Follow security, privacy, and change management procedures and handle API credentials
+    securely
+  use_cases:
+  - Customer onboarding for third-party software integrations with a telehealth SaaS
+    platform
+  - API troubleshooting for merchant storefront, checkout, and clinical workflow integrations
+  - Troubleshooting configuration and behavior of supported AI-enabled platform features
+  - Webhook and event-driven integration debugging for e-commerce and healthcare workflows
+  - Escalation of privacy, security, compliance, and clinical matters in regulated
+    healthcare contexts
+  skills:
+    genai: [OpenAI API, Anthropic API, LLMs]
+    ml: []
+    web: [REST APIs, APIs, Webhooks, OAuth]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Git, GitHub, Monitoring, Observability]
+    languages: [JSON, JavaScript, TypeScript, Python, SQL]
+    domains: []
+    other: [Postman, Insomnia, curl, Shopify, BigCommerce, WooCommerce, Jira, Linear,
+      Zendesk]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12252738'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:30:24.183188'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

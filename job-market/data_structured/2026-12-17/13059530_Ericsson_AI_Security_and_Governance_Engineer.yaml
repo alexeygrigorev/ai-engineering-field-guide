@@ -1,0 +1,62 @@
+company:
+  name: Ericsson
+  stage: null
+  focus: Telecommunications network equipment and software
+position:
+  title: AI Security and Governance Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role performs security, privacy and governance oversight
+      of AI systems — threat modelling, access controls, audit
+      requirements, compliance evidence — rather than shaping
+      model behaviour by building prompts, retrieval, evals, or
+      guardrails. Per the edge case, governance/QA oversight of
+      models is ai-support unless the person builds the evals or
+      guardrails themselves, which they do not.
+  responsibilities:
+  - Lead product-level AI threat modelling for prompts, tools, agents, knowledge and
+    cross-system context exchange
+  - Define access controls, least privilege, service identity, credential management
+    and trust-boundary requirements
+  - Ensure technical traceability for user actions, tool invocation, data flow, consent
+    checks and security events
+  - Review data classification, minimization, de-identification and protection of
+    customer and company information
+  - Support vulnerability management, security testing, compliance evidence and release
+    security checks
+  - Coordinate security/privacy approvals with authorized governance functions and
+    surface unresolved residual risks
+  use_cases:
+  - AI security and governance controls for ENAT Evolution software
+  - Threat modelling for AI prompts, tools and agents
+  - Access control and trust-boundary definition for AI systems
+  - Data privacy and protection of customer and company information
+  - Security and compliance evidence for AI software releases
+  skills:
+    genai: [AI Threat Modelling, LLMs, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Telemetry, Vulnerability Management]
+    languages: []
+    domains: []
+    other: [IAM, RBAC, ABAC, Zero Trust, Audit Logs, Security SDLC, Privacy Engineering,
+      Data Classification]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13059530'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Chennai, IND
+  - Gurugram, IND
+  - Kolkata, IND
+  - Noida, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:47:35.489901'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

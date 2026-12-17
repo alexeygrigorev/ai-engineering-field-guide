@@ -1,0 +1,53 @@
+company:
+  name: Brillio
+  stage: null
+  focus: Digital technology consulting and engineering services
+position:
+  title: Senior AI Engineer - R01574528
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a .NET/React full-stack engineer that integrates
+      AI coding tools for code generation and test automation into
+      the development lifecycle. The AI tools are used to build
+      software, not to shape model behavior or output quality, so
+      the role is ai-support.
+  responsibilities:
+  - Architect, develop, and maintain scalable full-stack applications using .NET,
+    React JS, and microservices architectures
+  - Integrate AI tools throughout the software development lifecycle, including code
+    generation, unit test case creation, and integration test automation
+  - Optimize CI/CD pipelines to streamline deployment and testing processes
+  - Troubleshoot and resolve complex technical issues across front-end and back-end
+    components
+  - Collaborate with cross-functional teams to define technical requirements and deliver
+    innovative solutions
+  - Manage and optimize data storage solutions using SQL Server and Oracle RDBMS
+  - Deploy, monitor, and scale applications using Docker and Kubernetes in a cloud-native
+    environment
+  - Implement real-time data streaming and messaging between distributed services
+    using Kafka
+  use_cases:
+  - Full-stack application development with .NET and React microservices
+  - AI-assisted code generation and automated test case creation
+  - Real-time data streaming between distributed services
+  - Cloud-native deployment and scaling of applications
+  skills:
+    genai: []
+    ml: []
+    web: [AngularJS, CSS3, REST APIs, React, HTML5, Microservices, NUnit, xUnit]
+    databases: [SQL Server, Oracle]
+    data: [Kafka]
+    cloud: [Azure, AWS, GCP]
+    ops: [CI/CD, Docker, Kubernetes]
+    languages: [JavaScript, C#, .NET]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12746067'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:53:11.539721'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

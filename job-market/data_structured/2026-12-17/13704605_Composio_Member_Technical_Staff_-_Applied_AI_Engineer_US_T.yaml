@@ -1,0 +1,61 @@
+company:
+  name: Composio
+  stage: Series A
+  focus: Infrastructure connecting AI agents to external tools
+position:
+  title: Member Technical Staff - Applied AI Engineer (US Timing)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic workflows, tool-using agents,
+      evals, guardrails, and agent memory — directly shaping
+      LLM/agent behavior for customer support. It is explicitly a
+      forward-deployed, customer-facing applied AI engineering
+      role, so ai-first applies.
+  responsibilities:
+  - Build agentic workflows that take over support functions including intake, classification,
+    diagnosis, remediation, and follow-up
+  - Build tool-using agents that inspect runs, logs, auth state, and configurations
+    and execute bounded recovery actions
+  - Design eval suites for diagnostic correctness, resolution quality, safe escalation,
+    and task completion
+  - Build human-in-the-loop systems with explicit ownership, approvals, handoffs,
+    and failure states
+  - Build observability, memory, and feedback loops so agents improve from real support
+    cases
+  - Debug and ship fixes end to end for the hardest customer issues, verifying resolution
+    with the customer
+  - Work directly with customers and partner with Support, FDE, Product, and Engineering
+    teams
+  - Move prototypes to reliable production workflows with traces, evals, guardrails,
+    and human fallbacks
+  use_cases:
+  - Automated customer support agents handling intake, classification, diagnosis,
+    and remediation
+  - Tool-using agents that inspect logs, auth state, and configurations to execute
+    bounded recovery
+  - Human-in-the-loop escalation and approval systems for trusted support automation
+  - Eval and observability infrastructure for improving AI agents from real support
+    cases
+  - Action layer connecting AI agents to external tools like GitHub, Gmail, Notion,
+    and Salesforce
+  skills:
+    genai: [LLMs, Function Calling, RAG, Structured Outputs, Agentic Workflows, AI
+        Agents, Guardrails, LLM Evaluation, Coding Agents]
+    ml: []
+    web: [Webhooks, OAuth, REST APIs]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: [Observability]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Salesforce, Zendesk, Intercom]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13704605'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:55:56.511091'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

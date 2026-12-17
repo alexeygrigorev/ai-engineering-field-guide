@@ -1,0 +1,62 @@
+company:
+  name: SimCorp
+  stage: null
+  focus: Investment management software (FinTech)
+position:
+  title: Sr./Lead QA Automation Engineer(C#) – AI Agent
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds validation for LLM-agent
+      behavior — testing non-deterministic AI behavior, tool-use
+      correctness, prompt regressions, and MCP endpoint schemas.
+      Building evals and output-quality validation for an agent is
+      shaping model behavior, and the target is an LLM agent, so
+      ai-first. Most of the work is classical QA automation, but
+      the AI-behavior eval design puts it over the line.
+  responsibilities:
+  - Define and own the product test strategy across unit, functional, integration,
+    acceptance, post-deployment, and exploratory testing
+  - Perform hands-on manual and exploratory testing of new features, AI-agent behavior,
+    and edge cases
+  - Design approaches for testing non-deterministic AI/LLM behavior, tool-use correctness,
+    and prompt regressions
+  - Build browser-level acceptance tests covering key user journeys end to end
+  - Create validation for MCP endpoints including authentication flows, client compatibility,
+    and tool schemas
+  - Design contract and replay-based tests for critical external integrations
+  - Add post-deployment smoke tests and failure-injection scenarios to prove graceful
+    degradation
+  - Improve test data, fixtures, fake connectors, and CI test categorization; manage
+    flaky tests
+  - Partner with engineers to make features testable and mentor the team in testing
+    practices
+  use_cases:
+  - Internal AI agent supporting the software development lifecycle
+  - Distributed agent with deep engineering system integrations and secure code execution
+  - Remote development capabilities on user machines
+  - Cross-service behavior validation where agent runs, tool calls, integrations,
+    and cloud infrastructure meet
+  skills:
+    genai: [Agentic Workflows, LLMs, MCP, Claude Code, Codex]
+    ml: []
+    web: [APIs, Playwright, Selenium]
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: [CI/CD, Linux, Docker, Distributed Systems]
+    languages: [C#, .NET]
+    domains: []
+    other: [xUnit, NUnit, Mocks and Fakes, Testcontainers, Contract Testing, Windows
+        Automation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12839964'
+  location: Hyderabad, IND
+  locations:
+  - Hyderabad, IND
+  - Noida, IND
+  extracted_at: '2026-12-17T17:44:29.014232'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

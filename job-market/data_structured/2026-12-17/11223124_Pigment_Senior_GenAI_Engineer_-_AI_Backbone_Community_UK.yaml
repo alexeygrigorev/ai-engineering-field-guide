@@ -1,0 +1,50 @@
+company:
+  name: Pigment
+  stage: Series E ($2.3B valuation, $250M raised)
+  focus: AI-powered business planning and performance management SaaS
+position:
+  title: Senior GenAI Engineer - AI Backbone Community (UK)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agent harnesses, MCP connectors, multi-agent
+      features, and evaluation pipelines for LLM-based agents —
+      directly shaping model behaviour via agent orchestration and
+      evals. LLM/agent components dominate, so it is ai-first.
+  responsibilities:
+  - Build and improve multi-agent features, including already rolled-out ones
+  - Develop the agent harness and UI underlying every Pigment AI agent
+  - Build large-context memory and retrieval systems for agents
+  - Build MCP connectors to third-party tools
+  - Work on model training and evaluation
+  - Build AI features on top of the Pigment computation engine providing determinism,
+    auditability, and data visualizations
+  - Run and monitor agents in enterprise production (observability, containers)
+  use_cases:
+  - AI agents for business planning and performance management
+  - Agentic AI for data analysis
+  - Multi-agent features working alongside Finance, HR, and other teams
+  - AI features on a deterministic, auditable computation engine with data visualizations
+  skills:
+    genai: [LLMs, Agentic Workflows, LangGraph, MCP, LLM Evaluation]
+    ml: [Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Temporal, Prometheus, Grafana, LangSmith, Kubernetes, Monitoring, Docker]
+    languages: [Python]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11223124'
+  location: GBR
+  locations:
+  - GBR
+  - London, GBR
+  remote: true
+  extracted_at: '2026-12-17T17:25:36.922553'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

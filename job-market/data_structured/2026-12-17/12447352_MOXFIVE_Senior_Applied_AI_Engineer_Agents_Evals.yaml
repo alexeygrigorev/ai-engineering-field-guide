@@ -1,0 +1,52 @@
+company:
+  name: MOXFIVE
+  stage: null
+  focus: Cyber incident response and breach recovery
+position:
+  title: Senior Applied AI Engineer (Agents & Evals)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM agent behavior directly: writing prompts
+      and tool interfaces, designing agent patterns, building
+      evals and graders, and benchmarking models. All targets are
+      LLM agents, so it is ai-first.
+  responsibilities:
+  - Build high-fidelity evaluation suites and realistic intrusion scenarios with forensic
+    responders, calibrating automated graders against analyst judgment
+  - Evaluate frontier and specialized models, reasoning settings, and routing strategies
+    on forensic benchmarks to guide quality, latency, and cost decisions
+  - Research where agents struggle on complex forensic workflows and run controlled
+    experiments on prompting, context, memory, and agent patterns
+  - Iterate on system prompts, tool interfaces (schemas, descriptions, context assembly,
+    error recovery) in the production agent runtime
+  - Run evaluation gates before prompt, tool, model, or runtime changes ship and test
+    agent behavior on adversarial untrusted evidence
+  - Turn recurring agent failure modes into permanent regression tests and CI suites
+  use_cases:
+  - AI investigation of security incidents alongside forensic analysts
+  - Automated evaluation of agent findings against expert judgment
+  - Model benchmarking and selection for forensic investigation workflows
+  - Hardening agents that inspect untrusted or adversarial evidence
+  - Reliability gates for agent changes in breach response production
+  skills:
+    genai: [AI Agents, Function Calling, Prompt Engineering, LLMs, LLM Evaluation,
+      Guardrails, Context Engineering]
+    ml: [Model Evaluation, Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: [NLP]
+    other: [Digital Forensics, Incident Response]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12447352'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:18.614800'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Motive
+  stage: null
+  focus: Fleet management and physical operations platform
+position:
+  title: AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The core work is developing, training, and evaluating ML
+      models for perception of visual, audio, and real-world
+      signals (computer vision/audio, on-device deployment), which
+      is classical ML/DL with no core LLM shaping. LLM and agent-
+      based work appears only as optional "strong candidates may
+      also have" experience, not as a responsibility.
+  responsibilities:
+  - Research and develop ML models for perception and understanding across visual,
+    audio, and other real-world signals
+  - Explore combining specialized and larger general-purpose models in production
+    systems
+  - Design data, training, and evaluation approaches that hold up in real-world conditions
+  - Study model behavior, robustness, and failure modes across data and deployment
+    conditions
+  - Integrate and validate new capabilities in real-time or resource-constrained systems
+  - Partner with firmware, platform, and product teams to ship research into working
+    systems
+  - Build pipelines that feed models and debug issues in production
+  use_cases:
+  - Perception and understanding of road and field activity from cameras and sensors
+  - Driver and fleet safety monitoring using millions of hours of fleet data
+  - Video and audio understanding for real-world signals
+  - Automating safety and operations workflows for physical operations businesses
+  - Real-time on-device intelligence in resource-constrained fleet hardware
+  skills:
+    genai: [LLMs, AI Agents, Function Calling, RAG, Agentic Development Tools]
+    ml: [Machine Learning, Deep Learning, PyTorch, Model Training, Model Evaluation,
+      TensorRT, ONNX Runtime, TensorFlow Lite, SNPE, Embeddings, Distributed Training]
+    web: []
+    databases: [Snowflake]
+    data: [Ray, Data Pipelines]
+    cloud: []
+    ops: []
+    languages: [Python, C++, Go]
+    domains: [Computer Vision]
+    other: [Video Understanding, VLMs, Embedded ML, Annotation Pipelines]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11531196'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:26:38.969577'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

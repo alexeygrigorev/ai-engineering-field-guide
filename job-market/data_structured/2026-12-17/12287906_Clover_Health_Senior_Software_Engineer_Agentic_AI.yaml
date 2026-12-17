@@ -1,0 +1,50 @@
+company:
+  name: Clover Health
+  stage: null
+  focus: Health insurance and value-based care technology
+position:
+  title: Senior Software Engineer, Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds production agentic AI systems including
+      retrieval, tool-calling loops, and model behavior, improving
+      outputs via evaluations and failure analysis. That is
+      shaping LLM/agent behavior, so it is ai-first.
+  responsibilities:
+  - Build and maintain customer-facing agentic AI software with ownership from data
+    ingestion to UI
+  - Design retrieval and tool-calling systems that help healthcare users complete
+    meaningful work
+  - Protect PHI and tenant boundaries across data, prompts, retrieval, tools, and
+    outputs in a HIPAA-regulated environment
+  - Use customer feedback and failure analysis to improve answers and tool execution
+  - Measure and improve quality, reliability, latency, and cost
+  - Define development practices including tests and documentation
+  - Collaborate with Product Managers and operational staff to choose workflows and
+    deliver features
+  use_cases:
+  - Agentic AI for healthcare workflow support
+  - Clinical decision support for physicians in value-based care
+  - Healthcare information retrieval and tool execution
+  - Chronic condition diagnosis and management support
+  skills:
+    genai: [LangGraph, LLM Evaluation]
+    ml: []
+    web: [APIs]
+    databases: [pgvector, OpenSearch]
+    data: [Data Pipelines, ETL]
+    cloud: [GCP, AWS]
+    ops: [Langfuse]
+    languages: [Python, TypeScript, JavaScript, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12287906'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:30:39.322393'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

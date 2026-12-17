@@ -1,0 +1,60 @@
+company:
+  name: Revantage, a Blackstone Portfolio Company
+  stage: null
+  focus: Hyperscale data centres across Asia Pacific & Japan
+position:
+  title: Sr. Associate - AI and Data Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic AI systems, RAG, and MCP
+      integration themselves, and integrates LLM/generative AI
+      technologies into enterprise systems, so they shape LLM
+      behavior directly. A classical ML component (predictive
+      maintenance, energy optimization) exists, but LLM/agent work
+      dominates.
+  responsibilities:
+  - Design, develop, and deploy scalable AI and ML solutions for operations including
+    energy optimisation, predictive maintenance, and intelligent automation
+  - Engineer agentic AI systems including multi-agent architectures, RAG, and Model
+    Context Protocols
+  - Integrate emerging LLM and generative AI technologies (Databricks, OpenAI, Anthropic,
+    LangChain) into enterprise systems and data platforms
+  - Design, build, and optimise batch and streaming data pipelines supporting analytics,
+    operations, and AI use cases
+  - Develop and maintain curated data models and datasets enabling trusted reporting
+    and AI solutions
+  - Implement end-to-end MLOps pipelines including training, deployment, monitoring,
+    and model lifecycle management
+  - Standardise CI/CD pipelines for AI/ML workloads using Git, Terraform, Docker,
+    and Kubernetes
+  - Embed Responsible AI, data governance, security, and privacy practices into engineering
+    workflows
+  - Mentor junior engineers and contribute to the Data & AI community of practice
+  use_cases:
+  - Energy optimisation for data centre operations
+  - Predictive maintenance of data centre infrastructure
+  - Intelligent automation of operational workflows
+  - Agentic AI systems for autonomous, adaptive solutions
+  - Data platforms supporting analytics and AI use cases across the business
+  skills:
+    genai: [AI Agents, Multi-Agent Systems, RAG, MCP, LLMs, Generative AI, LangChain,
+      OpenAI API, Anthropic API, Agentic Workflows]
+    ml: [Machine Learning]
+    web: []
+    databases: [Vector Databases, NoSQL, Relational Databases]
+    data: [Databricks, Data Pipelines, dbt, Kafka]
+    cloud: [Azure]
+    ops: [MLOps, Model Deployment, CI/CD, Git, Terraform, Docker, Kubernetes, Monitoring,
+      Observability]
+    languages: [Python, SQL, JavaScript, Shell]
+    domains: []
+    other: [Responsible AI, Data Governance, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12613286'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:41:57.527222'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

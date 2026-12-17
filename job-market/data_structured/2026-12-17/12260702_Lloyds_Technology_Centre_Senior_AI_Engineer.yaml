@@ -1,0 +1,44 @@
+company:
+  name: Lloyds Technology Centre
+  stage: null
+  focus: Banking technology and engineering services
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: unknown
+    reasoning: |-
+      The summary describes deploying and scaling models on
+      infrastructure, which alone would be ai-support, but the
+      description is generic and never states whether the role
+      shapes model behaviour (prompts, retrieval, fine-tuning,
+      evals). Responsibilities are vague boilerplate with no
+      concrete model-shaping work, so the type is genuinely
+      undetermined.
+  responsibilities:
+  - Design patterns, tooling, and templates to deploy models into production
+  - Scale AI/ML solutions on strategic infrastructure and integrate them into existing
+    systems
+  - Analyse data from a wide range of sources to identify impacts on the business
+  - Implement team development framework and coach others across the organisation
+  - Suggest and deliver improvements to existing processes, systems, and procedures
+  - Set short-term objectives and manage performance of direct reports
+  use_cases: []
+  skills:
+    genai: [LLMs]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12260702'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:36:06.399762'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: Logicbroker
+  stage: null
+  focus: |-
+    Agentic commerce orchestration for retail and supply
+    networks
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent workflows (specs, context, tools,
+      evals, review gates), builds LLM-backed product features and
+      agents acting on commerce workflows, and evaluates agent
+      tooling and models. This is shaping LLM/agent behavior and
+      output quality directly, so it is ai-first.
+  responsibilities:
+  - Own end-to-end design and delivery of features within a commerce domain, using
+    coding agents as the primary building method
+  - 'Design the team''s agentic workflow: how work is specified, what context and
+    tools agents get, and how output is verified'
+  - Build and own test suites, evals, and quality gates that define 'done' for agent-built
+    work
+  - 'Make architectural calls keeping agent-built code coherent: domain models, interfaces,
+    and boundaries'
+  - Build LLM-backed features and agents that act on commerce workflows, with attention
+    to cost, latency, reliability, and safety
+  - Mentor engineers on working effectively with agents and building useful evals
+  - Evaluate new agent tooling and models and adopt what measurably improves speed
+    or quality
+  - Build security in at design level following OWASP practice and AI-specific risk
+    mitigation
+  - Participate in on-call rotation, incident response, and lead postmortems
+  use_cases:
+  - Agent-built production software across commerce domains (orders, catalog, inventory,
+    fulfillment, connectors)
+  - LLM-backed features and agents that act on commerce workflows
+  - Commerce network orchestration connecting retailers, brands, suppliers, and distributors
+  - Agent tooling and quality gates for engineering teams
+  skills:
+    genai: [Claude Code, LLMs, AI Agents, LLM Evaluation, MCP, Agentic Workflows]
+    ml: []
+    web: [REST APIs, GraphQL, Webhooks]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, EKS]
+    ops: [CI/CD, Kubernetes]
+    languages: [C#, .NET, Python, Go, SQL]
+    domains: []
+    other: [OWASP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12908178'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:42:30.443080'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

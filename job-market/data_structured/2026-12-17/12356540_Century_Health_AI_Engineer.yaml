@@ -1,0 +1,51 @@
+company:
+  name: Century Health
+  stage: null
+  focus: AI-powered real-world clinical data for life sciences
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role fine-tunes and post-trains LLMs, builds evals, and
+      improves agent/harness infrastructure, directly shaping
+      model behavior. LLMs and agents are central, so it is ai-
+      first.
+  responsibilities:
+  - Fine-tune and post-train LLMs and validate them before production, including partner-specific
+    training
+  - Build and test evals, including defining ground truth with physicians and measuring
+    clinical reasoning
+  - Write code improving agent and harness infrastructure
+  - Push abstraction model accuracy on hardest variables with clinicians and annotators
+  - Own abstraction projects for provider sites end to end
+  - Design inference systems across hundreds of thousands of patient records
+  - Build internal tooling and APIs for team and AI agents
+  - Contribute to research and publications
+  use_cases:
+  - Extracting research-grade structured variables from physician notes, imaging reports,
+    and scanned documents
+  - Real-world evidence generation for biopharma from longitudinal patient records
+  - Answering life sciences partners' questions in plain language
+  - Clinical data abstraction across neurology, GI, nephrology, ophthalmology, and
+    pulmonology
+  skills:
+    genai: [Fine-Tuning, LLMs, Agentic Workflows, AI Agents, Function Calling, RLHF,
+      LLM Evaluation]
+    ml: [Model Evaluation, Machine Learning, Reinforcement Learning]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Monitoring, Model Deployment]
+    languages: [Python]
+    domains: []
+    other: [Healthcare Data]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12356540'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:32:17.584666'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: Commure
+  stage: null
+  focus: AI operating system platform for healthcare
+position:
+  title: Senior Software Engineer, Claims & AI Billing
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents and agentic workflows as product
+      features — the description explicitly says "building AI
+      agents as coworkers" and "Use LLMs and agents to streamline
+      customer onboarding", plus building AI-assisted workflows
+      with guardrails and control mechanisms. This is designing
+      agent flows and shaping model-driven behaviour, so it is ai-
+      first.
+  responsibilities:
+  - Build fast, intuitive claims workflows that help billers find, understand, correct,
+    and prioritize work at scale
+  - Design and build full-stack features with React, TypeScript, Python, and PostgreSQL
+  - Build and scale the claims generation and submission pipeline across professional,
+    institutional, dental, and paper formats
+  - Integrate with clearinghouses and handle varied responses, verification requirements,
+    and errors
+  - Build configurable automations and AI-assisted workflows, giving billers visibility
+    and control over agents
+  - Use LLMs and agents to streamline customer onboarding and billing setup with appropriate
+    human review
+  - Solve reliability and scale problems including bulk operations, partial failures,
+    idempotency, and observability
+  - Lead technical discussions and design reviews, and mentor other engineers
+  use_cases:
+  - Healthcare claims generation and submission to payers
+  - Revenue cycle management automation for clinics and hospitals
+  - Prioritization and bulk work tools for billers and administrators
+  - AI agents as coworkers handling billing setup and customer onboarding
+  - Coverage verification and payer routing with guardrails against wrong coverage
+    information
+  - Clearinghouse integrations and claims error handling
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Guardrails, Prompt Engineering]
+    ml: []
+    web: [React]
+    databases: [PostgreSQL]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [CI/CD, Monitoring]
+    languages: [TypeScript, Python, Go]
+    domains: []
+    other: [EDI, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12236609'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:29:07.279583'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

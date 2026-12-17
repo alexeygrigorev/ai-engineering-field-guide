@@ -1,0 +1,54 @@
+company:
+  name: Immersive
+  stage: null
+  focus: Cyber resilience and AI security training platform
+position:
+  title: Lead AI Security Engineer - Remote (UK Only)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The deliverable is AI security training content, labs, and
+      challenges on a cybersecurity training platform, not shaping
+      any model's behaviour or output. Guardrails and output
+      validation appear only as desirable domain knowledge used to
+      build educational material, so the role is ai-support.
+  responsibilities:
+  - Plan, write, and deploy AI security labs, challenges, and online learning content
+    on the Immersive One platform
+  - Lead the creation of content on security vulnerabilities in AI and LLM deployments
+    such as prompt injection, data poisoning, and model evasion
+  - Test AI security labs and ranges to ensure they function as expected
+  - Research vulnerabilities, tools, and offensive tactics and turn that research
+    into practical and theory labs
+  - Compile technical research into understandable content for technical and non-technical
+    audiences
+  - Partner with the wider Product team on new projects and product innovations
+  - Contribute insight on how the AI security product roadmap should evolve
+  use_cases:
+  - Gamified AI security training labs and challenges for enterprise learners
+  - Simulating AI and LLM attack paths such as prompt injection, data poisoning, and
+    model evasion
+  - Validating AI agents and AI-enabled workflows before production trust
+  - Teaching secure development and deployment of AI agents and platforms
+  skills:
+    genai: [Prompt Engineering, LLMs, Guardrails, LangChain]
+    ml: [PyTorch, TensorFlow]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: [NLP]
+    other: [Application Security, Cloud Security, AI Security, OWASP Gen AI Security
+        Project, MITRE ATLAS, Adversarial Machine Learning, Threat Modeling, Model
+        Drift Detection]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12445474'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:34:42.391012'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

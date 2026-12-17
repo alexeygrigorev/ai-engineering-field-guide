@@ -1,0 +1,45 @@
+company:
+  name: Embitel
+  stage: null
+  focus: Automotive embedded software development for VW Group
+position:
+  title: Technical Lead- IOT-C++ Developer- AI-2
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The responsibilities are pure embedded C++ development; AI
+      appears only in the job title with no model-behaviour work
+      (no prompting, RAG, training, or evals) in the description.
+      The role therefore does not shape any model and is ai-
+      support.
+  responsibilities:
+  - Lead design, development, and maintenance of high-performance C++ applications
+    for embedded and Linux-based systems
+  - Write clean, testable C++ code (C++11/14/17)
+  - Develop unit tests using GTest and maintain code quality via SonarQube
+  - Manage third-party dependencies with Conan and build workflows with CMake
+  - Debug complex issues with gdb and low-level Linux diagnostics
+  - Create shell scripts for automation and integration workflows
+  - Define architecture and produce design documentation using PlantUML
+  - Apply containerization best practices (Docker, Podman) for development and testing
+    environments
+  use_cases: []
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Docker, Podman, Linux, CMake, Conan, GTest, SonarQube, gdb]
+    languages: [C++, Shell Scripting]
+    domains: []
+    other: [PlantUML, Multithreading, MQTT, SAFe, Agile, DevOps, AUTOSAR, IoT]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12426559'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:42:01.678888'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

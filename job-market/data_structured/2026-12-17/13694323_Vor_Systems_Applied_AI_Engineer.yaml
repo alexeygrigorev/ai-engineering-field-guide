@@ -1,0 +1,54 @@
+company:
+  name: Vor Systems
+  stage: pre-seed, Gigascale Capital-backed
+  focus: |-
+    Software for renewable energy project development and
+    capital deployment
+position:
+  title: Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic workflows, builds multimodal
+      extraction pipelines, and creates validations/evaluations
+      that shape model output quality on LLM systems in
+      production, so it is shaping LLM behavior.
+  responsibilities:
+  - Architect the core AI reasoning system and agentic workflows that plan, execute,
+    and verify regulatory, financial, and spatial analyses
+  - Build multimodal pipelines on Modal to extract information from scanned leases,
+    permits, and engineering schematics
+  - Build validation checks that catch unsupported findings and evaluations tracking
+    reliability as models and workflows change
+  - Own core AI systems that generate, validate, and evaluate findings in production
+  - Partner with the full stack team to surface evidence behind findings and uncertainty
+    to customers
+  - Shape model strategy and help set product direction as an early AI team member
+  use_cases:
+  - Planning, executing, and verifying regulatory, financial, and spatial analyses
+    for renewable energy projects
+  - Extracting structured information from scanned leases, permits, and engineering
+    schematics
+  - Validating and evaluating AI-generated findings to ensure correctness in high-stakes
+    financial and legal data
+  - Accelerating capital deployment and project development for renewable energy stakeholders
+  skills:
+    genai: [LLMs, Agentic Workflows, Fine-Tuning, Function Calling, LLM Evaluation]
+    ml: [Model Evaluation, Quantization]
+    web: [React, REST APIs]
+    databases: [Databases]
+    data: []
+    cloud: []
+    ops: [vLLM, Modal]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [GIS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13694323'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:52:14.552594'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

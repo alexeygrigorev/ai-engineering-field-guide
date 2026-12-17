@@ -1,0 +1,57 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Cloud and AI software, model serving infrastructure
+position:
+  title: Principal Software Engineer - AI Frameworks
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs optimizations for the serving stack of
+      frontier LLMs, including compiler, runtime, and AI
+      accelerator kernel optimizations for NVIDIA/AMD/Microsoft
+      silicon. Optimizing a model's own internals (kernels,
+      runtime performance) is shaping, and the targets are
+      LLM/generative models, so it is ai-first despite heavy
+      serving/infrastructure content.
+  responsibilities:
+  - Own the technical vision, architecture, roadmap, and multi-release execution strategy
+    for AI framework, performance, benchmarking, or developer-productivity capabilities
+  - Lead technical alignment across teams, resolving competing requirements among
+    researchers, product groups, infrastructure owners, and hardware partners
+  - Mentor engineers, develop emerging technical leads, and set high standards for
+    quality and maintainability
+  - Steer ambiguous cross-stack investigations spanning models, frameworks, compilers,
+    runtimes, services, and silicon
+  - Provide hands-on technical leadership through prototypes, critical-path implementation,
+    code reviews, debugging, and operational readiness
+  - Spearhead measurement, automation, observability, and engineering mechanisms that
+    turn one-off analyses into scalable platform capabilities
+  - Drive measurable improvements in model onboarding velocity, runtime performance,
+    reliability, and hardware utilization
+  use_cases:
+  - Serving stack for OpenAI frontier models (GPT) at cloud scale
+  - Model onboarding acceleration for production AI services
+  - Performance and reliability optimization across GPU and silicon platforms
+  - Azure capacity efficiency and hardware footprint reduction
+  - Benchmarking and observability platform for AI workloads
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: [LLM Inference Frameworks, Observability, Benchmarking]
+    languages: [C++, Python]
+    domains: []
+    other: [AI Accelerator Kernel Optimization, Distributed Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11405329'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:25:52.612713'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

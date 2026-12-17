@@ -1,0 +1,54 @@
+company:
+  name: MetLife
+  stage: null
+  focus: Insurance and financial services company
+position:
+  title: Sr. Software Platform Engineer (AI Engineer)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, multi-agent systems,
+      orchestration frameworks with LLMs, prompt engineering, and
+      RAG — directly shaping LLM behavior and output quality. This
+      is clearly ai-first per Step 2.
+  responsibilities:
+  - Design and develop AI agents and multi-agent systems for enterprise use cases
+    (workflow automation, copilots, decision systems)
+  - Build agent orchestration frameworks leveraging LLMs and tool integrations
+  - Develop solutions for document processing, summarization, classification, and
+    knowledge retrieval
+  - Develop end-to-end AI-enabled applications integrating backend systems, APIs,
+    microservices, and data platforms
+  - Integrate AI solutions with enterprise claims platforms, document hubs, and workflow
+    engines
+  - Build and maintain scalable microservices-based architectures with robust APIs
+    for AI services
+  - Design and manage data pipelines, storage, and retrieval mechanisms
+  - Use Azure DevOps and CI/CD pipelines for build, release, and deployment; provide
+    production support and monitoring
+  use_cases:
+  - Claims processing automation for group disability and absence
+  - Medical summarization
+  - Document intelligence (processing, classification, summarization)
+  - Workflow automation and copilots for claims operations
+  - Decision support systems and knowledge retrieval
+  skills:
+    genai: [AI Agents, Multi-Agent Systems, Agentic Workflows, LLMs, LangChain, Semantic
+        Kernel, Prompt Engineering, RAG, Copilots]
+    ml: [NLP]
+    web: [REST APIs, Microservices, APIs]
+    databases: [Vector Databases, SQL]
+    data: [Data Pipelines]
+    cloud: [Azure, Cloud-Native Development]
+    ops: [Azure DevOps, CI/CD, Observability]
+    languages: [Python]
+    domains: [Document Processing]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13091289'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:46:29.234163'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

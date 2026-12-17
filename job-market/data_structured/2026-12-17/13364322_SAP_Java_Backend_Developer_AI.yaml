@@ -1,0 +1,51 @@
+company:
+  name: SAP
+  stage: null
+  focus: Enterprise applications and business AI software
+position:
+  title: Java Backend Developer (AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, RAG workflows, and
+      evaluation/benchmarking pipelines for LLM output quality,
+      which is directly shaping model behaviour in an LLM-based
+      application, so it is ai-first.
+  responsibilities:
+  - Design, develop, and maintain production-grade AI-enabled features and services
+    with focus on scalability and reliability
+  - Build LLM integration and RAG workflows including prompt management and response
+    validation
+  - Build and improve evaluation and benchmarking pipelines to measure AI output quality
+    and system performance
+  - Monitor and improve application health, latency, throughput, and system efficiency
+  - Debug and resolve production issues, contribute to incident analysis, and implement
+    stability fixes
+  - Support and enhance CI/CD pipelines and deployment workflows
+  - Collaborate cross-functionally with product, data, platform, and AI teams
+  - Own features and modules end-to-end and participate in code reviews
+  use_cases:
+  - AI-enabled enterprise application features
+  - LLM-powered services with RAG workflows
+  - AI output quality evaluation and benchmarking
+  - Scalable and reliable cloud-based microservices
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Context Engineering, Agentic Workflows,
+      Semantic Search]
+    ml: []
+    web: [Microservices, APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Distributed Systems, Observability, Monitoring]
+    languages: [Java]
+    domains: []
+    other: [Code Review, Application Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13364322'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:51:03.922611'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

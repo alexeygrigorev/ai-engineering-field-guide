@@ -1,0 +1,51 @@
+company:
+  name: Atlys
+  stage: null
+  focus: AI-first travel and visa processing platform
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role orchestrates LLMs, agents and tool calls, designs
+      prompts, RAG, structured outputs, and builds evals and
+      RLHF/RLAIF loops that shape model behavior, so it is ai-
+      first.
+  responsibilities:
+  - Build AI-native backend services in Python that orchestrate LLMs, agents and tool
+    calls across core product workflows
+  - Build evals and reinforcement learning loops that measure model quality on real
+    workflows
+  - Use RL techniques (reward modelling, RLHF/RLAIF, RL fine-tuning) to continuously
+    improve agent performance
+  - Scale for volume and cost with async, event-driven workflows handling peak demand
+  - Keep latency and token spend in check while scaling
+  - Own systems end to end from design to production with testing, monitoring, observability
+    and evals
+  use_cases:
+  - Automated visa processing for travellers
+  - Agent-driven travel workflow automation
+  - Improving agent performance via evals and RL feedback loops
+  - High-volume, cost-efficient AI request handling at peak demand
+  skills:
+    genai: [LLMs, AI Agents, Function Calling, RLHF, Fine-Tuning, Prompt Engineering,
+      Structured Outputs, RAG, OpenAI API, Anthropic API, Gemini, LLM Evaluation,
+      LangGraph, LlamaIndex]
+    ml: [Reinforcement Learning]
+    web: [FastAPI, Django, Flask, Playwright]
+    databases: [Vector Databases, pgvector, Pinecone, Weaviate, PostgreSQL, Redis]
+    data: [Kafka]
+    cloud: [AWS, GCP]
+    ops: [Langfuse, LangSmith, Docker, Kubernetes, Monitoring, Observability, Event-Driven
+        Architecture]
+    languages: [Python]
+    domains: []
+    other: [Distributed Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12312658'
+  location: New Delhi, IND
+  extracted_at: '2026-12-17T17:32:47.739417'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

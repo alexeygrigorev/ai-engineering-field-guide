@@ -1,0 +1,60 @@
+company:
+  name: Meltwater
+  stage: null
+  focus: |-
+    Media intelligence and data analytics for enterprise
+    customers
+position:
+  title: AI Engineer- Team Lead
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs LLM-powered agents, multi-step workflows,
+      prompt engineering, structured outputs, evaluations, and RAG
+      directly, so the person shapes model behavior. LLM/agent
+      components dominate, making it ai-first.
+  responsibilities:
+  - Design, build, and operate LLM-powered agents and multi-step workflows with tool
+    use, planning, memory, and human-in-the-loop checkpoints
+  - Build forward-engineering agents that turn ambiguous inputs into working technical
+    outputs like queries, configurations, and enrichment logic
+  - Deploy, monitor, and optimize AI solutions in production for reliability and cost
+  - 'Do rigorous prompt engineering: task decomposition, context design, structured
+    outputs, and model selection per step'
+  - Build evaluation suites with golden datasets, regression tests, and workflow metrics
+    (accuracy, groundedness, hallucination rate, latency, cost)
+  - Mentor early-career engineers through code review, pairing, and design discussion
+  - Help set team standards for testing, prompt and evaluation conventions, and observability
+  - Translate fuzzy requirements into technical approaches with product managers,
+    platform engineers, and user teams
+  use_cases:
+  - Internal AI tools that boost productivity across company teams
+  - Custom AI solutions for enterprise customers - enrichment pipelines, data feeds,
+    automated workflows
+  - Forward-engineering agents generating queries, configurations, and enrichment
+    logic from ambiguous inputs
+  - Grounding LLMs in proprietary data via retrieval and search
+  - Large-scale LLM enrichment and classification pipelines where cost and quality
+    per document matter
+  - Media and text analytics
+  skills:
+    genai: [AI Agents, Prompt Engineering, Structured Outputs, LLM Evaluation, LangChain,
+      LangGraph, MCP, Anthropic API, OpenAI API, RAG, Embeddings]
+    ml: [Machine Learning, Feature Engineering, Fine-Tuning, Transformers, PyTorch,
+      TensorFlow, scikit-learn]
+    web: []
+    databases: [OpenSearch, Elasticsearch, Vector Search]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Docker, CI/CD]
+    languages: [Python, APIs]
+    domains: [NLP, Computer Vision, Information Retrieval]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13626696'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:54:24.474065'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

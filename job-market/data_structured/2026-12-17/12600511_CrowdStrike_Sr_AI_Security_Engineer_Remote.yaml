@@ -1,0 +1,62 @@
+company:
+  name: CrowdStrike
+  stage: null
+  focus: Cloud-native cybersecurity and threat intelligence platform
+position:
+  title: Sr. AI Security Engineer (Remote)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements guardrails, automated
+      security checks, and runtime protections for LLM
+      applications, agents, and RAG systems, including red-teaming
+      and building AI evaluations — this is shaping model
+      behaviour and output quality, with LLM/agent targets, so it
+      is ai-first.
+  responsibilities:
+  - Author risk-based security specifications, standards, and acceptance criteria
+    for AI platforms, models, agents, and data flows
+  - Build reusable technical guardrails, reference architectures, and automated checks
+    for secure AI delivery
+  - Threat-model AI platforms, agents, retrieval workflows, and multi-agent interactions,
+    and implement protections against prompt injection, unsafe tool use, and excessive
+    agency
+  - Define and implement agent trust requirements including identity, ownership, least-privilege
+    access, and lifecycle controls
+  - Embed security checks and evidence collection into the AI development lifecycle
+  - Strengthen identity, network, data, workload, and model-access controls across
+    cloud-based AI platforms
+  - Automate assurance through continuous tests and conformance checks validating
+    AI systems before and after release
+  - Partner across IT and Cyber to enable secure self-service and shared control adoption
+  use_cases:
+  - Securing enterprise AI platforms, model access, and data flows
+  - Threat modeling and protecting agentic workflows and multi-agent interactions
+  - Defending against prompt injection, excessive agency, and sensitive-data exposure
+    in LLM applications
+  - Agent identity, trust, and lifecycle governance
+  - Automated security assurance and conformance testing for AI systems
+  - Discovery, inventory, and monitoring of AI assets across the enterprise
+  skills:
+    genai: [RAG, LLMs, Embeddings, AI Agents, Function Calling, Guardrails, LLM Evaluation,
+      Agentic Workflows]
+    ml: []
+    web: [REST APIs, Microservices]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, IAM]
+    ops: [Model Deployment, Monitoring, CI/CD, Kubernetes, Docker, DevSecOps, Infrastructure
+        as Code]
+    languages: []
+    domains: []
+    other: [Threat Modeling, Cloud Security, Red-Teaming, MITRE ATLAS, OWASP Top 10
+        for LLM Applications, NIST AI Risk Management Framework]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12600511'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:38:54.514869'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

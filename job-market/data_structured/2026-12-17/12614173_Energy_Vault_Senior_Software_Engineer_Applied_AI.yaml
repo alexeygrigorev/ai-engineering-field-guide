@@ -1,0 +1,45 @@
+company:
+  name: Energy Vault
+  stage: null
+  focus: Energy storage and renewable power infrastructure
+position:
+  title: Senior Software Engineer, Applied AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic tools on operational data and
+      trains/fine-tunes LLMs, which is directly shaping model
+      behavior. LLM and agent components are explicitly named, so
+      it is ai-first.
+  responsibilities:
+  - Build agentic tools on top of operational site data
+  - Build software deployed to utility-scale power and AI infrastructure sites
+  - Work deeply with time series data
+  - Build automation into the energy platform
+  - Train and fine-tune LLMs on real data and validate their impact
+  - Own design and ship production code on a small team
+  use_cases:
+  - Energy management systems (EMS) for power plants
+  - Lifecycle management of energy storage assets
+  - Energy trading platforms
+  - Automation and intelligence for renewable power plant operations
+  skills:
+    genai: [AI Agents, Fine-Tuning, LLMs]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, Java, Rust]
+    domains: []
+    other: [Time Series Data]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12614173'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:25.004566'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

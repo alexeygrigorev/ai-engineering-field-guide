@@ -1,0 +1,58 @@
+company:
+  name: Positron AI
+  stage: Raised $875 million at a $5 billion valuation
+  focus: AI inference accelerator silicon and systems
+position:
+  title: Architecture & Performance Modeling Engineer, AI Inference Silicon (Senior
+    / Principal)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role models hardware architecture of inference
+      accelerator chips (compute engines, memory, interconnect)
+      and analyzes LLM inference workloads as inputs. It does not
+      shape model behavior through prompts, retrieval, fine-
+      tuning, or eval design — the deliverable is silicon
+      architecture, not model output quality, so it is ai-support.
+  responsibilities:
+  - Partner with chip architects to turn design questions into focused modeling studies
+    with clear assumptions, alternatives, metrics, and recommendations
+  - Perform what-if analysis across compute engines, memory capacity and bandwidth,
+    dataflow, DMA, command processing, on-chip interconnect, and chip-to-chip communication
+  - Evaluate AI inference workloads across prefill and decode, batch sizes, context
+    lengths, and dense and mixture-of-experts models to identify performance bottlenecks
+  - Develop and extend analytical, transaction-level, and cycle-level performance
+    models in an in-house Rust simulator
+  - Correlate model predictions against RTL simulation, emulation, or silicon measurements
+    with regression coverage and documentation
+  - Recommend architectural changes within system, power, area, and implementation
+    constraints
+  - Own primary modeling responsibility for a next-generation chip while contributing
+    to a shared modeling framework
+  use_cases:
+  - Low-latency, high-throughput LLM inference accelerator hardware
+  - Architecture exploration and bottleneck analysis for next-generation inference
+    ASICs
+  - Performance modeling of prefill and decode workloads, including dense and mixture-of-experts
+    models
+  - Multi-chip parallel inference for models beyond trillions of parameters
+  skills:
+    genai: [LLMs]
+    ml: [Quantization]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Rust, C++, Python]
+    domains: []
+    other: [SystemVerilog, Computer Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13513246'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:31.423222'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

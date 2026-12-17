@@ -1,0 +1,59 @@
+company:
+  name: Fusemachines
+  stage: null
+  focus: Enterprise AI products and services
+position:
+  title: Senior Agentic AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and evaluates multi-agent agentic
+      AI systems, including orchestration, MCP/A2A protocols,
+      evaluation pipelines, and guardrails, directly shaping model
+      behaviour of LLM-based agents. Hence ai-first.
+  responsibilities:
+  - Own architecture and technical roadmaps for multi-agent systems, including orchestration,
+    durable execution, fault tolerance, and MCP/A2A interoperability
+  - Define security standards for autonomous workflows, including RBAC/ABAC, sandboxing,
+    prompt-injection defenses, HITL approvals, auditability, and GDPR requirements
+  - Build offline and online evaluation pipelines, adversarial testing, regression
+    gates, and monitoring with SLAs
+  - Lead private VPC model-serving strategy, evaluating open-weight and commercial
+    models and optimizing quantization, speculative decoding, model routing, and semantic
+    caching
+  - Guide GPU infrastructure, autoscaling, and low-latency serving; assess emerging
+    agent protocols and memory architectures
+  - Use approved AI coding tools to accelerate design, implementation, debugging,
+    and reviews
+  - Mentor engineers, lead architecture code reviews, contribute to hiring, and present
+    trade-offs to executives and clients
+  use_cases:
+  - Autonomous agents performing complex enterprise workflows
+  - Multi-agent orchestration with durable execution for reliability
+  - Secure AI agent execution with governance, auditability, and HITL approvals
+  - Cost- and latency-efficient model serving and inference routing
+  - Evaluation and monitoring of agent reliability in production
+  skills:
+    genai: [LangGraph, MCP, Agentic Workflows, Multi-Agent Systems, LLMs, Function
+        Calling, Guardrails, LLM Evaluation, Claude Code, ChatGPT, GitHub Copilot,
+      Cursor]
+    ml: [Quantization]
+    web: [REST APIs, gRPC]
+    databases: []
+    data: [Kafka, Temporal]
+    cloud: [AWS, GCP, Azure]
+    ops: [vLLM, TensorRT, SGLang, Ray, LangSmith, Braintrust, Promptfoo, Garak, NeMo
+        Guardrails, OpenTelemetry, Prometheus, Grafana, Kubernetes, Terraform, Distributed
+        Systems]
+    languages: [Python, TypeScript, Go, Celery]
+    domains: []
+    other: [RBAC/ABAC, GDPR]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12704806'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:29.064313'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: TALPRO INDIA PRIVATE LIMITED
+  stage: null
+  focus: AI-enabled learning products and self-hosted AI platforms
+position:
+  title: Application & AI Operations Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role improves prompts, guardrails, and routing,
+      maintains evaluation datasets, and tests prompt/model
+      changes before release - directly shaping LLM output
+      quality. The role combines this with application operations,
+      but shaping responsibilities are explicit and recurring.
+  responsibilities:
+  - Maintain production web applications (Node.js, TypeScript, React/Next.js, Python,
+    PostgreSQL), fix defects, and deliver enhancements
+  - Manage releases through testing, backups, migrations, deployment, smoke testing,
+    and rollback procedures
+  - Support workspaces, model routing, and upgrades on self-hosted AI platforms
+  - Review AI interactions for answer quality, hallucinations, prompt injection, abuse,
+    and token usage; improve prompts, guardrails, and routing
+  - Maintain evaluation datasets, test prompt and model changes before release, and
+    monitor production quality drift
+  - Manage model-provider credentials, spending caps, and cost reviews; investigate
+    unusual spend increases
+  - Apply secure delivery checks including secrets, dependencies, authentication,
+    sessions, and human review of AI-assisted changes
+  - Provide first-line user support, participate in on-call rota, and verify backups
+    and structured logs
+  use_cases:
+  - Maintenance of AI-enabled learning products
+  - Self-hosted AI platform administration with model routing
+  - AI answer quality monitoring including hallucination and prompt-injection detection
+  - Model provider cost control and credential security
+  - Production web application reliability and release management
+  skills:
+    genai: [LLMs, Prompt Engineering, Guardrails, Function Calling, LLM Evaluation,
+      RAG, Dify, LibreChat]
+    ml: []
+    web: [Node.js, React, Next.js, FastAPI, Flask, Express, Vercel]
+    databases: [PostgreSQL, Redis, pgvector, Vector Search]
+    data: []
+    cloud: [AWS, AWS S3, AWS Lambda]
+    ops: [Docker, CI/CD, GitHub, Git, Secrets Management, Replit, Background Workers,
+      Celery, BullMQ]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [LiveKit, HeyGen, Remotion, Application Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12378086'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:34:48.122582'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

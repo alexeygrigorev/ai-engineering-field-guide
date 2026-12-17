@@ -1,0 +1,53 @@
+company:
+  name: SearchApi
+  stage: Bootstrapped and profitable
+  focus: Real-time SERP API for structured search engine data
+position:
+  title: AI Loop Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agent loops (harnesses, tool
+      calling, MCP, prompt design) and builds evals for them,
+      directly shaping LLM behavior and output quality. There's no
+      classical ML component, so it's ai-first.
+  responsibilities:
+  - Build and operate AI agent loops across engineering, support, docs, and ops
+  - 'Run engineering loops: reproduce broken parsers, write fixes, run tests, open
+    PRs'
+  - 'Run support loops: triage Intercom tickets, draft answers, reproduce issues against
+    the live API'
+  - 'Run monitoring loops: diagnose engine success rate drops and post findings in
+    Slack'
+  - 'Build shared infrastructure: MCP servers, scoped permissions, audit logs, kill
+    switches'
+  - Build and maintain evals for every loop to catch regressions
+  - 'Manage LLM spend: model routing, caching, batching, per-loop cost tracking'
+  use_cases:
+  - Automated parser bug detection, repair, and PR submission
+  - Customer support triage and auto-drafted answers grounded in docs and the live
+    API
+  - Monitoring and diagnosis of search engine success rate drops
+  - Keeping documentation and changelogs in sync with API changes
+  - Company-wide automation of repetitive workflows via agent loops
+  skills:
+    genai: [Claude Code, Codex, Anthropic API, OpenAI API, MCP, AI Agents, Agentic
+        Workflows, LLMs, Prompt Engineering, Function Calling, LLM Evaluation]
+    ml: []
+    web: [Ruby on Rails, Webhooks]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: [Sidekiq, GitHub Actions, CI/CD, Intercom, Slack]
+    languages: [Ruby, Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12920311'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:46:58.888372'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

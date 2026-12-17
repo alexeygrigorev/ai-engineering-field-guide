@@ -1,0 +1,45 @@
+company:
+  name: NICE
+  stage: null
+  focus: Customer experience, financial crime, public safety software
+position:
+  title: Specialist Software Engineer (.NET, Azure, AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires hands-on experience with AI-first/AI-
+      native development including LLM/Gen AI integration, prompt
+      engineering, RAG, and agentic workflows, which means the
+      engineer shapes LLM behavior and retrieval directly.
+      Backend/cloud engineering is also central, but the LLM
+      component makes it ai-first.
+  responsibilities:
+  - Lead design and implementation of software features aligned with product specifications
+    and HLD/LLD standards
+  - Lead development of scalable, multi-tenant SaaS solutions
+  - Collaborate with Product Management, R&D, UX, and DevOps teams to deliver end-to-end
+    solutions
+  - Implement CI/CD practices to improve development efficiency and product quality
+  - Mentor junior engineers and promote best practices
+  - Conduct code reviews and plan unit testing to ensure quality
+  - Provide ongoing support of software features across the software lifecycle
+  use_cases: []
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Agentic Workflows, Generative AI]
+    ml: []
+    web: [Angular, React, Vue, Next.js, REST APIs, Microservices]
+    databases: [SQL, NoSQL]
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [CI/CD, Docker, Kubernetes]
+    languages: [C#, .NET, TypeScript, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12413969'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:33:51.034576'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

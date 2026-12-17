@@ -1,0 +1,55 @@
+company:
+  name: Scale AI
+  stage: null
+  focus: AI data engine and evaluation for training frontier models
+position:
+  title: Staff Software Engineer, AI Developer Tooling
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role rolls out AI coding tools (Cursor, Claude Code,
+      Copilot, MCP servers) so other engineers ship faster — the
+      deliverable is developer workflow, not model behaviour. The
+      edge case explicitly covers this: rolling out AI coding
+      tools and MCP servers is ai-support even though the role is
+      about AI tooling.
+  responsibilities:
+  - Define next-generation AI developer tooling and frameworks using products like
+    Cursor, Claude Code, OpenAI Codex, and MS Copilot, plus in-house custom solutions
+  - Drive architecture, design, and implementation of local development, build, test,
+    CI, and CD systems
+  - Work with stakeholders and internal customers to refine requirements
+  - Mentor software engineers from new grads to experienced engineers
+  - Identify and drive improvements to software development practices, processes,
+    tools, and languages
+  - Present technical information and guidance on development processes and technologies
+  - Define and evangelize best practices for AI development tools including cost guardrails
+    and security frameworks
+  use_cases:
+  - AI-assisted software development tooling for internal engineers
+  - 'Developer platform: build, test, CI/CD systems'
+  - MCP server and AI agent enablement for engineering workflows
+  - Cost guardrails and security frameworks for AI development tools
+  skills:
+    genai: [Cursor, Claude Code, Codex, GitHub Copilot, MCP, AI Agents]
+    ml: []
+    web: [Node.js, Next.js]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD, Terraform, Docker, Kubernetes, CircleCI, Helm, ArgoCD, Distributed
+        Systems]
+    languages: [Bazel]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12109195'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:28:00.400249'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

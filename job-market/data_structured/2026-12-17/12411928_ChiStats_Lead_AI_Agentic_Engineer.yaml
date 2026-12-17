@@ -1,0 +1,59 @@
+company:
+  name: ChiStats
+  stage: null
+  focus: Data science and AI engineering for BFSI compliance
+position:
+  title: Lead AI Agentic Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds multi-agent workflows, tool
+      schemas, MCP servers, RAG, and prompt tuning—clearly shaping
+      LLM behavior. Multiple LLM and agent components are
+      involved, so it is ai-first.
+  responsibilities:
+  - Design and build multi-step agentic workflows using LangGraph covering planning,
+    tool selection, task decomposition, memory, and human-in-the-loop checkpoints
+  - Act as hands-on individual contributor architecting AI applications on frontier
+    AI platforms
+  - Guide and mentor a team of AI engineers through code reviews, architecture decisions,
+    and technical mentoring
+  - Design and build agent tools, including MCP servers connecting agents to SQL databases
+    and data sources
+  - Architect context and memory management including RAG, session state, and user
+    personalization
+  - Refine prompts, system instructions, and tool schemas for reliability, speed,
+    and token efficiency
+  - Establish evaluations and monitoring for agent behavior in production, measuring
+    success rates and costs
+  - Govern authentication and permissions for connected apps while keeping user data
+    safe
+  use_cases:
+  - Regulatory compliance automation for Mutual Funds, AMCs, PMS, and AIFs
+  - Multi-agent orchestration for planning, task decomposition, and tool selection
+  - Document ingestion and retrieval over financial data with RAG
+  - Agent tools connected to SQL databases and third-party services
+  - Context and memory management with user personalization for agents
+  skills:
+    genai: [LangGraph, LangChain, AI Agents, Multi-Agent Systems, Context Engineering,
+      MCP, Function Calling, RAG, Prompt Engineering, LLMs, Anthropic API, OpenAI
+        API, Gemini, LlamaIndex, CrewAI, AutoGen, Structured Outputs, Guardrails,
+      Embeddings, Docling, Unstructured, Ragas, DeepEval, Claude Agent SDK, OpenAI
+        Agents SDK]
+    ml: [LLM Evaluation]
+    web: [REST APIs, GraphQL, FastAPI, Flask, Webhooks, OAuth, Playwright, React]
+    databases: [Vector Databases, Pinecone, Weaviate, pgvector, Chroma, Qdrant, SQL]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Git, CI/CD, Docker, Observability, LangSmith, Langfuse]
+    languages: [Python, asyncio]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12411928'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:41:32.082536'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

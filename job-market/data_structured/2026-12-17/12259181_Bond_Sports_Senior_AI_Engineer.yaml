@@ -1,0 +1,50 @@
+company:
+  name: Bond Sports
+  stage: null
+  focus: Sports facility management platform
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships agentic workflows, prompts,
+      context, guardrails, and LLM evaluations - directly shaping
+      LLM/agent behavior, so it's ai-first. No classical ML
+      training involved.
+  responsibilities:
+  - Prototype AI agent use cases for sports facilities and decide with product what
+    to build
+  - 'Design and ship production agent workflows: tools, prompts, context, model choice,
+    cost and latency'
+  - 'Make agents safe on customer data: permissions, guardrails, human approval, audit
+    logs'
+  - Build evaluations and monitoring for agent quality
+  - Build shared harness infrastructure such as MCP servers, skills and evaluations
+  - Develop APIs, events and third-party integrations agents use
+  - Take agent features from prototype to reliable production features
+  - Optimize agent performance, reliability and cost in production
+  use_cases:
+  - AI agents that help sports facilities run their business
+  - Agentic workflows operating on real customer data and payments
+  - Safe agent actions on customer data with permissions and approvals
+  - Agent-driven features used daily by facility operators
+  skills:
+    genai: [AI Agents, Agentic Workflows, Prompt Engineering, Function Calling, Guardrails,
+      LLM Evaluation, MCP, Claude Code, Cursor, Codex]
+    ml: []
+    web: []
+    databases: [PostgreSQL]
+    data: [Message Queues]
+    cloud: [AWS]
+    ops: []
+    languages: [TypeScript, Node.js]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12259181'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:31:40.288524'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Dashlane
+  stage: null
+  focus: Credential security and password management for enterprises
+position:
+  title: Staff Fullstack AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent flows, MCP integration, model
+      comparison and agent reliability testing, and
+      security/guardrails for agent access to sensitive data — all
+      directly shaping LLM/agent behavior and output quality. No
+      classical-ML-only component is present, so it is ai-first.
+  responsibilities:
+  - Set the product architecture and security model for AI assistants accessing sensitive
+    data
+  - Build agents, services, approval flows, and a background agent that protects users
+    from unexpected assistant behavior
+  - 'Make AI agents reliable: test behavior, compare models, and catch failure cases'
+  - 'Define the agent access security model: scopes, approvals, audit, and compromised-agent
+    handling'
+  - 'Own work in production: write, test, deploy, monitor, and fix services'
+  - Work with Product, Design, and Security through discovery and launch; write threat
+    models
+  - 'Shape Dashlane''s AI-driven engineering practices: SDLC, AI development flows,
+    software factories'
+  - Mentor senior engineers and own the 12-18 month technical vision
+  use_cases:
+  - Safe access to sensitive credential data by AI assistants
+  - Zero-knowledge agent access with scopes, approvals, and audit
+  - Background agent protecting users when an assistant misbehaves
+  - Approval experience for agent requests on web and mobile
+  - AI-driven software development lifecycle and software factories
+  skills:
+    genai: [Claude, MCP, Agentic Workflows, Claude Code, LLMs, AI Agents]
+    ml: []
+    web: [React, RxJS, Node.js]
+    databases: [Redis]
+    data: []
+    cloud: [AWS, ECS]
+    ops: [Terraform, GitLab CI, Datadog, CI/CD, Monitoring]
+    languages: [TypeScript]
+    domains: []
+    other: [Threat Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13121704'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:58:15.953224'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

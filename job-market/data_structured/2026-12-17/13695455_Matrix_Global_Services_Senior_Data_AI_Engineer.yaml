@@ -1,0 +1,57 @@
+company:
+  name: Matrix Global Services
+  stage: null
+  focus: Global technology services and consulting
+position:
+  title: Senior Data & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements GenAI solutions including
+      RAG, vector databases, AI agents, and LLM applications on
+      Azure OpenAI — shaping model behaviour and retrieval
+      directly. Alongside heavy data engineering, the LLM
+      components make it ai-first.
+  responsibilities:
+  - Design, develop, and maintain scalable enterprise data pipelines and data solutions
+    on Azure and Databricks
+  - Build and optimize ETL/ELT pipelines using Azure Databricks, Azure Data Factory,
+    PySpark, Spark SQL, and Delta Lake
+  - Implement lakehouse architectures including Medallion Architecture, CDC, and data
+    modeling
+  - Design and implement production-ready AI and Generative AI solutions using LLMs,
+    RAG, vector databases, and AI agents
+  - Work with Azure OpenAI, Azure AI Foundry, Databricks Agent Bricks, and Genie Spaces
+  - Integrate AI capabilities into enterprise data platforms and business applications
+  - Implement CI/CD, Infrastructure as Code, monitoring, observability, and data quality
+    checks
+  - Translate business requirements into technical designs, conduct code reviews,
+    and mentor engineers
+  use_cases:
+  - Enterprise-scale data engineering and lakehouse platforms
+  - ETL/ELT pipelines for incremental data processing and CDC
+  - Production Generative AI applications using LLMs and RAG
+  - AI agents integrated into enterprise data platforms and business applications
+  - Data quality, monitoring, and governance for regulated industries
+  skills:
+    genai: [Generative AI, LLMs, RAG, AI Agents, LangChain, LangGraph, Semantic Kernel]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases, Vector Search]
+    data: [Databricks, Data Engineering, PySpark, Delta Lake]
+    cloud: [Azure, Azure OpenAI, Azure AI Foundry, Azure Data Factory, Azure Data
+        Lake Storage Gen2, Azure Key Vault, Azure Functions]
+    ops: [MLOps, CI/CD, Azure DevOps, GitHub, Infrastructure as Code, Git, Monitoring,
+      Data Observability]
+    languages: [Spark SQL, SQL, Python]
+    domains: []
+    other: [Responsible AI, Code Review, Power BI, DevSecOps]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13695455'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:55:37.531014'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

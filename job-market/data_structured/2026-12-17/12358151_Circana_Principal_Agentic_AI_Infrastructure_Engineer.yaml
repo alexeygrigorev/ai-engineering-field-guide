@@ -1,0 +1,57 @@
+company:
+  name: Circana
+  stage: null
+  focus: Consumer analytics, AI and data solutions for retail
+position:
+  title: Principal Agentic AI Infrastructure Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model behaviour: designing agent
+      frameworks, orchestration, RAG, prompt engineering,
+      guardrails, and human-in-the-loop controls for Agentic AI
+      systems. It combines LLM/agent work with infrastructure
+      automation, and the LLM/agent component makes it ai-first.
+  responsibilities:
+  - Define the enterprise Agentic AI architecture for Infrastructure, Security and
+    Corporate Systems Operations
+  - Build reusable agent frameworks, orchestration patterns and AI agents capable
+    of observing, reasoning, acting and validating
+  - Design RAG and operational knowledge systems using SOPs, runbooks, CMDB data and
+    technical documentation
+  - Develop agent memory and context strategies
+  - Build human-in-the-loop controls and security guardrails for sensitive actions
+  - Create reusable automation libraries using Python, PowerShell, Ansible, Terraform,
+    REST APIs, Git and CI/CD
+  - Establish automation architecture integrating monitoring, ServiceNow, CMDB, orchestrators,
+    domain agents and executors
+  - Define governance standards covering code management, version control, testing,
+    security, credentials, agent permissions, audit logging and model/prompt governance
+  use_cases:
+  - Automated infrastructure and service delivery operations via AI agents
+  - Operational knowledge retrieval from SOPs, runbooks and CMDB data
+  - Human-approved automation execution for sensitive infrastructure actions
+  - Automated incident response and remediation with validation and audit trails
+  - Reusable automation for security and corporate systems operations
+  skills:
+    genai: [RAG, AI Agents, Agentic Workflows, MCP, Prompt Engineering, Function Calling,
+      Guardrails, LLMs]
+    ml: []
+    web: [REST APIs]
+    databases: [Vector Databases, Vector Search]
+    data: []
+    cloud: []
+    ops: [Ansible, Terraform, Git, CI/CD, DevOps, Monitoring, Observability, Infrastructure
+        as Code]
+    languages: [Python, PowerShell]
+    domains: []
+    other: [ServiceNow, CMDB, Event-Driven Automation, Hybrid Cloud, Secrets Management,
+      Identity and Privileged Access, Enterprise Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12358151'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:34:04.185613'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

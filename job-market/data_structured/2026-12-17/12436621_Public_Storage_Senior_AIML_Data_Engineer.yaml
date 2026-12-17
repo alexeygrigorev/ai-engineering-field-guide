@@ -1,0 +1,58 @@
+company:
+  name: Public Storage
+  stage: null
+  focus: Self-storage facility ownership and operations
+position:
+  title: Senior AI/ML Data Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is 60% data pipeline architecture (BigQuery, dbt,
+      Airflow, Pub/Sub) delivering data to downstream ML and
+      analytics, plus ML platform deployment. While it contributes
+      to RAG systems and LLM assistants, its core work is
+      building, deploying, and monitoring pipelines and models
+      rather than shaping model behaviour through prompts,
+      retrieval design, or training.
+  responsibilities:
+  - Architect and maintain batch and streaming data pipelines using BigQuery, dbt,
+    Airflow/Cloud Composer, and Pub/Sub
+  - Design layered data models, semantic layers, and modular pipelines with data quality,
+    observability, and governance practices
+  - Optimize BigQuery for performance and cost via partitioning, clustering, and workload-aware
+    modeling
+  - Convert prototype notebooks and models into production-grade, versioned, testable
+    Python packages
+  - Deploy and manage ML training and inference workflows on GCP using Cloud Run,
+    GKE, and Vertex AI with CI/CD and rollback strategies
+  - Support real-time event-driven inference and streaming feature delivery for recommendations,
+    experimentation, and agentic AI use cases
+  - Contribute to internal LLM-based assistants, RAG systems, and automation agents
+  - Implement model monitoring, drift detection, alerting, and performance tracking
+    frameworks
+  use_cases:
+  - Anomaly detection, classification, and operational decision support
+  - Recommendation systems and dynamic experimentation
+  - Real-time event-driven inference for mission-critical decisions
+  - Internal LLM-based assistants, RAG systems, and automation agents
+  - Pricing, forecasting, and large-scale customer analytics
+  - Graph-based recommendations, relationship analysis, and knowledge retrieval
+  skills:
+    genai: [Semantic Search, Embeddings, LLM Orchestration, RAG]
+    ml: [BQML, Anomaly Detection]
+    web: []
+    databases: [BigQuery, Neo4j, Neptune, Knowledge Graphs, Graph Databases]
+    data: [dbt, Airflow, Pub/Sub, Data Pipelines, Evidently, Dataflow]
+    cloud: [GCP, Vertex AI, Cloud Run, GKE, AWS]
+    ops: [CI/CD, MLflow]
+    languages: [Python, SQL, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12436621'
+  location: Burbank, USA
+  extracted_at: '2026-12-17T17:35:59.451724'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

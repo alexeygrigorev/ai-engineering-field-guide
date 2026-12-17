@@ -1,0 +1,51 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Talent agency placing contractors for AI research projects
+position:
+  title: Quantum Computing Engineer, AI Expert
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role completes quantum computing research tasks and
+      documents reasoning to generate training data for someone
+      else's AI models. The person does not shape model behaviour
+      via prompts, retrieval, fine-tuning, or output evaluation;
+      they produce expert demonstrations/data that feed another
+      team's evaluation and training. Per the dataset-generation
+      rule, this is ai-support.
+  responsibilities:
+  - Design, implement, and simulate quantum circuits using quantum computing frameworks
+    and tools
+  - Develop and implement quantum algorithms for research and evaluation tasks
+  - Conduct quantum error correction experiments and analyze their results
+  - Perform quantum control, calibration, and simulation analysis
+  - Explain and narrate technical reasoning and methodology while completing tasks
+  - Document research processes to generate structured training data for AI model
+    evaluation and improvement
+  use_cases:
+  - Benchmarking advanced AI models on quantum computing tasks
+  - Generating expert training data for improving next-generation AI models
+  - Quantum algorithm research and simulation
+  - Quantum error correction experiments and analysis
+  skills:
+    genai: []
+    ml: [Qiskit, Cirq, PennyLane, QuTiP]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Git]
+    languages: [Python]
+    domains: []
+    other: [Quantum Algorithms, Quantum Error Correction, Quantum Circuit Design,
+      Quantum Computing SDKs, Jupyter, Terminal, macOS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13340951'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:29.313876'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

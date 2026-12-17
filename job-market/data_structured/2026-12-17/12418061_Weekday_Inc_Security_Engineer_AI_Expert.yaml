@@ -1,0 +1,61 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing/recruiting firm placing AI evaluation contractors
+position:
+  title: Security Engineer, AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role evaluates and provides rubric-based feedback on
+      tasks used to train and assess AI models, directly judging
+      output quality (CVE reproductions, remediation, verification
+      logic) and feeding that back as evaluation signal. This is
+      model-behaviour shaping with LLM training/evaluation
+      targets, so it is ai-first.
+  responsibilities:
+  - Evaluate vulnerability reproduction tasks for technical accuracy, completeness,
+    and fidelity to documented CVEs
+  - Assess remediation approaches to ensure security fixes address root causes without
+    regressions or new vulnerabilities
+  - Review vulnerability classifications and severity assessments using CVSS, CWE,
+    and CAPEC frameworks
+  - Validate security testing logic including functionality tests and vulnerability-specific
+    verification tests
+  - Assess Docker and Docker Compose environments for accurate vulnerability reproduction
+    and reproducibility
+  - Review implementations covering common vulnerability classes such as SQL injection,
+    command injection, SSRF, and privilege escalation
+  - Identify gaps in exploit reproduction steps, remediation quality, test coverage,
+    and environment configuration
+  - Provide rubric-based written feedback to improve security-focused AI evaluation
+    tasks
+  use_cases:
+  - Training and assessment of advanced AI models on security engineering tasks
+  - Quality control of vulnerability reproduction and remediation tasks for AI evaluation
+  - Validating Docker-based lab environments recreating exploitable conditions
+  - Evaluation of security fixes and verification test logic for AI-assisted security
+    work
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Docker, Docker Compose, DevSecOps, CI/CD]
+    languages: []
+    domains: []
+    other: [Application Security, Penetration Testing, Vulnerability Research, CVE
+        Vulnerability Taxonomy, CVSS, CWE, CAPEC, Secure Coding, SQL Injection, Command
+        Injection, Insecure Deserialization, SSRF, Privilege Escalation, OSCP, Exploit
+        Proof-of-Concept Code, SAST, DAST]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12418061'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:25.116482'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

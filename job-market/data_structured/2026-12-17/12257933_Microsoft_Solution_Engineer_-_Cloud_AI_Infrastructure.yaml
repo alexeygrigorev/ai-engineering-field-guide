@@ -1,0 +1,59 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: Cloud computing and enterprise software
+position:
+  title: Solution Engineer - Cloud & AI Infrastructure
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a technical pre-sales/solution engineering role
+      selling Azure cloud and AI infrastructure. The person
+      designs cloud architectures and runs POCs for customers but
+      never shapes model behavior - no prompt engineering, RAG
+      design, or model training. AI is named only as part of the
+      infrastructure value proposition being sold, making this ai-
+      support.
+  responsibilities:
+  - Own technical sales with customers' technical decision makers, running demos,
+    programs, offers, and proof of concepts using consultative sales methodology
+  - Build trusted advisor relationships with customers and co-develop secure, resilient
+    solution architectures for production-scale delivery using Cloud Adoption Framework
+    best practices
+  - Guide customers through migration, modernization, and optimization of core workloads
+    to Azure using the 6R strategy and Azure-native services
+  - Design hybrid and cloud-native networking solutions including virtual networks,
+    VPNs, and secure routing architectures
+  - Overcome competitors and technical objections, managing customer escalations with
+    Global Black Belt and engineering teams
+  - Maintain deep expertise in cloud migration, enterprise applications (SAP, Oracle),
+    and VMware with Azure VMware Services
+  - Stay current with market trends and competitive insights, sharing with the Infrastructure
+    technical community
+  use_cases:
+  - Customer cloud migration and modernization to Azure
+  - Designing secure, scalable hybrid cloud architectures for enterprise workloads
+  - Supporting AI workloads on cloud infrastructure
+  - Legacy workload transformation with Azure Kubernetes Service and containerization
+  - Enterprise networking and secure connectivity design
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: [PostgreSQL, Oracle, SQL Server]
+    data: []
+    cloud: [Azure, Azure Kubernetes Service, Azure Arc]
+    ops: [Docker]
+    languages: []
+    domains: []
+    other: [VMware, NetApp, RedHat, SAP, Cloud Adoption Framework, Cloud Migration
+        Factory, Hybrid Networking, VPNs, Linux, Windows Server]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12257933'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:50.645757'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

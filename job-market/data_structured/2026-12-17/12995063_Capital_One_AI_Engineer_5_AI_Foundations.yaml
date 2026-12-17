@@ -1,0 +1,58 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Banking and financial services with AI/ML products
+position:
+  title: AI Engineer 5 (AI Foundations)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: foundation model
+      training, LLM inference optimization, agents and multi-agent
+      workflows, guardrails, model evaluation, and multi-model
+      orchestration. LLM/agent components are central, so ai-
+      first.
+  responsibilities:
+  - Partner with cross-functional teams to deliver AI-powered products for associates
+    and customers
+  - Design, develop, deploy, and support AI software components including foundation
+    model training, LLM inference, agents, guardrails, model evaluation, and observability
+  - Invent state-of-the-art foundation model optimization techniques for scalability,
+    cost, latency, and throughput
+  - Design, implement, and optimize multi-model orchestration pipelines integrating
+    LLMs, vector search, and domain-specific models
+  - Establish and lead cost-performance governance reviews tracking GPU utilization,
+    throughput, and inference cost efficiency
+  - Lead design councils and design review boards for technical consistency and AI
+    engineering standards compliance
+  - Mentor Principal and Manager-level AI engineers and contribute to the long-term
+    technical vision
+  use_cases:
+  - AI-powered customer experiences in banking
+  - Real-time personalized customer interactions and fraud alerts
+  - AI agents and multi-agent workflows for associate productivity
+  - Unified multi-model AI systems integrating LLMs, vector search, and domain models
+  - Scalable, cost-efficient foundation model training and inference infrastructure
+  skills:
+    genai: [AI Agents, Multi-Agent Systems, Guardrails, LLMs, Agentic Workflows, RAG]
+    ml: [Foundation Model Training, Model Evaluation, Hugging Face, PyTorch, CUDA]
+    web: []
+    databases: [Vector Search, Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Model Deployment]
+    languages: [Python, Go, Scala, Java, C++, C#]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12995063'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:48:03.675678'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

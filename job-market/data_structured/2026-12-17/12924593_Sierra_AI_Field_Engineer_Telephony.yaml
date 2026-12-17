@@ -1,0 +1,63 @@
+company:
+  name: Sierra
+  stage: ''
+  focus: Customer-facing AI agents platform for enterprises
+position:
+  title: AI Field Engineer, Telephony
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role designs and troubleshoots telephony integrations
+      (SIP trunking, PSTN, websocket audio, SBCs) around Sierra's
+      voice agents but never shapes model behavior - no prompt
+      design, retrieval, evals, or training. AI is mentioned only
+      as a tool the engineer uses to work faster, which is
+      explicitly ai-support. It is customer-facing deployment work
+      for an AI product.
+  responsibilities:
+  - Lead telephony discovery and design conversations with customer carriers, SBC,
+    IVR, and contact-center teams during sales and implementation cycles
+  - Design call integrations choosing between SIP trunking, PSTN, and websocket audio
+    connections, covering inbound, outbound, and human-agent transfers
+  - Drive security and network reviews by providing firewall and telephony specifications
+    including IP ranges, ports, TLS/SRTP, codecs, and SIP header behavior
+  - 'Troubleshoot hard deployments: bring up trunks, read packet captures, and fix
+    dropped calls, one-way audio, and context-losing transfers'
+  - Spec and test new capabilities with design partners and Channels engineering,
+    such as custom SIP header mappings and new carrier support
+  - Write reference architectures, diagrams, setup guides, and customer-ready decks
+    to make routine integrations self-service
+  - Turn integration gaps into product requirements for Channels engineering and product
+    teams
+  - Build technical relationships with contact-center and carrier partner teams
+  use_cases:
+  - Connecting enterprise voice networks to AI voice agents
+  - Inbound and outbound call handling with transfers to human contact-center agents
+  - Bring-your-own-carrier and private interconnect deployments for large brands
+  - On-premises contact center integration with AI agents
+  - International calling and data-residency-compliant voice deployments
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [SIP, VoIP, Session Border Controllers, SIP Trunking, PSTN, SRTP, TLS,
+      WebSockets, WebRTC, CPaaS, Twilio, Sinch, InfoBip, Packet Capture Analysis,
+      Contact Center Systems, IVR, Equinix Interconnects, Data Residency, Technical
+        Writing]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12924593'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:45:22.226007'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

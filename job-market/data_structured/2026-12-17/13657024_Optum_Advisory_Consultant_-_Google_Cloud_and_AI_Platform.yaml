@@ -1,0 +1,60 @@
+company:
+  name: Optum
+  stage: null
+  focus: Healthcare services and technology company
+position:
+  title: Advisory Consultant - Google Cloud and AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops Gemini/Vertex AI integrations, RAG
+      workflows, embeddings, vector retrieval, and tool-using
+      agents with grounding and evaluation controls, which is
+      directly shaping LLM behavior via retrieval and agent
+      design.
+  responsibilities:
+  - Provision and maintain Google Cloud environments and deploy applications on GKE,
+    Cloud Run, and Compute Engine with Terraform automation
+  - Configure VPC and Shared VPC networking, load balancing, DNS, IAM, service accounts,
+    and Workload Identity Federation
+  - Build reusable Terraform modules and CI/CD pipelines with automated tests, scanning,
+    and release controls
+  - Design and deploy REST APIs and event-driven integrations using Cloud Storage,
+    BigQuery, Cloud SQL, Pub/Sub, API Gateway, and Apigee
+  - Develop Gemini/Vertex AI integrations, RAG workflows, embeddings, vector retrieval,
+    and tool-using agents with grounding, evaluation, and security controls
+  - Implement logging, monitoring, tracing, alerts, and runbooks; troubleshoot cloud,
+    container, network, and AI application incidents
+  - Apply security and compliance controls including least-privilege access, secrets
+    management, encryption, and vulnerability remediation
+  - Improve scaling, performance, recovery readiness, and cost efficiency; collaborate
+    with architecture, security, and delivery teams
+  use_cases:
+  - AI-enabled healthcare applications delivering improved health outcomes
+  - Enterprise GenAI delivery with retrieval-grounded and agentic workflows
+  - Secure, scalable cloud-native application and data platform for healthcare and
+    pharmacy benefits
+  - Event-driven API integrations and enterprise data pipelines
+  - Production support and observability for cloud and AI applications
+  skills:
+    genai: [Gemini, RAG, Embeddings, AI Agents, LangChain, LangGraph, Google ADK,
+      Function Calling, MCP, LLM Evaluation]
+    ml: []
+    web: [REST APIs]
+    databases: [BigQuery, Cloud SQL, Vector Search]
+    data: [Kafka, Dataflow, Data Pipelines]
+    cloud: [Vertex AI, GCP, Terraform, GKE, Cloud Run, IAM, API Gateway, Pub/Sub,
+      Apigee]
+    ops: [Kubernetes, Docker, CI/CD, Git, Prometheus, Grafana, DevSecOps, SRE, Observability,
+      Splunk, Dynatrace]
+    languages: [Python, Bash, JSON]
+    domains: []
+    other: [FinOps]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13657024'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:51:26.017435'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

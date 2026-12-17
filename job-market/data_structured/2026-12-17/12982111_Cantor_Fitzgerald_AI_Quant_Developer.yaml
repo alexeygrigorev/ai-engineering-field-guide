@@ -1,0 +1,51 @@
+company:
+  name: Cantor Fitzgerald
+  stage: null
+  focus: Macro research and macro-driven financial analytics
+position:
+  title: AI Quant Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM workflows, agentic
+      pipelines, and retrieval systems, and evaluates new models
+      for adoption — directly shaping model behaviour and output.
+      LLM and agent components are central, so it is ai-first.
+  responsibilities:
+  - Design, implement, and maintain AI and LLM workflows for research, news, and market
+    text analysis
+  - Build multi-step agentic pipelines with logging, monitoring, and alerting
+  - Develop ingestion, parsing, indexing, and retrieval systems for large-scale unstructured
+    data
+  - Integrate FX and Rates analytics into internal research tools
+  - Ensure data quality and manage backtesting infrastructure for macro strategies
+  - Create and support market data pipelines and ETL processes
+  - Optimize storage, search, and vector-based retrieval using PostgreSQL, Databricks,
+    or AWS services
+  - Evaluate new LLM models for potential adoption
+  use_cases:
+  - LLM-driven analysis of research, news, and market text for macro strategy
+  - FX and Rates market insights and analytics
+  - Retrieval and search over large-scale unstructured financial data
+  - Backtesting infrastructure for macro trading strategies
+  - Market data ingestion and ETL pipelines powering research tools
+  skills:
+    genai: [LLMs, Agentic Workflows, Embeddings]
+    ml: [NLP, Model Evaluation, Entity Extraction, Fine-Tuning, Time-Series Analysis,
+      Backtesting]
+    web: []
+    databases: [Vector Search, PostgreSQL, Databricks]
+    data: [Data Pipelines, ETL, Airflow]
+    cloud: [AWS]
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12982111'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:47:58.210495'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

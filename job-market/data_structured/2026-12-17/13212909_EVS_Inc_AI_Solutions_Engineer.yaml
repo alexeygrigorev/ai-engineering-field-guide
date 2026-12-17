@@ -1,0 +1,55 @@
+company:
+  name: EVS, Inc.
+  stage: null
+  focus: Multidisciplinary engineering firm for renewable energy
+position:
+  title: AI Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM applications, AI agents, RAG
+      pipelines, evaluation frameworks, and guardrails directly,
+      so it shapes model behaviour. LLMs and agent components are
+      central, making it ai-first.
+  responsibilities:
+  - Design, build, and deploy end-to-end LLM applications including document processing,
+    embeddings, retrieval, ranking, prompting, and agent orchestration
+  - Develop AI agents and tool integrations using LLM APIs, AWS Bedrock, and MCP
+  - Build and improve RAG applications with focus on retrieval quality, response accuracy,
+    and performance
+  - Take ownership of existing AI applications and codebases, refactoring and improving
+    functionality
+  - Develop backend services and APIs using Python, FastAPI, and Docker, and deploy
+    on AWS
+  - Manage infrastructure and deployment with Terraform, GitHub, and CI/CD pipelines
+  - Build evaluation frameworks, regression testing, and automated checks for response
+    quality and retrieval relevance
+  - Implement AI security practices and guardrails, and monitor application performance
+    with CloudWatch, Langfuse, or LangSmith
+  use_cases:
+  - Document processing and retrieval for engineering teams
+  - AI agents and tool integrations supporting engineering workflows
+  - RAG-based applications improving engineering work quality and efficiency
+  - Automating and improving engineering and business workflows across EVS departments
+  skills:
+    genai: [LLMs, RAG, Prompt Engineering, Agentic Workflows, AI Agents, Embeddings,
+      MCP, LLM Evaluation, Guardrails, AWS Bedrock, Function Calling]
+    ml: []
+    web: [FastAPI, APIs]
+    databases: [Vector Databases, PostgreSQL, Relational Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Docker, Terraform, CI/CD, GitHub, Git, CloudWatch, Langfuse, LangSmith,
+      Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13212909'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:49:39.367563'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

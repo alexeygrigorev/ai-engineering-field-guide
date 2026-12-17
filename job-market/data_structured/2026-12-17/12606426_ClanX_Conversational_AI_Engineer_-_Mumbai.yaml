@@ -1,0 +1,52 @@
+company:
+  name: ClanX
+  stage: null
+  focus: Map-based travel discovery platform
+position:
+  title: Conversational AI Engineer - Mumbai
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic multi-step LLM workflows, designs
+      RAG/retrieval quality, prompt/model routing, and evaluation
+      pipelines for LLM outputs — clearly shaping model behaviour
+      with LLM components, so ai-first.
+  responsibilities:
+  - Build agentic, multi-step LLM workflows with orchestration, tool calling, memory,
+    and multi-turn conversation state
+  - Own conversational AI end to end for in-app chat, from product requirement through
+    production and iteration
+  - Own retrieval quality for hybrid search and RAG systems, grounding answers in
+    first-party data
+  - Work on query understanding and entity resolution for location-aware search
+  - Make LLM features reliable in production with structured outputs, streaming, fallbacks,
+    and multi-model routing
+  - 'Build evaluation and observability layer: tracing, eval datasets, regression
+    testing, and relevance/groundedness metrics'
+  - Optimise cost and latency across LLM workloads
+  - Collaborate with founder, engineering, and product to ship features
+  use_cases:
+  - Conversational travel discovery and recommendations
+  - Location-aware hybrid search with RAG grounded in first-party data
+  - In-app chat assistant with multi-turn conversation
+  - Query understanding and entity resolution for places/geo data
+  skills:
+    genai: [RAG, LangChain, LangGraph, Agentic Workflows, Function Calling, LLMs,
+      Structured Outputs, LLM Evaluation, MCP, Prompt Engineering]
+    ml: []
+    web: [NestJS]
+    databases: [Elasticsearch, OpenSearch, Vector Search, Qdrant, Pinecone]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [Langfuse]
+    languages: [TypeScript, Node.js]
+    domains: []
+    other: [Event-Driven Architecture, WhatsApp Cloud API, Instagram Graph API]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12606426'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:39:14.488193'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

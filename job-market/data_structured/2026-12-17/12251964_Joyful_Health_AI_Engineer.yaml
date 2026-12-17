@@ -1,0 +1,57 @@
+company:
+  name: Joyful Health
+  stage: $22M Series A, led by CRV
+  focus: |-
+    AI agents resolving insurance claim denials for healthcare
+    providers
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs multi-agent workflows, RAG systems, prompt
+      engineering, fine-tuning, and agent evaluation frameworks
+      for LLM-driven denial resolution — clearly shaping model
+      behavior on LLM/agent systems.
+  responsibilities:
+  - Design and build the architecture for the agentic AI system that autonomously
+    resolves insurance claim denials
+  - Develop specialized AI agents for denial classification, root cause analysis,
+    evidence retrieval, policy reasoning, and appeal generation
+  - Implement multi-agent orchestration frameworks coordinating research, decision-making,
+    and document generation workflows
+  - Build and optimize RAG systems to retrieve clinical documentation, billing records,
+    and payer policy information
+  - Create evaluation frameworks and feedback loops to improve agent performance and
+    reliability
+  - Design prompt engineering strategies and fine-tuning approaches for healthcare
+    billing LLM workflows
+  - Collaborate with billing managers to translate denial resolution workflows into
+    agent behaviors
+  - Collaborate on production infrastructure for deploying and monitoring AI agents
+    at scale
+  use_cases:
+  - Autonomous resolution of insurance claim denials for healthcare practices
+  - Denial classification and root cause analysis
+  - Evidence gathering from clinical and billing documentation via RAG
+  - Reasoning over payer policies to generate appeal letters
+  - Revenue recovery for healthcare practices
+  skills:
+    genai: [Prompt Engineering, Fine-Tuning, RAG, Agentic Workflows]
+    ml: [PyTorch, TensorFlow, JAX, Machine Learning]
+    web: [APIs]
+    databases: [Vector Databases, Semantic Search]
+    data: []
+    cloud: []
+    ops: [MLOps, Model Monitoring]
+    languages: [Python]
+    domains: []
+    other: [A/B Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12251964'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:29:36.697078'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

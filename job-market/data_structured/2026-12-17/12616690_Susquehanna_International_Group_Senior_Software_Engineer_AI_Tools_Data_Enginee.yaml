@@ -1,0 +1,49 @@
+company:
+  name: Susquehanna International Group
+  stage: null
+  focus: Global quantitative trading firm
+position:
+  title: Senior Software Engineer – AI Tools | Data Engineering | Experienced Hire
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, RAG architectures,
+      agent orchestration, and LLM safeguards, directly shaping
+      LLM behavior. LLM/agent components dominate, so it is ai-
+      first.
+  responsibilities:
+  - Design and implement autonomous AI agents that execute multi-step workflows across
+    internal systems
+  - Build and productionize RAG architectures using structured, permissioned data
+    sources
+  - Develop agent memory, orchestration layers, and inter-agent communication patterns
+  - Define tool schemas and translate stakeholder needs into deterministic agent behaviors
+  - Implement safeguards to mitigate LLM failure modes such as hallucination, prompt
+    drift, and context management
+  - Partner with developers, quants, and traders to identify automation opportunities
+    and deploy solutions
+  - Evaluate and integrate emerging models, frameworks, and open-source AI tooling
+  use_cases:
+  - Operational overhead reduction for developers, quants, and traders
+  - Autonomous and semi-autonomous workflow automation and triage
+  - Knowledge sharing and internal productivity
+  - Agents interacting with codebases, APIs, internal tools, and data pipelines
+  skills:
+    genai: [AI Agents, Agentic Workflows, RAG, LangChain, LangGraph, LLMs, Guardrails]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases, Pinecone, Chrom, pgvector]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12616690'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:39:23.911022'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

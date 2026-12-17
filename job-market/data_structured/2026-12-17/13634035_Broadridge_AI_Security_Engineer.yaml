@@ -1,0 +1,64 @@
+company:
+  name: Broadridge
+  stage: null
+  focus: Fintech infrastructure and communications services
+position:
+  title: AI Security Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is security review and risk oversight of AI agents
+      built by others — auditing architecture, prompts, RAG, and
+      tool permissions, mapping findings to standards, and issuing
+      onboarding decisions. The engineer does not shape model
+      behavior themselves (no prompt writing, RAG design, agent
+      building, or training), and governance/validation oversight
+      is ai-support unless the person builds the evals or
+      guardrails, which is not stated here.
+  responsibilities:
+  - Conduct end-to-end security reviews of AI agents, multi-agent workflows and agent-enabled
+    applications before onboarding or production deployment
+  - Assess agent autonomy, tool permissions, failure modes and AI-specific controls
+    such as prompt injection, tool abuse, data leakage and retrieval poisoning
+  - Review identities, authentication and authorization designs including IAM, OAuth
+    2.0, RBAC/ABAC, Cedar policies and Amazon Verified Permissions
+  - Perform security-focused code reviews of agent applications and integrations in
+    Python, Java, JavaScript or TypeScript
+  - Review Terraform and other infrastructure-as-code plus CI/CD security controls
+    for safe configuration
+  - Map technical findings to enterprise security and AI safety control requirements,
+    documenting gaps, remediation and residual risk
+  - Provide remediation guidance, secure design patterns and reusable review checklists
+    for agent onboarding
+  - Engage early with AI Enablement, platform engineering, architecture, cloud security,
+    privacy and business teams
+  use_cases:
+  - Security review and risk assessment of AI agents before production deployment
+  - Identity, authentication and authorization validation for workforce, workload
+    and agent identities
+  - Prompt injection, tool abuse, data leakage and excessive agency controls for agentic
+    applications
+  - Secure code and infrastructure review of agent applications and integrations
+  - Agent onboarding and go/no-go risk decisions with documented evidence
+  skills:
+    genai: [Agentic Workflows, AI Agents, RAG, MCP]
+    ml: []
+    web: [OAuth 2.0, OpenID Connect]
+    databases: [Vector Databases]
+    data: []
+    cloud: [IAM, Amazon Verified Permissions]
+    ops: [Terraform, Infrastructure as Code, CI/CD]
+    languages: [Python, Java, JavaScript, TypeScript]
+    domains: []
+    other: [Cedar, Threat Modeling, Static Analysis, Dependency Scanning]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13634035'
+  location: Hitech City, IND
+  locations:
+  - Hitech City, IND
+  - Rajaji Nagar, IND
+  extracted_at: '2026-12-17T17:54:34.285282'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Senior Gen AI Engineer - Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role hands-on implements and optimizes RAG systems and
+      integrates GenAI APIs (OpenAI, Gemini) to shape LLM output
+      quality, with LLM components clearly involved. Although the
+      title includes management duties, the core development work
+      is LLM shaping.
+  responsibilities:
+  - Manage one or more Applications Development teams, including hiring, performance
+    evaluations, and disciplinary actions
+  - Provide technical oversight across systems and applications
+  - Design, develop, and maintain scalable Python code for Generative AI applications
+  - Integrate GenAI APIs such as OpenAI and Gemini to build features and products
+  - Implement and optimize RAG systems for contextually relevant responses
+  - Develop and deploy backend services using Python frameworks like FastAPI, Flask,
+    or Django
+  - Write unit and integration tests and participate in code reviews
+  - Optimize application performance, scalability, and security, optionally using
+    container orchestration services like OpenShift ECS
+  use_cases:
+  - AI-powered features and products built on GenAI APIs
+  - Contextually relevant AI responses via RAG systems
+  - Backend services supporting Generative AI applications
+  - Deploying and managing AI applications on container orchestration platforms
+  skills:
+    genai: [Generative AI, OpenAI API, Gemini, RAG]
+    ml: []
+    web: [FastAPI, Flask, Django]
+    databases: [NoSQL]
+    data: []
+    cloud: [ECS]
+    ops: [Git, CI/CD]
+    languages: [Python]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '11208494'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Chennai, IND
+  extracted_at: '2026-12-17T17:25:39.514491'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

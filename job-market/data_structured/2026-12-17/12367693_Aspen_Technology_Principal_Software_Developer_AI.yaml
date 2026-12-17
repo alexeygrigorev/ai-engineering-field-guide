@@ -1,0 +1,56 @@
+company:
+  name: Aspen Technology
+  stage: null
+  focus: |-
+    Industrial software for natural resource exploration and
+    sustainability
+position:
+  title: Principal Software Developer AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and governs multi-agent workflows, prompt
+      engineering, context management, and evaluation using Azure
+      OpenAI and LangChain — directly shaping LLM behavior, making
+      it ai-first. It is a senior individual contributor ("Senior
+      Principal") providing mentorship, not people management.
+  responsibilities:
+  - Lead architecture and evolution of the AI backend including agents, orchestration,
+    REST APIs, persistence, and external service integrations
+  - Design and govern multi-agent workflows using Azure OpenAI, LangChain, MCP, model
+    policies, context management, response chaining, and evaluation practices
+  - Own secure tool execution including argument validation, authorization, approval
+    workflows, sandboxed code execution, and credential/data boundary protection
+  - Maintain full-stack agent-to-UI experience covering streaming, conversation state,
+    retries, error handling, and cache consistency
+  - Establish backend quality practices covering observability, security, performance,
+    testing, and releases
+  - Collaborate with engineers, UX, DevOps, and product managers to integrate AI models
+    into production systems
+  - Stay current with AI/ML advancements and incorporate cutting-edge techniques
+  - Provide technical guidance and mentorship to junior team members
+  use_cases:
+  - AI solutions for subsurface science and engineering software
+  - Exploration and production of natural resources (oil, gas, mining, geothermal)
+  - Sustainability problem solving such as CO2 capture
+  - Enterprise-grade production AI applications with agent orchestration
+  skills:
+    genai: [Multi-Agent Workflows, Agentic Workflows, LangChain, MCP, Prompt Engineering,
+      LLMs, Generative AI, Azure OpenAI, RAG]
+    ml: []
+    web: [REST APIs, Node.js, Microservices, API Design]
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: [Docker, Kubernetes, Observability, DevOps]
+    languages: [TypeScript]
+    domains: []
+    other: [Distributed Systems, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12367693'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:32:42.214653'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

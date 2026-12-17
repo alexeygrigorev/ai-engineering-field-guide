@@ -1,0 +1,53 @@
+company:
+  name: Freshfields
+  stage: null
+  focus: Global law firm with legal technology innovation
+position:
+  title: AI Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval-enabled, agentic document
+      workflows including RAG, chunking, tool use, structured
+      outputs and document generation, directly shaping LLM
+      behaviour. It also integrates LLM APIs with structured
+      outputs and tool use as its core responsibility.
+  responsibilities:
+  - Implement and support Python-based services and applications
+  - Maintain and improve existing AI/ML solutions for performance and scalability
+  - Troubleshoot and resolve system issues as the designated technical specialist
+  - Build solutions for ad-hoc data analysis and document processing
+  - Collaborate with developers, product managers, business stakeholders, IT security,
+    and architecture teams
+  - Identify opportunities to enhance the firm's technology stack and introduce AI/ML
+    and DevOps best practices
+  - Stay current with emerging AI, ML, and software engineering trends
+  use_cases:
+  - Document processing for legal workflows
+  - Retrieval-enabled agentic document workflows with RAG and hybrid search
+  - Ad-hoc data analysis
+  - Legal tech and professional services AI solutions
+  - Document generation with source citation
+  skills:
+    genai: [LLMs, Azure OpenAI, Anthropic API, Structured Outputs, Function Calling,
+      RAG, AI Agents, Agentic Workflows]
+    ml: [Machine Learning]
+    web: [Django, APIs]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [Vertex AI, Azure, AKS]
+    ops: [Docker, CI/CD, Azure DevOps, Git, Terraform]
+    languages: [Python]
+    domains: []
+    other: [OCR, Azure Service Bus, Azure Form Recognizer, Legal Tech, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13624720'
+  location: Abu Dhabi, ARE
+  locations:
+  - Abu Dhabi, ARE
+  - London, GBR
+  extracted_at: '2026-12-17T17:50:53.616725'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

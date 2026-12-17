@@ -1,0 +1,54 @@
+company:
+  name: Microsoft
+  stage: null
+  focus: |-
+    Cloud software, AI platforms and infrastructure at global
+    scale
+position:
+  title: Senior Software Engineer, AI Infra Management and Ops
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates the infrastructure (compute,
+      networking, datacenter, GPU platforms) that AI workloads run
+      on, but never shapes model behavior - no prompts, RAG, agent
+      design, training, or evals. Hosting and scaling models that
+      others build is explicitly ai-support even when GPU clusters
+      and AI infrastructure are named.
+  responsibilities:
+  - Design, develop, and maintain cloud-native services and distributed systems for
+    platform capabilities and service lifecycle management
+  - Guide technical direction and architecture for platform infrastructure, cloud
+    services, networking, storage, and compute
+  - Improve deployment automation, observability, reliability, scalability, and developer
+    productivity across the platform
+  - Advance CI/CD, Infrastructure as Code, testing, security, and monitoring practices
+    through the engineering lifecycle
+  - Contribute to design and operation of AI infrastructure, HPC platforms, bare-metal
+    infrastructure, and GPU environments
+  - Collaborate on datacenter architecture and networking including Ethernet and InfiniBand
+    fabrics, RDMA, SmartNICs, and DPUs
+  - Foster technical excellence through architecture collaboration, mentorship, and
+    design reviews
+  use_cases: []
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Infrastructure as Code, Monitoring, Observability, Distributed Systems]
+    languages: [C, C++, C#, Java, JavaScript, Python, Go, Rust]
+    domains: []
+    other: [Datacenter Architecture, InfiniBand, Ethernet, RDMA, SmartNICs, DPUs,
+      NVLink, NVSwitch, Bare-Metal Infrastructure, High Performance Computing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12624329'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:15.931032'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

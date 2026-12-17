@@ -1,0 +1,54 @@
+company:
+  name: Chubb
+  stage: null
+  focus: Global insurance company
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic workflows, RAG pipelines,
+      prompt/agent design, and LLM evaluation frameworks in
+      production, which is direct shaping of LLM behaviour.
+      Clearly ai-first given LangGraph/LangChain and Azure OpenAI
+      focus.
+  responsibilities:
+  - Lead design and build of end-to-end generative AI applications using LangGraph,
+    including agentic workflows and RAG pipelines
+  - Define architecture for scalable, secure, maintainable production AI solutions
+  - Develop backend APIs with FastAPI, containerized via Docker and deployed on Kubernetes
+  - Architect search and retrieval solutions with Azure AI Search and MongoDB, including
+    indexing, hybrid search, and retrieval evaluation
+  - Integrate with Azure OpenAI and the broader Azure and Databricks data platform
+  - Own the full software lifecycle including code review, testing, deployment, monitoring,
+    and production support
+  - Mentor junior engineers and contribute to technical standards and reusable AI
+    engineering patterns
+  - Evaluate and improve model quality, retrieval strategies, prompt and agent design,
+    and production performance
+  use_cases:
+  - Underwriting automation and decision support
+  - Claims processing
+  - Customer service AI solutions
+  - Risk assessment
+  skills:
+    genai: [LangGraph, LangChain, Agentic Workflows, RAG, LLMs, Azure OpenAI, OpenAI
+        API, Anthropic API, Generative AI, LLM Evaluation, Prompt Engineering, Embeddings,
+      Vector Search, Hybrid Search, Responsible AI]
+    ml: [Model Training]
+    web: [FastAPI]
+    databases: [MongoDB, NoSQL]
+    data: [Databricks, PySpark, ETL]
+    cloud: [Azure, Azure AI Search, AKS]
+    ops: [Docker, Kubernetes, Code Review]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12345602'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:32:08.656990'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

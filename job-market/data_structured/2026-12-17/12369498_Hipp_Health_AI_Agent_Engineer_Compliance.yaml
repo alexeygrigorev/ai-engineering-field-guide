@@ -1,0 +1,55 @@
+company:
+  name: Hipp Health
+  stage: null
+  focus: AI-native healthcare operations platform
+position:
+  title: AI Agent Engineer — Compliance
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent workflows, tool calling,
+      retrieval/RAG, and evaluations for LLM-based compliance
+      agents, which is directly shaping model behavior and output
+      quality — ai-first. The targets are LLM agents doing
+      documentation review and policy checks.
+  responsibilities:
+  - Design and ship AI agents for documentation review, workflow compliance, policy
+    checks, and operational quality assurance
+  - Convert complex requirements into testable agent workflows, tools, policies, and
+    decision boundaries
+  - Build retrieval systems grounding agent behavior in approved policies, contracts,
+    payer rules, and internal guidance
+  - Create citations, evidence trails, and audit logs for agent outputs and actions
+  - Design human-review and approval mechanisms for high-risk or ambiguous decisions
+  - Build rigorous evaluations for factual grounding, policy adherence, consistency,
+    and safe escalation
+  - Monitor production agent behavior and investigate failures and regressions
+  - Build versioning and change-management mechanisms for policies, prompts, models,
+    and evaluation datasets
+  use_cases:
+  - Documentation review for missing or inconsistent information in healthcare workflows
+  - Policy and payer compliance checks for non-hospital healthcare providers
+  - Operational quality assurance for clinical, billing, and scheduling workflows
+  - Explaining findings and guiding users toward resolution of compliance issues
+  - Audit and human-review infrastructure for high-stakes agent decisions
+  skills:
+    genai: [AI Agents, Agentic Workflows, LLMs, RAG, Structured Outputs, Function
+        Calling, LLM Evaluation, Prompt Engineering, Semantic Search]
+    ml: []
+    web: [APIs]
+    databases: [Knowledge Graphs, Databases]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript]
+    domains: []
+    other: [HIPAA Compliance, Responsible AI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12369498'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:19.428700'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: LSEG (London Stock Exchange Group)
+  stage: null
+  focus: Global financial markets infrastructure and data provider
+position:
+  title: Artificial Intelligence Solutions Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, agents, RAG, embeddings, vector
+      databases, and MCP integrations, and builds AI evaluation
+      frameworks — directly shaping LLM/agent behavior. There is
+      no classical-ML-only component, so it is ai-first.
+  responsibilities:
+  - Design and deliver AI-powered assistants, copilots, and custom agents including
+    orchestration and MCP integrations
+  - Provide reusable AI components (prompts, agents, MCP tools) for delivery teams
+  - Embed LLM, agent, and AI Builder capabilities into enterprise workflows such as
+    classification, summarisation, and extraction
+  - Build and maintain AI evaluation frameworks and automated testing pipelines
+  - Maintain data security, optimization, and compliance across solutions
+  - Integrate AI solutions with enterprise systems such as Dataverse, Snowflake, REST
+    APIs, and knowledge repositories
+  - Manage ALM and deployments via GitLab CI/CD and pac CLI for Copilot Studio solutions
+  - Guide customers and colleagues on AI capabilities, prompt engineering, grounding,
+    and responsible AI
+  use_cases:
+  - Intelligent automation embedding LLMs and agents into enterprise workflows
+  - Document classification, summarisation, and extraction
+  - Decision support for enterprise business processes
+  - AI-powered assistants and copilots for internal and enterprise systems
+  - Retrieval-grounded Q&A over knowledge repositories
+  skills:
+    genai: [Copilot Studio, LLMs, Azure OpenAI, MCP, Prompt Engineering, RAG, Agentic
+        AI, AI Agents, Embeddings, Vector Databases, LLM Evaluation, Responsible AI]
+    ml: []
+    web: [REST APIs, REST, JSON]
+    databases: [Dataverse, Snowflake, SQL Server, Snowflake Cortex AI]
+    data: [Power Automate]
+    cloud: [Azure, AWS, Microsoft Foundry]
+    ops: [GitLab CI, CI/CD, Git]
+    languages: [Python, SQL]
+    domains: []
+    other: [n8n, UiPath, pac CLI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12268224'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:30:20.252902'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

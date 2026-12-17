@@ -1,0 +1,54 @@
+company:
+  name: ServiceNow
+  stage: null
+  focus: Cloud workflow and AI-enhanced enterprise service management
+position:
+  title: Staff Software Engineer, AI Native Engineering, Integrations
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs tool surfaces a model calls (action names,
+      schemas, guardrails), authors agent skills and guardrails
+      for integration work, and evaluates whether the model picks
+      the right action - all directly shaping LLM/agent behaviour.
+      So Step 1 is yes and Step 2 yields ai-first.
+  responsibilities:
+  - Connect identity, devices, ticketing, documents, and chat systems and compose
+    them into end-to-end automations
+  - Design tool surfaces (action names, schemas, descriptions, examples) so the assistant
+    picks the right action first try and scopes are safe for AI calls
+  - Own access-model mirroring, delete detection, least-privilege credential policies,
+    and tenant isolation across providers
+  - Author skills and guardrails that let agents do integration work correctly, and
+    critically review generated code before shipping
+  - Own sync correctness, versioned behavior, and a repeatable contract for every
+    integration provider
+  - Keep connection health and failed actions operable without a specialist
+  - Raise the code-quality bar and mentor engineers
+  use_cases:
+  - Conversational AI service desk (Flow) answering employee requests in Slack, Teams,
+    email, and browser
+  - AI assistant invoking integration tools across identity, device, ticketing, document,
+    and chat systems
+  - Automations composed from connected enterprise systems running end to end
+  - Permission-aware knowledge retrieval and citations from connected sources
+  - Auditable, least-privilege AI actions on enterprise data
+  skills:
+    genai: [OAuth, RAG, MCP, Agentic Workflows]
+    ml: []
+    web: [Webhooks, APIs]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: []
+    languages: [TypeScript, Bun]
+    domains: []
+    other: [Temporal, Nango, SCIM, Function Calling, Relational Data Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12979044'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:43:56.374673'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

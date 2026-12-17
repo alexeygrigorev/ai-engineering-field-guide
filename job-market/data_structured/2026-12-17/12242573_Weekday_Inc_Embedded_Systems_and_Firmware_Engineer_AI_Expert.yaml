@@ -1,0 +1,62 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing/talent platform for AI expert contractors
+position:
+  title: Embedded Systems and Firmware Engineer, AI Expert (Remote, US)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role evaluates AI-generated engineering solutions for
+      correctness and quality, writes structured feedback,
+      reference solutions, and evaluation rubrics that feed AI
+      training — judging model output is shaping, and the target
+      is LLM-generated technical content.
+  responsibilities:
+  - Collaborate with AI research and engineering teams to identify technical knowledge
+    gaps and improve model performance in embedded systems, firmware, kernel engineering,
+    device drivers, and hardware design
+  - Design domain-specific engineering tasks and develop accurate reference solutions
+    covering low-level programming and systems engineering
+  - Evaluate AI-generated solutions for technical correctness, efficiency, reliability,
+    and feasibility with structured written feedback
+  - Develop and assess tasks involving memory management, concurrency, synchronization,
+    device drivers, RTOS behavior, and hardware description languages
+  - Review solutions related to Linux kernel internals, firmware architecture, embedded
+    software, and hardware verification
+  - Create detailed evaluation rubrics assessing correctness, safety, performance,
+    and reliability
+  - Identify logical errors, implementation issues, performance bottlenecks, and safety
+    concerns in AI-generated responses
+  - Maintain consistency and quality across AI training datasets with other subject-matter
+    experts
+  use_cases:
+  - Improving accuracy and technical depth of AI-generated embedded systems and firmware
+    solutions
+  - Benchmarking AI models on complex hardware and low-level software engineering
+    problems
+  - Evaluating AI-generated code for memory management, concurrency, device drivers,
+    and RTOS behavior
+  - Building AI training datasets for embedded systems and hardware engineering domains
+  skills:
+    genai: [LLMs]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [C, C++]
+    domains: []
+    other: [Embedded Systems, Firmware Development, Device Drivers, RTOS, Linux Kernel
+        Internals, Memory Management, Concurrency, Hardware Description Languages,
+      Hardware Design and Verification, Hardware-Software Co-Design, Chip Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12242573'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:01.876279'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

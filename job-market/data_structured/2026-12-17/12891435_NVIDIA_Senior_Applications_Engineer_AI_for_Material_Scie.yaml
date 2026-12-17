@@ -1,0 +1,56 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: |-
+    GPU computing and AI-accelerated scientific simulation
+    software
+position:
+  title: Senior Applications Engineer, AI for Material Science and Chemistry
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role develops AI surrogates and high-performance
+      numerical methods for materials science simulation,
+      including accelerator algorithm implementation, runtime
+      performance optimization, and mixed precision libraries -
+      optimization of classical model internals. No LLM, agent, or
+      prompt-driven components are present.
+  responsibilities:
+  - Develop new tools and features in NVIDIA ALCHEMI for performant atomistic simulation
+    workflows
+  - Guide customers and developers on integrating materials science applications with
+    AI surrogates using NVIDIA ALCHEMI
+  - Profile applications and run benchmarks to demonstrate product value
+  - Collaborate with subject matter experts on whitepapers and research
+  - Participate in workshops on the intersection of materials science and AI
+  - Bridge traditional simulations and AI surrogates across research, engineering,
+    and product teams
+  use_cases:
+  - AI-driven atomistic simulation for materials discovery
+  - Integrating traditional materials science simulations with AI surrogate models
+  - Accelerating chemical and materials discovery workflows
+  - High-throughput screening of chemicals and materials
+  skills:
+    genai: []
+    ml: [CUDA, AI Surrogates, Mixed Precision Libraries]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [HPC]
+    languages: [Python, C++, Fortran]
+    domains: []
+    other: [Materials Science Simulations, Performance Profiling, Benchmarking, High-Throughput
+        Screening]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12891435'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - Santa Clara, USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:55.404989'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

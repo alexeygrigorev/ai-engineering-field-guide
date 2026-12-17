@@ -1,0 +1,62 @@
+company:
+  name: Eloelo
+  stage: null
+  focus: Consumer AI and entertainment products
+position:
+  title: Applied AI Engineer, Integrations & Workflows
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent tooling, tool-calling interfaces,
+      prompt/character configuration with evals and judge-model
+      jobs, and provider routing around LLMs, which is shaping
+      model behavior (context engineering, guardrails, evals,
+      structured outputs, agentic workflows). LLM and agent
+      components are central, so ai-first.
+  responsibilities:
+  - Build reliable provider integrations to Vertex AI, Amazon Bedrock, Sarvam, ElevenLabs,
+    Google speech, and self-hosted models with retries, fallbacks, rate-limit handling,
+    and key rotation
+  - Build a model gateway for routing, limits, cost tracking, and observability across
+    all models
+  - Build services and dashboards for character and prompt configuration, testing,
+    rollout, and rollback
+  - 'Integrate AI into Voxy product flows: WebSocket chat, reply pacing, push notifications,
+    voice notes, and image delivery'
+  - Handle multi-character call lifecycle, metering, billing, wallet, and feed service
+    integration
+  - Define and document API contracts between voice engine, memory service, character
+    configuration, and call management
+  - Build Kafka event and evaluation pipelines with dashboards and scheduled judge-model
+    jobs
+  - Build A/B experiment and Redis runtime switch plumbing, agent tooling, and internal
+    agentic workflows
+  use_cases:
+  - AI companion app with chat, voice calls, images, moods, and memory
+  - Multi-character platform where AI personas hold live voice calls with users
+  - Model gateway routing across LLM and speech providers with cost tracking
+  - Character configuration, testing, and rollout pipelines
+  - Event and evaluation pipelines with judge-model jobs for reply and call quality
+  skills:
+    genai: [MCP, AI Agents, Agentic Workflows, Multi-Agent Systems, Tool Calling,
+      Function Calling, Prompt Engineering, Context Engineering, Guardrails, Structured
+        Outputs, RAG, LLM Evaluation, LLMs, LLM-as-Judge, Fine-Tuning]
+    ml: [Model Evaluation]
+    web: [Spring Boot, FastAPI, React, Microservices, REST APIs, gRPC, WebSockets,
+      Webhooks, OAuth]
+    databases: [PostgreSQL, MongoDB, Redis]
+    data: [Kafka, Data Pipelines, Airflow, Athena]
+    cloud: [Vertex AI, AWS Bedrock, EKS, ECS, AWS Lambda, AWS]
+    ops: [Kubernetes, Helm, ArgoCD, GitHub Actions, Docker, CI/CD, OpenTelemetry,
+      Prometheus, Langfuse, LangSmith, Monitoring, Observability, LiteLLM]
+    languages: [Java, Python, Node.js, TypeScript]
+    domains: []
+    other: [A/B Testing, Event-Driven Architecture, Distributed Systems, Temporal]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13712679'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:54:18.543793'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

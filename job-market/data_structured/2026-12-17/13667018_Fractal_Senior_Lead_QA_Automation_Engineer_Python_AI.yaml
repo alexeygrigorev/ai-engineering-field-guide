@@ -1,0 +1,61 @@
+company:
+  name: Fractal
+  stage: null
+  focus: AI- and data-driven enterprise analytics solutions
+position:
+  title: Senior / Lead QA Automation Engineer | Python & AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly validates AI-powered features and
+      LLM/agentic workflows: testing response quality,
+      repeatability, prompt regressions, tool/API call
+      correctness, and groundedness. This is building evals and
+      output-quality checks for LLMs, which is shaping model
+      behaviour, so ai-first applies.
+  responsibilities:
+  - Design and execute test strategies, scenarios and automated regression suites
+    for web apps, backend services, REST APIs and integrated workflows
+  - Build and maintain Python-based automation frameworks using Pytest, Playwright,
+    Selenium or Cypress
+  - 'Validate AI-powered features and LLM/agentic workflows: response quality, repeatability,
+    prompt regressions, tool calls, failure handling and end-to-end correctness'
+  - Apply AI-assisted testing approaches such as generating test cases, improving
+    coverage and analyzing failures with human review
+  - Perform SQL-based data checks and validate ETL/ELT transformations, reconciliation
+    and data integrity
+  - Integrate automated tests into CI/CD pipelines, maintain test environments and
+    investigate flaky tests and regressions
+  - Conduct API, integration, functional and non-functional testing including load/performance
+    testing
+  - Own test reporting, defect tracking and quality metrics; mentor other engineers
+    on automation practices
+  use_cases:
+  - QA automation for web applications, backend services and APIs
+  - Validation of LLM and agentic workflow features including response quality and
+    prompt regressions
+  - Testing of RAG, groundedness and tool-call correctness in AI systems
+  - Data pipeline validation including ETL/ELT transformations and reconciliation
+  - Load and performance testing for applications
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, LLM Evaluation, AI Agents]
+    ml: []
+    web: [Pytest, Playwright, Selenium, Cypress, REST APIs, JSON]
+    databases: [Delta Lake, Snowflake]
+    data: [ETL Testing, Azure Databricks, PySpark]
+    cloud: [Azure Data Factory, Azure, AWS, GCP]
+    ops: [CI/CD, Jenkins, GitHub Actions, GitLab CI, JMeter, Locust, k6, Docker, Kubernetes]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13667018'
+  location: Mumbai, IND
+  locations:
+  - Mumbai, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:51:41.751145'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,61 @@
+company:
+  name: SimSpace
+  stage: null
+  focus: Cybersecurity simulation and AI proving ground platform
+position:
+  title: Senior Security Engineer, AI and Cloud
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role secures AI services, agents, and integrations
+      (guardrails, IAM, isolation, incident response) rather than
+      shaping model behavior through prompts, retrieval, or
+      training. It designs safeguards and assessments for AI
+      systems built by others, which is security
+      governance/oversight, not model shaping.
+  responsibilities:
+  - Assess and secure internal AI services, agents, tools, and MCP integrations, evolving
+    safeguards as threats change
+  - Design and implement safeguards for AI access to systems and data, including authentication,
+    least privilege, and audit logging
+  - Evaluate AI security risks such as prompt injection, data exposure, excessive
+    agent permissions, and sandbox escapes
+  - Define safety and isolation requirements for AI testing and evaluation environments
+  - Assess and improve security of GCP and AWS environments, including IAM, networking,
+    encryption, and logging
+  - Conduct architecture reviews, threat modeling, and cloud vulnerability remediation
+  - Participate in incident response, threat hunting, and detection development across
+    cloud and AI environments
+  - Serve as technical subject matter expert in customer security discussions and
+    RFP responses
+  use_cases:
+  - Securing AI agents and MCP integrations against prompt injection, data exposure,
+    and privilege misuse
+  - Protecting AI testing and evaluation environments with isolation, DLP, and egress
+    controls
+  - Securing cloud infrastructure (GCP, AWS) and IaC configurations
+  - Detecting and responding to unsafe AI activity and cloud security incidents
+  - Explaining security posture and controls to customers and prospects
+  skills:
+    genai: [MCP, LLMs, AI Agents, RAG]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [GCP, AWS, Azure, IAM]
+    ops: [Terraform, Infrastructure as Code, CI/CD, Git, Kubernetes, Code Review,
+      Docker, Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: [Incident Response, Threat Modeling, Vulnerability Management, Threat Hunting,
+      Security Engineering, NIST, SOC 2, ISO 27001, CMMC, NERC CIP, VMware vSphere,
+      Data Loss Prevention]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12757529'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:40:33.317427'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

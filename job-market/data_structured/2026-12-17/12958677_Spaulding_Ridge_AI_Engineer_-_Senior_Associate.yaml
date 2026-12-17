@@ -1,0 +1,59 @@
+company:
+  name: Spaulding Ridge
+  stage: null
+  focus: Advisory and IT implementation for finance and operations
+position:
+  title: AI Engineer - Senior Associate
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic/LLM applications end to
+      end: context engineering, model selection, agent controls,
+      evaluation, and MCP servers — clearly shaping LLM behaviour,
+      so ai-first.
+  responsibilities:
+  - Build, test and ship agentic and LLM-powered solutions for clients and internal
+    teams
+  - Design AI applications and agents end to end, from model and context through tools,
+    integrations, UI and deployment
+  - Choose models by comparing open-weight and frontier models on quality, cost, latency
+    and control
+  - Decide context, instructions, memory and tools each model step needs for accurate
+    and affordable results
+  - Build agent controls including permissions, approval points, limits, recovery
+    and tracing
+  - Ground agents in governed business definitions via semantic models, metrics and
+    business rules
+  - Evaluate quality before and after launch with test cases, automated checks and
+    user feedback
+  - Use AI coding agents like Claude Code and Codex while reviewing their output and
+    protecting client data
+  use_cases:
+  - Enterprise AI agents that change how work gets done for clients and internal corporate
+    functions
+  - Agents grounded in governed business data via semantic models, metrics and text-to-SQL
+  - AI assistants and automations for corporate functions with business rules and
+    approval controls
+  - Internal AI tooling for Spaulding Ridge delivery teams
+  skills:
+    genai: [Anthropic API, OpenAI API, LangGraph, Claude Agent SDK, Agentic Workflows,
+      LLMs, RAG, Embeddings, Structured Outputs, LLM Evaluation, MCP, Multi-Agent
+        Systems, Prompt Engineering, Fine-Tuning, LoRA, Claude Code, Codex, Context
+        Engineering]
+    ml: [Hugging Face, Llama, Mistral]
+    web: [APIs]
+    databases: [Snowflake, BigQuery, Text-to-SQL, Knowledge Graphs]
+    data: [Databricks, dbt]
+    cloud: [AWS Bedrock, Vertex AI, Azure AI Foundry, AWS, Azure, GCP]
+    ops: [vLLM, Langfuse, LangSmith, Docker, Infrastructure as Code]
+    languages: [Python, SQL, TypeScript]
+    domains: []
+    other: [Power BI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12958677'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:56:14.150307'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

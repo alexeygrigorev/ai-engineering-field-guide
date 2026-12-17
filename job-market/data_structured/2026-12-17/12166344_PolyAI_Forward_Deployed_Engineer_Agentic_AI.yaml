@@ -1,0 +1,56 @@
+company:
+  name: PolyAI
+  stage: null
+  focus: Agentic dialog platform for enterprise conversational AI
+position:
+  title: Forward Deployed Engineer, Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer designs agent behaviour (conversation, tools,
+      guardrails), builds eval sets, runs A/B tests on agent
+      quality, and debugs prompts and model output in production -
+      all shaping LLM agent behaviour. This is a forward deployed
+      engineer adapting and deploying AI solutions with customer
+      sites, which is explicitly ai-first.
+  responsibilities:
+  - Own customer agents end to end from scoping call through production, designing
+    the conversation, tools and guardrails in Agent Studio and the company ADK
+  - Integrate agents with customer systems including CRMs, booking engines, payment
+    flows and legacy APIs in Python, across SIP, telephony and contact-centre platforms
+  - Debug live calls, determining whether failures stem from speech recognition, the
+    model, the prompt, an integration or the phone line
+  - Build eval sets from real calls, run A/B tests, and track containment, resolution
+    and caller experience metrics
+  - Turn customer-specific solutions into reusable tools, templates or product changes,
+    working with product, research and platform engineering
+  - Act as the trusted technical lead with customer engineering, operations and executive
+    teams
+  - Use coding agents and LLM tooling daily and help colleagues adopt them
+  use_cases:
+  - Real-time voice agents answering enterprise phone calls (100+ million calls/year)
+  - Customer service automation for bookings, fault reports and bill payments
+  - Agent integration with CRMs, booking engines and payment flows
+  - Contact-centre automation across regulated industries like financial services
+    and utilities
+  skills:
+    genai: [AI Agents, Function Calling, LLM Evaluation, Guardrails, LLMs, Prompt
+        Engineering, Conversational AI]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, Go, C++]
+    domains: []
+    other: [A/B Testing, SIP, IVR, CCaaS Platforms, Speech Recognition]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12166344'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:28:38.838903'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: top.legal
+  stage: null
+  focus: AI-powered contract lifecycle management software
+position:
+  title: AI - enabled Fullstack Engineer - SDE I/II/III
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM features directly: prompt design, tool
+      use, and retrieval over customer documents on AWS Bedrock,
+      plus AI assistants in the product. This is shaping LLM
+      behavior (prompts, tool calling, RAG), so it is ai-first
+      despite the full-stack title.
+  responsibilities:
+  - Develop and maintain scalable, secure software using React, TypeScript, and Node.js
+  - Implement and optimise GraphQL APIs focused on performance and developer experience
+  - Build search, analytics, and reporting features including vector search over contract
+    data
+  - Build AI features with LLMs on AWS Bedrock, including contract data extraction,
+    in-product AI assistants, and retrieval over customer documents
+  - Work on real-time collaborative document editing (Yjs, Hocuspocus, TipTap) and
+    the Word-compatible editor
+  - 'Build and operate AWS services: Node.js on EC2, serverless workflows with Lambda
+    and Step Functions, data in PostgreSQL (Aurora) and DynamoDB'
+  - Uphold clean code, automated testing, and secure coding practices
+  - Mentor junior engineers and participate in code reviews
+  use_cases:
+  - Contract lifecycle management for enterprises
+  - AI-powered contract data extraction
+  - In-product AI assistants for legal workflows
+  - Retrieval and search over customer contract documents
+  - Real-time collaborative contract editing
+  skills:
+    genai: [LLMs, Prompt Engineering, Function Calling, RAG, Embeddings, Claude Code]
+    ml: []
+    web: [React, Node.js, GraphQL]
+    databases: [PostgreSQL, DynamoDB, OpenSearch, Elasticsearch, Vector Search, Graph
+        Databases, AWS Neptune, Neo4j, Knowledge Graphs]
+    data: []
+    cloud: [AWS Bedrock, AWS, AWS Lambda, AWS S3]
+    ops: [Infrastructure as Code]
+    languages: [TypeScript, JavaScript, SQL]
+    domains: []
+    other: [Yjs, Hocuspocus, TipTap, CDK, Gremlin, openCypher, SPARQL, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13658605'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:53:16.240241'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

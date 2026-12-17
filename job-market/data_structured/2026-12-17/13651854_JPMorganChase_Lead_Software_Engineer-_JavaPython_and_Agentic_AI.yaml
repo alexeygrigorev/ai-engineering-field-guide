@@ -1,0 +1,52 @@
+company:
+  name: JPMorganChase
+  stage: null
+  focus: Global financial services and banking technology
+position:
+  title: Lead Software Engineer- Java/Python and Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-powered and agentic
+      workflows, selecting orchestration and tool/function-calling
+      patterns and implementing guardrails and validation, which
+      is directly shaping model behavior. LLM/agent components are
+      involved, so it is ai-first.
+  responsibilities:
+  - Set technical direction and lead delivery of full-stack solutions from design
+    through production support
+  - Develop production-quality backend services and APIs using Java, Spring Boot,
+    and Python, and React frontends
+  - Design, build, and integrate LLM-powered and agentic workflows into enterprise
+    applications with validation and guardrails
+  - Build and operate cloud-native workloads on AWS using Terraform, applying CI/CD,
+    security, and observability practices
+  - Improve service reliability and automate recurring operational issues, with monitoring
+    for conventional and AI-enabled features
+  - Raise engineering quality through code reviews, testing, and technical mentorship
+  - Assess architectural approaches and technology fit with internal partners and
+    external vendors
+  use_cases:
+  - Agentic AI and LLM-powered workflows embedded in enterprise applications
+  - Cloud-native backend services and APIs on AWS
+  - Production full-stack applications with React frontends
+  - Automated operations and service reliability improvements for AI-enabled features
+  skills:
+    genai: [LLMs, Agentic Workflows, Function Calling, Guardrails]
+    ml: []
+    web: [Spring Boot, React, Microservices, APIs]
+    databases: [Oracle, Relational Databases]
+    data: [Databricks]
+    cloud: [AWS, ECS, EKS, AWS Lambda]
+    ops: [Terraform, CI/CD, Infrastructure as Code]
+    languages: [Java, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13651854'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:52:59.223780'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: Masabi
+  stage: null
+  focus: Fare payment and ticketing platforms for public transit
+position:
+  title: AI Engineer (FTC)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, prompting, retrieval,
+      tool use, and evaluation/monitoring for LLM features end to
+      end. This is directly shaping model behaviour on LLM/agent
+      systems, so it is ai-first.
+  responsibilities:
+  - Design and build AI agents and features end to end, from model integration and
+    backend services to user interfaces
+  - Build the frontend for AI features in Justride Hub, the back-office platform for
+    transit agencies
+  - Connect Justride with the AI tools riders and agency teams already use, safely
+    and reliably
+  - Set up testing, evaluation and monitoring of AI features before and after release
+  - Make thoughtful choices on models, prompting, retrieval and tool use, balancing
+    quality, speed and cost
+  - Ensure AI features use the platform's rules and data accurately where precision
+    matters
+  - Partner with product and design to take proofs of concept into production
+  - Contribute to security and privacy reviews for features handling rider and payment
+    data
+  use_cases:
+  - AI-powered features for transit riders and agency teams on the Justride fare collection
+    platform
+  - AI-assisted experiences in Justride Hub, the back-office platform for transit
+    agencies
+  - Trusted AI answers grounded in fares, rules and ticketing data where accuracy
+    is critical
+  - Integrations connecting Justride with AI assistants and agent platforms riders
+    and agencies use
+  skills:
+    genai: [AI Agents, LLMs, RAG, Function Calling]
+    ml: []
+    web: [Vue, Microservices]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Terraform, Distributed Systems]
+    languages: [TypeScript, Python, Kotlin, Java]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12538447'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:38:11.930721'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

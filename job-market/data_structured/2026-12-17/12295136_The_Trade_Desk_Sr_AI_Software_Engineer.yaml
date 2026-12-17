@@ -1,0 +1,60 @@
+company:
+  name: The Trade Desk
+  stage: null
+  focus: Digital advertising platform
+position:
+  title: Sr AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic workflows, custom MCP
+      servers, RAG systems, and does prompt engineering and evals
+      for LLM-based agents, directly shaping model behavior.
+      Internal stakeholders only, so customer-facing is false
+      despite the forward-deployed style.
+  responsibilities:
+  - Partner with business teams to identify opportunities, scope use cases, and define
+    success metrics
+  - Design and build agents and agentic workflows that orchestrate tools, data, and
+    business processes
+  - Design and build custom MCP servers that securely expose enterprise data and APIs
+    to AI agents
+  - Deploy intelligent agentic systems integrating LLMs with enterprise data, tools,
+    and workflows
+  - Prototype, validate with users, and harden successful solutions into supported
+    products
+  - Drive adoption through training, office hours, playbooks, and reference implementations
+  - Drive quality through automated testing, evaluation suites, monitoring, and data-driven
+    evaluation
+  - Mentor teammates and contribute to a culture of technical excellence
+  use_cases:
+  - Internal productivity tools and workflow automation
+  - Conversational and background AI agents for business processes
+  - Enterprise AI enablement including adoption of Claude and Copilot
+  - Secure exposure of enterprise data and APIs to AI agents via MCP
+  skills:
+    genai: [LLMs, RAG, Agentic Workflows, MCP, Anthropic API, AI Agents, Function
+        Calling, Prompt Engineering, GitHub Copilot, Guardrails, LLM Evaluation]
+    ml: []
+    web: [OAuth, APIs]
+    databases: [Vector Databases]
+    data: [ETL]
+    cloud: []
+    ops: [CI/CD]
+    languages: [Python, TypeScript, C#, SQL]
+    domains: []
+    other: [SSO]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12295136'
+  location: Seattle, USA
+  locations:
+  - Seattle, USA
+  - Bellevue, USA
+  - San Jose, USA
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:31:41.021833'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: FedWriters
+  stage: null
+  focus: Writing services for government and DoD clients
+position:
+  title: Software Developer, AI Platforms
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs LLM features themselves: prompt design,
+      retrieval, structured output, evaluation, and agentic
+      workflows — direct model-behavior shaping. The LLM component
+      makes it ai-first.
+  responsibilities:
+  - 'Own production web applications end to end: features, bug fixes, releases, and
+    on-call support'
+  - Build and extend React/TypeScript front ends and Python back-end services on PostgreSQL
+  - Replace prototype data with live integrations to third-party and government data
+    APIs
+  - Design and ship features built on LLM APIs, from retrieval and structured output
+    through agentic workflows
+  - Harden applications with automated tests, CI/CD, logging, monitoring, and backups
+  - Write documentation accessible to non-developers
+  - Work directly with application users to understand needs and build accordingly
+  - Help migrate platforms to Microsoft 365 GCC High and Azure Government for DoD
+    security compliance
+  use_cases:
+  - AI-driven features on internal applications serving teams and moving toward customer
+    use
+  - LLM-powered retrieval and structured output features
+  - Agentic workflows built on LLM APIs
+  - Live integrations with third-party and government data APIs
+  - Compliant deployment of applications for DoD customers on Azure Government
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Structured Outputs, Agentic Workflows,
+      LLM Evaluation]
+    ml: []
+    web: [React, REST APIs]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [CI/CD, Monitoring, Git]
+    languages: [TypeScript, Python, SQL]
+    domains: []
+    other: [Microsoft 365, Entra ID, Code Review, Automated Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13033931'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:57:04.042088'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

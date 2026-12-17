@@ -1,0 +1,56 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services, risk technology
+position:
+  title: Senior Python Developer - Quant Models AI Automation - Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role implements LLM-based automation for model
+      documentation (prompt engineering, RAG-style document
+      workflows) and designs AI components within model workflows,
+      so the person shapes LLM behaviour directly. This makes it
+      ai-first.
+  responsibilities:
+  - Design, develop, and maintain Python-based services, pipelines, and tools automating
+    the quantitative model lifecycle across market and credit risk model families
+  - Build automated testing and validation frameworks for quantitative models including
+    test orchestration, benchmarking, and reporting
+  - Develop data analysis and reconciliation tooling over large-scale risk datasets
+    with data quality and lineage tracking
+  - Implement AI/ML components including LLM-based automation for model documentation
+    generation and intelligent data quality checks
+  - Integrate AI tooling into a controlled, auditable production environment with
+    monitoring and governance controls
+  - 'Contribute to model lifecycle management tooling: inventory, workflow orchestration,
+    approvals, and audit-ready evidence generation'
+  - Collaborate with quants, validators, data engineers, and program management in
+    a cross-functional agile team
+  - Mentor junior developers and promote engineering best practices
+  use_cases:
+  - Automated model documentation generation and updating for quantitative risk models
+  - Automated model testing and validation workflows for market and credit risk models
+  - Large-scale risk data analysis, reconciliation, and data quality monitoring
+  - Model lifecycle management including inventory, approvals, periodic reviews, and
+    audit evidence
+  - Intelligent workflow assistance for quants and model validators
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG]
+    ml: [Machine Learning]
+    web: [FastAPI]
+    databases: []
+    data: [Pandas, NumPy]
+    cloud: [AWS, GCP]
+    ops: [CI/CD, Git, Docker, Kubernetes]
+    languages: [Python, SQL]
+    domains: []
+    other: [Code Review, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13353473'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:53:01.500116'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

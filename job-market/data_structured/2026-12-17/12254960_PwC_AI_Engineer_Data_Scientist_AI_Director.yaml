@@ -1,0 +1,52 @@
+company:
+  name: PwC
+  stage: null
+  focus: Professional services and assurance
+position:
+  title: AI Engineer / Data Scientist, AI Director
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role sets portfolio-wide evaluation strategy, quality
+      standards, and guardrails for AI-system behavior (including
+      hallucinations, bias, drift), which directly shapes model
+      output quality. LLM-specific concerns (hallucinations,
+      guardrails, explainability) are named, so it is ai-first.
+  responsibilities:
+  - Translate business goals into AI and data engineering solutions for client engagements
+  - Lead the design and deployment of machine learning models, data pipelines, and
+    scalable AI platforms
+  - Set portfolio-wide evaluation strategy and quality standards for AI-system behavior,
+    performance, robustness, bias, explainability, and failure modes
+  - Establish review standards for technical controls and evidence across engagements
+  - Sponsor reusable evaluation tools, automated testing, reference datasets, and
+    monitoring capabilities
+  - Guide data wrangling, feature development, model training, and performance tuning
+    across multiple use cases
+  - Advise clients on AI strategy, use case prioritization, and technology choices
+  - Coach practitioners on AI implementation methods and modern development practices
+  use_cases:
+  - AI-enabled assurance and advisory for client engagements
+  - Testing and evaluation of AI systems for reliability, bias, and explainability
+  - Data-driven decision support within the Assurance practice
+  - Machine learning models and scalable AI platforms for client solutions
+  - Responsible and reliable AI deployment across engagements
+  skills:
+    genai: [Guardrails, LLM Evaluation]
+    ml: [Model Training, Model Evaluation, Feature Engineering]
+    web: []
+    databases: []
+    data: [Data Pipelines, Data Engineering]
+    cloud: []
+    ops: [Model Monitoring, Automated Testing]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '12254960'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:30:46.109949'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

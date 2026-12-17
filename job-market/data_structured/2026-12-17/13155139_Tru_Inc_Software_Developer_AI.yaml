@@ -1,0 +1,49 @@
+company:
+  name: Tru Inc.
+  stage: null
+  focus: Digital solutions and IT services
+position:
+  title: Software Developer (AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops ML models and OCR for activity analysis
+      (classical ML), but also leverages ChatGPT/LLMs to build AI-
+      driven recommendations, reports, and conversational
+      interfaces themselves, which is shaping LLM output. A role
+      shaping both LLM and classical ML is ai-first.
+  responsibilities:
+  - Develop ML models to classify user activities and measure productivity
+  - Implement OCR-based AI models to extract insights from captured screenshots
+  - Leverage ChatGPT (LLMs) for AI-driven recommendations and reports
+  - Build AI-powered automation for productivity tracking and workflow optimization
+  - Integrate AI-driven anomaly detection to flag non-productive or suspicious activities
+  - Design and optimize AI models for real-time processing and insights generation
+  - Deploy AI models in a scalable manner with the backend team
+  - Maintain code quality and implement AI testing frameworks
+  use_cases:
+  - Employee productivity tracking and activity classification
+  - Insight extraction from screenshots via OCR
+  - AI-driven productivity recommendations and reporting
+  - Anomaly detection for non-productive or suspicious activity
+  - Workflow optimization automation
+  skills:
+    genai: [LLMs, LangChain, ChatGPT, Conversational AI, OCR]
+    ml: [Machine Learning, TensorFlow, PyTorch, OpenCV, Tesseract, Feature Engineering,
+      Anomaly Detection, Model Evaluation]
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [Google Vision API, AWS, Azure, GCP]
+    ops: []
+    languages: [Python]
+    domains: [Computer Vision, NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13155139'
+  location: Mohali, IND
+  extracted_at: '2026-12-17T17:46:50.234934'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

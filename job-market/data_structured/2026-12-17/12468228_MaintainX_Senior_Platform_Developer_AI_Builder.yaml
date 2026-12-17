@@ -1,0 +1,61 @@
+company:
+  name: MaintainX
+  stage: null
+  focus: |-
+    Mobile-first work execution platform for industrial
+    operations
+position:
+  title: Senior Platform Developer, AI Builder
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agent orchestration, MCP tool registries,
+      and agent configuration standards for autonomous coding
+      agents — the agents and their tool-calling behaviour are the
+      deliverable, which is shaping LLM/agent systems. It is not
+      merely consuming an AI API, and not internal rollout of AI
+      coding tools for productivity; the agent platform itself is
+      the product.
+  responsibilities:
+  - Build and operate the full agent infrastructure stack including isolated dev environments,
+    agent orchestration, and the MCP tool registry
+  - Design and maintain reproducible developer environments identical across dev,
+    CI, and agent environments
+  - Integrate agents with internal and external tooling so they can be triggered anywhere
+    and have context to act
+  - Instrument agent runs with OpenTelemetry to trace tool invocations, CI outcomes,
+    and failure points
+  - Establish standards for MCP tool development and agent configuration sharing across
+    repos
+  - Run enablement, demos, and office hours with internal product and platform teams
+    to drive adoption of the agent platform
+  use_cases:
+  - Autonomous coding agents that take a ticket, implement changes, and open pull
+    requests
+  - Agent platform infrastructure for the internal software development lifecycle
+  - Reproducible developer and CI environments for agents
+  - Observability of AI agent runs including tool invocations and failure points
+  skills:
+    genai: [Claude Code, Cursor, MCP, Agentic Workflows, AI Agents, Function Calling]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Docker, Dev Containers, CI/CD, GitHub Actions, OpenTelemetry]
+    languages: [Node.js, TypeScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12468228'
+  location: Austin, USA
+  locations:
+  - Austin, USA
+  - Seattle, USA
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:36:46.077495'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,61 @@
+company:
+  name: Micron Technology
+  stage: null
+  focus: Memory and storage semiconductor solutions
+position:
+  title: Senior Engineer - Machine Learning and Agentic AI, Advanced Patterning
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements agentic workflows, evaluates
+      them, and builds LLM-based agents for computational
+      patterning applications, which is shaping model behaviour
+      via agent flows and evaluation. It also develops physics-
+      aware ML models, but the LLM/agent component makes it ai-
+      first.
+  responsibilities:
+  - Develop physics-aware, surrogate, and predictive ML models for lithography, resist,
+    OPC, metrology, process variability, and patterning risk
+  - Develop methods for contour prediction, hotspot detection, layout analysis, calibration
+    acceleration, uncertainty estimation, and ML-assisted optimization of masks, OPC
+    recipes, models, process windows, and design-rule space
+  - Translate patterning challenges into well-defined AI/ML problems with datasets,
+    success metrics, and validation methods
+  - Design and implement agentic workflows for experiment planning, model calibration,
+    recipe optimization, diagnostics, verification, root-cause analysis, and technical
+    knowledge retrieval
+  - Develop reusable agentic architectures integrating engineering tools and data,
+    with orchestration, context management, evaluation, and provenance controls
+  - Validate AI/ML solutions against physical models, simulation, and measured data
+    with uncertainty and failure-mode analysis
+  - Collaborate with OPC, lithography, process integration, mask, metrology, design,
+    and software engineers to identify high-value AI/ML applications
+  use_cases:
+  - Lithography and OPC model development and optimization
+  - Hotspot detection and contour prediction for semiconductor patterning
+  - Mask and OPC recipe optimization
+  - Experiment planning and root-cause analysis via agentic workflows
+  - Design-rule space exploration and multi-layer patterning trade studies
+  - Metrology and process variability modeling for advanced nodes
+  skills:
+    genai: [Agentic Workflows, LLM-based Agents]
+    ml: [Machine Learning, Physics-Informed ML, Surrogate Modeling, Uncertainty Quantification,
+      Active Learning, Bayesian Optimization, Geometric Deep Learning, Model Evaluation,
+      Differentiable Simulation]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [GPU, HPC]
+    languages: [Python]
+    domains: [Computational Lithography, OPC, Metrology, EDA, Computational Imaging,
+      Semiconductor Process Modeling, Inverse Lithography, Mask Optimization]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12504121'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:50:02.588859'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

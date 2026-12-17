@@ -1,0 +1,52 @@
+company:
+  name: Rematiq GmbH
+  stage: Series A
+  focus: AI software for life sciences regulatory compliance
+position:
+  title: Principal AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns the agent harness: agent execution, context
+      management, tool access, workflow-specific evals gating
+      releases, and output traceability. This is directly
+      designing agent flows and building evals for LLM-based
+      agents, so it is ai-first.
+  responsibilities:
+  - 'Own the agent harness: agent execution, context management, tool access and controls
+    on a shared platform'
+  - Design architectures that scale with model capabilities to support new use cases
+    without rebuilding
+  - Build durable agent workflows with persistent state, retries and recovery; improve
+    clean-run rate
+  - Build workflow-specific ground-truth datasets and evaluation tools that gate releases
+    and model changes
+  - Build source traceability and human review, correction and audit into the platform
+  - Ship production TypeScript end to end from system and data design through operation
+  - Raise the engineering bar through design reviews and pairing with other engineers
+  use_cases:
+  - Turning regulatory requirements like EU MDR and FDA guidance into structured,
+    actionable requirements
+  - Compliance and traceability for life sciences and medical device product development
+  - Reliable, auditable enterprise agent workflows for regulated industries
+  - Evaluation-gated releases for production agent workflows
+  skills:
+    genai: [Mastra, Vercel AI SDK, AI Agents, LLM Evaluation]
+    ml: []
+    web: [React, Vite, Tailwind CSS, Express]
+    databases: [PostgreSQL, pgvector, Prisma]
+    data: [DBOS]
+    cloud: [Azure Blob Storage]
+    ops: [Sandboxed Code Execution, Sentry, Datadog, OpenTelemetry, Cursor, Claude
+        Code]
+    languages: [TypeScript, Node.js]
+    domains: []
+    other: [pnpm, Durable Workflows]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13165557'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:46:57.385591'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

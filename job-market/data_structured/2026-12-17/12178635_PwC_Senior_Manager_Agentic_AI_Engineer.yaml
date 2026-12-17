@@ -1,0 +1,62 @@
+company:
+  name: PwC
+  stage: null
+  focus: Professional services and advisory
+position:
+  title: Senior Manager, Agentic AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent orchestration, prompt engineering,
+      RAG pipelines, and LLM evaluation/guardrails themselves,
+      which is directly shaping LLM/agent behavior. The technical
+      focus is on LangChain, LangGraph, MCP, and Azure OpenAI, so
+      it is ai-first.
+  responsibilities:
+  - Lead client workstreams to design agentic and generative AI solutions on Microsoft
+    Azure, translating business needs into architecture, delivery plans, budgets,
+    and milestones
+  - Design agent orchestration and conversational workflows with LangChain, LangGraph,
+    MCP, and LLM APIs, incorporating context and prompt engineering
+  - Develop RAG pipelines using vector databases, NLP, and data science methods to
+    ground model responses in client data
+  - Direct implementation with Azure AI Services, Azure OpenAI Service, Python, and
+    C#, connecting AI capabilities to Azure-native applications and APIs
+  - Oversee deployment and maintenance through LLMOps, AKS, Azure API Management,
+    and cloud identity and access management, including operational monitoring
+  - Evaluate models and agent behavior through testing, LLM evaluation, and guardrails,
+    reviewing functionality, performance, and security
+  - Guide engineers in AI-assisted development using GitHub Copilot and Claude Code,
+    reviewing technical work and coaching team members
+  - Coordinate with clients and delivery teams to prioritize use cases, resolve dependencies,
+    incorporate feedback, and track progress
+  use_cases:
+  - Client advisory agentic and generative AI solution delivery
+  - Conversational agent workflows grounded in client data
+  - RAG-based applications that turn enterprise data into business insights
+  - Modernization of client applications with Azure-native AI capabilities
+  - Operational deployment and monitoring of client AI applications
+  skills:
+    genai: [LangChain, LangGraph, MCP, RAG, Prompt Engineering, Agentic Workflows,
+      LLMs, Azure OpenAI, Context Engineering, LLM Evaluation, Guardrails, GitHub
+        Copilot, Claude Code, Embeddings]
+    ml: [Data Science]
+    web: [APIs, Azure API Management]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Azure, Azure AI Foundry]
+    ops: [LLMOps, Kubernetes, Monitoring, DevSecOps]
+    languages: [Python, C#]
+    domains: [NLP]
+    other: []
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '12178635'
+  location: Irvine, USA
+  locations:
+  - Irvine, USA
+  - Los Angeles, USA
+  extracted_at: '2026-12-17T17:27:54.712831'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

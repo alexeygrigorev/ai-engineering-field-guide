@@ -1,0 +1,68 @@
+company:
+  name: Snowflake
+  stage: null
+  focus: AI Data Cloud platform for analytics and agentic AI
+position:
+  title: Senior Forward Deployed Engineer - AI/ML
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships multi-agent GenAI systems, RAG
+      pipelines, eval frameworks, and guardrails for LLMs and
+      agents — clear model-behaviour shaping. It also covers
+      classical ML, and roles mixing LLM and classical ML are ai-
+      first. Forward Deployed Engineers adapting AI solutions at
+      customer sites are explicitly ai-first.
+  responsibilities:
+  - Own the full lifecycle of complex customer AI/ML engagements from scoping and
+    architecture through deployment, monitoring, and handoff
+  - Build production ML systems (forecasting, classification, ranking, anomaly detection,
+    NLP) and multi-agent systems with planning, tool orchestration, and memory
+  - Define quality metrics, evaluation frameworks, and golden datasets for ML models
+    and agents, running eval loops to improve accuracy, faithfulness, and safety
+  - Implement MLOps (CI/CD, drift detection, retraining), guardrails, and observability;
+    migrate customer ML workloads to Snowflake
+  - Serve as trusted technical advisor to customer data science and engineering teams,
+    scoping POCs and explaining tradeoffs
+  - Mentor engineers through design and code review and unblocking teammates
+  - Turn engagement learnings into reusable assets and share field feedback with Product
+    and Engineering
+  - Travel onsite with customers at least 25% of the time
+  use_cases:
+  - Customer AI/ML engagements spanning classical ML and multi-agent GenAI systems
+    on the Snowflake AI Data Cloud
+  - Production ML systems for forecasting, classification, ranking, anomaly detection,
+    and NLP
+  - Enterprise knowledge-grounded agents using semantic layers, ontologies, and knowledge
+    graphs
+  - AI/ML quality assurance via eval frameworks, golden datasets, and safety/hallucination
+    management
+  - Migrating customer ML workloads from Databricks, SageMaker, Vertex AI, and Azure
+    ML onto Snowflake
+  skills:
+    genai: [Multi-Agent Systems, AI Agents, Agentic Workflows, RAG, LLMs, Prompt Engineering,
+      Fine-Tuning, LoRA, PEFT, Guardrails, LLM Evaluation, LangGraph, CrewAI, AutoGen,
+      Embeddings]
+    ml: [Machine Learning, Deep Learning, Gradient Boosting, Time Series, Snowflake
+        ML, Experiment Tracking, Feature Store, Model Registry, Anomaly Detection,
+      NLP, Model Evaluation, A/B Testing]
+    web: []
+    databases: [Snowflake, Knowledge Graphs, Ontologies]
+    data: [Databricks, Airflow, PySpark, Ray]
+    cloud: [SageMaker, Vertex AI, Azure ML]
+    ops: [MLOps, CI/CD, MLflow, Kubeflow, Docker, Kubernetes, LangSmith, Arize, Braintrust,
+      Observability, Model Deployment]
+    languages: [Python, SQL]
+    domains: []
+    other: [Distributed Training, Snowpark, Cortex AI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13015520'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - Menlo Park, USA
+  extracted_at: '2026-12-17T17:46:47.600785'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

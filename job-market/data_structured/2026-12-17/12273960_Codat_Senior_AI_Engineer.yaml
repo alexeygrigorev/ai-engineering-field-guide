@@ -1,0 +1,56 @@
+company:
+  name: Codat
+  stage: Backed by JPMorgan, PayPal, Amex, Plaid, and Shopify
+  focus: Advisory intelligence for commercial banking
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: designing the
+      reasoning layer (context, tool calling, step decomposition),
+      building evals for LLM output quality, choosing between
+      models, and building agents and MCP servers. LLM/agent
+      components are central, so it is ai-first, even though
+      classical modeling (anomaly detection, classifiers) is also
+      present.
+  responsibilities:
+  - 'Design the reasoning layer: model context, tool calls, and query decomposition
+    with source-traceable answers'
+  - Build eval sets and harness to measure whether changes improve the assistant,
+    turning banker corrections into test cases
+  - Select models per task and optimize token economics, including caching and cost
+    trade-offs
+  - 'Define semantic and signal layers with data engineers: metric definitions and
+    client change signals'
+  - Build the agents and MCP servers behind the assistant, including tool design and
+    tracing
+  - Apply classical modelling (anomaly detection, peer benchmarks, classifiers) where
+    it beats an LLM
+  - Own built features end to end from design through production operation
+  use_cases:
+  - Banker assistant answering client questions from their actual financial books
+  - Proactive alerts when something important changes for a banking client, with suggested
+    actions
+  - Client intelligence embedded in Microsoft Copilot for relationship managers
+  - Drafting emails and actions via agent tools
+  - Anomaly detection and peer benchmarking on client financial data
+  skills:
+    genai: [LLMs, MCP, AI Agents, LLM Evaluation]
+    ml: [Anomaly Detection, Fine-Tuning]
+    web: []
+    databases: [Semantic Layers]
+    data: [Spark, Databricks]
+    cloud: [Azure]
+    ops: [CI/CD, Docker, Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12273960'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:30:31.009025'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

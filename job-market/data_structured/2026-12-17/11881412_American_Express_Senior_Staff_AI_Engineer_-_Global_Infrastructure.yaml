@@ -1,0 +1,61 @@
+company:
+  name: American Express
+  stage: null
+  focus: Financial services and payment network company
+position:
+  title: Senior Staff AI Engineer - Global Infrastructure
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role defines architecture for agentic AI,
+      retrieval/grounding, prompt design, evaluation, and safety -
+      directly shaping LLM/agent system behaviour and quality. It
+      also covers AI infrastructure, but the core mandate includes
+      designing agentic flows, retrieval, and evaluation for LLM-
+      based systems, making it ai-first.
+  responsibilities:
+  - Serve as senior technical authority for enterprise-scale AI systems with strategic
+    business impact
+  - Define architecture and engineering patterns for agentic AI, retrieval/grounding,
+    model integration, inference platforms, observability, evaluation, and safety
+  - Lead resolution of complex technical challenges balancing performance, cost, scalability,
+    security, safety, and regulatory constraints
+  - Shape long-term AI engineering strategy across platforms, tools, and system design
+    approaches
+  - Guide cross-team AI initiatives and lead technical and architectural reviews
+  - Partner with Product, Data Engineering, Cloud Infrastructure, Risk, and Cybersecurity
+    leaders on governance alignment
+  - Evaluate emerging AI technologies and translate them into enterprise-ready capabilities
+  - Mentor Staff and Senior Engineers
+  use_cases:
+  - Enterprise-scale agentic AI platform architecture
+  - Retrieval-augmented generation and grounding for enterprise AI systems
+  - AI model integration and inference platforms at scale
+  - AI observability, evaluation, and safety monitoring
+  - GPU-based AI infrastructure for training and inference workloads
+  - AI governance, model risk management, and regulatory compliance in financial services
+  skills:
+    genai: [Agentic Workflows, RAG, Prompt Engineering, Embeddings, Fine-Tuning, LLMs,
+      Generative AI, Multi-Agent Systems, Function Calling]
+    ml: [Machine Learning, Deep Learning, PyTorch, TensorFlow, scikit-learn, Hugging
+        Face, Model Training, Model Evaluation]
+    web: [APIs, Microservices]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Cloud-Native Architecture]
+    ops: [Kubernetes, MLOps, CI/CD, Model Deployment, Observability, GPU Infrastructure]
+    languages: [Python]
+    domains: []
+    other: [Event-Driven Architecture, Distributed Systems, AI Governance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11881412'
+  location: Phoenix, USA
+  locations:
+  - Phoenix, USA
+  - Sunrise, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:26:15.651563'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

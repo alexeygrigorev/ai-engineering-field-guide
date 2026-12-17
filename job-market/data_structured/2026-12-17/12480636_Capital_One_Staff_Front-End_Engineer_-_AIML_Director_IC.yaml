@@ -1,0 +1,61 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Consumer banking and financial services technology
+position:
+  title: Staff Front-End Engineer - AI/ML (Director, IC)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core work is front-end web architecture
+      (React/TypeScript, performance, design systems). The AI
+      component is embedding agentic AI coding tools and MCP-based
+      agents into the SDLC to make other engineers faster — the
+      deliverable is developer workflow, not shaping a product-
+      facing model's behavior. Per the edge case for rolling out
+      AI coding tools, this is ai-support.
+  responsibilities:
+  - Partner with Software Engineers, Designers, and Product Managers to deliver quality
+    features for 100M+ customers
+  - Drive a long-term technical vision for the web domain and propose domain-wide
+    engineering designs
+  - Serve as domain-level expert on web accessibility (WCAG), performance, and scalability
+  - Collaborate with design system owners to evolve shared UI components and front-end
+    platform architecture
+  - Drive front-end architecture standards including frameworks, CI/CD pipelines,
+    feature flags, and canary rollouts
+  - Embed agentic AI workflows into the core SDLC, including specialized agents, skills,
+    and tools built on open standards like MCP, with benchmarking and feedback loops
+  - Apply modern web ecosystem expertise (PWAs, Wasm, mobile web, Service Workers)
+    through hands-on technical contributions
+  - Mentor engineers and recruit to build engineering talent
+  use_cases:
+  - High-performing customer-facing web features for 100M+ banking customers
+  - Agentic AI workflows embedded into the software development lifecycle
+  - Shared UI design systems and front-end platform architecture
+  - Web performance, accessibility, and scalability across banking platforms
+  skills:
+    genai: [AI Agents, MCP, Agentic Workflows]
+    ml: []
+    web: [React, Angular, Vue, Svelte, PWAs, Wasm, Service Workers, Microservices,
+      APIs, gRPC, Protobuf, Playwright, Jest, Cypress]
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD]
+    languages: [TypeScript, JavaScript, HTML, CSS]
+    domains: [Web Accessibility]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12480636'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:35:42.583691'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

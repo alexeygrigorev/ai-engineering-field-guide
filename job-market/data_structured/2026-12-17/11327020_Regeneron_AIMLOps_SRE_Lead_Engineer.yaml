@@ -1,0 +1,60 @@
+company:
+  name: Regeneron
+  stage: null
+  focus: Biopharmaceutical company developing medicines
+position:
+  title: AI/MLOps SRE Lead Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is an SRE/MLOps lead focused on reliability,
+      scalability, observability, and platform infrastructure for
+      AI/ML workloads. While it mentions LLMs, RAG, and AI Agents,
+      the evaluation and monitoring described targets performance,
+      governance, and operational efficiency rather than shaping
+      model output quality, and no prompt design, retrieval
+      design, or training work is done by this person.
+  responsibilities:
+  - Drive service reliability and performance across multi-cloud environments using
+    SLOs, SLIs, and error budgets
+  - Design, build, and scale enterprise ML platform infrastructure with Dataiku, Amazon
+    SageMaker AI, Databricks, and Google Vertex AI
+  - Develop AI-powered observability with anomaly detection, predictive analytics,
+    and automated remediation
+  - Oversee implementation, evaluation, and monitoring of LLMs, SLMs, RAG pipelines,
+    and AI Agent platforms for performance and scalability
+  - Implement Infrastructure as Code, CI/CD pipelines, self-healing systems, and automation
+  - Architect enterprise ChatOps solutions integrating AI/ML operations and observability
+    platforms
+  - Partner with Data Science, AI Engineering, and Platform teams to deliver production-ready
+    AI/ML platforms
+  - Mentor engineers and influence SRE, MLOps, and AI operations strategy across the
+    organization
+  use_cases:
+  - Reliable ML and AI platform infrastructure for enterprise workloads
+  - AI-powered observability and automated incident remediation
+  - Enterprise ChatOps for operational events and workflows
+  - Serving and monitoring LLMs, RAG pipelines, and AI Agent platforms at scale
+  - Cloud cost optimization and multi-cloud governance
+  skills:
+    genai: [LLMs, RAG, AI Agents]
+    ml: [Databricks, Anomaly Detection, Model Deployment, Model Monitoring, Predictive
+        Analytics, Time-Series Modeling, Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: [SageMaker, Vertex AI, AWS, GCP, Azure, EKS, GKE, AKS]
+    ops: [Infrastructure as Code, CI/CD, Terraform, Pulumi, Prometheus, Grafana, Datadog,
+      OpenTelemetry, Kubernetes, MLOps, Kubeflow, LangSmith, MLflow, Weights & Biases,
+      SRE]
+    languages: [Python, Go, Bash]
+    domains: []
+    other: [Dataiku, AWS CDK, Feast, RAGAS, Evidently AI, FinOps]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11327020'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T18:05:46.448642'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

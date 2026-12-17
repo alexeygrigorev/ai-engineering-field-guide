@@ -1,0 +1,54 @@
+company:
+  name: KLA
+  stage: null
+  focus: |-
+    Semiconductor inspection, metrology and process control
+    equipment
+position:
+  title: Lead Analyst, AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires hands-on LLM/RAG work: Hugging Face fine-
+      tuning, vector databases, prompt engineering, and function
+      calling to shape model behavior, alongside classical ML.
+      Since LLM components are involved, it is ai-first.
+  responsibilities:
+  - Build AI systems and solutions combining machine learning, deep learning, and
+    LLMs
+  - Prototype ML models using Python, NumPy, Pandas, and Scikit-learn
+  - Develop and fine-tune deep learning models including CNNs, RNNs, LSTMs, and Transformers
+  - Build LLM and RAG applications with Hugging Face Transformers, vector databases,
+    and prompt engineering
+  - Perform data wrangling and work with data pipelines using SQL
+  - Communicate ML/LLM trade-offs to stakeholders
+  - Advance business priorities through high-impact AI work in semiconductor inspection
+    and analytics
+  use_cases:
+  - Defect detection and inspection for semiconductor wafers
+  - Nanoscale particle and surface defect monitoring on unpatterned wafers
+  - Process control and analytics for chip manufacturing
+  - ML-based analytics for metrology and quality standards
+  - LLM/RAG applications within computational analytics
+  skills:
+    genai: [LLMs, RAG, Embeddings, Prompt Engineering, Function Calling, Structured
+        Outputs]
+    ml: [NumPy, Pandas, scikit-learn, Machine Learning, Feature Engineering, XGBoost,
+      LightGBM, PyTorch, TensorFlow, Keras, CNNs, RNNs, Transformers, Attention Mechanisms,
+      Deep Learning, Fine-Tuning, Hugging Face]
+    web: []
+    databases: [Vector Databases, Milvus, FAISS, Pinecone, Elasticsearch]
+    data: []
+    cloud: []
+    ops: [Docker, Git, GitHub]
+    languages: [Python, SQL]
+    domains: []
+    other: [Jupyter]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12450971'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:36:10.510181'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

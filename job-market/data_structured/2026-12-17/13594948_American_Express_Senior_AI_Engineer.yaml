@@ -1,0 +1,50 @@
+company:
+  name: American Express
+  stage: null
+  focus: Global financial services and payments company
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-powered agentic systems, RAG
+      pipelines over financial data, and agent
+      orchestration/evaluation infrastructure, which is direct
+      shaping of model behavior. LLM and agent components are
+      central, so it is ai-first.
+  responsibilities:
+  - Design, build, and ship LLM-powered and agentic product features for financial
+    management
+  - Build agentic AI systems that reason over context, invoke tools, take actions,
+    and recover from failure
+  - Architect production-grade RAG pipelines over sensitive financial data with correctness,
+    auditability, and safety requirements
+  - Contribute to shared AI infrastructure including LLM services, agent orchestration
+    frameworks, and evaluation and monitoring tooling
+  - Own production systems including reliability, latency, cost, and failure modes
+  - Partner with product and design teams to shape solutions end to end
+  use_cases:
+  - Customer-facing LLM-powered features for managing finances
+  - Autonomous workflows automating financial processes
+  - Decision support systems for financial services
+  - Internal AI capabilities enabling engineers to build with AI safely
+  - Agentic systems operating on regulated financial data with auditability and compliance
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, Function Calling, LLM Evaluation]
+    ml: []
+    web: [REST APIs, gRPC]
+    databases: [Vector Databases]
+    data: [Kafka]
+    cloud: [AWS, GCP]
+    ops: [Kubernetes]
+    languages: [Python, Go, TypeScript]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13594948'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:50:34.171179'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

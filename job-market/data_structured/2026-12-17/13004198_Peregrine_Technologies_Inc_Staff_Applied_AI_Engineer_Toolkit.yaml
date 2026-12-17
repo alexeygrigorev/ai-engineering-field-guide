@@ -1,0 +1,55 @@
+company:
+  name: Peregrine Technologies, Inc.
+  stage: null
+  focus: |-
+    AI-enabled operational intelligence platform for public
+    safety and government
+position:
+  title: Staff Applied AI Engineer, Toolkit
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs the agent tool-calling and connector layer
+      for LLM Custom Agents — tool definitions, authentication,
+      actions, approval flows, and monitoring agent behavior —
+      which directly shapes how LLM agents act and behave. This is
+      agentic LLM system work, so ai-first.
+  responsibilities:
+  - 'Design and build the layer that lets Custom Agents act in external systems: tool
+    definitions, authentication, permissions, rate limits, retries, and action logs'
+  - Ship ready-made connectors for common customer systems (Salesforce, RMS, case
+    management, ticketing) and enable builder-defined connectors via API or MCP
+  - Build safety mechanisms including approval steps, dry runs, scoped credentials,
+    and audit trails
+  - Work with customers and the deployment team to turn one-off integrations into
+    product features
+  - Partner with agent-eval engineers and run monitoring so agent actions are tested,
+    confirmed, and safely paused on failure
+  - Help plan agent version rollouts and rollbacks across customer organizations;
+    mentor engineers and lead design reviews
+  use_cases:
+  - Custom Agents that run autonomously on customer data and escalate to humans for
+    decisions
+  - Daily briefings and alerts on new records for public safety agencies and businesses
+  - Agents acting in customer systems like Salesforce, records management, case management,
+    and ticketing tools
+  - Safe, auditable autonomous agent actions with approvals, dry runs, and rollback
+  skills:
+    genai: [AI Agents, LLMs, MCP, Generative AI, Function Calling]
+    ml: [Pydantic]
+    web: [Django, REST APIs, OAuth, Webhooks, React, Redux]
+    databases: []
+    data: [Kafka]
+    cloud: [AWS Bedrock, Vertex AI, SageMaker]
+    ops: [Kafka, Monitoring, Celery]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Salesforce, ServiceNow]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13004198'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:46:25.604485'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

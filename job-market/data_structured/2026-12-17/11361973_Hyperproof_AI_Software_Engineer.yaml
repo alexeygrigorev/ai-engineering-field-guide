@@ -1,0 +1,51 @@
+company:
+  name: Hyperproof
+  stage: Series B
+  focus: Governance, risk, and compliance (GRC) software platform
+position:
+  title: AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, deploys, and manages AI agents, builds and
+      tunes RAG pipelines, and establishes evaluation patterns for
+      model outputs, all directly shaping LLM behavior. This is
+      hands-on LLM/agent engineering, so ai-first.
+  responsibilities:
+  - Design, deploy, and manage AI agents with constraint spaces and safety guardrails
+  - Develop and tune RAG pipelines for high recall and precision
+  - Partner with product managers to translate requirements into technical specifications
+    via spec-driven development
+  - Integrate foundation models via APIs for use cases like document summarization
+    and intelligent search
+  - Establish evaluation design patterns to test, measure, and improve model outputs
+  - Design and build backend architecture with Postgres, REST APIs, queueing, storage,
+    RBAC, encryption, and security
+  - Write automated tests, manage version control via GitHub, and build monitoring
+    and health metrics
+  use_cases:
+  - Automating everyday compliance tasks via intelligent agents
+  - Document summarization
+  - Intelligent search within the GRC platform
+  - High-precision RAG over compliance content
+  - Responsible, customer-facing AI features with verifiable outcomes
+  skills:
+    genai: [AI Agents, RAG, Guardrails, LLMs, LLM Evaluation, Claude Code, Embeddings]
+    ml: []
+    web: [REST APIs]
+    databases: [Vector Databases, PostgreSQL]
+    data: []
+    cloud: [Azure, AWS]
+    ops: [GitHub]
+    languages: [Node.js, TypeScript, Python, Go, Java]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11361973'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:25:42.062819'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

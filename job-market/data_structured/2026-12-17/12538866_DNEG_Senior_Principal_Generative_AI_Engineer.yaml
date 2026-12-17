@@ -1,0 +1,56 @@
+company:
+  name: DNEG
+  stage: null
+  focus: Visual effects and entertainment production company
+position:
+  title: Senior / Principal Generative AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic LLM systems, RAG
+      pipelines, prompt/context optimization, and agent
+      orchestration directly, so it shapes model behavior.
+      LLM/agent components are central, making it ai-first.
+  responsibilities:
+  - Architect, build, and deploy agentic AI systems using LangGraph, Google ADK, AutoGen,
+    Semantic Kernel, CrewAI, and LangChain
+  - Design and implement RAG pipelines leveraging vector databases (OpenSearch, Pinecone,
+    FAISS, Weaviate)
+  - Develop modular and reusable AI agent architectures for dynamic reasoning and
+    tool orchestration
+  - Integrate and fine-tune foundation models for domain-specific tasks
+  - Build multimodal content generation workflows across text, image, video, and audio
+  - Implement observability, performance tracking, and continuous evaluation of model
+    and agent behavior
+  - Collaborate with platform, data, and product teams on integration and deployment
+  - Mentor junior engineers on prompt design, agent architecture, and optimization
+    techniques
+  use_cases:
+  - Agentic AI systems for dynamic reasoning and tool orchestration
+  - Retrieval-augmented generation over domain-specific knowledge
+  - Text-to-image and image-to-image/video content generation
+  - Text-to-video synthesis
+  - Text-to-audio and speech generation
+  - Domain-specific fine-tuning of foundation models for production tasks
+  skills:
+    genai: [LangGraph, Google ADK, AutoGen, Semantic Kernel, CrewAI, LangChain, RAG,
+      AI Agents, Agentic Workflows, LLMs, Prompt Engineering, Fine-Tuning, LoRA, Embeddings,
+      OpenAI API, Anthropic API, Gemini, Mistral, Llama, Generative AI, Stable Diffusion,
+      Guardrails]
+    ml: [Model Evaluation, Stable Diffusion, TTS, Multimodal AI]
+    web: [Microservices, APIs]
+    databases: [Vector Databases, OpenSearch, Pinecone, FAISS, Weaviate]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Observability, Model Monitoring]
+    languages: [Python]
+    domains: [Computer Vision, NLP]
+    other: [Vector Search]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12538866'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:38.512165'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

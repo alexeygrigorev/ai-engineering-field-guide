@@ -1,0 +1,52 @@
+company:
+  name: Capgemini
+  stage: null
+  focus: IT consulting and services
+position:
+  title: Analytics Engineer, Service Ops Analytics & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a data/analytics engineer building data
+      pipelines, ETL/ELT, and a semantic data layer that feeds
+      analytics and data science teams. No prompt design,
+      retrieval, or model-shaping work is described; AI is only
+      mentioned as a downstream consumer and an organizational
+      name.
+  responsibilities:
+  - Design, build, and deploy scalable data pipelines and ETL/ELT processes across
+    diverse systems
+  - Build a semantic data layer and curated data products for BI, data science, and
+    advanced analytics
+  - Establish data engineering best practices including coding standards, data governance,
+    and performance optimization
+  - Implement CI/CD pipelines and automation for analytics engineering workflows
+  - Monitor and troubleshoot data pipelines to ensure high availability, reliability,
+    and performance
+  - Collaborate with data scientists, engineers, analysts, product managers, and business
+    stakeholders on requirements and technical specifications
+  - Participate in code reviews and contribute to continuous improvement in coding
+    practices
+  use_cases:
+  - Curated data products from structured and unstructured enterprise data sources
+  - Business intelligence, data science, and advanced analytics enablement
+  - Insurance service and customer analytics
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: [dbt, Airflow, Data Pipelines, ETL/ELT, Data Modeling, Data Governance]
+    cloud: []
+    ops: [Git, CI/CD]
+    languages: [SQL, Python]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13286930'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:48:57.836836'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

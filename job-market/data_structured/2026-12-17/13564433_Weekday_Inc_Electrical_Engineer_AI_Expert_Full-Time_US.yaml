@@ -1,0 +1,58 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing/recruiting firm placing domain experts at AI labs
+position:
+  title: Electrical Engineer, AI Expert (Full-Time, US)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role evaluates AI-generated electrical engineering
+      solutions and builds evaluation guidelines, grading rubrics,
+      and reference solutions that feed model training, which is
+      judging and shaping model output quality (Step 1 yes, LLM
+      target). Although the job title is Electrical Engineer, the
+      deliverable is model behavior quality, so it is ai-first.
+  responsibilities:
+  - Collaborate with AI research and engineering teams to identify technical knowledge
+    gaps and improve model performance across electrical engineering disciplines
+  - Develop challenging, domain-specific engineering tasks and create accurate reference
+    solutions covering circuit analysis, power systems, power electronics, embedded
+    systems, and control engineering
+  - Evaluate AI-generated responses, identifying incorrect assumptions, calculation
+    errors, unit/sign inconsistencies, violated constraints, and unsafe recommendations
+  - Provide detailed written technical feedback to improve accuracy and practical
+    applicability of AI-generated engineering solutions
+  - Develop evaluation guidelines, technical specifications, and grading rubrics to
+    assess engineering reasoning
+  - Assess whether proposed solutions align with real-world design requirements, technical
+    standards, and implementation constraints
+  - Collaborate with other subject-matter experts to maintain consistency and quality
+    across AI training datasets
+  use_cases:
+  - Improving accuracy and reliability of generative AI models on electrical engineering
+    problems
+  - Creating high-quality training data and evaluation tasks for circuit design, power
+    systems, power electronics, and embedded hardware domains
+  - Evaluating and critiquing AI-generated engineering recommendations for technical
+    soundness and safety
+  skills:
+    genai: [LLMs]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [SPICE, LTspice, Cadence, Altium, KiCad, MATLAB, Simulink, ETAP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13564433'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:50:36.717154'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

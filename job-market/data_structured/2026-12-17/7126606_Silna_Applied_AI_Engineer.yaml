@@ -1,0 +1,50 @@
+company:
+  name: Silna
+  stage: null
+  focus: |-
+    Automating prior authorization between healthcare providers
+    and insurers
+position:
+  title: Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agent infrastructure and agents (web agents,
+      voice agents) that act, self-improve, and test rollouts
+      against simulations — designing agent flows and behaviour
+      directly, which is shaping LLM/agent components. Hence ai-
+      first.
+  responsibilities:
+  - Build infrastructure and harnesses enabling thousands of agents to take action,
+    self-improve, and test rollouts against past cases and simulations
+  - Build agents that reliably operate web portals without usable APIs and recover
+    from changing workflows
+  - Build voice agents that make phone calls over real-time audio infrastructure and
+    interact with insurance representatives
+  - Develop an external-facing API for interoperability between insurance systems
+  - Translate customer and business needs into delivered software, working directly
+    with the CTO and COO
+  use_cases:
+  - Automating prior authorization and treatment approval workflows with insurers
+  - Agents navigating insurance web portals and forms without APIs
+  - Voice agents calling insurance representatives and staying on hold
+  - Interoperability API between healthcare and insurance systems
+  skills:
+    genai: []
+    ml: []
+    web: [Flask, Next.js]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [ECS, AWS S3]
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Jira]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '7126606'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:54:31.702059'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

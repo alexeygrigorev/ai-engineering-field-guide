@@ -1,0 +1,52 @@
+company:
+  name: FloQast
+  stage: null
+  focus: AI-powered accounting automation and workflow platform
+position:
+  title: Software Engineer, Core AI/ML
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds production LLM systems: agentic
+      workflows, context engineering, RAG, vector search, model
+      routing, and MCP integrations. This is directly shaping
+      model behavior and output quality, with a clear LLM
+      component, so it is ai-first.
+  responsibilities:
+  - Architect and lead development of production AI products including chatbots, document
+    processing, and agentic workflows
+  - Design and implement a centralized AI platform with model routing, provider management,
+    vector search, and MCP integrations
+  - Build scalable AI products integrating accounting systems, document repositories,
+    and external APIs with monitoring and observability
+  - Master context engineering and system design for AI applications including retrieval,
+    context assembly, and multi-turn conversation management
+  - Collaborate with Product, Engineering, and Security teams on robust, compliant
+    AI products in the regulated accounting space
+  - Provide technical leadership and mentorship, establishing AI development, deployment,
+    and governance best practices
+  use_cases:
+  - Intelligent chatbots for accounting users
+  - Document processing for accounting workflows
+  - AI accountant teammate automating recurring accounting tasks
+  - Centralized AI platform with model routing and vector search
+  skills:
+    genai: [LLMs, RAG, MCP, Context Engineering, Agentic Workflows, Conversational
+        AI, Embeddings, Semantic Search, Prompt Engineering]
+    ml: [RLHF]
+    web: [APIs]
+    databases: [Vector Search]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [Monitoring, Observability]
+    languages: [Python]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12343778'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:32:12.765732'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

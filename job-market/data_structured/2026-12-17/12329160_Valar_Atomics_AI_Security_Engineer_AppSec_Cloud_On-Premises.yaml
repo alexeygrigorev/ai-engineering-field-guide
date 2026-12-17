@@ -1,0 +1,61 @@
+company:
+  name: Valar Atomics
+  stage: null
+  focus: Advanced nuclear energy and fuel fabrication
+position:
+  title: AI Security Engineer (AppSec, Cloud & On-Premises)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role goes beyond governance: it builds adversarial test
+      suites and evaluation gates for agents and models, threat-
+      models LLM applications, and designs agent permission
+      models, tool access, and guardrails. Building evals/red-
+      teaming for LLM targets is shaping model behavior, so ai-
+      first.
+  responsibilities:
+  - Implement the NIST Secure Software Development Framework including secure coding
+    standards, review gates, and developer training
+  - Deploy and operate SAST, SCA, DAST, and ASPM tooling across repositories in CI/CD
+    pipelines
+  - Threat-model and secure generative AI systems against the OWASP Top 10 for LLM
+    Applications, including prompt injection and excessive agency
+  - Define permission models for AI agents with scoped tool access, approval workflows,
+    and kill switches; vet connectors and MCP servers
+  - Build adversarial red-team test suites and evaluation gates for agents and models;
+    verify model and dataset provenance
+  - Secure cloud workloads, containers, and AI services in AWS and Azure; scan Terraform,
+    Bicep, and Kubernetes definitions
+  - Enforce secrets management, SBOM generation, dependency pinning, and artifact
+    signing for the software supply chain
+  - Define logging for agent, tool, and model calls and build detections for misuse;
+    apply NIST AI RMF, SP 800-171, and CMMC controls
+  use_cases:
+  - Application and AI security for internal platforms, AI agents, and generative
+    AI models
+  - Red-teaming and evaluation gates for LLM-based agents and models
+  - Governance of agent permissions, connectors, plug-ins, and MCP servers
+  - Data boundary enforcement for CUI and export-controlled data across tenants
+  - Software supply chain security and vulnerability management
+  - Compliance with NIST AI RMF, CMMC Level 2, and DOE cybersecurity directives
+  skills:
+    genai: [MCP, RAG, Generative AI, AI Agents]
+    ml: []
+    web: [OAuth]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, Azure]
+    ops: [CI/CD, Terraform, Kubernetes, Docker]
+    languages: [Python, TypeScript, Go, Java]
+    domains: []
+    other: [SAST, DAST, SBOM, Checkmarx One, Prompt Injection, AI Red Teaming, Garak,
+      PyRIT, Promptfoo, MITRE ATLAS, NIST AI RMF, NIST SSDF, CMMC, Microsoft Entra,
+      GCC High, SIEM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12329160'
+  location: Torrance, USA
+  extracted_at: '2026-12-17T17:33:17.173885'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

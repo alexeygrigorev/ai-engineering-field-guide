@@ -1,0 +1,57 @@
+company:
+  name: Pfizer
+  stage: null
+  focus: Pharmaceutical company commercial AI acceleration
+position:
+  title: Manager AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and optimizes LLM-driven agents,
+      multi-agent systems, prompt pipelines, RAG pipelines, and
+      guardrails — directly shaping model behavior and output
+      quality of LLM-based systems, so it is ai-first. Management
+      is technical leadership ("managing technical teams" is
+      listed but responsibilities are hands-on engineering; the
+      title says Manager but duties are primarily IC-level
+      building).
+  responsibilities:
+  - Design, build and optimize LLM-driven agents, multi-agent systems and autonomous
+    AI workflows
+  - Develop domain-specific toolkits, prompt pipelines and agent orchestration logic
+  - Implement safety, guardrails, fallback patterns and hallucination control strategies
+  - Architect and implement RAG pipelines with embeddings, vector search and metadata
+    filtering
+  - Fine-tune and adapt LLMs using domain-specific knowledge while ensuring compliance
+  - Build model pipelines for training, evaluation, deployment and monitoring with
+    LLMOps practices
+  - Develop APIs, microservices and agent endpoints for enterprise integration
+  - Partner with Business Translators, UI/UX and Change Management teams to deliver
+    AI solutions
+  use_cases:
+  - Enterprise workflow automation through AI agents
+  - Decision-making enhancement across Commercial functions
+  - Intelligent user interactions and enterprise integration
+  - Domain-specific knowledge retrieval and content generation for pharmaceutical
+    commercial workflows
+  skills:
+    genai: [AI Agents, Agentic Workflows, Multi-Agent Systems, Prompt Engineering,
+      Guardrails, RAG, Embeddings, Vector Databases, Vector Search, Knowledge Graphs,
+      LLMs, Fine-Tuning, LangChain, Pinecone]
+    ml: [Machine Learning, Model Training, Model Evaluation]
+    web: [APIs, Microservices]
+    databases: []
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [MLOps, LLMOps, DevOps]
+    languages: []
+    domains: []
+    other: [Agile, Responsible AI, HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12476785'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:38:02.180876'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

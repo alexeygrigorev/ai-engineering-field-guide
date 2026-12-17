@@ -1,0 +1,83 @@
+company:
+  name: Tether.io
+  stage: null
+  focus: |-
+    Stablecoin issuer building blockchain, local AI, and energy
+    products
+position:
+  title: AI Inference Engineer QVAC (100% remote Worldwide)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role engineers the inference internals themselves
+      (porting and enhancing llama.cpp/ggml, optimizing runtime
+      for GPU architectures), which is optimizing a model's own
+      internals — that is shaping. The targets are LLMs and
+      diffusion models, so the classification is ai-first.
+  responsibilities:
+  - Build the C++ inference backbone for QVAC's local AI stack, ensuring fast, reliable,
+    predictable model execution on user hardware
+  - Port and enhance inference engines like llama.cpp and ggml for efficient edge
+    deployment
+  - 'Own runtime engineering quality: startup behavior, memory pressure, throughput/latency
+    balance, and long-session stability'
+  - Define and evolve core abstractions that inference features depend on
+  - Collaborate with researchers to code, train, and transition models from research
+    to production
+  - Integrate AI features into existing products
+  use_cases:
+  - Private, on-device (local) AI running on edge hardware without cloud infrastructure
+  - Peer-to-peer AI experiences where users own and run models locally
+  - Fast, stable LLM inference on consumer GPU architectures
+  - Local deployment of LLMs, transformers, and diffusion models
+  skills:
+    genai: [LLMs]
+    ml: [Model Deployment, ggml, CUDA, Vulkan, OpenCL, Deep Learning, Transformers,
+      Diffusion Models, Fine-Tuning, Model Training, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [llama.cpp]
+    languages: [C++, JavaScript]
+    domains: []
+    other: [Metal, Distributed Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12140217'
+  location: Dubai, ARE
+  locations:
+  - Dubai, ARE
+  - Oslo, NOR
+  - Lisbon, PRT
+  - Tbilisi, GEO
+  - Zagreb, HRV
+  - Milan, ITA
+  - Athens, GRC
+  - Islamabad, PAK
+  - Helsinki, FIN
+  - Dublin, IRL
+  - Hà Nội, VNM
+  - Brussels, BEL
+  - Montevideo, URY
+  - Lugano, CHE
+  - Bucharest, ROU
+  - Sofia, BGR
+  - Amsterdam, NLD
+  - Barcelona, ESP
+  - Tallinn, EST
+  - London, GBR
+  - Bogotá, COL
+  - SWE
+  - Copenhagen, DNK
+  - Warsaw, POL
+  - Bengaluru, IND
+  - Beograd, SRB
+  - Banbridge, GBR
+  - Craigavon, GBR
+  - ARG
+  remote: true
+  extracted_at: '2026-12-17T17:27:36.651059'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

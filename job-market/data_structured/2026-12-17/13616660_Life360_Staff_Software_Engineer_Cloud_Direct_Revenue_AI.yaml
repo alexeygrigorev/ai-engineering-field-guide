@@ -1,0 +1,55 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location sharing and safety app
+position:
+  title: Staff Software Engineer, Cloud, Direct Revenue (AI Native)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a backend/cloud staff engineer role: building
+      Java/PHP microservices, event streaming, and infrastructure.
+      AI appears only as coding assistants (Claude Code) used to
+      ship engineering work faster, which is ai-support, not
+      shaping model behavior. The ML platform mention is
+      infrastructure for someone else's model processing.
+  responsibilities:
+  - Provide technical leadership, mentorship, and guidance to engineers across multiple
+    teams
+  - Create Spring Java microservices to break down the PHP monolith and support new
+    product features
+  - Create API gateways to enable external integrations with Ads and Offers providers
+  - Scale the system horizontally to handle 10+ billion events per day, including
+    next-generation event streaming architecture
+  - Build a platform for machine learning model processing powering predictive features
+  - Monitor service health, suggest improvements, and deploy them
+  - Use AI coding tools as a first-class collaborator, including building next-generation
+    test automation to validate APIs
+  - Build technical specs and approve technical designs; participate in on-call rotation
+  use_cases:
+  - Premium monetization and payment services for a family safety app
+  - Ads and Offers service integrations for direct revenue
+  - Event streaming at billions of events per day with cold storage
+  - Platform for machine learning model processing powering predictive features
+  - API gateways for external integrations
+  skills:
+    genai: [Claude Code]
+    ml: [Machine Learning]
+    web: [Microservices, API Gateway, Spring Boot]
+    databases: [DynamoDB, MySQL, Kinesis]
+    data: [Kafka]
+    cloud: [AWS, EKS]
+    ops: [Terraform, CloudFormation, Ansible, Chef, Kubernetes, CI/CD, Infrastructure
+        as Code, Model Deployment]
+    languages: [Java, PHP, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13616660'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:53:57.938117'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,55 @@
+company:
+  name: Marlabs LLC
+  stage: null
+  focus: AI and digital solutions consulting for enterprise clients
+position:
+  title: AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and shapes LLM behavior directly: building
+      and optimizing RAG (chunking, embeddings, reranking), prompt
+      orchestration, LLM-powered workflows, guardrails, and AI
+      evaluation frameworks. LLM components are central, so it is
+      ai-first.
+  responsibilities:
+  - Design, develop, and deploy AI/ML and LLM-powered workflows for classification,
+    information extraction, matching, recommendations, and decision support
+  - Build and optimize RAG and enterprise knowledge-retrieval solutions including
+    chunking, embeddings, vector search, reranking, and cited response generation
+  - Develop intelligent automation for RFQ processing, quote generation, negotiation
+    preparation, and AI-powered customer simulations
+  - Integrate AI models and services with enterprise applications via REST APIs, CRM
+    platforms, and workflow applications
+  - Develop AI evaluation and monitoring frameworks measuring retrieval quality, groundedness,
+    accuracy, latency, and performance
+  - Implement AI guardrails, human approval workflows, and validation controls for
+    governed enterprise AI
+  - Partner with business, data, product, and engineering teams to continuously improve
+    AI capabilities
+  use_cases:
+  - Classification and information extraction from enterprise documents
+  - Enterprise knowledge retrieval and cited answer generation
+  - Product and spare-part matching, recommendations, and CPQ/quotation workflows
+  - RFQ processing, quote generation, and negotiation preparation automation
+  - AI-powered customer simulation and roleplay experiences
+  - Decision support with explainable, governed AI outputs
+  skills:
+    genai: [LLMs, RAG, Embeddings, Guardrails, Prompt Engineering]
+    ml: [Model Evaluation]
+    web: [REST APIs]
+    databases: [Vector Search, Pinecone, Weaviate, Qdrant, FAISS, pgvector]
+    data: []
+    cloud: [Azure AI Search]
+    ops: [Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Human-in-the-Loop, Information Extraction, Recommender Systems, CRM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12426771'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:36:38.738532'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

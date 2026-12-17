@@ -1,0 +1,57 @@
+company:
+  name: Capital One
+  stage: null
+  focus: |-
+    Banking and financial services with AI-powered customer
+    experiences
+position:
+  title: Distinguished Engineer - AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs guardrails, evals, context generation, and
+      agentic workflows for LLM systems — all core model-behavior
+      shaping. LLM/agent components dominate, so it is ai-first.
+  responsibilities:
+  - Partner with cross-functional teams to deliver AI-powered products for associates
+    and customers
+  - Design, develop, deploy, and support AI software components including foundation
+    model training, LLM inference, similarity search, guardrails, and evals engines
+  - Leverage open source and SaaS AI technologies (AWS Ultraclusters, Hugging Face,
+    VectorDBs, Nemo Guardrails, PyTorch)
+  - Invent state-of-the-art LLM optimization techniques for scalability, cost, latency,
+    and throughput
+  - Devise novel context generation techniques optimizing cost/quality trade-offs
+  - Implement automated monitoring, anomaly detection, and RCA for multi-turn and
+    headless agentic applications
+  - Collaborate with lines of business to design high-value agentic applications
+  - Coach and mentor Staff, Principal, and Senior engineers; author technical designs
+    and represent Capital One at AI conferences
+  use_cases:
+  - Real-time personalized banking customer experiences
+  - Fraud and unusual charge notifications for customers
+  - Agentic applications for lines of business and customers
+  - Developer productivity optimization across the software development life-cycle
+  - Accelerating the model development life-cycle for ML models
+  - Explainable, safe AI capabilities including guardrails and observability
+  skills:
+    genai: [LangChain, CrewAI, AutoGen, Agentic Workflows, Guardrails, Nemo Guardrails,
+      LLMs, LLM Inference]
+    ml: [PyTorch, Hugging Face, Foundation Model Training, Similarity Search, Machine
+        Learning, Model Training]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure, AWS Ultraclusters]
+    ops: [Observability, Monitoring, LLM Evaluation]
+    languages: [Python, Go, Scala, Java, C++, C#]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12929161'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:45:29.464844'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

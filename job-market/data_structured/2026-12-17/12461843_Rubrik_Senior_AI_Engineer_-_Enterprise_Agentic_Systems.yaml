@@ -1,0 +1,53 @@
+company:
+  name: Rubrik
+  stage: null
+  focus: Security and AI operations platform
+position:
+  title: Senior AI Engineer - Enterprise Agentic Systems
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and productionizes agentic workflows, tool-
+      calling interfaces, agent evaluation frameworks, and RAG/LLM
+      features themselves, directly shaping LLM/agent behavior.
+      Hence ai-first.
+  responsibilities:
+  - Build and productionize agentic workflows, LLM-powered automation, and AI-assisted
+    tooling
+  - Design end-to-end agent evaluation frameworks measuring correctness, latency,
+    cost, safety, and task completion, including synthetic test environments for Google
+    ADK and Vertex AI/Gemini agents
+  - Curate golden datasets and test harnesses and contribute to an eval-as-a-service
+    platform
+  - Automate regression and drift detection with CI/CD-integrated eval pipelines
+  - Architect distributed systems with scalability, fault tolerance, and data consistency
+  - Build full-stack applications and APIs (REST, GraphQL, gRPC, webhooks) with React/Next.js
+    frontends
+  - Apply reliability engineering practices including observability and incident response
+  use_cases:
+  - Internal enterprise business applications with embedded AI agent capabilities
+  - LLM-powered automation and AI-assisted tooling for internal platforms
+  - Agent evaluation and regression/drift detection for production agents
+  - Eval-as-a-service platform for IT teams against benchmarks
+  skills:
+    genai: [Agentic Workflows, AI Agents, RAG, LLMs, Function Calling, Google ADK,
+      LangGraph, Claude Agent SDK, LLM Evaluation, Guardrails, Prompt Engineering,
+      Multi-Agent Systems]
+    ml: [Deep Learning, NLP, Hugging Face]
+    web: [REST APIs, GraphQL, gRPC, Webhooks, React, Next.js, FastAPI, Flask, JavaScript]
+    databases: [PostgreSQL, MySQL, MongoDB, SQL Server, NoSQL]
+    data: [Pandas, Data Analysis]
+    cloud: [Vertex AI, Gemini, AWS, Azure, GCP]
+    ops: [LangSmith, CI/CD, Docker, Git, Observability, Infrastructure as Code, Distributed
+        Systems]
+    languages: [Python, SQL]
+    domains: []
+    other: [Kong, API Gateway, OpenAPI, Tailwind, MUI, Redux, Zustand]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12461843'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:37:30.501270'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

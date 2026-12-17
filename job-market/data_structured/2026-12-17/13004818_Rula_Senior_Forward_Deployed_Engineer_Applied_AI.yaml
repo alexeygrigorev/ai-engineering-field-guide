@@ -1,0 +1,52 @@
+company:
+  name: Rula
+  stage: null
+  focus: Mental healthcare telehealth services
+position:
+  title: Senior Forward Deployed Engineer, Applied AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      This is a Forward Deployed Engineer who builds and adapts AI
+      tools for internal business and clinical teams, proves AI
+      output quality with test sets and evals, and connects AI to
+      business systems. Per the FDE edge case, shaping and
+      evaluating AI output for deployed solutions is ai-first.
+  responsibilities:
+  - Embed with business and clinical teams to learn how their work is actually done
+    and identify manual tasks to automate
+  - Ship full-stack AI tools that internal teams use weekly, often reducing multi-hour
+    tasks to minutes
+  - Stay with teams until they can run each tool independently, then turn learnings
+    into reusable building blocks
+  - Validate AI output quality with test sets or evals
+  - Design for privacy from the start, using synthetic or masked test data and keeping
+    clinical content out of operational tools
+  - Connect AI systems to business systems with messy data or unreliable APIs (CRM,
+    billing, scheduling)
+  - 'Use coding agents daily: write specs, test outputs, and review diffs'
+  use_cases:
+  - Automating manual work for business and clinical teams in mental healthcare
+  - Turning multi-hour manual tasks into sub-thirty-minute automated workflows
+  - Connecting AI to business systems such as CRM, billing, and scheduling
+  - Privacy-preserving AI tooling for a healthcare environment
+  skills:
+    genai: [LLM Evaluation]
+    ml: []
+    web: [Full-Stack Development]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Coding Agents, Evals]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13004818'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:44:44.767192'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

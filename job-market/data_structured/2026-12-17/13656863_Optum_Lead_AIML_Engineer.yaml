@@ -1,0 +1,58 @@
+company:
+  name: Optum
+  stage: null
+  focus: |-
+    Healthcare services, pharmacy benefits, and care delivery
+    technology
+position:
+  title: Lead AI/ML Engineer
+  ai_type:
+    type: unknown
+    reasoning: |-
+      The description is largely boilerplate describing AI/ML
+      Engineers generally: deploying ML models, NLP/CV/DL/ASR,
+      large-scale computing, and statistics. There is no mention
+      of LLMs, prompts, retrieval, or agents, but it does say they
+      apply deep learning and adapt machine learning to
+      interactive products, which suggests shaping ML models.
+      However the responsibilities are generic and vague enough
+      that the ML/LLM split is unclear. Given classical ML/DL
+      domains (CV, ASR, NLU, deep learning) with no LLM component
+      named, ml-first applies.
+  responsibilities:
+  - Develop and deploy ML models and algorithms in production
+  - Present complex analytics results to leadership and internal stakeholders
+  - Apply AI/ML techniques including NLP, NLU, semantic understanding, intent classification,
+    computer vision, deep learning, and ASR
+  - Apply deep learning technologies for visualization, learning, and responding to
+    complex situations
+  - Adapt machine learning to AI, robotics, and interactive user-facing products
+  - Work with large-scale computing frameworks and data analysis systems
+  - Build tools and perform statistical analysis using general-purpose and statistical
+    languages
+  use_cases:
+  - Healthcare outcome improvement through applied AI
+  - Natural language understanding and intent classification
+  - Computer vision for complex situation understanding
+  - Speech recognition
+  - Interactive user experiences via AI and robotics
+  skills:
+    genai: []
+    ml: [Natural Language Processing, Deep Learning, Automatic Speech Recognition,
+      Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: [Computer Vision, NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13656863'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:52:38.263141'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Financial services and banking technology
+position:
+  title: Software Engineer 4 (AI Operations - Manager, IC)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a full-stack software engineering role on an AI
+      platform team. The responsibilities involve building cloud-
+      based microservices, containers, and infrastructure; there
+      is no prompt design, RAG, agent orchestration, model
+      training, or eval work. AI appears only as coding assistants
+      and the team's broader mission, so the role is ai-support.
+  responsibilities:
+  - Lead a portfolio of diverse technology projects and a team of developers building
+    distributed microservices and full-stack systems to meet regulatory needs
+  - Provide technical leadership and direction across Agile teams, setting standards
+    for design, development, and operational excellence
+  - Collaborate with digital product managers to deliver robust cloud-based solutions
+    for customer financial empowerment
+  - Partner with architects to define service boundaries, integration patterns, and
+    reusable frameworks
+  - Refactor and reduce technical debt to enhance system performance
+  - Influence long-term technology strategy through evaluation of emerging tools and
+    practices in a you build it, you own it environment
+  - Mentor engineers and participate in internal and external technology communities
+  use_cases:
+  - Platforms enabling rapid and responsible development and deployment of AI/ML solutions
+    at scale
+  - Generative AI assistance for Capital One customers
+  - Regulatory compliance solutions for the company
+  - Digital experiences for consumer financial empowerment
+  skills:
+    genai: []
+    ml: []
+    web: [Microservices]
+    databases: [NoSQL, Relational Databases]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Kubernetes, CI/CD, Infrastructure as Code, Git, GitHub, Observability,
+      Distributed Systems]
+    languages: [Python, Go]
+    domains: []
+    other: [Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11968153'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - New York, USA
+  - Cambridge, USA
+  extracted_at: '2026-12-17T17:26:25.890212'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

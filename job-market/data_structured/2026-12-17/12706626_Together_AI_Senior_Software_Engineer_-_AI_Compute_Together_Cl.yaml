@@ -1,0 +1,55 @@
+company:
+  name: Together AI
+  stage: null
+  focus: AI cloud platform for LLM inference and GPU infrastructure
+position:
+  title: Senior Software Engineer - AI Compute, Together Cloud
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates GPU cloud infrastructure -
+      hypervisors, Kubernetes operators, SDN, schedulers,
+      monitoring - to serve inference and fine-tuning products
+      others build. It does not shape model behaviour via prompts,
+      retrieval, training, or evals; the deliverable is capacity
+      and reliability, which is ai-support.
+  responsibilities:
+  - Build GPU and network virtualization stack including hypervisor, kernel, and SDN
+    work
+  - Build and maintain in-DC IaaS layer with services, Kubernetes operators, VMs,
+    VPCs, and InfiniBand partitions
+  - Scale distributed GPU scheduling and global management plane for on-demand and
+    reserved clusters
+  - Harden monitoring and automated remediation layer for fault tolerance of pretraining
+    and inference
+  - Own components end-to-end from design docs through incremental milestones to GA
+    launch
+  - Raise the engineering bar through code review, design feedback, and mentoring
+  - Build tooling and testing frameworks other teams rely on, plus open-source contributions
+  use_cases:
+  - GPU cloud IaaS providing self-serve on-demand and reserved Kubernetes/Slurm clusters
+  - Virtualized infrastructure powering LLM inference, RL, and fine-tuning SaaS products
+  - Automated bootstrapping and management of GPU data centers at scale
+  - Fault-tolerant distributed pretraining and large-scale inference infrastructure
+  - GPU and DC networking virtualization with strong isolation and portability
+  skills:
+    genai: []
+    ml: [CUDA]
+    web: [Microservices]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Terraform, Ansible, Prometheus, Grafana, CI/CD, GitHub Actions, ArgoCD,
+      Kubernetes, Docker]
+    languages: [Go]
+    domains: []
+    other: [QEMU/KVM, VFIO, virtio, SR-IOV, OVS/OVN, VXLAN, VPC, InfiniBand, NCCL]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12706626'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:40:02.703656'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

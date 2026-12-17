@@ -1,0 +1,52 @@
+company:
+  name: Optum
+  stage: null
+  focus: Healthcare technology and care delivery
+position:
+  title: AI or ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-powered applications, RAG,
+      prompt engineering, agent orchestration, and LLM evaluation
+      frameworks and guardrails — direct shaping of LLM behaviour.
+      Classical ML model development is also present, but mixed
+      LLM + classical roles are ai-first.
+  responsibilities:
+  - Design, develop, and train machine learning and deep learning models to address
+    business challenges
+  - Build and maintain data pipelines for gathering, cleaning, and transforming data
+    for model training
+  - Train, test, and validate models to ensure accuracy and reliability
+  - Deploy models to production and apply MLOps practices for monitoring, retraining,
+    and updating
+  - Build generative AI and LLM workflows including RAG, prompt engineering, function
+    calling, and multi-step orchestration
+  - Establish LLM evaluation frameworks, guardrails, and structured output validation
+  - Collaborate with data scientists, software engineers, and product managers to
+    integrate AI/ML models
+  use_cases:
+  - Predictive models for healthcare business challenges
+  - Production generative AI features for products and services
+  - Transforming complex healthcare data into actionable insights
+  - Reliable, safe, cost-efficient LLM applications in production
+  skills:
+    genai: [Anthropic API, OpenAI API, Azure OpenAI, LangGraph, LangChain, RAG, Prompt
+        Engineering, Embeddings, Agentic Workflows, Function Calling, Fine-Tuning]
+    ml: [TensorFlow, PyTorch, Keras, scikit-learn]
+    web: []
+    databases: [Pinecone, FAISS, Chroma]
+    data: [Databricks, Pandas, NumPy]
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Kubernetes, MLOps]
+    languages: [SQL, Python, R, Java]
+    domains: []
+    other: [Pydantic]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11920002'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:27:42.630024'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

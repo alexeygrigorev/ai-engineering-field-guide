@@ -1,0 +1,59 @@
+company:
+  name: Salesforce
+  stage: null
+  focus: AI-powered supply chain platform, Salesforce Agentforce
+position:
+  title: Senior Software Engineer, Site Reliability (AI)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is SRE/production reliability: scaling,
+      observability, incident prevention, and infrastructure
+      automation. It supports AI/ML infrastructure (GPU resources,
+      data pipelines) without shaping model behavior, and uses AI
+      coding tools (Claude Code, Codex) as productivity aids,
+      which is ai-support.
+  responsibilities:
+  - Own the reliability roadmap for major product areas, moving from startup-speed
+    to global-scale enterprise architectures
+  - Partner with PMTS-level engineers on system design, capacity planning, and bottleneck
+    identification
+  - Maintain and evolve automated infrastructure-as-code environments
+  - Support scaling of AI/ML infrastructure, ensuring GPU resources and data pipelines
+    for real-time supply chain insights
+  - Build observability tooling, telemetry, and incident-prevention systems
+  - Optimize SQL, API latency, and cross-service communication for a data-intensive
+    platform
+  - Use AI tools (Claude Code, Codex) to automate routine operational tasks
+  use_cases:
+  - Reliable operation and scaling of an AI-powered supply chain platform
+  - Real-time supply chain insights backed by AI/ML infrastructure
+  - Enterprise-grade reliability and observability for agentic product capabilities
+  - Infrastructure automation supporting global-scale operations
+  skills:
+    genai: [Claude Code, Codex, AI Agents]
+    ml: []
+    web: [Microservices]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Kubernetes, Terraform, Infrastructure as Code, Monitoring, Observability,
+      Distributed Systems, Temporal, Istio]
+    languages: [Go, TypeScript, Python, SQL]
+    domains: []
+    other: [SRE]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11975181'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - New York, USA
+  - Seattle, USA
+  - Boston, USA
+  - Burlington, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:26:25.943256'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

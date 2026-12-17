@@ -1,0 +1,64 @@
+company:
+  name: HP
+  stage: null
+  focus: Personal computing and advanced edge compute solutions
+position:
+  title: Presales Solution Engineer - Edge AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role designs and deploys Edge AI solutions (inference,
+      computer vision, accelerators) and runs POCs, but it does
+      not shape model behaviour - no prompt engineering, RAG,
+      agent design, training, or output-quality evaluation. The
+      deliverable is customer solution architecture and
+      deployment, which makes this a presales/deployment
+      engineering role around models others build, i.e. ai-
+      support.
+  responsibilities:
+  - Partner with customers, account teams, and architects to discover business challenges
+    and translate requirements into Edge AI and Advanced Compute architectures
+  - Design end-to-end Edge AI solutions spanning edge platforms, CPUs/GPUs/NPUs, AI
+    inference, computer vision, data ingestion, containers, networking, and hybrid
+    cloud
+  - Own technical execution of customer POCs, pilots, and solution validations, including
+    configuration, integration, testing, troubleshooting, and optimization
+  - Drive POC-to-production transitions by developing productionization plans covering
+    security, integration, monitoring, deployment, and scaling
+  - Serve as Edge AI subject matter expert and build reusable reference architectures,
+    demos, POC frameworks, and deployment methodologies
+  - Support sales and business development through workshops, executive briefings,
+    demonstrations, RFP responses, and technical proposals
+  - Capture engagement lessons learned and feed insights back into HP product, engineering,
+    and services teams
+  use_cases:
+  - AI inference at the edge for retail, manufacturing, industrial, healthcare, and
+    public sector customers
+  - Computer vision and video analytics workloads on edge devices
+  - Intelligent edge workloads on CPUs, GPUs, NPUs, and AI accelerators
+  - Edge-to-hybrid-cloud data ingestion and processing
+  - Edge device management, security, and observability at production scale
+  skills:
+    genai: [Generative AI]
+    ml: [Computer Vision, Model Deployment]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [Hybrid Cloud]
+    ops: [Kubernetes, Docker, Linux, Monitoring, NVIDIA]
+    languages: []
+    domains: []
+    other: [ISV Ecosystem Partnerships, Enterprise Architecture]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12064746'
+  location: USA
+  locations:
+  - USA
+  - New York, USA
+  - Washington, USA
+  remote: true
+  extracted_at: '2026-12-17T17:26:32.190446'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

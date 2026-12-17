@@ -1,0 +1,63 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Senior Lead Python AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects and builds GenAI systems — RAG, agents,
+      prompt engineering frameworks, LoRA fine-tuning, guardrails,
+      and model evaluation — directly shaping LLM behavior and
+      output quality. It also includes classical ML (fraud risk
+      models), but LLM involvement makes it ai-first.
+  responsibilities:
+  - Architect, build, and deploy production Generative AI systems including RAG, autonomous
+    agents, semantic search, and multi-modal AI workflows
+  - Integrate and optimize LLMs (Gemini, Claude, Llama, Mistral) for latency, cost,
+    and accuracy
+  - Build prompt engineering frameworks, fine-tuning pipelines (LoRA/QLoRA), evaluation
+    benchmarks, and guardrails to minimize hallucinations and bias
+  - Lead architecture of predictive ML algorithms (anomaly detection, graph neural
+    networks, classifiers) for real-time risk assessment
+  - Design scalable microservices and APIs in Python handling high-throughput transactional
+    traffic
+  - Implement MLOps/LLMOps practices including CI/CD, automated retraining, and drift
+    monitoring
+  - Build GenAI solutions for fraud triage and investigative summarization using unstructured
+    data
+  - Mentor engineers and drive technical roadmap and PoCs across the engineering hub
+  use_cases:
+  - Fraud mitigation and risk scoring for US retail banking products
+  - Identity theft, account takeover, synthetic identity, and CNP fraud detection
+  - Real-time transaction anomaly detection and risk assessment
+  - Automated fraud triage and investigator workflow summarization using GenAI
+  - Model risk management and regulatory compliance (FCRA, GLBA, SR 11-7)
+  skills:
+    genai: [RAG, AI Agents, Semantic Search, LLMs, Gemini, Anthropic API, Llama, Mistral,
+      Prompt Engineering, LoRA, Guardrails, LangChain, LlamaIndex, CrewAI, AutoGen,
+      DSPy, Embeddings, Function Calling, OpenAI API]
+    ml: [Anomaly Detection, PyTorch, TensorFlow, scikit-learn, XGBoost, LightGBM,
+      Hugging Face Transformers, Fine-Tuning]
+    web: [FastAPI, Flask, Microservices, gRPC, REST APIs]
+    databases: [Vector Databases, Pinecone, Milvus, Qdrant, Chroma, pgvector, Weaviate,
+      FAISS, Elasticsearch]
+    data: [Kafka, RabbitMQ, PySpark, Ray, Pandas, Spark, Polars, DuckDB]
+    cloud: [AWS, GCP, Azure]
+    ops: [MLOps, LLMOps, CI/CD, MLflow, Kubeflow, Weights & Biases, Docker, Kubernetes,
+      GitHub Actions, Terraform, Prometheus, Grafana]
+    languages: [Python, SQL, Bash, asyncio]
+    domains: []
+    other: [Explainable AI, Model Risk Management, PII Masking]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13687286'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Chennai, IND
+  extracted_at: '2026-12-17T17:53:50.956752'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

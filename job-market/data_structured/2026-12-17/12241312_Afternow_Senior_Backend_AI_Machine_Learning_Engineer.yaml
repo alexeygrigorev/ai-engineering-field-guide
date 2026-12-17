@@ -1,0 +1,85 @@
+company:
+  name: Afternow
+  stage: null
+  focus: Digital product design and technology agency
+position:
+  title: Senior Backend (AI / Machine Learning) Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds evaluation criteria, test datasets,
+      monitoring, and safeguards/fallback behaviour for AI-powered
+      features, which is eval and guardrail work that shapes model
+      behaviour. The stack spans LLM/RAG/agentic AI alongside
+      classical ML, so a role shaping both is ai-first.
+  responsibilities:
+  - Design, implement, and deploy machine learning features in production environments
+  - Build reliable data pipelines for processing, transforming, and preparing data
+    for ML models, analytics, and intelligent product features
+  - Create internal (gRPC) and external (REST) APIs for consuming AI/ML services
+  - Support experimentation, validation, monitoring, and continuous improvement of
+    ML models and AI-driven features
+  - Integrate, serve, and maintain ML models within scalable backend systems and microservices
+    architectures
+  - Define evaluation criteria, test datasets, monitoring, tracing, and quality metrics
+    for AI-powered features, and implement safeguards and fallback behaviour
+  - Work with DevOps and backend teams to deploy, monitor, and scale ML-powered services
+    in AWS cloud environments
+  - Use AI coding tools and agents to improve development speed, testing, documentation,
+    and code quality
+  use_cases:
+  - ML-powered intelligent features in digital products and platforms
+  - AI/ML services exposed via internal and external APIs
+  - Data processing and preparation for ML models and analytics
+  - AI feature quality monitoring, safeguards, and fallback behaviour in production
+  - Serving ML models within scalable backend microservices for the Latin American
+    market
+  skills:
+    genai: [RAG, LLMs, AI Agents, Tool Calling, Workflow Orchestration, Agentic Workflows]
+    ml: [Machine Learning, Model Training, Model Evaluation, NLP, Embeddings, Prediction
+        Models]
+    web: [gRPC, REST APIs, Spring Boot, Microservices]
+    databases: [Vector Databases, Databases]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [MLOps, Model Deployment, Model Monitoring]
+    languages: [Python, Java, SQL]
+    domains: []
+    other: [Recommendation Systems, AI Coding Tools]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12241312'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:35:27.506675'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

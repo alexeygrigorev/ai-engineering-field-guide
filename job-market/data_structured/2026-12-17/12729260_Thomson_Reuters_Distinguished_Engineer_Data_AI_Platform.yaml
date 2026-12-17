@@ -1,0 +1,58 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal, tax, and accounting information services
+position:
+  title: Distinguished Engineer, Data & AI Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role sets engineering standards and technical direction
+      for governed model access, MCP servers, retrieval,
+      evaluation, guardrails, and model observability — directly
+      shaping how AI agents and LLM-based systems behave and are
+      built. Leadership of the AI platform with hands-on
+      prototyping qualifies as ai-first.
+  responsibilities:
+  - Set technical direction and engineering standards across data layers (Bronze,
+    Silver, Gold, Certified) on Snowflake and the AI services built on them
+  - Make build-versus-buy decisions on platform tools and vendors, retiring tools
+    that no longer earn their cost
+  - Define how certified data leaves the platform safely for CRM, marketing, products
+    and AI agents via data contracts, access controls and usage tracking
+  - Set standards for governed model access, MCP servers, retrieval, evaluation and
+    observability as reusable AI platform foundations
+  - Shape how business definitions and certified metrics are exposed to AI agents
+  - Review designs for platform, integration and FDE work before production go-live
+  - Build disaster recovery, observability and cost controls into platform standards
+  - Raise engineering depth through code review, design review, mentoring and hiring
+    senior engineers across US and India
+  use_cases:
+  - Delivering trusted customer, contract, product and usage data to AI agents and
+    analytics
+  - Powering AI products such as CoCounsel with governed enterprise data
+  - Retention, pricing and sales effectiveness analytics on certified data
+  - Governed data access for CRM, marketing systems and customer-facing products
+  - Reusable retrieval, MCP and evaluation services for AI use cases
+  skills:
+    genai: [RAG, AI Agents, MCP, LLM Evaluation, Guardrails]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: [dbt, Data Pipelines, Data Contracts, Data Quality, Data Governance, Lineage]
+    cloud: [AWS]
+    ops: [Observability]
+    languages: []
+    domains: []
+    other: [Salesforce, CDP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12729260'
+  location: Eagan, USA
+  locations:
+  - Eagan, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:41:52.010278'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

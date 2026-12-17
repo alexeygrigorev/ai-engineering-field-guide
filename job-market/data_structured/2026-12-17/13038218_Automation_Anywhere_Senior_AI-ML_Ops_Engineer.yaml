@@ -1,0 +1,59 @@
+company:
+  name: Automation Anywhere
+  stage: null
+  focus: AI-powered agentic process automation and RPA
+position:
+  title: Senior AI-ML Ops Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role's core work is building and deploying classical ML
+      models (anomaly detection, forecasting, capacity
+      optimization) for cloud infrastructure operations. AI
+      agents/MCP/LLMOps are listed as hands-on experience
+      requirements, but responsibilities center on ML for
+      telemetry, fault detection, and remediation rather than
+      shaping LLM behaviour; where LLM components exist, ai-first
+      would apply, but the stated deliverables are classical ML,
+      so ml-first.
+  responsibilities:
+  - Design, develop, and deploy ML models and AI algorithms to automate cloud infrastructure,
+    monitoring, fault detection, and predictive maintenance
+  - Integrate AI/ML solutions into cloud orchestration and management platforms with
+    Cloud Engineers, Data Scientists, and DevOps teams
+  - Build scalable data pipelines and workflows using cloud-native services for real-time
+    and batch ML training and inference
+  - Analyze cloud telemetry data (logs, metrics, traces) to extract actionable insights
+    using statistical methods and ML techniques
+  - Implement anomaly detection, capacity forecasting, resource optimization, and
+    automated remediation solutions
+  - Develop APIs and microservices to expose AI/ML capabilities for CloudOps automation
+  - Ensure ML models comply with privacy and governance standards working with SecOps
+  - Optimize AI/ML workflows for cost, performance, and accuracy
+  use_cases:
+  - Automated cloud infrastructure monitoring and fault detection
+  - Predictive maintenance for cloud operations
+  - Anomaly detection and capacity forecasting from cloud telemetry data
+  - Resource optimization and automated remediation for CloudOps
+  - ML-driven cloud orchestration and management automation
+  skills:
+    genai: [MCP, AI Agents, LLMs, Anthropic API, OpenAI API]
+    ml: [Machine Learning, TensorFlow, PyTorch, scikit-learn, Anomaly Detection, Statistical
+        Modeling]
+    web: [Microservices, APIs]
+    databases: []
+    data: [Pandas, NumPy, Spark, Kafka, Airflow]
+    cloud: [AWS, Azure, GCP, SageMaker, AWS Bedrock, Azure ML, Vertex AI]
+    ops: [LLMOps, Docker, Kubernetes, Prometheus, Grafana, ELK Stack, CI/CD, Terraform,
+      CloudFormation]
+    languages: [Python, R]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13038218'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:48:40.747472'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

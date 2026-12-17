@@ -1,0 +1,52 @@
+company:
+  name: BJAK
+  stage: null
+  focus: |-
+    Southeast Asian mobile-first insurance and digital banking
+    platform
+position:
+  title: Mobile Developer - AI Finance Agent
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a native Android engineer building mobile app
+      features; AI appears only as "AI-assisted mobile
+      experiences" and TensorFlow Lite is listed as on-device
+      inference tooling. There is no evidence the engineer shapes
+      model behavior through prompts, retrieval, agent design, or
+      fine-tuning — they integrate and ship mobile features.
+  responsibilities:
+  - Build and ship Android features using Kotlin
+  - Create clean mobile flows for insurance, payments, claims, renewals and financial
+    services
+  - Work with product and design to simplify complex user journeys
+  - Integrate backend APIs and ensure mobile flows are stable, secure and reliable
+  - Improve app performance, crash rate, loading states, responsiveness and memory
+    usage
+  - Use analytics, user behaviour and production issues to improve the product
+  - Build AI-assisted mobile experiences where they improve the user journey
+  use_cases:
+  - Mobile insurance flows including claims and renewals
+  - Payments and financial services in a neobank app
+  - AI-assisted mobile user experiences
+  - App performance and reliability improvements for production users
+  skills:
+    genai: []
+    ml: [TensorFlow Lite]
+    web: [REST APIs]
+    databases: [NoSQL]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Kotlin, SQL]
+    domains: []
+    other: [Jetpack Compose, Android SDK, Coroutines, Flow]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12782240'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:03.188224'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

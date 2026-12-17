@@ -1,0 +1,62 @@
+company:
+  name: PwC
+  stage: null
+  focus: Professional services and advisory for healthcare
+position:
+  title: Applied AI Health Data System Engineer-Senior Manager
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs AI/GenAI architectures including RAG-based
+      clinical knowledge retrieval, agentic workflows, prompt
+      engineering, and LLM application builds with model
+      validation and evals - directly shaping model behaviour. LLM
+      and agent components dominate, so it is ai-first despite
+      management duties.
+  responsibilities:
+  - Manage development teams building healthcare AI and GenAI solutions, including
+    modeling, prompt engineering, Python development, and front/back-end integration
+  - Analyze healthcare business processes across clinical operations and population
+    health to identify AI/GenAI opportunities and define solution approaches
+  - Design AI/GenAI architectures for health system clients, including RAG clinical
+    knowledge retrieval, agentic workflows, and custom LLM applications with PHI safeguards
+  - Guide system architecture across cloud platforms, model integration patterns,
+    and data pipelines for scalable AI deployment
+  - Validate model outputs, evaluation methods, and feedback loops using complex data
+    analysis and modeling techniques
+  - Direct data engineers and data scientists to deliver HIPAA-compliant solutions
+    for clinical, financial, and operational AI use cases
+  - Lead proof of concepts, pilots, and production use cases spanning clinical decision
+    support, prior authorization automation, patient risk scoring, and workforce optimization
+  - Conduct executive-level client presentations translating AI/ML concepts into clinical
+    and business value narratives
+  use_cases:
+  - Clinical knowledge retrieval via RAG
+  - Care management and revenue cycle automation via agentic workflows
+  - Prior authorization automation
+  - Clinical decision support and care gap identification
+  - Patient risk scoring
+  - Workforce optimization and throughput modeling
+  skills:
+    genai: [Prompt Engineering, RAG, LLMs, Agentic Workflows, Generative AI, Anthropic
+        API, Claude Code]
+    ml: [Machine Learning, Model Evaluation, Model Monitoring, Embeddings]
+    web: []
+    databases: [Data Warehouse]
+    data: [Data Pipelines, Databricks, Snowflake]
+    cloud: [Azure, Azure OpenAI, Azure ML, AWS, SageMaker, AWS Bedrock, Vertex AI]
+    ops: [Git, CI/CD, MLOps]
+    languages: [Python]
+    domains: []
+    other: [HIPAA Compliance, Azure Health Data Services]
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '12254956'
+  location: Irvine, USA
+  locations:
+  - Irvine, USA
+  - Los Angeles, USA
+  extracted_at: '2026-12-17T17:35:55.875807'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

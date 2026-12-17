@@ -1,0 +1,50 @@
+company:
+  name: Graham Holdings Company
+  stage: null
+  focus: Education and test-prep services (Kaplan)
+position:
+  title: Senior AI Engineer (Hybrid)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic workflows, prompts,
+      retrieval/grounding strategies, embeddings, and builds LLM
+      evaluations (golden datasets, LLM-as-judge), directly
+      shaping LLM behavior. LLM/agent components are central, so
+      it is ai-first.
+  responsibilities:
+  - Lead design, development and delivery of ML, LLM and agentic solutions for learner
+    products and internal workflows
+  - Architect agentic workflows with tool use, structured outputs, multi-agent orchestration
+    and human-in-the-loop patterns
+  - Design retrieval and grounding strategies, prompts and embeddings
+  - Evaluate models and LLM-based systems using golden datasets, LLM-as-judge, tracing
+    and observability tooling
+  - Own reliability, cost, security and performance of AI services in production
+  - Champion engineering standards, review designs and code, and mentor AI engineers
+  - Build prototypes of emerging AI techniques and set direction on their adoption
+  use_cases:
+  - Learner-facing educational AI products
+  - Internal AI-first business process automation
+  - Multi-agent workflows with human-in-the-loop review
+  - LLM evaluation and observability for production AI services
+  skills:
+    genai: [LangGraph, Prompt Engineering, Agentic Workflows, Multi-Agent Systems,
+      Structured Outputs, Function Calling, Embeddings, MCP, LLM Evaluation]
+    ml: [PyTorch, TensorFlow, scikit-learn]
+    web: []
+    databases: [NoSQL, Azure Cosmos DB, Vector Search, Azure AI Search, SQL]
+    data: []
+    cloud: [Azure, Vertex AI]
+    ops: [CI/CD, Infrastructure as Code, MLOps, Observability, LangSmith]
+    languages: [Python, C#, .NET]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12462516'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:37:45.463162'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,47 @@
+company:
+  name: BJAK
+  stage: null
+  focus: Insurance and financial services platform in Southeast Asia
+position:
+  title: Mobile Engineer - AI Finance Agent
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a standard mobile engineer building Android/iOS
+      features for an AI-powered neobank app. There is no prompt
+      writing, RAG design, agent orchestration, or model
+      evaluation — the person consumes APIs (including any AI
+      backend) designed by others, so it is ai-support.
+  responsibilities:
+  - Build and ship mobile features for Android and/or iOS for BJAK's AI Neobank App
+  - Create simple mobile flows for insurance, payments, claims, renewals and financial
+    services
+  - Work with product, design and backend teams to turn complex journeys into usable
+    mobile products
+  - Integrate APIs and handle edge cases, loading states, errors and production issues
+  - Improve app performance, reliability, crash rate and user experience
+  - Support fast product launches, experiments and iterations across mobile journeys
+  use_cases:
+  - Mobile AI neobank app for spending, saving, investing and exchanging money
+  - Insurance purchase, claims and renewal flows on mobile
+  - Mobile payments and financial services experiences
+  skills:
+    genai: []
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Kotlin, Swift]
+    domains: []
+    other: [Android, iOS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12782258'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:43:15.318746'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

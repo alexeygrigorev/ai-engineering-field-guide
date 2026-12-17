@@ -1,0 +1,54 @@
+company:
+  name: Toast
+  stage: null
+  focus: Restaurant and local business technology platform
+position:
+  title: Senior Software Engineer, AI Agent & Experience Team
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model behavior: building agentic
+      workflows, autonomous SDLC agents, MCP services, plugins
+      that encode standards into AI assistant behavior, and prompt
+      engineering. LLM/agent components are central, so it's ai-
+      first.
+  responsibilities:
+  - Design and ship features across AI platform infrastructure including the LLM proxy,
+    AI key management, and observability pipelines
+  - Develop and extend autonomous agents that participate in the SDLC, such as the
+    AI Review GitHub App and Developer Platform MCP integrations
+  - Build plugins for the internal Claude plugin marketplace that encode architectural
+    standards and quality practices into AI assistant behavior
+  - Implement MCP services and service templates that make it easier for teams across
+    Toast to build AI-powered workflows
+  - Write high-quality, well-tested code and participate in design and code reviews
+  - Collaborate with engineers, product managers, and platform teams to translate
+    developer needs into platform solutions
+  - Contribute to the team's adoption of agentic development practices and tooling
+  use_cases:
+  - Internal AI platform infrastructure with LLM proxy, key management, and observability
+  - Autonomous agents participating in the software development lifecycle (AI code
+    review)
+  - Developer Platform MCP integrations and service templates for building AI workflows
+  - Plugin marketplace encoding architectural standards into AI assistant behavior
+  - AI-powered developer tooling to increase engineering velocity
+  skills:
+    genai: [MCP, Agentic Workflows, AI Agents, Multi-Agent Systems, Function Calling,
+      Prompt Engineering, LLMs, Claude Code, Cursor, GitHub Copilot, A2A]
+    ml: [Machine Learning, Model Evaluation]
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems, Monitoring, Langfuse, Datadog]
+    languages: [Java, Kotlin]
+    domains: []
+    other: [Cloud-Native Infrastructure, API Gateways]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11356693'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:25:38.726832'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

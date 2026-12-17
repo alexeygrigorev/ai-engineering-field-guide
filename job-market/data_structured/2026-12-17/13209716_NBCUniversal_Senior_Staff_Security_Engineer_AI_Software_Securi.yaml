@@ -1,0 +1,60 @@
+company:
+  name: NBCUniversal
+  stage: null
+  focus: Media, entertainment, film, TV, and streaming
+position:
+  title: Senior Staff Security Engineer, AI Software Security Tooling
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI systems that use agentic
+      workflows and LLMs to triage, fix, and validate
+      vulnerabilities, and it measures the quality of AI-generated
+      fixes, so the person directly shapes LLM/agent behavior and
+      output quality. LLM/agent components are central, making it
+      ai-first.
+  responsibilities:
+  - Build platforms and services that use AI and agentic workflows to triage, prioritize,
+    fix, and validate vulnerabilities in code, dependencies, containers, and infrastructure
+    as code
+  - 'Deliver remediation in developer-native workflows: automated pull requests, IDE
+    and CLI guidance, and GitHub-native workflows with safe merge gates'
+  - Build the context layer combining security findings with asset, ownership, exposure,
+    and business context for prioritization
+  - Develop automated mitigation and isolation for unremediated vulnerabilities
+  - Build guardrails and controls for AI-assisted development tools and agent identities,
+    including permissions, secrets handling, and auditability
+  - 'Measure quality and safety of AI-generated fixes: accuracy, false positives,
+    regression risk, developer acceptance'
+  - Integrate AppSec platforms (SAST, SCA, secrets detection) with GitHub, CI/CD,
+    Jira, and reporting; build telemetry and dashboards
+  - Mentor engineers and drive adoption of the platforms as internal products
+  use_cases:
+  - Automated vulnerability triage, prioritization, and remediation across code, dependencies,
+    containers, and IaC
+  - AI-generated fix delivery to developers via pull requests, IDE, CLI, and GitHub
+    workflows
+  - Automated mitigation and isolation of high-risk vulnerable systems
+  - Guardrails and identity controls for AI coding assistants and agentic workflows
+  - Security risk, coverage, and remediation-speed reporting dashboards
+  skills:
+    genai: [AI Agents, Agentic Workflows, LLMs, MCP, Guardrails, Agent Frameworks]
+    ml: [Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, DevSecOps, Kubernetes, Infrastructure as Code, Observability]
+    languages: [Python]
+    domains: []
+    other: [SAST, SCA, Container Security, Vulnerability Management, GitHub, Jira,
+      SBOM, Secrets Detection, Prompt Injection]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13209716'
+  location: New York, USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:26.321473'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

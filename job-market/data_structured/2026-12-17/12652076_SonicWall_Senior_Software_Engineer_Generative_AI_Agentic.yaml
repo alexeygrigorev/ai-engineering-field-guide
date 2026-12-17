@@ -1,0 +1,54 @@
+company:
+  name: SonicWall
+  stage: null
+  focus: Cybersecurity products for SMBs and MSPs
+position:
+  title: Senior Software Engineer – Generative AI & Agentic Applications
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer designs and builds LLM-powered features
+      themselves: prompting, function calling, RAG, agentic
+      orchestration, and building evals/guardrails for output
+      quality. This is hands-on shaping of LLM behavior, so ai-
+      first.
+  responsibilities:
+  - Design and build AI-powered features and services using LLMs, prompting, tool/function
+    calling, RAG, and orchestration
+  - Write production-quality backend and integration code in C# and .NET
+  - Build automated unit, integration, and end-to-end tests and validate AI output
+    quality before release
+  - Deploy and support applications through CI/CD pipelines and monitor performance,
+    reliability, and cost in production
+  - Integrate applications with internal and third-party systems via REST/JSON APIs,
+    MCP servers, and the iPaaS layer
+  - Implement evaluation, guardrails, logging, and observability for AI features
+  - Collaborate with senior engineers, product owners, and stakeholders on technical
+    designs and code reviews
+  - Produce technical documentation and runbooks for supportability
+  use_cases:
+  - Internal business automation using LLMs and agentic tooling
+  - AI-powered features integrated into SonicWall's internal systems
+  - Retrieval-augmented applications over enterprise data sources
+  - Automated workflows connecting internal and third-party enterprise systems
+  skills:
+    genai: [Prompt Engineering, Function Calling, RAG, Agentic Workflows, MCP, LangChain,
+      LangGraph, LLMs, Claude Code, Anthropic API, Guardrails]
+    ml: []
+    web: [REST APIs, JSON]
+    databases: [NoSQL, MongoDB, Vector Databases, Pinecone, Weaviate, Snowflake, Salesforce,
+      Oracle]
+    data: []
+    cloud: [Azure, Azure AI Foundry, Azure DevOps, Azure Kubernetes Service]
+    ops: [CI/CD, Docker, Kubernetes, Git, Monitoring]
+    languages: [C#, .NET, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12652076'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:55.485739'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

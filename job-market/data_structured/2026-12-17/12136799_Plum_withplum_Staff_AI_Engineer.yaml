@@ -1,0 +1,57 @@
+company:
+  name: Plum (withplum)
+  stage: null
+  focus: Consumer money management and savings app
+position:
+  title: Staff AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs model orchestration, RAG, agentic
+      workflows, prompt/context management, evals, and guardrails
+      for LLM-powered financial guidance — clearly shaping LLM
+      behavior, so it is ai-first. It is an individual-contributor
+      Staff role with mentoring but no direct reports.
+  responsibilities:
+  - 'Architect core AI platform components: model orchestration, retrieval (RAG),
+    agentic workflows, prompt and context management'
+  - Lead end-to-end development of LLM-powered Wealth Advisor customer experiences
+    from design to production monitoring
+  - Build rigorous evaluation systems including golden datasets, LLM-as-judge grading,
+    and regression gates
+  - Design guardrails, safety and observability layers (tracing, cost/latency monitoring,
+    content and action controls)
+  - Drive AI strategic vision and roadmap, evaluating emerging models, tools and techniques
+  - Promote architectural standards and engineering best practices across teams
+  - Mentor Senior Engineers and raise the bar on AI engineering craft
+  - Partner with Staff Engineers, Product Managers, Data Scientists and Compliance
+    on AI solutions
+  use_cases:
+  - AI-driven personalized financial guidance for millions of customers
+  - Safe, accurate, regulated financial advice platform
+  - Model orchestration and RAG foundation shared across all Plum AI experiences
+  - AI evaluation and guardrails for trustworthy financial guidance
+  skills:
+    genai: [RAG, Agentic Workflows, Prompt Engineering, Fine-Tuning, LLMs, LLM Evaluation,
+      Guardrails, Function Calling]
+    ml: [Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [Cloud Infrastructure]
+    ops: [Distributed Systems, Model Monitoring]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12136799'
+  location: Athens, GRC
+  locations:
+  - Athens, GRC
+  - Nicosia, CYP
+  - London, GBR
+  extracted_at: '2026-12-17T17:27:14.413706'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: Eloelo
+  stage: null
+  focus: 'Consumer tech: micro-drama and micro-learning apps'
+position:
+  title: Software Development Engineer — Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI systems
+      directly—multi-agent orchestration, memory architectures,
+      RAG pipelines, prompt/context design for LLM agents—so it
+      shapes model behavior. LLM/agent components are central,
+      making it ai-first.
+  responsibilities:
+  - Design, build, and ship autonomous AI agents powering user-facing experiences
+  - Build persistent memory agents with layered vector and episodic memory stores
+    for long-term user recall
+  - Develop agents that model user emotional state and adapt tone and pacing in real
+    time
+  - Engineer proactive engagement agents that detect disengagement and initiate interactions
+  - Create multi-session agents tracking evolving user goals and surfacing nudges
+  - Architect retrieval-augmented pipelines for persona consistency across concurrent
+    users
+  - Build interactive learning and live event-driven agents with adaptive difficulty
+    and tonality synthesis
+  - Build and iterate on production RAG pipelines with chunking, metadata filtering,
+    and eval-driven optimization
+  use_cases:
+  - AI companion interactions with persistent memory and emotional context
+  - Persona-consistent character agents for entertainment
+  - Interactive micro-learning agents with adaptive difficulty and knowledge synthesis
+  - Live event-driven interaction agents for entertainment sessions
+  - Proactive engagement and user goal tracking
+  - Multilingual (Hindi/Hinglish) conversational experiences
+  skills:
+    genai: [OpenAI API, Anthropic API, Gemini, Agentic Workflows, Multi-Agent Systems,
+      Function Calling, Embeddings, Semantic Search, RAG, LangGraph, CrewAI, AutoGen,
+      LLMs]
+    ml: [NLP]
+    web: [FastAPI, Spring Boot, Gin]
+    databases: [Qdrant, Weaviate, Pinecone, PostgreSQL, Redis, Neo4j, Memgraph, Vector
+        Databases, Knowledge Graphs]
+    data: []
+    cloud: [GCP, AWS]
+    ops: [Docker, Kubernetes]
+    languages: [Python, Java, Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12968209'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:43:30.500247'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

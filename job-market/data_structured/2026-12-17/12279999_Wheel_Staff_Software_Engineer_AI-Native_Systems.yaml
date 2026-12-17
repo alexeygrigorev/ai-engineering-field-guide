@@ -1,0 +1,55 @@
+company:
+  name: Wheel
+  stage: null
+  focus: Virtual care and telehealth infrastructure
+position:
+  title: Staff Software Engineer, AI-Native Systems
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships production AI and agentic systems
+      themselves: retrieval, orchestration, tool calling,
+      guardrails, evaluation, and observability for LLM/agent-
+      based features. This is direct shaping of model behavior in
+      an LLM/agentic system, so it is ai-first.
+  responsibilities:
+  - Own technical direction for an AI-native area of the platform such as patient/clinician
+    experiences, care delivery, or the AI platform layer
+  - Design and build production AI features and agents including retrieval, orchestration,
+    tool calling, guardrails, evaluation, and observability
+  - 'Define and enforce production-readiness standards for AI features: testability,
+    rollback safety, cost ceilings, failure modes, human-in-the-loop boundaries'
+  - Build full-stack services, APIs, and data jobs in TypeScript/Node.js and Python
+  - Own deployment, monitoring, troubleshooting, and on-call for production systems
+  - Own evaluation strategy covering accuracy, latency, safety, and cost
+  - Treat privacy, security, and responsible AI on sensitive health data as engineering
+    requirements; turn compliance constraints into architecture
+  - Partner with clinical, compliance, legal, product, and business stakeholders;
+    mentor engineers through code and design review
+  use_cases:
+  - Patient and clinician experiences in virtual care
+  - Care delivery workflows for telehealth
+  - AI platform layer other engineering teams build on
+  - Clinical system integrations (EHRs, e-prescribing, labs, HL7/FHIR)
+  - Safe and auditable AI features on sensitive healthcare data
+  skills:
+    genai: [AI Agents, Agentic Workflows, RAG, Tool Calling, Guardrails, LLM Evaluation,
+      LLMs]
+    ml: [Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Observability, Monitoring]
+    languages: [TypeScript, Node.js, Python, SQL]
+    domains: []
+    other: [HIPAA Compliance, HL7/FHIR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12279999'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:23.778217'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

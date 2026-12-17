@@ -1,0 +1,50 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and FX payments technology
+position:
+  title: Senior FX Cross Border Payments and AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a senior Java engineer building cross-border FX
+      payments systems; AI appears only as coding assistants
+      (Devin, Claude Code, Codex) used to write code, which is
+      explicitly not shaping model behaviour. The deliverables are
+      payments applications, infrastructure, and support, not
+      model output quality.
+  responsibilities:
+  - Design, develop, and test cross-border FX payments and custody solutions using
+    cloud-native technologies
+  - Drive system architecture design and improve quality of deliverables
+  - Collaborate with sales, trading, Quants, and Product stakeholders to translate
+    payments needs into data-driven solutions
+  - Build and deploy features with CI/CD workflows focusing on consolidation, automation,
+    and scalability
+  - Provide 3rd line production support and troubleshoot system issues
+  - Mentor junior team members and define best practices for the department
+  - Continually improve the software development lifecycle and product quality
+  use_cases:
+  - Cross-border FX payments processing
+  - FX custody solutions
+  - Legacy system replacement and renovation for FX technology
+  - Production support and monitoring of payments applications
+  skills:
+    genai: [Claude Code, Codex]
+    ml: []
+    web: [Spring]
+    databases: [SQL, Caching Technologies]
+    data: [Kafka, Solace, MQ]
+    cloud: []
+    ops: [CI/CD, Ultra-Low-Latency Development]
+    languages: [Java]
+    domains: []
+    other: [Devin]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12836099'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:43:26.613695'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

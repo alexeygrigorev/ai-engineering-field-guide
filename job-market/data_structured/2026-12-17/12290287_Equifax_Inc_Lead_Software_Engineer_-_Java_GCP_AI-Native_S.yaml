@@ -1,0 +1,56 @@
+company:
+  name: Equifax Inc.
+  stage: null
+  focus: Global credit, data, and analytics platform
+position:
+  title: Lead Software Engineer -  (Java, GCP & AI-Native Systems)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns prompt engineering, RAG pipelines, multi-agent
+      workflow design, hallucination guardrails, and LLM
+      evaluation harnesses in production, which is directly
+      shaping model behaviour and output quality for LLM-based
+      systems. Backend engineering on GCP is secondary to the AI-
+      native scope.
+  responsibilities:
+  - Design, develop, test, deploy, and operate resilient high-scale microservices
+    and cloud-native applications end-to-end without downstream QA or documentation
+    handoffs
+  - Own the full AI integration lifecycle including prompt engineering, RAG pipelines,
+    knowledge base governance, and hallucination prevention
+  - Design multi-agent workflows and human-in-the-loop architectures and operate production
+    AI systems
+  - Author automated unit, integration, contract, and performance test suites, enforcing
+    security and quality via CI/CD quality gates and AI-assisted validation
+  - Build scalable backend services on GCP and integrate with enterprise data fabric
+    and internal platforms
+  - Drive architectural roadmaps, debug distributed system bottlenecks, maintain documentation
+    as code, and mentor engineers across distributed agile teams
+  use_cases:
+  - AI-native systems for global credit, data, and analytics platforms
+  - RAG-based knowledge base retrieval with hallucination prevention in regulated
+    credit environments
+  - Multi-agent and human-in-the-loop AI workflows in production
+  - Automated LLM evaluation and compliance guardrails for regulated financial services
+  skills:
+    genai: [Prompt Engineering, RAG, Agentic Workflows, Guardrails, LLMs, Context
+        Engineering, LLM Evaluation]
+    ml: [JUnit]
+    web: [Spring Boot, Microservices, Angular, React, HTML, CSS]
+    databases: [BigQuery, Bigtable, PostgreSQL, MySQL, Cloud SQL, NoSQL, GCS]
+    data: [Dataflow, Pub/Sub, Airflow]
+    cloud: [GCP, AWS, Azure]
+    ops: [Kubernetes, Docker, Jenkins, GitHub Actions, Terraform, Helm, CI/CD, Maven,
+      Gradle, Git]
+    languages: [Java, TypeScript, JavaScript]
+    domains: []
+    other: [Mockito]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12290287'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:31:55.750087'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

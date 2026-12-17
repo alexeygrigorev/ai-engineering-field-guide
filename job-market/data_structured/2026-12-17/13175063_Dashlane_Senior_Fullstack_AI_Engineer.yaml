@@ -1,0 +1,51 @@
+company:
+  name: Dashlane
+  stage: null
+  focus: Credential security and password management for enterprises
+position:
+  title: Senior Fullstack AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds the agent logic itself — designing agents
+      that access sensitive data, a background agent that guards
+      users, comparing models, and owning evals for agent
+      behaviour. This is shaping LLM/agent output quality, so it
+      is ai-first.
+  responsibilities:
+  - Take shared ownership of product and technical choices for the Agentic AI Access
+    team
+  - Build agent and service features end to end, from agent logic to user-facing approval
+    flows
+  - Make AI agents reliable by testing behavior, comparing models, and catching failure
+    cases
+  - Partner with Security to write threat models and constrain agent reach
+  - Deploy, monitor, and fix owned features in production
+  - Work with Product, Design, and mobile engineers from discovery through launch
+  - Lead technical design of features and review teammates' work
+  - Own one product area end to end including its threat model and evals
+  use_cases:
+  - Layer between AI assistants and people's most sensitive data
+  - Agent-driven access to sensitive user data with zero-knowledge security
+  - User approval flows for AI assistant requests
+  - Background agent that protects users when an assistant behaves unexpectedly
+  - Credential security for workforce browser usage
+  skills:
+    genai: [Claude Code, MCP, Agentic Workflows, AI Agents, LLMs]
+    ml: []
+    web: [React, RxJS, Node.js, Vite, Webpack, Vitest, APIs]
+    databases: [Redis, PostgreSQL]
+    data: []
+    cloud: [AWS, ECS, AWS S3]
+    ops: [Terraform, GitLab CI, SonarQube, ELK Stack, Datadog, CI/CD]
+    languages: [TypeScript]
+    domains: []
+    other: [Threat Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13175063'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:48:36.982694'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: PwC
+  stage: null
+  focus: Professional services advisory and consulting
+position:
+  title: Fraud Analytics - AI Engineer - Manager
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role engineers and evaluates AI models for fraud pattern
+      detection and anomaly assessment, which is shaping model
+      behaviour, but no LLM, agent, or generative text component
+      is mentioned - it is classical fraud/anomaly analytics,
+      dashboards, and data architecture, so ml-first.
+  responsibilities:
+  - Lead the design and delivery of AI-enabled fraud analytics solutions that turn
+    monitoring data into insights for client detection and prevention programs
+  - Develop data architectures, quality checks, and analytical workflows connecting
+    fraud alerts, third-party detection systems, and operational data
+  - Engineer and evaluate AI models using data science methods and human review to
+    identify fraud patterns and assess anomalies
+  - Build dashboards and reports to communicate trends, alert performance, and process
+    improvement opportunities
+  - Manage project plans, budgets, and deliverables across client workstreams while
+    resolving technical challenges
+  - Coach analysts and engineers through work reviews and feedback while guiding responsible
+    use of AI tools
+  - Collaborate with fraud operations and technology colleagues to translate analytical
+    findings into monitoring workflow improvements
+  use_cases:
+  - Fraud detection and prevention analytics for clients
+  - Suspicious activity monitoring and alert performance reporting
+  - Fraud risk analysis informed by industry and macroeconomic trends
+  - Case review support and prevention controls improvement
+  skills:
+    genai: []
+    ml: [Machine Learning, Anomaly Detection, Model Evaluation]
+    web: []
+    databases: []
+    data: [Data Engineering, Data Modeling]
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Data Quality, Dashboards, Business Intelligence Development Studio]
+  is_customer_facing: true
+  is_management: true
+meta:
+  job_id: '12761298'
+  location: Chicago, USA
+  locations:
+  - Chicago, USA
+  - New York, USA
+  - Charlotte, USA
+  extracted_at: '2026-12-17T17:45:01.920133'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

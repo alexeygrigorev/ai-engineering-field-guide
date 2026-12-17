@@ -1,0 +1,52 @@
+company:
+  name: Anblicks
+  stage: null
+  focus: Enterprise data and AI consulting services
+position:
+  title: Principal Engineer I - Data Engg & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a strategic consulting/architecture role: the person
+      defines data and AI strategies, evaluates technologies, and
+      leads presales engagements, but does not themselves shape
+      model behavior through prompts, retrieval design, fine-
+      tuning, or evals. AI/GenAI knowledge is used for strategy
+      and adoption, not hands-on model work, so it is ai-support.
+  responsibilities:
+  - Define Data & AI technology strategies and transformation roadmaps for enterprise
+    clients
+  - Design scalable, secure, and cost-effective enterprise Data & AI solution architectures
+  - Lead strategic consulting engagements with senior stakeholders and clients
+  - Contribute to presales activities including RFP/RFI responses, solution proposals,
+    and estimations
+  - Build reusable frameworks, accelerators, and proof-of-concepts for Data & AI solutions
+  - Evaluate emerging AI and data technologies and drive adoption
+  - Lead technical teams and mentor architects
+  - Oversee data governance, data quality, security, and responsible AI practices
+  use_cases:
+  - Enterprise data and AI strategy definition
+  - Data platform modernization and cloud migration
+  - Enterprise AI adoption and GenAI enablement
+  - Scalable data warehousing and integration solutions
+  - Data governance, security, and compliance programs
+  skills:
+    genai: [Generative AI, LLMs, RAG, AI Agents]
+    ml: [Machine Learning]
+    web: []
+    databases: [Data Warehousing, Snowflake]
+    data: [Data Engineering, Data Integration, Databricks]
+    cloud: [Azure, AWS, GCP]
+    ops: []
+    languages: []
+    domains: []
+    other: [Data Architecture, Microsoft Fabric, Solution Architecture, Data Governance,
+      Data Quality, Responsible AI]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12162484'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:27:37.089866'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

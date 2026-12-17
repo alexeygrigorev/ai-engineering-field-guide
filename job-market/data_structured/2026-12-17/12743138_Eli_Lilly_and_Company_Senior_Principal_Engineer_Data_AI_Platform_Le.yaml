@@ -1,0 +1,63 @@
+company:
+  name: Eli Lilly and Company
+  stage: null
+  focus: |-
+    Global pharmaceutical company discovering and delivering
+    medicines
+position:
+  title: Senior Principal Engineer – Data, AI & Platform Lead
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs the data foundation for LLM/RAG/agentic
+      systems — including semantic layers, text-to-SQL support,
+      and data structures for RAG and agentic AI — which is
+      designing retrieval and context assembly that directly
+      shapes model behaviour, not merely moving data. LLM
+      components are explicitly central, so ai-first.
+  responsibilities:
+  - Define target-state architecture for the IBU data platform across AWS, Databricks
+    and Microsoft Fabric, including lakehouse, medallion, data-mesh and AI-serving
+    patterns
+  - Design data structures supporting natural-language querying, text-to-SQL, RAG
+    and context-aware agentic AI solutions
+  - Own the semantic layer strategy ensuring metrics and definitions are governed
+    for consumption by BI tools, LLM-based analytics and AI agents
+  - Serve as final technical authority on data architecture decisions, creating reference
+    architectures and design patterns
+  - Define and enforce data governance, quality and compliance standards including
+    AI-specific governance aligned with FDA and EMA AI guidance
+  - Set engineering standards, mentor data engineers and provide technical direction
+    to vendor engineers and delivery partners
+  - Drive DataOps adoption including CI/CD for data pipelines, automated testing and
+    infrastructure-as-code
+  - Advise leadership on platform strategy, build-vs-buy decisions and AI-driven commercial
+    opportunities
+  use_cases:
+  - Conversational analytics and natural-language querying over commercial data
+  - Text-to-SQL for business intelligence on governed data products
+  - RAG and LLM grounding for pharmaceutical commercial intelligence
+  - Agentic AI systems consuming semantic layers and governed data products
+  - AI-ready data products for ML training and feature engineering
+  skills:
+    genai: [RAG, LLMs, AI Agents, Semantic Search, Agentic Workflows, Text-to-SQL]
+    ml: [Machine Learning, Feature Engineering]
+    web: []
+    databases: [Redshift, Vector Databases, Knowledge Graphs, SQL, Vector Search,
+      Unity Catalog]
+    data: [Databricks, Delta Lake, Data Pipelines, PySpark, Kafka, Data Modeling,
+      Data Governance, Event-Driven Architecture]
+    cloud: [AWS, AWS S3, AWS Lambda, SageMaker]
+    ops: [CI/CD, Infrastructure as Code, Monitoring, DataOps, MLOps]
+    languages: [Python]
+    domains: []
+    other: [Microsoft Fabric, Microsoft Purview, Power BI, AWS Glue, Athena, Kinesis,
+      Step Functions, Mosaic AI, OneLake, Data Factory]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12743138'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:51.802929'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

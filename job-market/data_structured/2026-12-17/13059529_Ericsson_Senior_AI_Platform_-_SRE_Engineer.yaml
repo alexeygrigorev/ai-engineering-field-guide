@@ -1,0 +1,58 @@
+company:
+  name: Ericsson
+  stage: null
+  focus: Telecommunications networking and infrastructure
+position:
+  title: Senior AI Platform - SRE Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role provisions and operates GPU/Kubernetes
+      infrastructure and validates model-serving capacity, but
+      never shapes model behavior — no prompts, RAG, training, or
+      evals. Serving and scaling models others build is ai-
+      support.
+  responsibilities:
+  - Translate workload profiles into infrastructure requirements for GPU/CPU, memory,
+    storage, throughput, tenancy and capacity headroom
+  - Plan cloud or dedicated-hardware hub topology, environment segregation, network
+    dependencies and platform prerequisites
+  - Implement or coordinate Linux, container runtime, Kubernetes, GPU drivers/operators,
+    storage, IAM/secrets and infrastructure-as-code
+  - Validate model-serving capacity, high availability, resilience, performance, monitoring,
+    alerting and backup/recovery patterns
+  - Run infrastructure acceptance checks and document known constraints before application
+    deployment
+  - Own SLI/SLO baselines and infrastructure-level incident, capacity and reliability
+    improvement loops
+  use_cases:
+  - Reliable GPU compute and platform foundation for the ENAT Evolution platform
+  - Model-serving capacity validation and high-availability operation
+  - Infrastructure capacity planning and reliability improvement
+  skills:
+    genai: []
+    ml: [Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: [IAM]
+    ops: [Kubernetes, Docker, Linux, Infrastructure as Code, Monitoring, Model Deployment,
+      Terraform, DevOps]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13059529'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Chennai, IND
+  - Gurugram, IND
+  - Kolkata, IND
+  - Noida, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:48:59.287294'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

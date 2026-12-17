@@ -1,0 +1,59 @@
+company:
+  name: Shield
+  stage: null
+  focus: |-
+    Defense technology company building autonomous aircraft and
+    AI systems
+position:
+  title: Sr Engineer, AI Governance & Operations
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role implements telemetry, policy enforcement, proactive
+      controls, and detection engineering for AI misuse across AI
+      tools and agents - building guardrails and output monitoring
+      for LLM/agent systems, which is shaping model behaviour. LLM
+      and agentic components are explicitly central (frontier lab
+      models, guardrails, skills, MCP), so it classifies as ai-
+      first.
+  responsibilities:
+  - Build the data and control plane for Enterprise AI
+  - Implement telemetry capture, policy enforcement, and proactive controls across
+    AI tools, agents, skills and plugins
+  - Own day-to-day triage and build governance intake processes and solutions
+  - Implement and tune AI observability with tracing, logging, and alerting for traceability
+    and auditability
+  - Build and maintain integrations, data access paths, and least-privilege access
+    hygiene
+  - Operate and harden production AI platforms including the gateway, guardrails,
+    skills and MCP management
+  - Support detection engineering for AI misuse
+  - Lead the AI inventory and intake-registry-telemetry solution to reduce shadow
+    AI
+  use_cases:
+  - AI governance and policy enforcement across enterprise AI tools and agents
+  - AI observability, traceability, and auditability for production AI systems
+  - Detection of and response to AI misuse and shadow AI
+  - Secure operation of production AI gateways, guardrails, and MCP-based agent skills
+  skills:
+    genai: [MCP, Agentic Workflows, Guardrails, LLMs, AI Agents]
+    ml: []
+    web: [REST APIs, APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Observability, Infrastructure as Code, DevOps, MLOps, Monitoring]
+    languages: []
+    domains: []
+    other: [Cybersecurity, Secrets Management, Access Control, NIST AI RMF, ISO/IEC
+        42001, OWASP Top 10 for LLM Applications, MITRE ATLAS, Adversarial Testing,
+      Red Teaming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13571951'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:50:27.812025'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

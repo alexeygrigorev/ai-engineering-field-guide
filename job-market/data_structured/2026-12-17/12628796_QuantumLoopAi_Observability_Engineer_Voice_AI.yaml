@@ -1,0 +1,56 @@
+company:
+  name: QuantumLoopAi
+  stage: null
+  focus: |-
+    AI receptionist and healthcare call routing for NHS
+    practices
+position:
+  title: Observability Engineer (Voice AI)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role owns dashboards, alerts, traces and investigations
+      for a live voice AI call service. It monitors infrastructure
+      and call outcomes rather than shaping model behaviour — no
+      prompt work, RAG design, or model tuning. Per the edge
+      cases, observability of AI systems without shaping the model
+      is ai-support.
+  responsibilities:
+  - Own dashboards, alerts and traces for the live EMMA call service, with clearly
+    defined measures by site, call and time period
+  - Investigate unusual patterns with the engineers running affected services, linking
+    practice-reported symptoms to testable technical explanations
+  - Develop a practice-level health view for the weekly review, including evidence
+    for operational follow-up decisions
+  - Collaborate with a data analyst in India on reporting definitions, queries and
+    checks
+  - Write a weekly account for Engineering and Operations covering changes, items
+    deserving attention and follow-up owners
+  - Review and improve existing Azure monitoring and weekly reporting, testing new
+    health measures against known problems
+  use_cases:
+  - Monitoring and troubleshooting latency and call quality for an AI voice receptionist
+    in GP practices
+  - Practice-level health reporting to distinguish sites needing support from noisy
+    alerts
+  - Turning traces, logs and call outcomes into actionable operational signals
+  - Healthcare call routing so patients reach the right care team sooner
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure]
+    ops: [Monitoring]
+    languages: [SQL, Python]
+    domains: []
+    other: [Dashboards]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12628796'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:40:58.956846'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

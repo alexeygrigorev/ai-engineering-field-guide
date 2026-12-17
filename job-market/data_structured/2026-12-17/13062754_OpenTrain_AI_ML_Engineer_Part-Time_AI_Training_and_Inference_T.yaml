@@ -1,0 +1,49 @@
+company:
+  name: OpenTrain AI
+  stage: null
+  focus: Platform for paid part-time AI training work
+position:
+  title: ML Engineer, Part-Time AI Training and Inference Tasks
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds and validates model training pipelines,
+      implements model components and evaluation systems, and
+      diagnoses training/inference failures, which is directly
+      shaping model behaviour. The work is classical ML (training,
+      inference, numerical/system-level performance) with no LLM,
+      prompt, or agent component, so it is ml-first.
+  responsibilities:
+  - Create, solve, and review machine learning engineering tasks and validate solutions
+    against objective standards
+  - Build and validate training pipelines and inference systems
+  - Implement model components and evaluation systems in Python with reproducible
+    command-line workflows
+  - Optimize memory use and throughput of model implementations
+  - Diagnose training and inference failures at numerical and system level
+  - Judge implementations against requirements for correctness and performance
+  use_cases:
+  - AI training and data-labour tasks for ML engineering
+  - Training pipeline construction and validation
+  - Inference system implementation and performance optimization
+  - Correctness and performance review of ML engineering work
+  skills:
+    genai: []
+    ml: [Machine Learning, Model Training, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Deployment]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13062754'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:22.869557'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

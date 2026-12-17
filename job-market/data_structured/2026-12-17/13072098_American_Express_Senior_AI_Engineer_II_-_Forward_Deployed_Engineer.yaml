@@ -1,0 +1,64 @@
+company:
+  name: American Express
+  stage: null
+  focus: Financial services and enterprise AI platform technology
+position:
+  title: Senior AI Engineer II - Forward Deployed Engineer - Enterprise AI Platforms
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      This Forward Deployed Engineer designs and builds generative
+      AI and agentic solutions (RAG, tool calling, agents,
+      workflows with LangGraph/LangChain/LlamaIndex) and develops
+      evaluation approaches and safeguards for those systems,
+      directly shaping model behaviour and output quality. FDE
+      roles adapting AI solutions at business units are ai-first.
+  responsibilities:
+  - Partner with business units and product teams to discover high-value opportunities
+    and translate them into use cases and value propositions
+  - Design, build, and deploy Generative AI, agentic AI, and intelligent automation
+    solutions using enterprise platform capabilities
+  - Build agents and AI-enabled workflows that interact with enterprise APIs, knowledge
+    sources, data platforms, and business processes
+  - Develop demonstrations and proofs of value and take solutions through production
+    scaling, adoption, and transition
+  - Incorporate human-in-the-loop controls including approval, escalation, and fallback
+    mechanisms
+  - Develop evaluation approaches measuring solution quality, outcomes, latency, cost,
+    and reliability, and address failure modes
+  - Use coding agents and AI-assisted engineering techniques to accelerate development
+    and evaluate agent-generated code
+  - Generalize engagement patterns into reusable capabilities and reference architectures
+    for the enterprise AI platform
+  use_cases:
+  - Enterprise agentic workflows integrating enterprise APIs, knowledge sources, and
+    business processes
+  - Business process automation with human-in-the-loop controls in a regulated financial
+    services environment
+  - Knowledge retrieval and RAG solutions over enterprise data
+  - Turning validated AI prototypes into reusable enterprise platform capabilities
+  - AI solution evaluation, monitoring, and governance for production operations
+  skills:
+    genai: [Generative AI, Agentic Workflows, AI Agents, RAG, Function Calling, MCP,
+      LangGraph, LangChain, LlamaIndex]
+    ml: [LLMs]
+    web: []
+    databases: [Vector Databases]
+    data: []
+    cloud: []
+    ops: [Observability]
+    languages: []
+    domains: []
+    other: [Workflow Orchestration, Responsible AI, Temporal, Distributed Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13072098'
+  location: Phoenix, USA
+  locations:
+  - Phoenix, USA
+  - New York, USA
+  - Sunnyvale, USA
+  extracted_at: '2026-12-17T17:46:49.510039'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

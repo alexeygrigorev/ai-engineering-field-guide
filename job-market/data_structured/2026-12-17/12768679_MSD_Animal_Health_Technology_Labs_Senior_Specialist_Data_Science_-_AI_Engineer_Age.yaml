@@ -1,0 +1,61 @@
+company:
+  name: MSD Animal Health Technology Labs
+  stage: null
+  focus: Animal health technology and commercial AI capabilities
+position:
+  title: Senior Specialist, Data Science - AI Engineer, Agentic Products
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behaviour via prompt/context
+      engineering, RAG design, multi-agent orchestration, and
+      building evaluation systems, guardrails and quality gates —
+      classic ai-first shaping work. Management responsibilities
+      exist but the classification is driven by the hands-on
+      LLM/agent engineering.
+  responsibilities:
+  - Design and build production-grade LLM, RAG and agentic AI pipelines for enterprise
+    use cases
+  - Develop single-agent and multi-agent capabilities including reasoning, planning,
+    retrieval, tool use and memory
+  - Design retrieval and grounding strategies covering embeddings, chunking, reranking
+    and context assembly
+  - Define evaluation strategies, build test datasets, golden-answer sets and prompt-regression
+    suites for LLM and multi-agent solutions
+  - Benchmark foundation models and optimise prompts, retrieval, model routing and
+    caching for quality, latency and cost
+  - Develop guardrails, validation and human-review mechanisms, and test for prompt
+    injection and data leakage
+  - Implement LLMOps practices including tracing, observability, monitoring and versioning
+    of prompts and model configurations
+  - Lead and manage a team of engineers, setting priorities, coaching and supporting
+    career development while remaining hands-on
+  use_cases:
+  - AgentVerse commercial AI products (MIC, GAIN) for MSD Animal Health
+  - Agentic question answering grounded in enterprise data and knowledge bases
+  - Process optimisation and commercial analytics capabilities via multi-agent workflows
+  - Retrieval and reasoning over enterprise knowledge, semantic layers and knowledge
+    graphs
+  - Production monitoring of AI quality, safety, latency and cost for deployed agents
+  skills:
+    genai: [LLMs, RAG, Agentic Workflows, Multi-Agent Systems, Context Engineering,
+      Structured Outputs, Function Calling, Prompt Engineering, LLM Evaluation, Guardrails,
+      Embeddings, Fine-Tuning, MCP, LangChain, LangGraph, Semantic Kernel, Google
+        ADK, GraphRAG, Red Teaming]
+    ml: [Machine Learning, Model Evaluation]
+    web: [APIs]
+    databases: [Knowledge Graphs, Vector Databases]
+    data: [Data Engineering, Data Modeling, Databricks]
+    cloud: [AWS, Azure, GCP]
+    ops: [LLMOps, MLOps, CI/CD, Monitoring, Model Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Failure Analysis, Incident Investigations, Business Intelligence]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12768679'
+  location: Hitech City, IND
+  extracted_at: '2026-12-17T17:43:40.879193'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

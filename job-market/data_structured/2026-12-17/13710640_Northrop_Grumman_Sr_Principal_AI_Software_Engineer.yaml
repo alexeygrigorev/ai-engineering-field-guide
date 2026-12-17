@@ -1,0 +1,59 @@
+company:
+  name: Northrop Grumman
+  stage: null
+  focus: Defense and aerospace technology systems
+position:
+  title: Sr Principal AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and delivers AI-enabled systems built on
+      RAG services, embeddings, vector search, prompt lifecycle
+      management, and agent/workflow orchestration, so the
+      engineer shapes LLM behaviour directly. No purely classical-
+      ML-only scope; it is a mix with LLM work dominant.
+  responsibilities:
+  - Architect, develop, test, deploy, and maintain complex AI-enabled applications,
+    services, APIs, and reusable platform components
+  - Lead technical integration of enterprise capabilities such as Palantir Foundry,
+    AI for Manufacturing, and RAG services
+  - Translate ambiguous business needs into solution architectures, technical requirements,
+    and delivery plans
+  - Lead technical design reviews and make tradeoffs among performance, reliability,
+    security, maintainability, cost, and speed
+  - Transition prototypes into secure, observable, supportable production capabilities
+    and resolve infrastructure/performance issues
+  - Evaluate emerging AI technologies and recommend adoption based on mission value
+    and risk
+  - Mentor early-career engineers through design guidance, pair programming, and code
+    reviews
+  - Contribute production-quality code and establish reusable engineering patterns
+    across initiatives
+  use_cases:
+  - Enterprise AI productivity and automation capabilities for the Mission Systems
+    sector
+  - Retrieval-augmented generation grounded in authoritative enterprise data
+  - AI-enabled workflow automation and process optimization
+  - Integration of enterprise data platforms (Palantir Foundry, AI for Manufacturing)
+    with AI services
+  skills:
+    genai: [LLMs, Generative AI, RAG, Embeddings, Structured Outputs, AI Agents, Prompt
+        Lifecycle Management, Human-in-the-Loop Workflows, Model Routing, LangChain]
+    ml: [Machine Learning, PyTorch, TensorFlow, scikit-learn, Hugging Face]
+    web: [APIs]
+    databases: [Vector Search]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [Distributed Systems, CI/CD, Observability, Containerization, Orchestration]
+    languages: [Python]
+    domains: []
+    other: [Palantir Foundry, Workflow Orchestration]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13710640'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:54:27.903574'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

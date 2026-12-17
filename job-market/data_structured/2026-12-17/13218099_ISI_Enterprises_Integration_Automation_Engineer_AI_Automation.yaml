@@ -1,0 +1,59 @@
+company:
+  name: ISI Enterprises
+  stage: null
+  focus: |-
+    Compliance and cybersecurity services for Defense Industrial
+    Base
+position:
+  title: Integration & Automation Engineer (AI & Automation) - Contract
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds integrations and automation workflows; AI is
+      mentioned only as tooling (Claude, Codex) to accelerate
+      development, and low-code automation with n8n, not shaping
+      model behavior. So Step 3 applies: ai-support.
+  responsibilities:
+  - Design, build, and maintain scheduled integrations collecting configuration and
+    activity evidence from Microsoft 365 (Microsoft Graph), endpoint security platforms,
+    and privileged access tools
+  - Normalize collected data and map it to compliance controls for review by analysts
+    and assessors
+  - Build two-way integrations between the PSA/ticketing platform and internal applications
+  - Automate high-volume manual workflows end to end using low-code automation and
+    AWS serverless services
+  - Design, deploy, and maintain supporting AWS infrastructure with Terraform
+  - Embed security practices including multi-tenant credential isolation, secrets
+    management, least-privilege access, and audit logging
+  - Build integrations handling retries, rate limits, and idempotency, and monitor
+    integration health in production
+  - Work with compliance, cybersecurity, and operations stakeholders to translate
+    problems into requirements and document work
+  use_cases:
+  - Automated compliance evidence collection from customer cloud tenants and security
+    tools
+  - Mapping collected evidence to compliance controls (CMMC, NIST SP 800-171) in a
+    compliance management platform
+  - Service desk and workflow automation between PSA/ticketing and internal platforms
+  - Serverless integration infrastructure on AWS for defense-sector managed services
+  skills:
+    genai: [Claude, Codex]
+    ml: []
+    web: [REST APIs, OAuth, Webhooks]
+    databases: []
+    data: []
+    cloud: [AWS, AWS Lambda]
+    ops: [Terraform, CI/CD, Infrastructure as Code, Git, Monitoring, Code Review]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [n8n, Microsoft Graph, Microsoft Entra ID, HaloPSA, ConnectWise, ServiceNow,
+      CrowdStrike Falcon, AWS GovCloud, CMMC, NIST SP 800-171, Agile, DFARS, FedRAMP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13218099'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:47.531974'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

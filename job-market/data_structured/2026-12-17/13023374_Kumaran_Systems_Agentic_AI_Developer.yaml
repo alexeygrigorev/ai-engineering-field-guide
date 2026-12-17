@@ -1,0 +1,51 @@
+company:
+  name: Kumaran Systems
+  stage: null
+  focus: IT services and software solutions
+position:
+  title: Agentic AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model behaviour: prompt
+      engineering/optimization, RAG design (chunking, embeddings,
+      vector databases), agent orchestration with
+      LangChain/LangGraph, MCP tool development, and AI
+      evals/guardrails. LLM and agentic components are central, so
+      it is ai-first.
+  responsibilities:
+  - Build LLM-based and Agentic AI applications
+  - Design and optimize prompts for AI systems
+  - Implement RAG pipelines including content ingestion, chunking, embeddings, and
+    vector databases
+  - Develop agent orchestration and workflows using LangChain and LangGraph
+  - Build MCP servers and tools integrating with APIs and microservices
+  - Perform AI evaluation, accuracy testing, and regression testing
+  - Implement AI guardrails, security, and responsible AI practices
+  - Integrate Azure AI services with LLM applications
+  use_cases:
+  - LLM-based and agentic AI applications
+  - RAG-based retrieval over custom content
+  - Agent orchestration and multi-step workflows
+  - MCP-based tool integration with enterprise APIs and microservices
+  - AI accuracy and regression testing with guardrails
+  skills:
+    genai: [LLMs, AI Agents, Prompt Engineering, RAG, Embeddings, Agentic Workflows,
+      LangChain, LangGraph, MCP, LLM Evaluation, Guardrails]
+    ml: []
+    web: [APIs, Microservices]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Azure]
+    ops: []
+    languages: [.NET, C#, Python]
+    domains: []
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13023374'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:45:55.822273'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

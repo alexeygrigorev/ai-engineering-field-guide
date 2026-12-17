@@ -1,0 +1,52 @@
+company:
+  name: ixigo
+  stage: null
+  focus: AI-powered travel booking and utility platform
+position:
+  title: Sr. Software Engineer (Voice AI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic workflows, prompt
+      engineering, RAG, function calling, and conversational AI
+      dialogue management directly, shaping LLM behavior and
+      output quality. LLM/agent components dominate, so ai-first.
+  responsibilities:
+  - Design and build scalable backend systems and APIs powering real-time, low-latency
+    AI experiences
+  - Build production-grade agentic workflows and AI-powered product features
+  - Build and evolve conversational AI systems including dialogue management, context
+    handling, intent routing, and fallback design
+  - 'Own AI feature infrastructure: streaming responses, WebSocket/SSE pipelines,
+    and queue-based orchestration'
+  - Build async, event-driven systems using queues, workers, WebSockets, and streaming
+  - Work on voice-enabled systems (STT/TTS, streaming APIs) for end-user experiences
+  - Deploy, monitor, and operate services with a focus on latency, availability, and
+    robustness
+  - Instrument and improve AI systems in production via eval frameworks, latency tracking,
+    and cost optimization
+  use_cases:
+  - Voice-enabled travel assistant experiences (STT/TTS, streaming APIs)
+  - Conversational AI chatbots and assistants for travellers
+  - AI-powered trip planning and booking features
+  - Real-time streaming AI product experiences
+  skills:
+    genai: [LLMs, Agentic Workflows, Prompt Engineering, Function Calling, RAG, Embeddings,
+      Fine-Tuning, Conversational AI]
+    ml: [LLM Evaluation]
+    web: [REST APIs, GraphQL, WebSockets]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Node.js, Python, TypeScript]
+    domains: []
+    other: [System Design]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13093036'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:48:15.861744'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

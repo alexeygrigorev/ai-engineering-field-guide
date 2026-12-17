@@ -1,0 +1,49 @@
+company:
+  name: Royal Cyber
+  stage: null
+  focus: IT services and AI-enabled software development
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role implements LLM features including prompt design,
+      context management, RAG pipelines, retrieval, embeddings,
+      and tool calling/agent workflows with LangGraph, which is
+      direct shaping of LLM behavior. Evaluation of quality,
+      latency, and cost of AI features also counts as output-
+      quality work.
+  responsibilities:
+  - Develop and integrate APIs, application logic, and data stores
+  - Implement and test AI features such as LLM integrations, document-grounded assistants,
+    and tool-based workflows
+  - Debug failures, validate fixes, and maintain clear error handling
+  - Evaluate quality, latency, and cost using representative test cases
+  - Apply access controls, protect secrets, and handle user data responsibly
+  - Collaborate with the team and explain implementation decisions and personal contributions
+  use_cases:
+  - Document-grounded assistants
+  - LLM integrations in software features
+  - Tool-based AI workflows
+  - Retrieval and vector or hybrid search for documents
+  skills:
+    genai: [LLM Integrations, Prompt Engineering, RAG, Embeddings, Vector Search,
+      Function Calling, Agentic Workflows, LangGraph, MCP, LLM Evaluation, LLMs]
+    ml: []
+    web: [APIs, FastAPI]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: [Monitoring]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12450402'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:37:32.855225'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

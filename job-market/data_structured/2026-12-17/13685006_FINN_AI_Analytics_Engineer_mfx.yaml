@@ -1,0 +1,52 @@
+company:
+  name: FINN
+  stage: null
+  focus: Car subscription platform for flexible mobility
+position:
+  title: AI Analytics Engineer (m/f/x)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds the context and skills behind an in-house
+      analytics agent (Edgar) and evaluates its answers, turning
+      corrections into regression tests — designing agent
+      capabilities and output-quality evals, which is shaping LLM
+      behavior. No classical ML training is involved.
+  responsibilities:
+  - Own Growth KPI definitions and semantic models for marketing, funnel, pricing
+    and retention
+  - Build reports, context and agent skills that let Growth teams and the in-house
+    analytics agent answer questions correctly
+  - Evaluate agent answers and turn corrections into regression tests
+  - 'Enable self-service analytics: train users, remove friction, track adoption'
+  - Diagnose routine KPI changes and route causal or experimental questions to Decision
+    Scientists
+  - Design, test, deploy and maintain analytics solutions including agent-generated
+    code
+  - Set shared modelling, context and evaluation standards with AI Analytics Engineers
+    across domains
+  use_cases:
+  - Self-service analytics for Growth teams and AI agents
+  - Analytics agent answering KPI and business questions correctly
+  - Marketing, conversion funnel, pricing and retention reporting
+  - KPI monitoring and diagnosing changes in growth metrics
+  skills:
+    genai: [LLMs, Claude Code]
+    ml: []
+    web: []
+    databases: [BigQuery]
+    data: [dbt]
+    cloud: []
+    ops: [CI/CD, Git]
+    languages: [SQL, Python]
+    domains: []
+    other: [Looker, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13685006'
+  location: DEU
+  remote: true
+  extracted_at: '2026-12-17T17:53:01.085522'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

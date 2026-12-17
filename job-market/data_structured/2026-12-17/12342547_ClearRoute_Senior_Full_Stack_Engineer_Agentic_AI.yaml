@@ -1,0 +1,53 @@
+company:
+  name: ClearRoute
+  stage: null
+  focus: |-
+    Engineering consultancy: quality engineering, cloud,
+    developer experience
+position:
+  title: Senior Full Stack Engineer, Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds the LangGraph orchestrator, MCP tools,
+      hybrid retrieval with reranking, and improves answer quality
+      with evals - all directly shaping agent behaviour and
+      output. LLM/agent components are central, so ai-first.
+  responsibilities:
+  - Build features end to end, from the LangGraph orchestrator and its tools to the
+    React screens that use them
+  - Build and extend MCP servers and connectors into enterprise systems, executing
+    as the signed-in user within their permissions
+  - Improve answer quality and prove it with automated evals
+  - 'Build front-end features in React and TypeScript: streaming chat, document management,
+    personalisation'
+  - 'Scale the system: latency, model quotas, token cost, failure handling and observability'
+  - 'Take work to production: tests, code review, security scans and monthly releases'
+  - Help shape architecture and the team's engineering standards
+  use_cases:
+  - Internal enterprise AI assistant for a large energy sector client, live and scaling
+  - Agentic orchestration that plans, calls tools and streams answers
+  - Hybrid retrieval with reranking over enterprise documents
+  - Connectors acting as the signed-in user (Entra ID on-behalf-of) into systems of
+    record, including agent-to-agent integrations
+  - Human approval workflow before state-changing actions, with checkpointed conversation
+    state for pause/resume
+  skills:
+    genai: [LangGraph, MCP, RAG, Function Calling, AI Agents, LLM Evaluation]
+    ml: []
+    web: [React, FastAPI, Playwright, OAuth, REST APIs]
+    databases: [Cosmos DB]
+    data: []
+    cloud: [Azure, Azure OpenAI, Azure DevOps, Azure AI Foundry]
+    ops: [Terraform, CI/CD, OpenTelemetry, Observability]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Azure AI Search, Entra ID, Key Vault, LLM-as-Judge]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12342547'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:33:16.021874'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

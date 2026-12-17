@@ -1,0 +1,53 @@
+company:
+  name: Twin Prime
+  stage: null
+  focus: AI lab for real-time reasoning over sensor data in defense
+position:
+  title: AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role trains, fine-tunes, evaluates, and deploys deep
+      learning models for video understanding, spatial reasoning,
+      and multimodal sensor data — clearly shaping model
+      behaviour. No LLM, agent, or prompt/retrieval component is
+      mentioned; the targets are classical vision/multimodal
+      models, so this is ml-first.
+  responsibilities:
+  - Implement and adapt models for video understanding, spatial reasoning, and multimodal
+    learning
+  - Build data processing, training, and evaluation pipelines
+  - Design experiments, analyze model behavior, and translate findings into improvements
+  - Optimize inference performance, memory usage, and deployment on constrained hardware
+  - Integrate models into reliable systems processing complex sensor data in real
+    time
+  - Build tools that make research workflows reproducible and accelerate prototype-to-deployment
+  use_cases:
+  - Video understanding
+  - Spatial reasoning
+  - Multimodal learning over complex sensor data
+  - Real-time reasoning for defense and security applications
+  - Edge deployment of models on constrained hardware
+  skills:
+    genai: []
+    ml: [PyTorch, Deep Learning, Fine-Tuning, Model Evaluation, Quantization, CUDA,
+      Model Training, Generative Modeling, Model Deployment, Distributed Training]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: []
+    languages: [Python, C++]
+    domains: [Computer Vision, Multimodal Learning]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12428867'
+  location: Athens, GRC
+  locations:
+  - Athens, GRC
+  - New York, USA
+  extracted_at: '2026-12-17T17:42:07.333266'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

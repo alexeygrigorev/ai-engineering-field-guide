@@ -1,0 +1,56 @@
+company:
+  name: CVS Health
+  stage: null
+  focus: National retail pharmacy and healthcare services
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds GenAI solutions directly: designing RAG
+      pipelines, AI agents, prompt engineering, and connecting to
+      LLM platforms. This is clearly shaping LLM behavior and
+      output quality.
+  responsibilities:
+  - Design and deliver GenAI solutions including chatbots, document intelligence tools,
+    and AI assistants
+  - Implement RAG pipelines combining AI reasoning with the organization's own data
+  - Build and coordinate AI agents using LangChain, LangGraph, LlamaIndex, CrewAI,
+    or Semantic Kernel
+  - Connect to AI platforms such as Azure OpenAI, Google Vertex AI, Anthropic Claude,
+    OpenAI, or Gemini
+  - Write and refine prompts and design patterns for reliable production LLM behavior
+  - Monitor, evaluate, and govern AI systems for quality, safety, and compliance
+  - Own technical design of cloud-native applications, including React/Angular UIs
+    and REST APIs in Python or Java
+  - Deploy applications on GCP using Docker and Kubernetes (GKE), working in Agile
+    sprints with CI/CD
+  use_cases:
+  - Healthcare chatbots and AI assistants for members and prospects
+  - Document intelligence tools
+  - RAG-based solutions grounding AI responses in the organization's own data
+  - Multi-agent AI architectures
+  skills:
+    genai: [Generative AI, RAG, AI Agents, LangChain, LangGraph, LlamaIndex, CrewAI,
+      Semantic Kernel, Azure OpenAI, Vertex AI, Anthropic API, OpenAI API, Gemini,
+      Prompt Engineering, LLMs, Multi-Agent Systems, Vector Databases]
+    ml: [Machine Learning]
+    web: [React, Angular, FastAPI, Flask, Spring Boot, REST APIs]
+    databases: [NoSQL, BigQuery, Relational Databases]
+    data: []
+    cloud: [GCP, Azure, AWS]
+    ops: [CI/CD, GitHub Actions, Docker, Kubernetes, MLOps, LLMOps]
+    languages: [Python, Java, R]
+    domains: [NLP]
+    other: [Agile, Figma, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11578943'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - Wellesley, USA
+  extracted_at: '2026-12-17T17:25:54.563163'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,62 @@
+company:
+  name: SenseOn
+  stage: null
+  focus: |-
+    AI cybersecurity platform for cyber risk visibility and
+    control
+position:
+  title: Go-to-Market Engineer (AI-first GTM Engineering)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role extends the internal agent stack (Apex) and ensures
+      agent output quality through prompting, evaluation,
+      guardrails, and QA loops — directly shaping model behavior,
+      with LLM/agent components throughout (Codex, Claude Code,
+      Gemini, agentic workflows). This is not merely consuming AI
+      APIs or using AI coding assistants for engineering work; the
+      agent workflows themselves are the product being built and
+      refined.
+  responsibilities:
+  - Build and maintain internal GTM services and automations supporting pipeline creation
+    and customer workflows (routing, enrichment, scoring, orchestration, CRM write-backs)
+  - Extend and improve the internal agent stack (Apex) and the workflows that power
+    it
+  - Use Codex, Claude Code, and Gemini to accelerate delivery while maintaining QA
+    and correctness
+  - Build and maintain production-grade integrations via APIs and event-driven patterns
+    such as webhooks
+  - Create and maintain automated build/test/deploy CI/CD pipelines so changes ship
+    safely and repeatably
+  - Improve reliability and observability (logs/metrics) and debug issues pragmatically
+  - Ensure agent output quality through prompting, evaluation, guardrails, and QA
+    learning loops
+  - 'Build with a security-first mindset: least privilege, safe secrets handling,
+    auditability, defensive defaults'
+  use_cases:
+  - Automating go-to-market pipeline creation (routing, enrichment, scoring, orchestration)
+  - CRM write-back automation for customer workflows
+  - Internal agent stack (Apex) powering GTM agent workflows
+  - Production integrations between GTM systems via APIs and webhooks
+  - Sales and marketing intelligence for cybersecurity offerings
+  skills:
+    genai: [AI Agents, Agentic Workflows, Prompt Engineering, Guardrails, LLM Evaluation,
+      Codex, Claude Code, Gemini]
+    ml: []
+    web: [REST APIs, Webhooks]
+    databases: []
+    data: [Data Pipelines]
+    cloud: [IAM]
+    ops: [CI/CD, GitHub Actions, Observability, Monitoring, Model Deployment, Git]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13206514'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:51:30.208133'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

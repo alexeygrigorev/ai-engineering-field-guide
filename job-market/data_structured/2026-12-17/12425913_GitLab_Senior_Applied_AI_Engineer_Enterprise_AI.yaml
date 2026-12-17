@@ -1,0 +1,56 @@
+company:
+  name: GitLab
+  stage: null
+  focus: DevSecOps platform for software development lifecycle
+position:
+  title: Senior Applied AI Engineer, Enterprise AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly requires prompt engineering, model
+      selection, RAG architecture decisions, agentic design (tool
+      use, multi-agent orchestration, guardrails, evaluation), and
+      evaluating LLM output quality — all direct shaping of LLM
+      behaviour. This is clearly ai-first.
+  responsibilities:
+  - Diagnose business problems, map workflows, and validate whether AI is the right
+    intervention
+  - Own AI initiatives end-to-end from stakeholder discovery through design, implementation,
+    deployment, and iteration
+  - Design, develop, and ship AI-powered solutions with fast prototypes and measurable
+    business value
+  - Integrate AI capabilities into internal business systems and workflows using APIs,
+    orchestration tools, and GitLab Duo Agent Platform
+  - Act as Customer Zero for GitLab AI products and share feedback with R&D
+  - Partner with cross-functional stakeholders to align on outcomes and constraints
+  - Define and track success through business metrics, flow metrics, and feedback
+    loops
+  - Evaluate tools, document patterns, and build reusable technical foundations
+  use_cases:
+  - AI-powered automation for internal Sales, Marketing, and Customer Support workflows
+  - Embedding AI into enterprise business systems (CRM, marketing automation, support
+    platforms)
+  - Improving organizational flow by reducing bottlenecks and shortening lead times
+  - Internal evaluation of GitLab's own AI products (Customer Zero)
+  skills:
+    genai: [Prompt Engineering, RAG, Agentic Workflows, Multi-Agent Systems, Guardrails,
+      Anthropic API, OpenAI API, Fine-Tuning, LLMs]
+    ml: []
+    web: [REST APIs, GraphQL]
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD]
+    languages: [Python, JavaScript, TypeScript]
+    domains: []
+    other: [Salesforce, Marketo, Zendesk, Workato, Relevance AI, Glean, n8n, GitLab
+        Duo Agent Platform]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12425913'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:18.182559'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

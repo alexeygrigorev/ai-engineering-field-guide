@@ -1,0 +1,63 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal, tax, accounting and audit software
+position:
+  title: Principal Software Engineer – AI Platform & Architecture
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role personally designs agents, MCP servers,
+      RAG/retrieval, tool calling, orchestration, and guardrails
+      around LLMs — clear model-behavior shaping with LLM/agent
+      components. Principal technical leadership is IC work, not
+      management.
+  responsibilities:
+  - Own the architecture, system design and AI strategy for Cloud Audit Suite and
+    integrations to Confirmation and CoCounsel Audit
+  - Set technical direction for building MCP servers, designing agents, running experimentation,
+    and standing up scalable LLM solutions
+  - 'Design and build AI orchestration: routing, tool calling, multi-step workflows,
+    safety and guardrails around third-party LLMs'
+  - Own end-to-end architecture of backend services (C#/.NET, Python, FastAPI, PostgreSQL,
+    AWS) powering generative AI agents and document-centric workflows
+  - 'Design for scale, reliability and compliance: caching, queuing, rate-limiting,
+    model failover, SLOs and observability for AI systems'
+  - 'Work with large-scale data: retrieval, search, vector stores and indexing for
+    audit and tax use cases'
+  - Mentor staff and senior engineers and lead multi-quarter cross-functional initiatives
+  - Partner with CoCounsel Audit Principal Engineer on MCP, shared APIs, and agent-to-agent
+    integrations
+  use_cases:
+  - AI-powered cloud audit suite for accountants and auditors
+  - Agent and MCP integrations between audit, confirmation and CoCounsel products
+  - Document-centric AI workflows over millions of tax, accounting and audit documents
+  - LLM orchestration with guardrails for trustworthy, auditable professional workflows
+  - Retrieval and semantic search over structured and unstructured audit data
+  skills:
+    genai: [LLMs, AI Agents, RAG, MCP, Function Calling, Guardrails, Agentic Workflows,
+      OpenAI API, Anthropic API, Generative AI, Embeddings, Semantic Search, Prompt
+        Engineering]
+    ml: [Machine Learning]
+    web: [FastAPI, APIs, React, Angular, ASP.NET Core]
+    databases: [PostgreSQL, SQL Server, Vector Databases]
+    data: [Data Pipelines, Data Modeling]
+    cloud: [AWS, Azure]
+    ops: [CI/CD, GitHub Actions, Observability, Docker]
+    languages: [Python, C#, .NET, JavaScript, TypeScript, HTML, CSS]
+    domains: [NLP]
+    other: [Distributed Systems, Microservices]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12820889'
+  location: Frisco, USA
+  locations:
+  - Frisco, USA
+  - Eagan, USA
+  - Toronto, CAN
+  - Ann Arbor, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:45:59.745369'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

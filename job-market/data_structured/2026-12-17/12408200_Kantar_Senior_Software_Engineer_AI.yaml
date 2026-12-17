@@ -1,0 +1,55 @@
+company:
+  name: Kantar
+  stage: null
+  focus: Consumer insights, data and market research consulting
+position:
+  title: Senior Software Engineer AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behaviour: building RAG
+      pipelines, prompt orchestration/chaining, agent workflows,
+      and secure tool use for thousands of AI agents. LLM
+      components are central, so it is ai-first.
+  responsibilities:
+  - Design and build scalable, distributed backend systems for AI-powered applications
+  - Orchestrate thousands of AI agents or digital twins concurrently
+  - Integrate with LLM providers such as OpenAI, Azure OpenAI, Vertex AI and Anthropic
+  - Develop RAG pipelines connecting AI models with relevant data and knowledge
+  - Implement prompt orchestration, prompt chaining and agent workflows with secure
+    tool use
+  - Build event-driven services and data pipelines using Kafka or comparable streaming
+    technology
+  - Design REST and GraphQL APIs for high-throughput, real-time workloads
+  - Deploy and operate cloud-native services on Azure, GCP or AWS with Docker, Kubernetes
+    and Terraform
+  use_cases:
+  - Simulating real consumer behaviour via AI-powered digital twins
+  - Concurrent operation of thousands of AI agents for scenario testing
+  - Real-time client insights from behavioural and synthetic datasets
+  - Testing brand ideas and exploring decision scenarios
+  - Low-latency delivery of decision-ready intelligence to clients
+  skills:
+    genai: [AI Agents, OpenAI API, Azure OpenAI, Anthropic API, RAG, Prompt Engineering,
+      Agentic Workflows, Function Calling, Embeddings, LangChain, LlamaIndex]
+    ml: []
+    web: [REST APIs, GraphQL]
+    databases: [PostgreSQL, NoSQL, Vector Databases, Semantic Search, pgvector, Pinecone,
+      Weaviate, Neo4j]
+    data: [Kafka, Data Pipelines, ETL]
+    cloud: [Vertex AI, Azure, GCP, AWS]
+    ops: [Docker, Kubernetes, Terraform, Infrastructure as Code]
+    languages: [Node.js, TypeScript, Python]
+    domains: []
+    other: [Event-Driven Architecture, Distributed Systems, Playwright]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12408200'
+  location: London, GBR
+  locations:
+  - London, GBR
+  - City of Winthrop Town, USA
+  extracted_at: '2026-12-17T17:36:04.271670'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

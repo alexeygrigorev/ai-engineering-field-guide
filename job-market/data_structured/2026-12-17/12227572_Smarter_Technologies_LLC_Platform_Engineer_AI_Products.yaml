@@ -1,0 +1,53 @@
+company:
+  name: Smarter Technologies LLC
+  stage: null
+  focus: AI products for healthcare revenue cycle management
+position:
+  title: Platform Engineer, AI Products
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates AWS infrastructure, CI/CD,
+      Kubernetes, observability, and cost management for AI
+      services others build. It runs and scales LLM/voice AI
+      workloads rather than shaping model behavior, so it is ai-
+      support.
+  responsibilities:
+  - Build, run, and support development, test, and production environments on AWS
+  - Design and evolve scalable, reliable platform architecture and collaborate with
+    product engineering on infrastructure and deployment decisions
+  - Maintain infrastructure as code and keep environments consistent and repeatable
+  - Own CI/CD pipelines, deployments, safe releases, and rollbacks
+  - Operate and maintain container platforms on Kubernetes / EKS
+  - Build and maintain infrastructure supporting LLM, speech, and voice AI services
+    and third-party integrations, including configuration, authentication, rate limits,
+    monitoring, and vendor incidents
+  - Establish observability, monitoring, and alerting; lead incident resolution and
+    root-cause remediation
+  - Own cloud and AI service cost tracking, budgeting, and optimization
+  - Manage access and permissions in line with healthcare data security requirements
+  use_cases:
+  - Voice AI agents that interact with insurance companies to move claims to payment
+  - Revenue cycle management automation for healthcare provider groups
+  - Production infrastructure for LLM, speech, and voice AI services
+  skills:
+    genai: [LLMs]
+    ml: [AWS Cost Explorer]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, IAM, EKS]
+    ops: [Terraform, Docker, Kubernetes, CI/CD, GitHub Actions, Monitoring, GitOps,
+      ArgoCD]
+    languages: [Python]
+    domains: []
+    other: [HIPAA Compliance, SOC 2, Okta]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12227572'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:01.114027'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

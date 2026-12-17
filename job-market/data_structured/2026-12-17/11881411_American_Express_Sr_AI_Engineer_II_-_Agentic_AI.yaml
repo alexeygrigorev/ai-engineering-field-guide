@@ -1,0 +1,52 @@
+company:
+  name: American Express
+  stage: null
+  focus: Global financial services and payments
+position:
+  title: Sr AI Engineer II - Agentic AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-powered agentic systems, RAG
+      pipelines, and agent orchestration/evaluation tooling, which
+      is directly shaping model behavior and output quality. LLMs
+      and agents are central, making it ai-first.
+  responsibilities:
+  - Design, build, and ship LLM-powered and agentic product features that change how
+    customers manage their finances
+  - Build agentic AI systems that reason over context, invoke tools, take real actions,
+    and recover gracefully from failure
+  - Architect and implement production-grade RAG pipelines over sensitive financial
+    data
+  - Contribute to shared AI infrastructure including LLM services, agent orchestration
+    frameworks, and evaluation and monitoring tooling
+  - Own systems in production including reliability, latency, cost, and failure modes
+  - Partner with product and design teams to shape solutions end to end
+  use_cases:
+  - Customer-facing LLM-powered features for managing finances
+  - Autonomous agents automating financial workflows with tool invocation
+  - Decision support systems across the enterprise
+  - Internal AI capabilities enabling engineers to build with AI safely
+  - RAG over sensitive financial data for customer self-service on AmericanExpress.com
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, AI Agents, LLM Evaluation]
+    ml: [Applied ML]
+    web: [REST APIs, gRPC, React]
+    databases: [Vector Databases]
+    data: [Kafka]
+    cloud: [AWS, GCP]
+    ops: [Kubernetes, CircleCI]
+    languages: [Python, Go, TypeScript, Kotlin]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11881411'
+  location: Phoenix, USA
+  locations:
+  - Phoenix, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:26:14.835524'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

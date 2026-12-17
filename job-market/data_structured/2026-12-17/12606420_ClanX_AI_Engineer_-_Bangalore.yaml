@@ -1,0 +1,51 @@
+company:
+  name: ClanX
+  stage: null
+  focus: AI-native social content and campaign intelligence platform
+position:
+  title: AI Engineer - Bangalore
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs AI agents, builds evaluation harnesses used
+      for release decisions, and engineers prompt-injection
+      defenses and reproducible model behaviour. This is directly
+      shaping LLM/agent output quality, with no mention of
+      training classical models, so it is ai-first.
+  responsibilities:
+  - Design and build AI agents and the deterministic workflows they run within
+  - Build and operate multi-step AI pipelines that are idempotent, retryable, observable,
+    and resumable
+  - Define evaluation datasets, metrics, and release gates before shipping
+  - Make model behaviour reproducible through versioning, caching, and replay
+  - Protect pipelines against adversarial input and prompt injection through system
+    design
+  - Measure cost and latency per operation and treat regressions as bugs
+  - Work with Backend Engineers and Site Reliability Engineers on supporting services
+    and monitoring
+  - Keep the model layer swappable so changing providers is a configuration change
+  use_cases:
+  - AI agents and workflows for social content and campaign intelligence
+  - Monitoring, auditing, and analysing social content, influencer campaigns, UGC,
+    and commerce for brands
+  - Multimodal understanding of vision, audio, and documents
+  - Adversarial input and prompt injection protection for AI pipelines
+  skills:
+    genai: [AI Agents, RAG, Fine-Tuning, LLM Evaluation]
+    ml: [Deep Learning, CNNs, Transformers, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12606420'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:51:09.440224'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

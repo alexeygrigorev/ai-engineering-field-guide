@@ -1,0 +1,62 @@
+company:
+  name: BILL
+  stage: null
+  focus: Financial automation and spend management for businesses
+position:
+  title: Senior Staff Software Engineer, Web Platform - AI Native
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly tailors agentic workflows for the
+      software development lifecycle, defining HITL cut points,
+      autonomy boundaries, quality gates, and agent evaluations —
+      directly shaping agent behavior and output quality. Though
+      framed as a web platform engineering role, the
+      agent/workflow design work (not just consuming coding tools)
+      makes it ai-first.
+  responsibilities:
+  - Drive architecture and governance for the web and UI layer, including GraphQL
+    backend conventions, through RFCs and architecture decisions
+  - Support high-level and low-level design across application and feature teams,
+    keeping web and UI standards consistent as agent-produced code scales
+  - Tailor agentic workflows to the application lifecycle, defining human-in-the-loop
+    cut points, autonomy boundaries, and quality gates for UI and web work
+  - Partner with AI Platform teams building inference and software factory capabilities,
+    advising on light vs dark modes
+  - Architect distributed campaigns using the factory for broad updates across many
+    repositories, producing refactors and draft merge requests
+  - Lead web and UI security and modernization work including dependency upgrades,
+    framework migrations, and vulnerability remediation
+  - Establish developer experience practices for agentic development, including skills,
+    context, conventions, templates, and evaluations
+  - Guide pilot teams from experimentation to adoption, measuring cycle time and quality,
+    and mentor engineers and technical leaders
+  use_cases:
+  - Agentic software development lifecycle where AI agents build, test, and modernize
+    web applications
+  - Automated large-scale refactoring and migration campaigns across many repositories
+  - Web and UI platform governance and architecture standards for agent-produced code
+  - Automated security and dependency modernization for web applications
+  - Agent quality evaluation via eval suites, golden datasets, and LLM-as-judge pipelines
+  skills:
+    genai: [AI Agents, Agentic Workflows, Claude Code, Cursor, GitHub Copilot, Guardrails,
+      LLM Evaluation, MCP, Context Engineering]
+    ml: []
+    web: [React, GraphQL, Micro Frontends, Playwright, Cypress, Codemods, Core Web
+        Vitals]
+    databases: []
+    data: []
+    cloud: [AWS, AWS Bedrock, SageMaker, ECS]
+    ops: [CI/CD, Terraform, Infrastructure as Code]
+    languages: [TypeScript]
+    domains: []
+    other: [SOC 2, PCI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12452468'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:56.051824'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

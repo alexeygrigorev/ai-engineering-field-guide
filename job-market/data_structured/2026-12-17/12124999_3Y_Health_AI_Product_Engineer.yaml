@@ -1,0 +1,58 @@
+company:
+  name: 3Y Health
+  stage: null
+  focus: |-
+    AI-native operating system and managed services for
+    healthcare practices
+position:
+  title: AI Product Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, agent harnesses, tool
+      calling, structured outputs, retrieval, and evals for model-
+      facing features — directly shaping LLM/agent behavior. No
+      classical ML focus.
+  responsibilities:
+  - Design and build AI agents and automated workflows for clinic operations like
+    insurance benefits verification, prior authorizations, patient intake, claims
+    and clinical documentation
+  - Build features for clinicians, patients, families and internal operations on web
+    and mobile
+  - Take ambiguous problems from 0 to 1, defining the problem, writing specs and shipping
+    a first version
+  - Design services, data models and APIs and manage infrastructure as code
+  - 'Own services in production: deployments, monitoring and incident response'
+  - Write evals for model-facing features and track workflow metrics
+  - Handle PHI safely with least-privilege access and auditable changes
+  - Build and maintain skills, plugins, MCP integrations and review bots used with
+    Claude Code and Codex
+  use_cases:
+  - Insurance benefits verification and prior authorizations automation
+  - Patient intake automation
+  - Claims processing and clinical documentation
+  - AI code-review bot and developer agent tooling
+  - Healthcare practice management platform features for clinicians, patients and
+    families
+  skills:
+    genai: [AI Agents, Agentic Workflows, MCP, LLMs, Function Calling, Structured
+        Outputs, RAG, LLM Evaluation, LangGraph, Claude Code, Codex, Cursor, Anthropic
+        API, OpenAI API]
+    ml: []
+    web: [GraphQL, gRPC, NestJS, React, Next.js, React Native]
+    databases: [PostgreSQL, pgvector, Snowflake]
+    data: []
+    cloud: [AWS, AWS ECS Fargate, AWS RDS]
+    ops: [Temporal, Terraform, GitHub Actions, Datadog, Infrastructure as Code, LaunchDarkly]
+    languages: [Python, Kotlin, TypeScript, Go]
+    domains: []
+    other: [Stripe, Hasura, HL7/FHIR, HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12124999'
+  location: Bengaluru, IND
+  remote: true
+  extracted_at: '2026-12-17T18:05:53.601888'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

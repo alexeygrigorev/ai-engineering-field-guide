@@ -1,0 +1,59 @@
+company:
+  name: GEHA Health
+  stage: null
+  focus: Nonprofit health and dental benefits for federal employees
+position:
+  title: Sr AI Context Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG retrieval, chunking, reranking, vector
+      indexing, and MCP context payloads that shape LLM output
+      quality for G.E.H.A's AI tools — clearly shaping LLM
+      behavior, so ai-first.
+  responsibilities:
+  - Build extraction, parsing, and chunking workflows converting PDFs, clinical notes,
+    and policy documents into high-quality contextual units for LLMs
+  - Implement hybrid search, metadata routing, and reranking to improve retrieval
+    precision and minimize hallucinations
+  - Design context payload specifications and metadata structures for MCP servers
+    and LLM orchestration tools
+  - Recommend and implement vector indexing, embedding schemes, and semantic query
+    designs in enterprise vector stores
+  - Design metadata tagging schemes for filtering, hybrid search, and domain-specific
+    context retrieval
+  - Establish automated evaluation frameworks monitoring retrieval relevance, groundedness,
+    and embedding drift
+  - Ensure HIPAA/HITRUST compliance with automated masking and tokenization of PHI
+    and role-based access control in vector metadata
+  - Maintain audit logs and data hand-off specifications when transitioning prototypes
+    to Data & Analytics or IT teams
+  use_cases:
+  - Providing accurate, compliant context from policy documents, brochures, and clinical
+    records to G.E.H.A's AI applications
+  - Powering retrieval and grounded generation for GenAI tools serving federal health
+    plan members
+  - Enabling AI agents with fast, secure, PHI-compliant access to business context
+  - Reducing hallucinations in healthcare AI solutions through retrieval precision
+    and evaluation
+  skills:
+    genai: [RAG, Prompt Engineering, LLMs, MCP, LlamaIndex, LangChain, Embeddings,
+      Generative AI]
+    ml: [Embeddings, Model Evaluation]
+    web: []
+    databases: [Vector Databases, Pinecone, pgvector, Weaviate, Qdrant]
+    data: [Airflow, Prefect, Temporal]
+    cloud: [Azure AI Search]
+    ops: [CI/CD, Arize Phoenix, TruLens, Ragas]
+    languages: [Python, SQL]
+    domains: []
+    other: [Unstructured.io, Semantic Search, HIPAA Compliance, RBAC]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '10449283'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:25:29.736810'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

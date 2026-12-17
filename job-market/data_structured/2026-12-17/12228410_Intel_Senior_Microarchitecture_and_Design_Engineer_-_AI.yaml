@@ -1,0 +1,45 @@
+company:
+  name: Intel
+  stage: null
+  focus: Semiconductors and silicon product design
+position:
+  title: Senior Microarchitecture and Design Engineer - AI SoC
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a hardware RTL/microarchitecture engineering role.
+      The person designs logic blocks and SoC microarchitecture,
+      not AI model behaviour; AI understanding is only listed as a
+      preferred qualification. No prompt, RAG, or model shaping
+      work.
+  responsibilities:
+  - Develop logic design, RTL coding, and simulation for SoC designs
+  - Define and implement architecture and microarchitecture features for logic blocks
+  - Perform quality checks across RTL, timing, power, and design integrity to meet
+    performance goals
+  - Optimize RTL logic for power, performance, area, and timing targets
+  - Collaborate with IP providers to integrate and validate IPs at the SoC level
+  - Review verification plans and resolve RTL test failures
+  - Employ secure development practices and drive quality assurance compliance for
+    IP and SoC handoff
+  use_cases: []
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [SystemVerilog]
+    domains: []
+    other: [Microarchitecture, RTL Design, SoC Architecture, Clock Domain Crossing,
+      Power Performance Area Optimization, Secure Development]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12228410'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:30:35.150506'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

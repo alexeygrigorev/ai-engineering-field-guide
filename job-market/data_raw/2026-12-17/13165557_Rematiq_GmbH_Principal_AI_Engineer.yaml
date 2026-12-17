@@ -1,0 +1,157 @@
+job_id: 13165557
+title: Principal AI Engineer
+company: Rematiq GmbH
+location: Berlin, DEU
+work_type: FULL_TIME
+company_size: 20 Employees
+description: |
+  REMATIQ is building AI software that helps life sciences and
+  medical device companies bring products to market faster,
+  without compromising the quality, traceability and
+  compliance their industry demands. We turn hundreds of pages
+  of complex regulatory requirements and guidance, including
+  the EU MDR and FDA guidance, into structured, actionable
+  requirements that plug directly into our customers'
+  development and quality processes.
+
+  We work with leading companies including Philips, Siemens
+  Healthineers, B. Braun and Novartis, and have recently
+  closed our Series A.
+
+  About the job
+
+  As a Principal AI Engineer, you'll own our agent harness and
+  the durable systems behind it. You'll build the execution
+  environment, tools and controls that engineers and domain
+  experts use to create reliable workflows for enterprise
+  customers.
+
+  A central challenge is building systems that grow with model
+  capabilities while making new use cases faster to develop.
+  Your work will let teams build on a common platform without
+  having to solve execution, evaluation and traceability again
+  for each workflow.
+
+  This is a hands-on engineering role. You'll remain deeply
+  hands-on and regularly ship production TypeScript, take
+  problems from system and data design through operation, and
+  help other engineers make better technical decisions through
+  design reviews and pairing.
+
+  Because we operate in a highly regulated industry,
+  correctness, traceability and reliability are central to how
+  we build. Every agent result must be traceable to its
+  sources and open to human review, correction and audit.
+
+  We believe in the value of in-person collaboration and work
+  in a hybrid setup, with the team coming together in our
+  office in the heart of Berlin-Mitte typically four days per
+  week.
+
+  How you'll contribute
+
+  - Build the agent harness. Own agent execution, context
+    management, tool access and controls so engineers and
+    domain experts can build and operate customer workflows on
+    a shared platform.
+  - Build systems that grow with model capabilities. Design
+    architectures that let us tackle more complex tasks and
+    new use cases as models become more capable, without
+    rebuilding the system each time.
+  - Build durable systems. Make long-running agent workflows
+    survive process restarts and dependency failures through
+    persistent state, retries and recovery. Measure and
+    improve clean-run rate, the share of runs that complete
+    correctly without unplanned manual intervention.
+  - Make evaluations gate decisions. Build workflow-specific
+    ground-truth datasets and evaluation tools that determine
+    whether releases and model changes are ready to ship. Make
+    them usable by people outside the AI team.
+  - Make output verifiable. Build source traceability and human
+    review, correction and audit into the platform so each use
+    case can use them.
+  - Raise the engineering bar. Own difficult technical problems
+    end to end, review designs and pair with engineers to
+    improve both the platform and the team's ability to build
+    on it.
+
+  Our stack
+
+  We work in a modern TypeScript-first monorepo.
+
+  - AI: Agentic systems with Mastra and Vercel AI SDK,
+    sandboxes, evaluations
+  - Core: Node.js, TypeScript, pnpm workspaces
+  - Frontend: React (Vite), Tailwind CSS, our own design system
+  - Backend and workflows: Express-based services, DBOS for
+    durable workflows
+  - Data and storage: PostgreSQL with pgvector, Prisma, Azure
+    Blob Storage
+  - Observability: Sentry, Datadog, OpenTelemetry
+  - Dev experience: AI-assisted development with Cursor, Claude
+    Code and Amp as first-class tools
+
+  What you'll bring
+
+  - Production agent infrastructure. You've built or
+    substantially owned production agent infrastructure,
+    including execution, context management, tool access and
+    controls.
+  - Durable systems experience. You've designed and operated
+    long-running agent workflows that preserve state and
+    recover from failures through retries and recovery. You've
+    measured workflow reliability and used those measurements
+    to improve failure recovery and reduce unplanned manual
+    intervention.
+  - Evaluations that drive decisions. You've built rigorous
+    evaluation datasets and systems that inform or gate
+    releases and model changes, with tools that people outside
+    the AI team can use.
+  - Verifiable output. You've built systems where agent results
+    can be traced to sources, reviewed and corrected by
+    people, and audited.
+  - Strong TypeScript engineering. You remain deeply hands-on in
+    production code and bring solid system and data design
+    skills. You know what belongs in a shared platform and
+    what should stay specific to a use case.
+  - Principal-level technical ownership. You've solved difficult
+    platform problems end to end and helped other engineers
+    grow through design reviews and pairing.
+
+  We'll be especially excited if you
+
+  - Have worked on B2B software for complex, document-heavy or
+    regulated domains (MedTech, pharma, legal, finance or
+    similar).
+  - Have made it possible for domain experts to build and
+    evaluate workflows without depending on an AI engineer for
+    every change.
+  - Have hands-on experience with sandboxed code execution or
+    coding-agent platforms.
+  - Have evolved a production platform across major changes in
+    model capabilities while keeping existing workflows
+    reliable.
+
+  Why this is a great opportunity
+
+  - Impact in a high-stakes domain. Your work helps medical
+    devices and treatments reach patients faster and more
+    safely.
+  - Platform-wide ownership. Your technical decisions will shape
+    how teams build, evaluate and operate AI workflows across
+    the product.
+  - Hands-on principal scope. Work on the hardest engineering
+    problems while helping other engineers solve theirs.
+  - AI-native development. Cursor, Claude Code and agents are
+    part of how we build, with a real budget to use them.
+  - Strong peers. Work with people who care about craft and
+    outcomes, in a high-ownership culture with founder
+    experience on the team.
+  - Compensation: Competitive salary and meaningful equity.
+industries:
+  - Artificial Intelligence
+  - Healthtech
+  - Software
+posted_date: 2026-12-11
+url: "https://builtin.com/job/principal-ai-engineer/13165557"
+source: Built In

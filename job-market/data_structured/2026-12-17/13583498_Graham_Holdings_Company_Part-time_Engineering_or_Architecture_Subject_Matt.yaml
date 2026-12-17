@@ -1,0 +1,51 @@
+company:
+  name: Graham Holdings Company
+  stage: null
+  focus: Education and professional exam preparation
+position:
+  title: Part-time Engineering or Architecture Subject Matter Expert, AI Content Developer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The SME uses proprietary AI content tools that Kaplan's team
+      built to generate and refine exam prep materials, and
+      provides feedback on those tools. They never shape model
+      behavior themselves through prompts, retrieval, or training
+      - the AI is a tool someone else designed.
+  responsibilities:
+  - Author original exam-like Q&A sets and study materials matching NCEES/NCARB exam
+    tone, difficulty, and format
+  - Perform technical edits and correct errata to ensure accuracy in formulas, drawings,
+    and technical concepts
+  - Use proprietary AI tools to generate and refine content while maintaining pedagogical
+    standards
+  - Test AI tools and provide feedback to the Kaplan team
+  - Review exam specs and update materials to reflect current industry codes (IBC,
+    ACI, AISC)
+  - Update existing courses and assist in developing new curricula and review manuals
+  - Respond promptly to communications and resolve technical queries
+  use_cases:
+  - AI-driven content development for professional licensing exam preparation
+  - Generating and refining exam-like Q&A and study materials for NCEES and NCARB
+    exams
+  - Technical review and quality assurance of engineering and architecture content
+  skills:
+    genai: [AI-Driven Content Tools]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: [Engineering]
+    other: [Microsoft Word, Adobe Acrobat, Professional Engineering Licensure]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13583498'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:46.288032'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

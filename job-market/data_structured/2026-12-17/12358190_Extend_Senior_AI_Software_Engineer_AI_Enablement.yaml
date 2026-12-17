@@ -1,0 +1,64 @@
+company:
+  name: Extend
+  stage: null
+  focus: |-
+    AI-driven post-purchase retail platform (returns, service,
+    protection)
+position:
+  title: Senior AI Software Engineer, AI Enablement
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agent harnesses, MCP connectors,
+      A2A integrations, multi-agent orchestration, and the
+      evaluation practice (golden datasets, LLM-as-judge, drift
+      detection) that shapes agent behavior — squarely LLM/agent
+      shaping, so ai-first. Company focus is AI-driven post-
+      purchase retail services, but the role itself is judged by
+      its own work.
+  responsibilities:
+  - Pair with business users to map workflows and turn ambiguous requests into scoped
+    technical plans
+  - Design and ship secure MCP connectors to internal systems and third-party SaaS
+  - Build agent-to-agent integrations using A2A and similar protocols
+  - Choose and configure agent harnesses and build multi-agent patterns such as planner/executor
+    and specialized sub-agents
+  - 'Stand up the evaluation practice for agents and skills: golden datasets, regression
+    suites, LLM-as-judge, tracing, drift detection'
+  - Build and curate a shared library of agent skills and codify quality and safety
+    patterns
+  - Design credential scoping, OAuth/OIDC, least-privilege access, and risk-tier/review
+    models for shared skills
+  - Instrument the platform with OpenTelemetry for visibility into MCP calls, skill
+    executions, and credential use
+  - 'Own adoption: write guides, onboard teams, and run feedback loops'
+  - Mentor junior engineers on evals, agent design, and secure integrations
+  use_cases:
+  - Internal AI enablement tooling for finance, support, claims, sales, recruiting,
+    and operations teams
+  - Automated agent-based workflow execution across internal systems and third-party
+    SaaS
+  - Agent-to-agent delegation across business domains
+  - Evaluation and governance of agent skills, including credential security and risk
+    tiering
+  skills:
+    genai: [MCP, Agentic Workflows, AI Agents, Multi-Agent Systems, LangChain, LangGraph,
+      CrewAI, AutoGen, Google ADK, Claude Code, LLM Evaluation, LLMs]
+    ml: []
+    web: [OAuth, Webhooks]
+    databases: [DynamoDB]
+    data: []
+    cloud: [AWS, AWS Lambda, API Gateway, AWS S3]
+    ops: [OpenTelemetry, LangSmith, Langfuse, Datadog, Terraform, Monitoring]
+    languages: [TypeScript, Python, Rust]
+    domains: []
+    other: [Coralogix]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12358190'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:03.366036'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

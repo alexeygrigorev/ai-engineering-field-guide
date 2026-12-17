@@ -1,0 +1,62 @@
+company:
+  name: Maersk
+  stage: null
+  focus: Global logistics and container shipping services
+position:
+  title: Automation Engineer – Cloud Infrastructure & AI Enablement
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core role is infrastructure automation, IaC, and DevOps
+      for SAP on Azure. AI/GenAI capabilities are explicitly
+      framed as "Added Advantage" and "Highly Desirable" optional
+      additions to the main infrastructure engineering
+      responsibilities, so the deliverable is automation capacity,
+      not model behaviour shaping. The engineer mainly consumes
+      and wires in AI services rather than owning
+      prompt/retrieval/agent design as the primary job.
+  responsibilities:
+  - Design, develop and maintain automation solutions for SAP infrastructure hosted
+    on Microsoft Azure
+  - Develop reusable automation frameworks using Ansible, Python, PowerShell and Terraform/Bicep
+  - Design and maintain CI/CD pipelines using Azure DevOps or GitHub Actions and manage
+    Infrastructure as Code
+  - Automate Azure VMs, storage, networking, backup, disaster recovery, patching and
+    lifecycle operations
+  - Build self-service automation capabilities with robust error handling, logging,
+    auditing and automated recovery
+  - Explore integrating AI, Generative AI and AIOps capabilities into infrastructure
+    operations, including AI-powered assistants and agents, RAG knowledge retrieval
+    and intelligent incident analysis
+  - Collaborate with SAP Basis, Cloud Infrastructure, Security and Platform Engineering
+    teams to standardise cloud infrastructure practices
+  - Create and maintain technical documentation, operational runbooks and automation
+    standards
+  use_cases:
+  - Automated provisioning, patching and lifecycle management of SAP infrastructure
+    on Azure
+  - Self-service infrastructure operations and automated remediation
+  - AI-powered infrastructure assistants for knowledge retrieval and diagnostics
+  - Automated incident analysis, anomaly detection and root cause investigation
+  - Azure VM, storage, networking, backup and disaster recovery automation
+  skills:
+    genai: [Azure OpenAI, LLMs, AI Agents, Function Calling, RAG, MCP]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [Azure, Azure AI Foundry]
+    ops: [Ansible, Terraform, Bicep, ARM Templates, CI/CD, Azure DevOps, GitHub Actions,
+      Git, Windows, Linux, Docker, Kubernetes, Azure Monitor, Log Analytics, KQL,
+      AIOps, Infrastructure as Code]
+    languages: [Python, PowerShell, JSON, YAML]
+    domains: []
+    other: [ServiceNow, Jira, Responsible AI, SAP HANA]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12375194'
+  location: Viman Nagar, IND
+  extracted_at: '2026-12-17T17:40:28.232944'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

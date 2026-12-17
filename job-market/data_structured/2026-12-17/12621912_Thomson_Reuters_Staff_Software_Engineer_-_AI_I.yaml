@@ -1,0 +1,57 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal research and information services technology
+position:
+  title: Staff Software Engineer - AI I
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds RAG pipelines, agentic systems,
+      AI orchestration, and LLM evaluation — directly shaping LLM
+      behavior and output quality. LLM/agent components dominate,
+      so it is ai-first.
+  responsibilities:
+  - Design and lead implementation of enterprise-scale AI systems including RAG, knowledge
+    graph architectures, and autonomous AI agents with multi-step reasoning
+  - Evaluate and drive adoption of emerging AI techniques, run proof-of-concept work,
+    and translate research insights into technical roadmaps
+  - Provide technical leadership, translate business requirements into scalable technical
+    specifications, and mentor senior and junior engineers
+  - Champion MLOps and LLMOps practices and governance for the AI model lifecycle
+  - Design testing, monitoring, and observability for AI systems at scale, ensuring
+    ethical AI, security, and regulatory compliance
+  - Partner with AI researchers, product, and design to deliver customer-facing AI
+    applications, optimizing latency, cost, and user experience
+  use_cases:
+  - Intelligent legal research platform (Westlaw)
+  - Helping legal professionals find trusted answers and insights faster
+  - Agentic legal research assistants with multi-step reasoning
+  - Retrieval-augmented generation over legal knowledge and knowledge graphs
+  skills:
+    genai: [RAG, Agentic Workflows, AI Agents, GraphRAG, OpenAI API, Anthropic API,
+      Embeddings, Generative AI, LLMs]
+    ml: [PyTorch, TensorFlow]
+    web: [APIs, Microservices]
+    databases: [Vector Databases, Neo4j, Amazon Neptune, Knowledge Graphs, Semantic
+        Search]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [Docker, Kubernetes, Terraform, MLOps, LLMOps, Monitoring, Observability]
+    languages: [Python]
+    domains: [Information Retrieval]
+    other: [AI Governance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12621912'
+  location: Frisco, USA
+  locations:
+  - Frisco, USA
+  - Eagan, USA
+  - Toronto, CAN
+  - New York, USA
+  - Ann Arbor, USA
+  extracted_at: '2026-12-17T17:39:38.747982'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

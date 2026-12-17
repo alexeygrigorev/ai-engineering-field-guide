@@ -1,0 +1,58 @@
+company:
+  name: Entrata
+  stage: null
+  focus: AI-driven property management technology platform
+position:
+  title: Sr. Software Engineer ( AI, Python & AWS )
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-powered conversational agents, writing
+      system prompts, designing agent workflows with
+      LangChain/LangGraph and MCP tools, and building agent
+      evaluations - all direct shaping of model behavior with an
+      LLM component.
+  responsibilities:
+  - Build conversational Leasing AI agents using system prompts, skills, LangChain/LangGraph,
+    and MCP tools
+  - Build scalable backend services, APIs, and MCP tools for core leasing workflows
+    from property discovery to tours and applications
+  - Create AI agent workflows that understand intent, use tools, maintain context,
+    and escalate when needed
+  - Deliver projects end to end from design and implementation through rollout, monitoring,
+    and production issue resolution
+  - Build automated tests and agent evaluations to keep workflows accurate and prevent
+    regressions
+  - Integrate platform services and domain rules to deliver accurate, natural leasing
+    experiences
+  - Improve speed, scale, cost, and reliability through optimization and observability
+  - Protect customer data with secure authorization, tenant isolation, and careful
+    handling of personal information
+  use_cases:
+  - Conversational AI agent helping prospective residents explore apartments and communities
+  - Check availability and pricing, create guest cards, and schedule tours
+  - Assist with application completion autonomously across chat, SMS, and email
+  - Automated lead management and CRM integrations in the leasing domain
+  - AI agent workflows with escalation for leasing and property management
+  skills:
+    genai: [LangChain, LangGraph, MCP, Prompt Engineering, AI Agents, Agentic Workflows,
+      Function Calling, Structured Outputs, LLMs, RAG, Multi-Agent Systems, FastMCP,
+      AWS Bedrock, AWS Bedrock AgentCore, LLM Evaluation, Semantic Search, Codex]
+    ml: []
+    web: [React, Node.js, APIs, Event-Driven Architecture, Microservices]
+    databases: [Redis, PostgreSQL]
+    data: [Data Pipelines]
+    cloud: [AWS]
+    ops: [Terraform, Kubernetes, CI/CD, Monitoring, Langfuse, Docker, Observability,
+      Distributed Systems]
+    languages: [Python, SQL, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12286484'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:31:48.442757'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

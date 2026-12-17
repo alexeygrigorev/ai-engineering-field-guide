@@ -1,0 +1,59 @@
+company:
+  name: GE Healthcare
+  stage: null
+  focus: Medical technology and digital healthcare solutions
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds deep learning models for medical imaging
+      (classification, detection, segmentation) and optimizes them
+      for production deployment. This is shaping classical ML/CV
+      models, not LLMs or agents; generative AI is only mentioned
+      as something to stay current with.
+  responsibilities:
+  - Design and implement production-quality AI/ML solutions for medical imaging and
+    healthcare data
+  - Develop deep-learning solutions for classification, detection, segmentation, localization
+    and quantification
+  - Translate AI research prototypes into robust, scalable product components
+  - Build and optimize training and inference pipelines using Python, PyTorch/TensorFlow
+    and CV/ML libraries
+  - Optimize neural networks for latency, memory, throughput and compute constraints
+    on GPU, edge and embedded targets
+  - Build reproducible AI workflows covering data preparation, training, experiment
+    tracking, model versioning, validation and release
+  - Develop data-centric AI approaches for dataset quality, annotation, class imbalance
+    and domain shift
+  - Integrate AI components into healthcare products and clinical workflows with software
+    and systems teams
+  - Mentor junior AI engineers and contribute to engineering best practices
+  use_cases:
+  - Medical image classification, detection and segmentation (Ultrasound, CT, MRI,
+    X-ray)
+  - Physiological signal analysis for healthcare applications
+  - Workflow automation in clinical settings
+  - GPU, edge and embedded inference for medical devices
+  - Quantification and localization in medical imaging
+  skills:
+    genai: []
+    ml: [PyTorch, TensorFlow, Machine Learning, Deep Learning, CNNs, Transformers,
+      Model Training, Model Evaluation, CUDA, Foundation Model Training, MONAI, SimpleITK,
+      OpenCV, Image Processing, Self-Supervised Learning, Generative AI]
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, AWS]
+    ops: [TensorRT, ONNX, MLOps, Model Monitoring, CI/CD, Git, Unit Testing]
+    languages: [Python, C++]
+    domains: [Computer Vision]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13351933'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T18:01:19.006227'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

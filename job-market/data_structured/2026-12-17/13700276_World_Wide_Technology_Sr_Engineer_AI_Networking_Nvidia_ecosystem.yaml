@@ -1,0 +1,63 @@
+company:
+  name: World Wide Technology
+  stage: null
+  focus: |-
+    Global systems integrator for AI, cloud and infrastructure
+    solutions
+position:
+  title: Sr. Engineer – AI Networking (Nvidia ecosystem)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role deploys and validates data center networking
+      fabrics (InfiniBand, RoCEv2 Ethernet) for GPU clusters. It
+      hosts and serves infrastructure for AI workloads but does
+      not shape model behaviour — no prompts, retrieval, training,
+      or evals. Deploying infrastructure that others designed is
+      ai-support.
+  responsibilities:
+  - Review P2P cabling schedules and LLDs for buildability, checking cable counts,
+    transceivers and breakout plans against rack elevations
+  - Install, cable and verify InfiniBand and Spectrum-X Ethernet leaf-spine fabrics,
+    validating optical power, link budget and error counters
+  - Bring up switches on MLNX-OS, Cumulus Linux (NVUE) and SONiC with zero-touch provisioning,
+    verifying port speeds, breakouts and neighbors
+  - Stand up NVIDIA UFM for InfiniBand subnet management, NetQ telemetry, and BlueField-3
+    NICs
+  - Apply and verify lossless RoCEv2 settings (PFC, ECN/DCQCN, QoS) and InfiniBand
+    adaptive routing and SHARP
+  - Run fabric acceptance tests including perftest, NCCL tests and GPUDirect RDMA
+    checks against baselines, troubleshooting gaps and documenting root causes
+  - Produce as-built documentation, signed acceptance evidence packs, and hand off
+    to day-2 operations with runbooks and monitoring baselines
+  - Keep the digital twin (NVIDIA Air) and infrastructure-as-code repository in sync
+    with the as-built state
+  use_cases:
+  - Purpose-built high-scale AI factory buildouts for enterprises and NVIDIA Cloud
+    Partners
+  - GPU cluster fabric networking for distributed training workloads
+  - InfiniBand and Ethernet fabric deployment, validation and handoff for AI data
+    centers
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [NVIDIA]
+    ops: [Ansible, Linux, Infrastructure as Code]
+    languages: [Python]
+    domains: []
+    other: [Cisco Nexus, Cisco ACI, Arista EOS, Juniper QFX, Juniper Apstra, NVIDIA
+        Cumulus Linux, SONiC, MLNX-OS, NVIDIA UFM, NVIDIA NetQ, InfiniBand, RoCEv2,
+      BGP, EVPN, VXLAN, NCCL, perftest, NVIDIA DCGM, GPUDirect RDMA, NVIDIA BlueField-3,
+      NVIDIA Air, PFC, ECN]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13700276'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:54:10.342510'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,80 @@
+company:
+  name: World Vision
+  stage: null
+  focus: |-
+    Christian humanitarian aid organization supporting
+    vulnerable children
+position:
+  title: Microservices AI Senior Developer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a senior backend/cloud application developer
+      doing microservices, API, and data work on AWS. AI appears
+      as tools the developer uses (Claude Code, Amazon Q, GenAI-
+      assisted coding) and as general familiarity (RAG, vector
+      databases, NLP), with no responsibility for shaping model
+      behaviour through prompts, retrieval design, training, or
+      evals. Reviewing AI-generated code output is workflow
+      oversight, not model shaping.
+  responsibilities:
+  - Design, code, test, implement, and support enterprise application software across
+    the full SDLC
+  - Build and support cloud-native applications and distributed systems on AWS
+  - Lead microservices migration and decompose monolithic applications (strangler-fig,
+    big-bang approaches)
+  - Design event-driven, serverless, and API-first architectures with integration
+    patterns such as CQRS and Saga
+  - Provide Level 2 and 3 production support and troubleshoot existing information
+    systems
+  - Review and validate AI-generated code outputs and use GenAI-assisted development
+    tools
+  - Coach and mentor less-experienced developers and contribute to coding standards
+  - Collaborate with business, platform, and architecture teams to define target-state
+    designs and modernization roadmaps
+  use_cases:
+  - Enterprise application development and modernization for a global humanitarian
+    organization
+  - Microservices migration and retirement of legacy monolithic applications
+  - Event-driven data integration and enterprise data warehouse feeds
+  - Distributed transaction-heavy and workflow-heavy business systems
+  - AI-assisted software engineering and review of AI-generated code
+  skills:
+    genai: [Claude Code, Generative AI, RAG]
+    ml: [NLP, Model Evaluation, Model Deployment, Machine Learning, Model Serving,
+      NER]
+    web: [Microservices, REST APIs, APIs, MuleSoft, Serverless Architectures, Event-Driven
+        Architecture]
+    databases: [DynamoDB, SQL, NoSQL, Vector Databases]
+    data: []
+    cloud: [AWS, Azure, AWS Lambda, API Gateway, DynamoDB, ECS, EKS, AWS Bedrock,
+      Step Functions]
+    ops: [SQS, SNS, EventBridge, CI/CD, Terraform, Azure DevOps, Infrastructure as
+        Code, Model Monitoring]
+    languages: [Python, TypeScript, Node.js, .NET, SQL]
+    domains: []
+    other: [CQRS, Saga, TDD, MACH Alliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12165756'
+  location: MYS
+  locations:
+  - MYS
+  - CYP
+  - IDN
+  - ROU
+  - NZL
+  - BIH
+  - Lebanon, USA
+  - VNM
+  - MOZ
+  - Armenia, SLV
+  - Woking, GBR
+  - City of Homeland, USA
+  - PHL
+  - Home Hill, AUS
+  remote: true
+  extracted_at: '2026-12-17T17:28:22.623583'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

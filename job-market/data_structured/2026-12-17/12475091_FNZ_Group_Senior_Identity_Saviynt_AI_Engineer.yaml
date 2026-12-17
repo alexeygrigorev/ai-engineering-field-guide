@@ -1,0 +1,62 @@
+company:
+  name: FNZ Group
+  stage: null
+  focus: |-
+    Global wealth management platform and financial services
+    technology
+position:
+  title: Senior Identity Saviynt AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI-assisted identity workflows
+      and builds safeguards including prompt/input protection,
+      guardrails and agent access controls, shaping how AI agents
+      and recommendations behave. LLM/agent components are
+      central, so it is ai-first.
+  responsibilities:
+  - Contribute to the Identity Security roadmap, identifying practical uses of AI
+    to improve control effectiveness, user experience and operational efficiency
+  - Design and build AI-assisted identity workflows for Joiner-Mover-Leaver, access
+    requests, approvals, certification campaigns and exception handling
+  - Develop identity analytics and recommendation capabilities for entitlement analysis,
+    role mining, toxic combination detection and privilege reduction
+  - Engineer secure identity patterns for AI agents, service principals, managed identities
+    and other non-human identities across Azure, AWS and GCP
+  - Implement authentication, least privilege, Just-In-Time access and Zero Standing
+    Privilege controls for AI-enabled services and autonomous agents
+  - Develop Python, PowerShell and API-based automation with testing, version control,
+    CI/CD, monitoring and documentation
+  - Build safeguards for AI solutions including prompt and input protection, data
+    minimisation, human approval points and audit logging
+  - Create monitoring and detection use cases for anomalous access, privilege escalation,
+    dormant access and credential misuse
+  use_cases:
+  - AI-assisted identity lifecycle workflows for joiner, mover and leaver processes
+  - Identity analytics and recommendations for entitlement analysis, role mining and
+    access review prioritisation
+  - Toxic combination detection and excessive privilege reduction
+  - Secure governance of AI agents and non-human workload identities
+  - Anomaly detection for privilege escalation, dormant access and credential misuse
+  - Explainable, human-oversighted AI-generated access recommendations
+  skills:
+    genai: [AI Agents, Guardrails, Prompt Engineering, LLMs]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [Azure, AWS, GCP, Microsoft Entra ID, Azure AI Foundry]
+    ops: [Git, CI/CD, Monitoring]
+    languages: [Python, PowerShell]
+    domains: []
+    other: [Active Directory, Saviynt, CyberArk, Infisical, Azure Key Vault, Microsoft
+        Copilot Studio, RBAC, SAML, SCIM, MFA, Zero Trust, Graph Analytics, Conditional
+        Access, Privileged Identity Management]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12475091'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:35:35.609649'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

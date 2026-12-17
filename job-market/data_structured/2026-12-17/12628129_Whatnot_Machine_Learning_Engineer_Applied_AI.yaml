@@ -1,0 +1,52 @@
+company:
+  name: Whatnot
+  stage: null
+  focus: |-
+    Live shopping marketplace for buying and selling
+    collectibles
+position:
+  title: Machine Learning Engineer, Applied AI
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds classical ML models (recommenders,
+      retrieval, ranking, representation learning) that shape
+      buyer feeds and search - Step 1 yes, Step 2: no LLM or agent
+      component is mentioned, so ml-first. Coding agents are only
+      a tool the engineer uses, not the product.
+  responsibilities:
+  - Build and ship models deciding what buyers see across feeds, search and notifications
+  - Build foundational models understanding users, livestreams and marketplace dynamics
+  - Take work from research idea to production, validating experiments and partnering
+    with teams to productionize
+  - Work in one or more of content understanding, user understanding, retrieval, and
+    ranking
+  - Partner with ML Platform team on training, serving and features for shipped models
+  - Run several experiments in parallel using coding agents
+  use_cases:
+  - Recommendation feeds for buyers in a live shopping marketplace
+  - Search and retrieval over marketplace listings
+  - Notification ranking
+  - Content understanding of livestreams and listings
+  - User understanding and personalization
+  skills:
+    genai: []
+    ml: [Machine Learning, PyTorch, Model Training, Recommender Systems, Transformers,
+      Embeddings, Representation Learning, CUDA, Sequence Modeling, A/B Testing, Causal
+        Inference, Off-Policy Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12628129'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:38:09.559097'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

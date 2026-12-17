@@ -1,0 +1,57 @@
+company:
+  name: Toast
+  stage: null
+  focus: Restaurant point-of-sale and management technology platform
+position:
+  title: Senior Software Engineer, Vision AI
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes model output quality: it builds evaluation
+      and monitoring for vision models being integrated into
+      production, which counts as shaping. The models involved are
+      classical computer vision and video analytics models with
+      vision-language APIs mentioned only in passing, and the core
+      work is a full-stack platform around them, so there is no
+      LLM/agent component being shaped. With shaping confirmed and
+      a vision/ML target, it is ml-first.
+  responsibilities:
+  - Build full-stack, customer-facing features that bring vision-powered insights
+    to restaurant operators, from backend APIs to UI
+  - Own major platform components including the video pipeline and services that process
+    and analyze footage, keeping them secure and reliable
+  - Integrate vision and AI models into production features and build supporting pieces
+    such as evaluation and monitoring
+  - Contribute to architecture and design decisions with the team
+  - Collaborate with product, design, and teams across Toast on integrations and dependencies
+  - Use AI coding tools and agent harnesses as a core part of designing, building,
+    testing, and shipping
+  - Set a high standard for quality, testing, reliability, security, and privacy,
+    and help other engineers grow
+  use_cases:
+  - Vision-powered monitoring of restaurant operations so operators can see and act
+    on what's happening
+  - Video pipelines that process and analyze camera footage from restaurants
+  - Customer-facing dashboards, insights, and alerts for restaurant operators
+  - Efficiency, service quality, and profitability improvements for restaurant operators
+  - Privacy-sensitive handling of video and personal data
+  skills:
+    genai: [LLMs, Claude Code, Cursor]
+    ml: []
+    web: [React, APIs]
+    databases: []
+    data: [Kafka, Pulsar, Data Pipelines]
+    cloud: [AWS]
+    ops: [Model Monitoring]
+    languages: [Kotlin, Java, TypeScript]
+    domains: [Computer Vision, Video Analytics]
+    other: [ffmpeg, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12207856'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:28:29.874548'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

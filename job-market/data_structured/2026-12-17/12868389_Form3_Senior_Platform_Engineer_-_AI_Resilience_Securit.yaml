@@ -1,0 +1,75 @@
+company:
+  name: Form3
+  stage: null
+  focus: Cloud-native payments platform technology
+position:
+  title: Senior Platform Engineer - AI Resilience & Security Enhancements (Contract)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is infrastructure/security platform engineering for
+      a payments platform. AI is only mentioned as "AI governance"
+      among many security areas; there is no work shaping model
+      behaviour, prompts, retrieval, or training. This is a
+      generic platform/security engineering role.
+  responsibilities:
+  - Design, build, and operate platform capabilities for security and resilience of
+    a cloud-native payments platform
+  - Develop security-focused platform tooling across API security, cryptographic controls,
+    AI governance, and software supply chain security
+  - Run Kubernetes in production and troubleshoot cloud networks in AWS or GCP
+  - Manage infrastructure as code with Terraform and build CI pipelines
+  - Secure access to production environments with least-privilege controls
+  - Integrate security tooling into the software development lifecycle
+  use_cases:
+  - Securing and hardening a cloud-native payments platform
+  - API security and access control for payment traffic
+  - Software supply chain security including dependency scanning and artifact signing
+  - AI governance and security controls
+  skills:
+    genai: []
+    ml: []
+    web: [OAuth]
+    databases: []
+    data: []
+    cloud: [Kubernetes, AWS, GCP, IAM]
+    ops: [Terraform, CI/CD, TLS, GitHub Actions, Helm, Kong, AWS WAF]
+    languages: [Go]
+    domains: []
+    other: [API Security]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12868389'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:46:26.405829'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: MUFG
+  stage: null
+  focus: Global financial services and banking group
+position:
+  title: VP, Senior AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and deploys AI agents with Copilot
+      Studio, RAG, and guardrails—directly shaping agentic LLM
+      behavior, so it is ai-first. It builds agentic cybersecurity
+      workflows and output-quality controls, not just consuming an
+      API. Management duties are absent despite the VP title.
+  responsibilities:
+  - Design, develop, and deploy AI agents using Microsoft Copilot Studio and Microsoft
+    365 Copilot
+  - Build agentic cybersecurity solutions for incident investigation, threat analysis,
+    vulnerability prioritization, and remediation orchestration
+  - Develop enterprise AI solutions leveraging Copilot extensibility, Microsoft Graph,
+    Azure AI Search, RAG, and enterprise knowledge repositories
+  - Establish AI governance frameworks including approval workflows, human-in-the-loop
+    controls, auditability, and Responsible AI practices
+  - Implement security guardrails to mitigate prompt injection, data leakage, excessive
+    permissions, and model misuse
+  - Integrate AI agents with enterprise platforms including ServiceNow and Microsoft
+    Defender
+  - Define engineering standards and reusable frameworks for secure AI agent development
+    and lifecycle management
+  - Partner with Security, Risk, Compliance, Legal, and Technology teams for compliant
+    AI adoption
+  use_cases:
+  - Automated security incident investigation and remediation orchestration
+  - Vulnerability prioritization and threat analysis
+  - Compliance monitoring for security operations
+  - Enterprise knowledge retrieval and grounding via RAG
+  - Secure enterprise AI agent adoption in a regulated financial services environment
+  skills:
+    genai: [Copilot Studio, Microsoft 365 Copilot, AI Agents, Agentic Workflows, RAG,
+      Guardrails, Semantic Kernel, LangGraph, LangChain, Generative AI]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [Azure AI Foundry, Azure OpenAI, Azure, Azure AI Search, Microsoft Graph,
+      Entra ID]
+    ops: [Monitoring, Sentinel, Defender, Security Copilot]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI, RBAC, ServiceNow, Workflow Automation, SharePoint, Teams]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12019637'
+  location: Brea, USA
+  extracted_at: '2026-12-17T17:26:41.539701'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

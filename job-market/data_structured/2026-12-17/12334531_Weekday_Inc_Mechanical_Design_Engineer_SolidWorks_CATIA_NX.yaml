@@ -1,0 +1,58 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing firm placing engineers at an AI lab
+position:
+  title: Mechanical Design Engineer (SolidWorks, CATIA, NX), AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer develops evaluation frameworks, rubrics, and
+      benchmarks to judge and improve AI-generated mechanical
+      design outputs, and provides expert feedback that feeds AI
+      model training. Judging model output quality and building
+      evals is shaping, and the target is a generative AI model,
+      so ai-first.
+  responsibilities:
+  - Guide AI research and engineering teams in identifying technical knowledge gaps
+    and improving model capabilities in mechanical design and CAD
+  - Design challenging real-world mechanical engineering and CAD problems with accurate
+    reference solutions
+  - Evaluate AI-generated CAD models, engineering drawings, and design solutions for
+    accuracy, design intent, and feasibility
+  - Develop and evaluate CAD modeling benchmarks covering part modeling, assemblies,
+    surface modeling, and sheet metal design
+  - Validate engineering drawings including dimensions, tolerances, geometric specifications,
+    and manufacturing requirements
+  - Establish technical evaluation rubrics for geometric accuracy, GD&T compliance,
+    and design robustness
+  - Provide expert technical feedback and actionable recommendations on AI-generated
+    designs
+  - Collaborate with AI research teams to ensure technical accuracy and quality across
+    AI training datasets
+  use_cases:
+  - Improving foundational generative AI models for mechanical design and 3D modeling
+  - Validating AI-generated CAD models and engineering drawings
+  - AI training data quality for mechanical engineering tasks
+  - CAD modeling benchmarks for model evaluation
+  skills:
+    genai: [Generative AI, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [SolidWorks, CATIA, Siemens NX, Parametric CAD Modeling, GD&T, Design for
+        Manufacturing, Design for Assembly, Engineering Drawings]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12334531'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:55.109283'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

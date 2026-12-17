@@ -1,0 +1,55 @@
+company:
+  name: DXC Technology
+  stage: null
+  focus: IT services and enterprise technology solutions
+position:
+  title: GenAI Engineer / AI Agent Engineer – AI Foundry & Copilot Studio
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents with tool calling, RAG
+      pipelines, prompt patterns, guardrails, and GenAI evaluation
+      frameworks — clearly shaping LLM behavior, so ai-first.
+  responsibilities:
+  - Design, build, and deploy AI agents using AI Foundry and Copilot Studio
+  - Implement agent capabilities including tool/function calling, planning, memory,
+    and guardrails
+  - Build and optimize RAG pipelines with document ingestion, chunking, embeddings,
+    and vector search
+  - Integrate agent workflows with APIs, databases, event-driven services, approval
+    loops, and HITL
+  - Create evaluation frameworks for factuality, grounding, relevance, and toxicity
+    with automated and regression testing
+  - Implement observability with agent traces, tool-call logs, latency/cost metrics,
+    and failure analysis
+  - Ensure security, compliance, and governance including access control, PII handling,
+    and auditability
+  - Partner with stakeholders to translate requirements into agent designs and contribute
+    reusable templates
+  use_cases:
+  - AI agents solving enterprise business problems
+  - RAG over enterprise knowledge sources with grounding and citations
+  - Agentic workflows integrating internal tools, APIs, and databases
+  - Human-in-the-loop approvals and escalation handling
+  - Governed enterprise AI with compliance, PII handling, and auditability
+  skills:
+    genai: [AI Agents, Function Calling, RAG, Prompt Engineering, Structured Outputs,
+      Guardrails, LLMs, Embeddings, Agentic Workflows, Multi-Agent Systems, LLM Evaluation,
+      LangGraph, LangChain, Semantic Kernel, AutoGen, OpenAI API, Semantic Search]
+    ml: []
+    web: [REST APIs, Microservices]
+    databases: [Vector Search, Vector Databases]
+    data: []
+    cloud: [Azure AI Foundry, Copilot Studio, Azure OpenAI]
+    ops: [CI/CD, Monitoring, MLOps]
+    languages: [Python, Java, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12381842'
+  location: Mumbai, IND
+  extracted_at: '2026-12-17T17:33:56.981910'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

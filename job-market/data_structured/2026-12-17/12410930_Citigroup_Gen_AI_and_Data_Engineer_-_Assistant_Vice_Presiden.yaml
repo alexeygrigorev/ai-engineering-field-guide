@@ -1,0 +1,58 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Gen AI and Data Engineer - Assistant Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role requires hands-on design of GenAI applications with
+      advanced RAG techniques (hybrid search, multi-vector
+      retrieval, HyDE, re-ranking, relevance filtering) and
+      agentic AI, which directly shapes LLM output quality. Both
+      LLM and classical ML/NLP work are present, so the role is
+      classified ai-first.
+  responsibilities:
+  - Conduct feasibility studies, time and cost estimates, IT planning, and applications/model
+    development to meet business needs
+  - Monitor and control all phases of the development process including analysis,
+    design, construction, testing, and implementation
+  - Build GenAI applications using RAG approaches, agentic AI, vector databases, and
+    LLMs
+  - Analyze complex problems and provide evaluation of business process, system process,
+    and industry standards
+  - Recommend and develop security measures in post-implementation analysis to ensure
+    successful system design and functionality
+  - Consult with users, clients, and technology groups; recommend advanced programming
+    solutions
+  - Serve as advisor, coach, and SME to junior analysts and senior stakeholders
+  - Ensure compliance with applicable laws, regulations, and policies, escalating
+    control issues with transparency
+  use_cases:
+  - GenAI applications with RAG and agentic AI in a banking environment
+  - Context-augmented generative AI with knowledge graphs and vector databases
+  - NLP tasks including entity recognition, text classification, and topic modeling
+  - Applications systems development and model development for business user areas
+  skills:
+    genai: [RAG, LLMs, Gemini, OpenAI API, Llama, LangChain, LlamaIndex, AI Agents,
+      Agentic Workflows]
+    ml: [Hugging Face, Transformers, TensorFlow, PyTorch, scikit-learn, SciPy, Keras,
+      Machine Learning, Deep Learning, Reinforcement Learning, Feature Engineering,
+      Model Monitoring]
+    web: [APIs]
+    databases: [Vector Databases, Knowledge Graphs, Relational Databases]
+    data: [Pandas, Exploratory Data Analysis, Data Wrangling]
+    cloud: []
+    ops: [DevOps]
+    languages: [Python, SQL]
+    domains: [NLP]
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12410930'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:35:37.492513'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

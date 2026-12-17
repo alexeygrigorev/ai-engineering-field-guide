@@ -1,0 +1,52 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global bank; internal AI and engineering strategy
+position:
+  title: Senior Golang Engineer – Gen AI Platforms
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds GenAI platforms and mentions systematic
+      evaluation of LLM behaviours at scale, RAG architectures,
+      fine-tuning methodologies, and vector stores, so the
+      engineer shapes model behaviour and output quality of LLM-
+      based systems. Although heavily a platform/backend role, the
+      LLM evaluation and retrieval design responsibility makes it
+      ai-first.
+  responsibilities:
+  - Build scaled, robust services and platforms centred around generative AI, including
+    CLIs, SDKs, and runtimes
+  - Lead the 0-1 build of foundational, enterprise-grade AI platforms and products
+  - Design and build highly reliable, secure distributed systems with developer and
+    user experience at the center
+  - Evaluate LLM behaviours at scale and drive technical consensus across large organizations
+  - Iterate and scale Generative AI products to handle massive throughput for internal
+    customers
+  - Define strategic technical direction for the bank's AI and engineering strategy
+  use_cases:
+  - Enterprise GenAI platforms and products for a global bank
+  - Systematic evaluation of LLM behaviours at scale
+  - Large-scale vector stores and search for retrieval
+  - AI experimentation control planes and sandboxing
+  - High-throughput internal AI developer platforms (CLIs, SDKs, runtimes)
+  skills:
+    genai: [Anthropic API, Gemini, LLMs, Fine-Tuning, RAG, Distributed Systems, Guardrails,
+      Generative AI]
+    ml: [Machine Learning]
+    web: [Microservices, React, REST APIs, gRPC, WebSockets, OAuth, JSON]
+    databases: [MongoDB, Redis, Vector Databases]
+    data: [ETL, Data Pipelines]
+    cloud: [Kubernetes, OpenShift, AWS S3]
+    ops: [Vault, GitOps, CI/CD, Prometheus, Grafana, ELK Stack, Docker]
+    languages: [Go, TypeScript, Python]
+    domains: []
+    other: [JWT]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12319160'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:31:24.900290'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

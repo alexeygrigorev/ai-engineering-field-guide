@@ -1,0 +1,56 @@
+company:
+  name: The Toro Company
+  stage: null
+  focus: Lawn and landscape maintenance equipment manufacturing
+position:
+  title: Platform Operations and FinOps Engineer – Cloud, Data, & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role administers, monitors, and optimizes cloud/data/AI
+      platform infrastructure and costs, but never shapes model
+      behavior - no prompts, retrieval design, training, or evals.
+      Serving and governing platforms that others use is ai-
+      support.
+  responsibilities:
+  - Administer and optimize enterprise data platforms including Snowflake, Fivetran,
+    dbt, Microsoft Azure, and AI services, managing users, roles, permissions, and
+    environment configurations
+  - Monitor platform health, performance, data pipelines, and deployments; troubleshoot
+    ingestion, transformation, and infrastructure issues
+  - 'Drive cloud and data platform FinOps: analyze consumption, track budgets, forecast
+    spend, and build cost and usage dashboards'
+  - Partner with Finance, Procurement, and business teams to identify optimization
+    opportunities and investigate cost anomalies
+  - Own platform operations, incident response, root cause analysis, and reliability
+    initiatives
+  - Enforce security best practices including least-privilege access, RBAC, SSO, MFA,
+    and audit readiness
+  - Automate provisioning, access management, reporting, and operational workflows
+    with Terraform, Python, PowerShell, Bash, and CI/CD pipelines
+  use_cases:
+  - Enterprise data platform administration and reliability across cloud environments
+  - Cloud and data platform cost management and FinOps optimization
+  - Cost and usage dashboards and spend forecasting for stakeholders
+  - Platform security, governance, and access management
+  - Operational automation for provisioning, monitoring, and reporting
+  skills:
+    genai: [Snowflake Cortex]
+    ml: []
+    web: [APIs]
+    databases: [Snowflake]
+    data: [Fivetran, dbt, Data Pipelines]
+    cloud: [Azure, Azure AI Foundry, Azure ML, Azure AI Search]
+    ops: [MLOps, GenAIOps, Terraform, Git, CI/CD, Docker, Infrastructure as Code,
+      Monitoring, RBAC, SSO, Disaster Recovery]
+    languages: [Python, PowerShell, Bash, SQL]
+    domains: []
+    other: [FinOps, Power BI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12374259'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:33:29.033415'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

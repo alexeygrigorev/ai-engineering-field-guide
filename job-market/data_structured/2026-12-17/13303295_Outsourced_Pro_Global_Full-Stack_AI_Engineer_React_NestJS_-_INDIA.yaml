@@ -1,0 +1,57 @@
+company:
+  name: Outsourced Pro Global
+  stage: null
+  focus: |-
+    Outsourcing services for recruitment, finance, HR, payroll,
+    and operations
+position:
+  title: Full-Stack AI Engineer (React + NestJS) - INDIA
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, tool use, and RAG retrieval, and
+      tracks model output accuracy and cost — directly shaping LLM
+      behavior and quality. LLMs are the AI component, so it is
+      ai-first despite the full-stack framing.
+  responsibilities:
+  - Build and maintain the web portal in React and Next.js, including screens for
+    reviewing and approving AI output
+  - Write backend business logic and services in NestJS, design REST APIs, and run
+    background jobs
+  - Connect to third-party APIs (HubSpot, Google Workspace, Zoom, Aircall) and set
+    up secure webhooks
+  - Design PostgreSQL data models with Prisma, run safe migrations, and optimize queries
+  - Build data pipelines moving data into and out of BigQuery
+  - Set up and run services on Google Cloud (Cloud Run, Cloud SQL, Secret Manager,
+    BigQuery) with security controls
+  - Own CI/CD pipelines in GitHub Actions with Docker, automated tests, and staging
+    before production
+  - Call LLM APIs, design prompts and tool use, connect models to data via RAG, and
+    track accuracy, cost, and response time
+  use_cases:
+  - LLM-powered features with prompts, retrieval, and tool calling for business operations
+  - Automated business workflows connecting CRM, communications, and productivity
+    tools
+  - Human review and approval of AI-generated output
+  - Transcript summarization of calls and meetings
+  - Automation of recruitment, finance, HR, and payroll processes
+  skills:
+    genai: [LLMs, Prompt Engineering, Function Calling, RAG, MCP, AI Agents]
+    ml: []
+    web: [React, Next.js, NestJS, Express, Fastify, REST APIs, Webhooks]
+    databases: [PostgreSQL, Prisma, BigQuery]
+    data: []
+    cloud: [GCP, Cloud Run, Cloud SQL]
+    ops: [GitHub Actions, Docker, CI/CD, Terraform]
+    languages: [TypeScript, Node.js]
+    domains: []
+    other: [HubSpot, Speech-to-Text]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13303295'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:50:10.301820'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

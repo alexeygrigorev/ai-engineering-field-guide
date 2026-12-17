@@ -1,0 +1,54 @@
+company:
+  name: Experian
+  stage: null
+  focus: Global data and analytics for credit and financial services
+position:
+  title: Senior Staff AI & ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs multi-agent systems, RAG with hybrid search
+      and reranking, model routing strategy, and LLM evaluation
+      frameworks, all of which directly shape model behaviour.
+      LLM/agent components dominate, with classical ML only where
+      it fits.
+  responsibilities:
+  - Embed with partner teams as technical lead on complex forward-deployed engagements
+    from scoping to production
+  - Design and build multi-agent systems with tool calling, memory and human-in-the-loop
+  - Build RAG and data pipelines with hybrid search and reranking
+  - 'Own model strategy: prompting vs RAG vs fine-tuning and routing across model
+    providers'
+  - Set evaluation standards with offline/online evals, LLM-as-judge and agent trajectory
+    evals tracked in MLflow
+  - Build in guardrails, prompt-injection defense, PII controls and auditability
+  - Make solutions observable and cost-efficient with tracing, SLOs, drift monitoring
+    and metering
+  - Hand over with ADRs, runbooks and SLOs and turn field learnings into reusable
+    platform components
+  use_cases:
+  - Forward-deployed AI solutions for partner teams in finance, healthcare, automotive
+    and other markets
+  - Multi-agent workflows with human-in-the-loop decisioning
+  - Enterprise retrieval and search over large data assets
+  - Production GenAI applications with safe, auditable deployment
+  skills:
+    genai: [MCP, CrewAI, LangGraph, RAG, Prompt Engineering, LoRA, Fine-Tuning, LLMs,
+      OpenAI API, Anthropic API, Guardrails, LLM Evaluation]
+    ml: [XGBoost, scikit-learn, Machine Learning]
+    web: []
+    databases: [Vector Databases, Databricks Vector Search, OpenSearch, Semantic Search]
+    data: [Spark, Kafka, Delta Lake, Data Pipelines]
+    cloud: []
+    ops: [MLflow, OpenTelemetry, Monitoring, LiteLLM]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12440952'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:36:05.801799'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

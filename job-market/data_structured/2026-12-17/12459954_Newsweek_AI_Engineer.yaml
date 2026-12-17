@@ -1,0 +1,50 @@
+company:
+  name: Newsweek
+  stage: null
+  focus: Global media and news publishing
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a frontend engineering role; the person does not
+      shape any model's behavior. AI is used only as a development
+      assistant (GitHub Copilot, ChatGPT, Claude) to write and
+      validate code, which is explicitly ai-support per the edge
+      case rules.
+  responsibilities:
+  - Develop, maintain, and enhance web applications using React, Next.js, and TypeScript
+  - Build modular, reusable UI components following design systems and best practices
+  - Integrate frontend applications with backend REST and GraphQL APIs
+  - Optimize performance, Core Web Vitals, and content delivery using SSR, SSG, and
+    caching techniques
+  - Leverage AI-powered development tools for coding, debugging, testing, and code
+    reviews
+  - Critically validate AI-generated code for correctness, security, and maintainability
+  - Write clean, testable code and maintain automated tests
+  - Collaborate with design, product, and backend teams to deliver polished user interfaces
+  use_cases:
+  - Content-driven digital publishing experiences for a large news audience
+  - Fast, responsive, accessible web applications for readers across devices
+  - SEO and Core Web Vitals optimization for a high-traffic news website
+  - Integration with headless CMS and content delivery APIs
+  skills:
+    genai: [ChatGPT, Claude]
+    ml: []
+    web: [React, Next.js, REST APIs, GraphQL, CSS, Playwright, Jest, Storybook]
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Git, GitHub Copilot]
+    languages: [TypeScript, JavaScript, HTML]
+    domains: []
+    other: [WordPress, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12459954'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:36:33.840426'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

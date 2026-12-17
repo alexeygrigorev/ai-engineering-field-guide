@@ -1,0 +1,66 @@
+company:
+  name: Trinity Life Sciences
+  stage: null
+  focus: |-
+    Life sciences commercialization consulting and evidence-
+    based solutions
+position:
+  title: Lead Engineer, Agentic AI Engineering
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates the infrastructure (cloud, GPU,
+      Kubernetes, gateways, IAM) on which AI models and agents are
+      deployed by other teams. Platform-level guardrails and MCP
+      infrastructure are about access control and deployment
+      capability, not shaping model behavior through prompts,
+      retrieval, or training. Per the edge case, serving and
+      scaling models the person does not shape is ai-support.
+  responsibilities:
+  - Define and drive technical architecture for enterprise AI platforms across AWS,
+    Azure and GCP
+  - Establish scalable cloud-native infrastructure patterns for hosting AI models,
+    agent services and model-serving workloads
+  - Drive Infrastructure as Code practices using Terraform and CloudFormation, with
+    Kubernetes and Docker platform standards
+  - Define infrastructure strategies for GPU-based model training, fine-tuning and
+    inference workloads
+  - Establish infrastructure capabilities for MCP servers, AI gateways, model access
+    and agent execution with platform security policies and AI guardrails
+  - Establish platform reliability standards covering monitoring, observability, alerting,
+    SLOs and incident management
+  - Drive automation through Python, Shell/Bash scripting and CI/CD pipelines, plus
+    cloud resource and GPU utilization optimisation
+  - Provide technical direction and mentorship to platform and engineering teams and
+    drive architecture reviews
+  use_cases:
+  - Enterprise agentic AI platform infrastructure (Digital Twins, Talk to Your Data)
+  - Hosting, provisioning and operating AI models and agent services at enterprise
+    scale
+  - GPU-based model training, fine-tuning and inference infrastructure
+  - Secure agent execution via MCP servers, AI gateways and tool registration
+  - Life sciences commercialization and data-driven insights products
+  skills:
+    genai: [MCP, Guardrails]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: []
+    cloud: [AWS, Azure, GCP, AWS AgentCore, SageMaker, IAM]
+    ops: [Kubernetes, Docker, Terraform, CloudFormation, Infrastructure as Code, Model
+        Deployment, Monitoring, Observability, CI/CD, Git, Langfuse, Distributed Systems,
+      DevOps]
+    languages: [Python, Bash]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12267233'
+  location: Gurugram, IND
+  locations:
+  - Gurugram, IND
+  - Bengaluru, IND
+  extracted_at: '2026-12-17T17:31:15.591569'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

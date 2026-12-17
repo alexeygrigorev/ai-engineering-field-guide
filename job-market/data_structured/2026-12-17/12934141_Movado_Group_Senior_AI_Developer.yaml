@@ -1,0 +1,59 @@
+company:
+  name: Movado Group
+  stage: publicly traded
+  focus: Watchmaker and fashion accessories company
+position:
+  title: Senior AI Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role leads development of Generative AI-based automation
+      tools and bots (Amazon Bedrock, custom GPTs, Amazon Lex)
+      that interact with APIs and back-end systems, directly
+      shaping LLM application behaviour. It also builds predictive
+      models, but LLM components are clearly present, so ai-first
+      applies.
+  responsibilities:
+  - Design and architect AI-enhanced solutions integrating SAP data, cloud data sources
+    (BigQuery, Redshift), and local file inputs
+  - Lead development of automation tools and bots using Generative AI (Amazon Bedrock,
+    custom GPTs, Amazon Lex) to interact with APIs, databases, and back-end systems
+  - Build, test, and deploy predictive models using machine learning and statistical
+    techniques (forecasting, regression, simulation)
+  - Develop intelligent frontend tools using Python, VBA, and Excel to automate business
+    workflows
+  - Define and maintain coding standards, Git repositories, and CI/CD pipelines for
+    AI and automation development
+  - Monitor and troubleshoot solution performance across SAP and non-SAP environments
+    ensuring availability and scalability
+  - Lead a small team of Python developers, oversee reusable code modules and AI frameworks,
+    and mentor junior developers
+  - Modernize business processes such as Order-to-Cash and Procure-to-Pay using AI
+    and cloud services
+  use_cases:
+  - Intelligent automation of business processes such as Order-to-Cash and Procure-to-Pay
+  - Generative AI bots interacting with APIs, databases, and back-end systems for
+    real-time data processing
+  - Predictive forecasting, regression, and simulation models for business analytics
+  - SAP and non-SAP data integration with bi-directional data flows between SAC, BW,
+    SAP, and external systems
+  - Excel, VBA, and Python-based frontend workflow automation tools
+  skills:
+    genai: [Generative AI, OpenAI API, LLMs]
+    ml: [Machine Learning, Pandas, NumPy, scikit-learn, Forecasting, Regression]
+    web: [APIs, Microservices]
+    databases: [BigQuery, Redshift]
+    data: []
+    cloud: [AWS Bedrock, AWS Lambda, AWS, GCP, Azure]
+    ops: [Git, GitHub, GitLab, CI/CD, DevOps]
+    languages: [Python, SQL]
+    domains: []
+    other: [SAP, VBA, Excel, Agile]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12934141'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:44:49.358155'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

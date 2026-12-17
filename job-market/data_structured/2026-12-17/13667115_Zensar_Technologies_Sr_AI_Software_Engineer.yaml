@@ -1,0 +1,57 @@
+company:
+  name: Zensar Technologies
+  stage: null
+  focus: |-
+    Digital solutions and experience engineering services for
+    enterprises
+position:
+  title: Sr. AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and ships LangGraph multi-agent systems with
+      tool use, structured outputs, prompt/context engineering,
+      and LLM evaluation tooling, directly shaping model behavior
+      and output quality. This is clearly ai-first.
+  responsibilities:
+  - Lead hands-on technical delivery of agentic AI systems, turning architecture designs
+    into working, tested, observable agent code
+  - Build and deploy LLM-powered and agentic AI applications in production environments
+  - Ship LangGraph-based multi-agent systems with tool use, structured outputs, and
+    state persistence
+  - Apply production prompt and context engineering on Claude and similar frontier
+    models using Amazon Bedrock APIs, Knowledge Bases, and Guardrails
+  - Build and use LLM evaluation tooling with eval-driven development
+  - Build AWS serverless and container infrastructure (Lambda, ECS Fargate, Step Functions,
+    API Gateway, SQS) with infrastructure-as-code and CI/CD
+  - Develop rules engines or decision table tools for credit, lending, or insurance
+    underwriting domains
+  - Generate documents via python-docx and templated reporting
+  use_cases:
+  - Agentic AI applications for enterprise business processes
+  - Credit, lending, and insurance underwriting automation via rules engines and decision
+    tables
+  - Automated document generation and templated reporting
+  - LLM-powered solutions deployed on AWS serverless infrastructure
+  skills:
+    genai: [LangGraph, Multi-Agent Systems, Function Calling, Structured Outputs,
+      Prompt Engineering, Context Engineering, Anthropic API, AWS Bedrock, Guardrails,
+      LLM Evaluation, Claude Code, MCP]
+    ml: [Ragas, DeepEval, promptfoo, TruLens]
+    web: []
+    databases: [SQS]
+    data: []
+    cloud: [AWS Lambda, AWS, ECS, AWS S3, API Gateway]
+    ops: [Pydantic, LangSmith, Terraform, CI/CD, Git, AWS CDK, OpenTelemetry]
+    languages: [Python, asyncio]
+    domains: []
+    other: [Pytest, Rules Engines, python-docx, AWS Developer Certification, AWS GenAI
+        Certification]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13667115'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:54:57.606915'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Arrow Electronics, Inc.
+  stage: null
+  focus: Electronics components distribution and engineering services
+position:
+  title: AI ML Python Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds GenAI/LLM applications including RAG, AI
+      agents, embeddings, and function calling, plus prompt
+      management and evaluation via Langfuse — directly shaping
+      LLM behaviour, so it is ai-first.
+  responsibilities:
+  - Design and develop scalable backend services and REST APIs using Python, FastAPI/Flask/Django
+  - Build and integrate Generative AI/LLM-based applications including RAG, AI agents,
+    embeddings, and function calling
+  - Implement LiteLLM for LLM gateway, routing, fallback, and usage/cost management
+  - Use Langfuse for LLM observability, tracing, prompt management, token/cost tracking,
+    and evaluation
+  - Implement rate limiting, throttling, caching, retries, and API quotas for scalable
+    services
+  - Design and work with PostgreSQL/MySQL, MongoDB, and Redis
+  - Deploy and manage applications using Microsoft Azure, Docker, and CI/CD
+  - Develop unit/integration tests, troubleshoot production issues, and optimize performance
+    and cost
+  use_cases:
+  - Generative AI/LLM application development
+  - RAG-based retrieval applications
+  - AI agent applications with tool/function calling
+  - LLM gateway routing, fallback, and cost management
+  - LLM observability, tracing, and evaluation
+  - Scalable backend services supporting AI solutions
+  skills:
+    genai: [Generative AI, LLMs, RAG, AI Agents, Embeddings, Function Calling, LangChain,
+      LlamaIndex, LangGraph, Prompt Engineering]
+    ml: []
+    web: [REST APIs, FastAPI, Flask, Django, Microservices]
+    databases: [Vector Databases, PostgreSQL, MySQL, MongoDB, Redis]
+    data: []
+    cloud: [Azure OpenAI, Azure]
+    ops: [LiteLLM, Langfuse, Distributed Systems, Docker, CI/CD]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13104428'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:47:59.143643'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

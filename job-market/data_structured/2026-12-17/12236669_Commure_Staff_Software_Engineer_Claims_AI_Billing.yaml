@@ -1,0 +1,56 @@
+company:
+  name: Commure
+  stage: null
+  focus: |-
+    AI operating system for healthcare, claims and RCM
+    automation
+position:
+  title: Staff Software Engineer, Claims & AI Billing
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI-assisted workflows and uses LLMs and
+      agents to automate onboarding and billing setup, including
+      agent management and guardrails — designing agent flows and
+      shaping their behavior. No classical ML-only scope, so it is
+      ai-first.
+  responsibilities:
+  - Build intuitive claims workflows in Air that help billers find, understand, correct,
+    and prioritize work at any scale
+  - Design and build full-stack features with React, TypeScript, Python, and PostgreSQL
+  - Build and scale the claims generation and submission pipeline across professional,
+    institutional, and dental formats
+  - Integrate with clearinghouses and handle payer responses, verifications, and errors
+  - Build configurable automations and AI-assisted workflows, giving billers visibility
+    and control over agents
+  - Use LLMs and agents to streamline customer onboarding and billing setup
+  - Solve reliability and scale problems including bulk operations, idempotency, observability,
+    and auditability
+  - Lead technical discussions, mentor engineers, and raise the bar through code reviews
+  use_cases:
+  - Automating healthcare claims generation and submission
+  - Revenue cycle management for clinics and hospitals
+  - Prioritizing high-ROI billing work for billers and administrators
+  - AI agents automating patient and revenue workflows between fixed automations and
+    manual work
+  - Automating customer onboarding and billing setup with LLM agents
+  - Coverage verification and payer routing with guardrails
+  skills:
+    genai: [LLMs, AI Agents, Guardrails]
+    ml: []
+    web: [React]
+    databases: [PostgreSQL]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [CI/CD, Monitoring, Observability, Docker]
+    languages: [TypeScript, Python, Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12236669'
+  location: Los Angeles, USA
+  extracted_at: '2026-12-17T17:30:56.172628'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

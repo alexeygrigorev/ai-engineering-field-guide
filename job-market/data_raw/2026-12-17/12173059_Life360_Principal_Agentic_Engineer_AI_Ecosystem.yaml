@@ -1,0 +1,275 @@
+job_id: 12173059
+title: Principal Agentic Engineer, AI Ecosystem
+company: Life360
+location: USA
+remote: true
+work_type: FULL_TIME
+description: |
+  About Life360
+
+  Life360’s mission is to keep people close to the ones they
+  love. Our category-leading mobile app, Tile tracking
+  devices, and Pet GPS tracker empower members to protect the
+  people, pets, and things they care about most with a range
+  of services, including location sharing, safe driver
+  reports, and crash detection with emergency dispatch.
+  Life360 serves approximately 107.7 million monthly active
+  users (MAU), as of September 30, 2026, across more than 180
+  countries.
+
+  Life360 delivers peace of mind and enhances everyday family
+  life with seamless coordination for all the moments that
+  matter, big and small. By continuing to innovate and deliver
+  for our customers, we have become a household name and the
+  must-have mobile-based membership for families (and those
+  friends who are basically family).
+
+  Life360 has more than 500 (and growing!) remote-first
+  employees. For more information, please visit life360.com.
+
+  Life360 is a Remote-First company, which means a remote work
+  environment will be the primary experience for all
+  employees. All positions, unless otherwise specified, can be
+  performed remotely (within the US) regardless of any
+  specified location above.
+
+  We are AI Native
+
+  We are building an AI native company where AI is an integral
+  part of how we build and operate. AI tool usage during
+  interviews varies by role. You may be asked to demonstrate
+  proficiency with AI tools, discuss how you leverage AI, or
+  complete interview exercises without AI assistance. Your
+  Recruiter will provide clear guidance as you move through
+  the interview process.
+
+  Undisclosed use of AI not previously discussed with or
+  approved by your Recruiter may impact your candidacy.
+
+  About The Team
+
+  Life360's AI ecosystem is being built by three teams working
+  from a shared 2027 vision, each owning a distinct layer:
+
+  - AI Platforms — the foundational infrastructure and company-
+    wide AI governance: gateways and MCP connector infra, cost
+    and spend controls, observability and safety guardrails,
+    the agent deployment/orchestration platform, and knowledge
+    graphs.
+  - AI Dev Tooling (AI DevX) — AI-powered developer tools that
+    remove friction across the software development lifecycle:
+    coding assistance and productivity tooling, automated and
+    agentic testing, and the codified primitives (CLAUDE.md,
+    evals) that make shared and monolithic repos legible to
+    AI.
+  - Agentic PDLC — agents that remove humans from common,
+    repetitive product-development work: on-call
+    investigation, bug triage, code review, and release,
+    consolidated under a single owner instead of being built
+    ad hoc team-by-team.
+
+  These teams deliberately don't own everything. A set of
+  foundational questions — non-human identity and agent authZ,
+  model regression eval frameworks, workflow/agent eval
+  infrastructure, atomic agent-unit definitions, agent
+  standards for what an agent can never do — sit in the shared
+  space between them, ready to be addressed.
+
+  About the Job
+
+  We're hiring a Principal-level Agentic Engineer to hold the
+  system view across AI Platforms, AI DevX, and Agentic PDLC —
+  and to give the unowned middle ground between them an owner.
+  This is not a coordination role. You'll have clear, end-to-
+  end ownership of a defined set of cross-cutting problems,
+  not an open-ended advisory brief. It's an architecture-and-
+  build role for someone who can define what an "agent" is as
+  a reusable unit at Life360, set the standards that make
+  agents safe and evaluable, build an ecosystem that supports
+  our agents, and then help each team build to that
+  architecture. In addition, this role will craft the vision
+  for how our broad agent ecosystem will evolve into the
+  future.
+
+  The role operates at two altitudes, and needs to be
+  genuinely strong at both:
+
+  - Strategic: set the technical vision for Life360's AI-Native
+    developer ecosystem — the architecture that lets AI
+    Platforms, AI DevX, and Agentic PDLC build against shared
+    primitives instead of re-solving the same problems three
+    times.
+  - Tactical: get into the core components yourself — agent
+    execution frameworks, context and retrieval systems, eval
+    harnesses, identity and authZ for unattended agents — and
+    ship the parts that are too foundational to leave to any
+    one team, or that no team currently owns.
+
+  You'll partner closely with the AI Platforms, AI Dev
+  Tooling, Agentic PDLC, and our Product leadership (as their
+  technical counterpart), but you won't report through any
+  single one of them — your mandate is the seams between all
+  of them.
+
+  We take into consideration an individual's background and
+  experience, job-related knowledge and skills, and geographic
+  location in determining final salary. The US-based salary
+  ranges for this position are:
+
+  Tier 1: $285,000 - $361,000  Tier 2: $271,000 - $343,000
+  Tier 3: $242,500 - $307,000
+
+  Find your tier using this resource. If your location isn't
+  listed, please connect with your recruiter.
+
+  Total compensation is inclusive of equity compensation in
+  the form of Restricted Stock Units (RSUs), as well as a
+  comprehensive benefits package, including medical, dental,
+  vision, financial, and other benefits.
+
+  What You'll DoArchitect across the ecosystem
+
+  - Hold the system view across AI Platforms, AI DevX, and
+    Agentic PDLC, so investments compose instead of collide.
+  - Drive build-vs-buy decisions for PDLC-critical agents, and
+    for ecosystem-wide capabilities where an outside vendor
+    may out-deliver an internal build.
+  - Build the ecosystem that supports agents as we define them
+    today and shapes how they evolve: execution frameworks,
+    context and retrieval systems, and telemetry that treat
+    token spend as a first-class design constraint.
+
+  Define & own the unowned middle
+
+  - Define what an agent is at Life360 — a reusable unit, the
+    interface it exposes, and the standards it must meet
+    (human-in-the-loop and blast-radius policy, eval
+    standards, promotion gates) — in partnership with AI
+    Platforms, who will operate the resulting infrastructure
+    long-term.
+  - Design the non-human identity and agent authZ model that
+    unblocks scheduled and unattended agents across every
+    team.
+  - Stand up eval and regression infrastructure (framework, CI
+    hooks, result storage) as a shared capability rather than
+    three parallel bets.
+
+  Build, hands-on
+
+  - Avoid “ivory tower” syndrome by shipping production code
+    against the highest-leverage components yourself — you're
+    a builder first, not an advisor who hands off specs.
+  - Get close to live bets, such as the on-call investigation
+    agent, to validate the architecture under real usage and
+    economics, and prototype and de-risk the hardest pieces
+    before asking any team to commit engineering time.
+
+  Lead without owning the org chart
+
+  - Mentor Agentic Engineers and Staff engineers across all
+    three teams on agent architecture, context engineering,
+    and evaluation rigor, and help grow the senior technical
+    bench.
+  - Write the architecture decision records, standards docs, and
+    playbooks that AI Platforms, AI DevX, and Agentic PDLC can
+    each build against independently, and represent a coherent
+    technical point of view in build-vs-buy and roadmap
+    discussions, even without formal authority over the teams
+    involved.
+
+  What We're Looking For
+
+  - 12+ years of engineering experience, including deep platform
+    or systems architecture work at consumer scale (50M+ MAU
+    or equivalent preferred).
+  - Demonstrated experience architecting agentic systems in
+    production — not just using AI coding tools, but designing
+    the frameworks, identity models, and eval infrastructure
+    that other agents run on.
+  - Direct experience with non-human identity, service-account,
+    or agent authZ models — or a clear, well-reasoned point of
+    view on how to build one.
+  - Experience designing and consuming structured interfaces for
+    AI systems (MCP-style tool definitions, JSON Schema,
+    OpenAPI) and building for tool-calling and contract-first
+    agent development.
+  - A track record of building eval and regression frameworks
+    for AI systems — promotion gates, scoring, and CI
+    integration — not just running evals ad hoc.
+  - Strong architectural instincts across multiple services and
+    teams, with the judgment to know which problems deserve a
+    shared platform investment and which don't.
+  - Fluency in AI economics — token cost as a design constraint,
+    progressive retrieval, and the tradeoffs between
+    centralizing and forking model usage.
+  - A track record of driving technical direction across teams
+    you don't manage — through documentation, prototypes, and
+    demonstrated results rather than mandates.
+  - Excellent written communication: architecture decision
+    records, standards, and playbooks precise enough for other
+    engineers (and their agents) to build against directly.
+
+  Bonus Points
+
+  - Experience building or operating an agent orchestration or
+    deployment platform, or an MCP-style connector gateway.
+  - Background in ML infrastructure, model observability, or
+    production AI systems at a company that has been through a
+    comparable AI-native transformation.
+  - Experience with mobile engineering (iOS/Android) or high-
+    throughput cloud systems, and how agent architecture needs
+    to flex across both.
+
+  Our Benefits
+
+  - Medical, dental, vision, life and disability insurance plans
+    (100% paid for employees)
+  - Paid parental leave
+  - 401(k) plan with company matching program
+  - Mental Wellness Program & Employee Assistance Program (EAP)
+    for mental well-being
+  - Generous time off: flexible PTO, companywide holidays
+    throughout the year plus summer and winter shutdowns
+  - Learning & Development programs
+  - Equipment, tools, and reimbursement support for a productive
+    remote environment
+  - Free Life360 Platinum Membership and Tile trackers
+
+  AI Usage: We use AI to help make our hiring process
+  efficient. That said, every hiring decision is made by real
+  Life360 hiring teams
+
+  Life360 Values
+
+  Our company’s mission-driven culture is guided by our shared
+  values to create a trusted work environment where you can
+  bring your authentic self to work and make a positive
+  difference
+
+  - Be a Good Person - We have a team of high integrity people
+    you can trust.
+  - Be Direct With Respect - We communicate directly, even when
+    it’s hard.
+  - Members Before Metrics - We focus on building an exceptional
+    experience for families.
+  - High Intensity, High Impact - We do whatever it takes to get
+    the job done.
+
+  Our Commitment to Belonging
+
+  Life360 is an equal opportunity employer. We don’t
+  discriminate on the basis of race, religion, color, national
+  origin, gender, sexual orientation, age, marital status,
+  veteran status, disability status, or any other legally
+  protected status. We believe diverse perspectives make us
+  better, and we’re building a workplace that reflects the
+  communities we serve. Don’t meet every qualification? Apply
+  anyway.
+
+  #LI-Remote
+industries:
+  - Kids + Family
+  - Mobile
+posted_date: 2026-11-10
+url: "https://www.builtinla.com/job/principal-agentic-engineer-ai-ecosystem/12173059"
+source: Built In

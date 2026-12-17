@@ -1,0 +1,68 @@
+company:
+  name: Fullsteam
+  stage: null
+  focus: Vertical software and embedded payments technology for SMBs
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships production LLM agents, RAG,
+      prompt/context engineering, orchestration, evals,
+      guardrails, and MCP servers - all direct shaping of LLM
+      behaviour. The AI-SDLC rollout is secondary to the agent-
+      building work, but either way the primary deliverables are
+      agentic LLM systems.
+  responsibilities:
+  - Own end-to-end rollout of Fullsteam's AI-native software development lifecycle
+    across Storage engineering
+  - Adapt the AI-SDLC framework to Storage's products, legacy codebases, release cadence,
+    and teams
+  - Stand up agentic coding tools, context files, AI-assisted code review, automated
+    test generation, and quality gates in CI/CD
+  - Design, build, and run production AI agents automating work in Customer Support,
+    QA/Deployment, Finance, Sales, and Marketing
+  - Build tools and integrations exposing internal systems to agents through APIs
+    and MCP servers with least-privilege access
+  - Own a shared agent platform covering orchestration, prompt and version management,
+    secrets, logging, observability, and cost controls
+  - Build evaluation suites and golden datasets; monitor accuracy, drift, latency,
+    and spend with human-in-the-loop review
+  - 'Govern agents safely: guard against prompt injection, protect PII and payment
+    data, maintain PCI DSS and SOC 2 compliance'
+  - Coach and enable teams with playbooks, training, and examples; track adoption
+    and delivery metrics and report impact
+  use_cases:
+  - 'Customer support automation: ticket triage, suggested replies, knowledge-base
+    retrieval, escalation routing'
+  - 'QA and deployment automation: test plan generation, nightly regression triage,
+    release notes, deploy checks'
+  - 'Finance automation: invoice and AP processing, reconciliation, variance commentary,
+    close checklists'
+  - 'Sales and marketing automation: lead enrichment, CRM hygiene, call summaries,
+    proposal and content drafts'
+  - 'Legacy code modernization: AI-assisted reverse-engineering, test coverage generation,
+    customer migration'
+  - AI-native software development lifecycle rollout across engineering teams
+  skills:
+    genai: [Agentic Workflows, RAG, Prompt Engineering, LLMs, AI Agents, Function
+        Calling, MCP, Claude Code, Cursor, GitHub Copilot, Anthropic API, OpenAI API,
+      Azure OpenAI, LangGraph, Semantic Kernel, LLM Evaluation, Guardrails]
+    ml: []
+    web: [REST APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [CI/CD, Docker, Observability]
+    languages: [Python, TypeScript, .NET]
+    domains: []
+    other: [PCI DSS]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12754428'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:36.784423'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

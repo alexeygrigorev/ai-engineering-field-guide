@@ -1,0 +1,54 @@
+company:
+  name: DataCamp
+  stage: null
+  focus: Online data and AI skills learning platform
+position:
+  title: AI Engineer - Sales and Marketing
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds production AI agents, agent
+      workflows, MCP integrations, a commercial context layer
+      feeding agents, and evaluations/monitoring for LLM outputs -
+      directly shaping model behaviour via agent flows and
+      retrieval context, so it is ai-first.
+  responsibilities:
+  - Design, build, and run production AI agents and workflows across the account lifecycle,
+    connected via APIs and MCP
+  - Build AI workflows and internal apps for Marketing covering campaigns, content,
+    events, lead management, and routing
+  - Develop and maintain internal web applications and self-service tools embedding
+    AI and warehouse data in commercial workflows
+  - Build and maintain the commercial context layer of playbooks, product knowledge,
+    and trusted account data that agents rely on
+  - Partner with commercial and data leadership to scope business requests into AI
+    solutions and set build priorities
+  - Define AI engineering standards including evaluations, testing, monitoring, and
+    reusable components
+  - Help commercial teammates turn AI prototypes into reliable production tools and
+    review builds before launch
+  use_cases:
+  - Sales account research and deal qualification automation
+  - Customer health monitoring for renewals and expansion
+  - Marketing campaign management, lead enrichment, and routing
+  - Signal detection and internal self-service commercial tools
+  - Commercial context layer for accurate agent outputs
+  skills:
+    genai: [LLMs, MCP, Agentic Workflows, Anthropic API, Function Calling, LLM Evaluation]
+    ml: []
+    web: [APIs, Webhooks]
+    databases: [Snowflake]
+    data: [dbt, Airflow]
+    cloud: [AWS]
+    ops: []
+    languages: [Python, TypeScript, SQL]
+    domains: []
+    other: [n8n]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13616379'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:50:40.036499'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

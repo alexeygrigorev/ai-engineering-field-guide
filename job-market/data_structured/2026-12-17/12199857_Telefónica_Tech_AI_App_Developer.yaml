@@ -1,0 +1,52 @@
+company:
+  name: Telefónica Tech
+  stage: null
+  focus: Digital transformation and cloud/AI technology services
+position:
+  title: AI App Developer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core work is developing web applications and integrating
+      cloud AI services (Azure AI Search, Microsoft Foundry) for
+      business users; the person consumes AI services rather than
+      shaping model behaviour. LLM work (chatbots, LangChain,
+      multi-agent) is only listed as "nice to have", so there is
+      no evidence the role itself shapes prompts, retrieval, or
+      agent flows as a primary responsibility.
+  responsibilities:
+  - Deliver web application and AI projects for external clients
+  - Develop template web applications, prototypes and demos for client presentations
+  - Design intuitive, contemporary user interfaces
+  - Maintain and update applications with latest technologies and frameworks
+  - Conduct code reviews and ensure adherence to best practices
+  - Troubleshoot and debug applications to optimise performance
+  - Support colleagues in their development and contribute to internal and external
+    communities
+  - Support sales and presales with client-facing demonstrations
+  use_cases:
+  - Business user-facing AI web applications
+  - Client-facing chatbots
+  - Demos and prototypes for client presentations
+  - Enterprise-scale deployed AI applications
+  - Client delivery of Data & AI projects
+  skills:
+    genai: [Azure OpenAI, LangChain, LangGraph, AI Agents, Function Calling, Claude
+        Code, GitHub Copilot, MCP]
+    ml: [Machine Learning]
+    web: [React, HTML, CSS, FastAPI, Flask, Django, REST APIs, GraphQL, D3.js]
+    databases: [SQL, SQL Server, MongoDB]
+    data: [Data Pipelines, Databricks]
+    cloud: [Azure, Azure AI Foundry, MS Entra]
+    ops: [Git, Azure DevOps, Docker, CI/CD, Azure App Service]
+    languages: [Python, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12199857'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:34:39.719066'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,55 @@
+company:
+  name: DigiCert
+  stage: null
+  focus: 'Digital trust: PKI, certificates, TLS and AI security'
+position:
+  title: AI Security Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role secures and operates model-serving infrastructure -
+      artifact signing, provenance, deployment pipelines,
+      inference runtimes, and runtime monitoring - rather than
+      shaping model behavior via prompts, retrieval, training, or
+      output-quality evals. Running and securing models others
+      build is ai-support even though vLLM/Triton/TGI are named.
+  responsibilities:
+  - Build security capabilities across the model lifecycle, from model ingestion and
+    artifact scanning through deployment and runtime monitoring
+  - Develop model artifact integrity and provenance verification using cryptographic
+    signing, signed manifests, and transparency evidence
+  - Enforce that only authorized workloads run approved models and that deployed files
+    match verified artifacts
+  - Build and improve model deployment, scanning, and release pipelines with controls
+    for weights, configurations, and supply-chain metadata
+  - Contribute across backend services, deployment tooling, and operator-facing features
+    from requirements to production
+  - Use observability tools to monitor services and inference infrastructure, investigate
+    issues, and participate in incident response
+  - Write and maintain unit and integration tests, review code, and collaborate with
+    Product, Security, and Engineering
+  use_cases:
+  - Establishing trust and provenance for AI models organizations deploy
+  - Model artifact integrity verification and cryptographic signing
+  - Supply-chain security for model weights, configurations, and metadata
+  - Authorized model execution and runtime consistency monitoring
+  - Securing model deployment pipelines and inference infrastructure
+  skills:
+    genai: []
+    ml: [Hugging Face, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [vLLM, Triton, TensorRT, MLOps, Model Deployment, Monitoring, Kubernetes]
+    languages: []
+    domains: []
+    other: [PKI, Sigstore, AI Coding Assistants, GPU Scheduling, Model Registries]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12602872'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:41:39.360357'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

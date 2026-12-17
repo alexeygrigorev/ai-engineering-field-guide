@@ -1,0 +1,57 @@
+company:
+  name: KLA
+  stage: null
+  focus: |-
+    Semiconductor inspection, metrology and process control
+    equipment
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-powered applications, RAG
+      solutions, and agentic workflows directly, clearly shaping
+      model behavior via prompts, retrieval, and agent
+      orchestration. This is hands-on GenAI application
+      engineering, so it is ai-first.
+  responsibilities:
+  - Design and develop Generative AI applications using LLM platforms such as Microsoft
+    Foundry, AWS Bedrock, Claude, and OpenAI
+  - Build document processing and document intelligence pipelines including OCR, LLM-based
+    summarization, classification, data extraction, and validation workflows
+  - Design, build, and orchestrate multi-step AI agents with tool usage, reasoning,
+    and task execution
+  - Develop custom copilots using Microsoft Copilot Studio
+  - Design and implement RAG solutions using vector search and contextual grounding
+  - Build agentic AI workflows and manage LLM orchestration
+  - Develop REST APIs and microservices to operationalize AI capabilities using FastAPI
+    and/or Node.js
+  - Deploy, monitor, and operate GenAI solutions on Azure and other cloud platforms
+  use_cases:
+  - Enterprise LLM-powered applications
+  - Document processing and document intelligence (OCR, summarization, classification,
+    data extraction, validation)
+  - Multi-step AI agents with tool usage and task execution
+  - Custom enterprise copilots and chatbots
+  - RAG-based enterprise search and retrieval with contextual grounding
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Agentic Workflows, Generative AI, AI Agents,
+      LangChain, LangGraph, Semantic Kernel, Copilot Studio, AWS Bedrock, Anthropic
+        API, OpenAI API, Azure AI Foundry, Bot Framework]
+    ml: [OCR]
+    web: [REST APIs, Microservices, FastAPI, React, Next.js, Angular]
+    databases: [Vector Search]
+    data: []
+    cloud: [Azure, AWS]
+    ops: [CI/CD, Docker, DevOps]
+    languages: [Python, Node.js]
+    domains: []
+    other: [Azure Form Recognizer, AWS Textract, Tesseract]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13346651'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:50:47.393525'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

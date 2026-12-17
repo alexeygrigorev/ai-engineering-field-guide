@@ -1,0 +1,62 @@
+company:
+  name: The Toro Company
+  stage: null
+  focus: Outdoor landscape maintenance equipment manufacturing
+position:
+  title: AI/ML Engineer, Enterprise IT
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: building Generative
+      AI and RAG solutions, designing prompts, embeddings,
+      retrieval strategies, agentic workflows, and AI evaluation.
+      Although it also covers classical ML, roles shaping both are
+      ai-first.
+  responsibilities:
+  - Design, develop, test, and deploy AI/ML solutions for predictive analytics, classification,
+    recommendation, anomaly detection, and forecasting
+  - Build Generative AI, RAG, and agentic AI solutions including conversational assistants,
+    intelligent search, and multi-step intelligent workflows
+  - Optimize models, prompts, embeddings, retrieval strategies, and AI architecture
+    for accuracy, quality, latency, cost, and scalability
+  - Design scalable, secure AI services, APIs, data and feature pipelines, and enterprise
+    application integrations
+  - Implement MLOps and GenAIOps practices including CI/CD, model and prompt versioning,
+    experiment tracking, and automated deployment
+  - Establish production monitoring and evaluation for model performance, drift, groundedness,
+    bias, and operational health
+  - Implement Responsible AI, security, and governance controls including human-in-the-loop
+    oversight and safeguards against hallucination and prompt injection
+  - Troubleshoot production AI solutions and perform root-cause analysis to improve
+    reliability and performance
+  - Translate business opportunities into AI problem statements, solution designs,
+    and delivery plans in collaboration with cross-functional teams
+  use_cases:
+  - Predictive analytics, classification, recommendation, anomaly detection, and forecasting
+    for business use cases
+  - Conversational assistants and intelligent enterprise search
+  - Multi-step intelligent agentic workflows
+  - Production AI reliability, monitoring, and governance for enterprise applications
+  skills:
+    genai: [Generative AI, RAG, Agentic Workflows, Prompt Engineering, Embeddings,
+      Vector Search, Semantic Search, Function Calling, Structured Outputs, LLM Evaluation,
+      Conversational AI]
+    ml: [Machine Learning, Model Training, Feature Engineering, Neural Networks, XGBoost,
+      Model Evaluation, Pandas, NumPy]
+    web: [APIs]
+    databases: [Snowflake, Microsoft Fabric]
+    data: [Spark, Databricks, dbt, Data Pipelines]
+    cloud: [Azure ML, Azure]
+    ops: [MLOps, CI/CD, Model Deployment, Model Monitoring, MLflow, Docker, Kubernetes,
+      Azure DevOps, Infrastructure as Code, Observability]
+    languages: [Python, R, SQL, Scala]
+    domains: [NLP]
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12342614'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:32:00.046055'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

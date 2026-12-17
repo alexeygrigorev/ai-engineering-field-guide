@@ -1,0 +1,58 @@
+company:
+  name: WorldStrides
+  stage: null
+  focus: Educational travel and experiential learning programs
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds commercial application software using coding
+      agents (Claude) as a tool for development speed, and
+      explicitly states it is not a model-building or model-
+      shaping role. The engineer consumes Azure AI/OpenAI services
+      within the Microsoft stack but does not design prompts,
+      retrieval, agent flows, or evals that shape model behaviour
+      as the product. Per the edge case for AI coding assistants
+      enabling faster shipping, this is ai-support.
+  responsibilities:
+  - Carry features from discovery through production and operation for a next-generation
+    K12 platform consolidation, shipping continuously
+  - Work with coding agents (agentic engineering practice built on Claude) as a core
+    part of the development workflow
+  - Build an AI-native delivery lifecycle, capturing design system, architecture,
+    and domain model as grounded, agent-consumable context
+  - Define how the team plans, writes, reviews, tests, and deploys code with AI while
+    maintaining commercial-grade quality
+  - Build on the Microsoft stack including Azure, Azure AI Foundry, OpenAI Service,
+    Fabric, and .NET
+  - Make automated testing, code review standards, and guardrails a core part of agentic
+    development
+  - Own outcomes end to end within a product pod, working directly with business stakeholders
+    to clarify business rules
+  - Mentor peers and share AI development best practices without formal management
+  use_cases:
+  - K12 tour platform consolidation bringing five platforms into one modern platform
+  - Supplier, customer registration, and itinerary value streams for educational travel
+  - Systems for travelers to discover, book, and experience educational travel programs
+  - AI-native software delivery lifecycle with agent-consumable context
+  skills:
+    genai: [Azure AI Foundry, Azure OpenAI, OpenAI API, Guardrails]
+    ml: []
+    web: [Tailwind CSS]
+    databases: []
+    data: [Microsoft Fabric]
+    cloud: [Azure, Azure Functions]
+    ops: [Claude Code]
+    languages: [C#, .NET, Java, Ruby]
+    domains: []
+    other: [M365]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12811429'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:54:34.754000'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

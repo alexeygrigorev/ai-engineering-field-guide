@@ -1,0 +1,53 @@
+company:
+  name: Cisco
+  stage: null
+  focus: |-
+    Networking, security, and infrastructure solutions for
+    enterprises
+position:
+  title: AI Infrastructure Engineer - Engineering leader | Golang, Kubernete Operators
+    | 8 to 15 Years
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates control plane infrastructure
+      (Kubernetes operators, microservices, APIs, telemetry) that
+      manages and serves AI workloads. It does not shape model
+      behaviour — no prompt design, RAG, training, or model
+      evaluation. Per the edge case, hosting/orchestrating models
+      others build is ai-support.
+  responsibilities:
+  - Design and implement control plane components for AI infrastructure using Golang
+    and Python
+  - Build control plane services with Kubernetes CRDs, operator patterns, and Kubebuilder
+  - Develop scalable, highly available microservices spanning multiple regions
+  - Build and maintain gRPC, REST APIs, and CLI tools for controlling AI infrastructure
+  - Implement live upgrade strategies and SaaS lifecycle management for minimal downtime
+  - Develop telemetry collection mechanisms using eBPF and monitor SLA/SLO metrics
+  - Design and manage stateful applications and underlying databases for performance
+    and reliability
+  - Collaborate with teams on GPU/CUDA integration compatibility
+  use_cases:
+  - Orchestration and management of AI workloads across distributed environments
+  - Control plane services for next-generation AI infrastructure
+  - Telemetry and observability for AI infrastructure health and performance
+  - GPU infrastructure integration for AI workloads
+  skills:
+    genai: []
+    ml: [CUDA]
+    web: [gRPC, REST APIs, Microservices]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, CI/CD, Helm, Kubebuilder, eBPF, Distributed Systems, Monitoring]
+    languages: [Golang, Python, C++]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12933046'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:55:43.442455'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

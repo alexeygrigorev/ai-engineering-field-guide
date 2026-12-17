@@ -1,0 +1,49 @@
+company:
+  name: Modular
+  stage: null
+  focus: AI infrastructure and ML compiler stack
+position:
+  title: Senior AI Graph Compiler Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds the MLIR/LLVM-based graph compiler for MAX,
+      writing optimizations like fusion, quantization, and
+      parallelization directly on ML models - this is optimizing
+      model internals, which is shaping. There is no LLM, prompt,
+      or agent component; the targets are classical ML models and
+      kernels, so it is ml-first.
+  responsibilities:
+  - Build an MLIR and LLVM-based machine learning compiler with scalable, high-quality
+    infrastructure
+  - Write generic and extensible optimizations such as constant folding, operation
+    fusion, model parallelization, and quantization
+  - Analyze and improve performance across multiple model architectures
+  - Support state-of-the-art features and hardware platforms in the graph compiler
+  - Collaborate with other teams to provide a balanced stack that fully utilizes complex
+    hardware
+  use_cases:
+  - Compiling ML models for state-of-the-art execution performance across multiple
+    hardware platforms
+  - Heterogeneous compilation for diverse accelerators
+  - Kernel fusion and distributed model execution in an ML serving stack
+  skills:
+    genai: []
+    ml: [LLVM, PyTorch, Quantization, Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [MLIR]
+    languages: [C++, Python, Mojo, Rust]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12496887'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:03.127130'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

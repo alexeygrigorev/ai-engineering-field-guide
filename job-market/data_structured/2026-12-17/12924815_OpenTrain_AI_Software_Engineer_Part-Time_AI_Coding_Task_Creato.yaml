@@ -1,0 +1,47 @@
+company:
+  name: OpenTrain AI
+  stage: null
+  focus: AI training and data labeling talent network
+position:
+  title: Software Engineer, Part-Time AI Coding Task Creator - Remote (Worldwide)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs model evaluation: creating coding tasks,
+      reference solutions, and verification checks that judge
+      whether AI models solve real engineering problems. Building
+      evals for a model's output quality is shaping behavior, and
+      the target is code-generating LLMs, so ai-first.
+  responsibilities:
+  - Develop demanding coding exercises that reveal how models handle production-style
+    engineering
+  - Turn familiar repositories into realistic problems involving defects, new capabilities,
+    refactoring, or performance work
+  - Build reproducible environments and verification checks that accept sound solutions
+    while rejecting incomplete or hard-coded ones
+  - Supply reference implementations for each exercise
+  - Flag exercises that cannot be evaluated reliably
+  use_cases:
+  - Evaluating AI models on real software engineering problems
+  - Benchmarking code generation against production-style engineering tasks
+  - Detecting whether model-generated solutions are sound versus hard-coded or incomplete
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, Java, Rust, Go, C++, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12924815'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:50.889537'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

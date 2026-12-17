@@ -1,0 +1,54 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global banking and financial services risk technology
+position:
+  title: Senior Python Developer - Quant Models AI Automation - Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role implements LLM-based automation for model
+      documentation generation, RAG-style document workflows, and
+      prompt engineering, directly shaping LLM output within model
+      validation pipelines. This makes it ai-first despite the
+      strong engineering emphasis.
+  responsibilities:
+  - Design, develop, and maintain Python services, pipelines, and tools automating
+    the quantitative model lifecycle across market and credit risk models
+  - Build and operate automated testing and validation frameworks for quantitative
+    models, including test orchestration, benchmarking, and reporting
+  - Develop data analysis and reconciliation tooling over large-scale risk datasets
+    with data quality, lineage, and traceability
+  - Implement AI/ML components including LLM-based automation for model documentation
+    generation and intelligent data quality checks
+  - Integrate AI tooling into a controlled, auditable, production-grade environment
+    with testing, monitoring, and governance controls
+  - 'Contribute to model lifecycle management tooling: inventory, workflow orchestration,
+    approvals, and audit-ready evidence'
+  - Promote engineering best practices and mentor junior developers in a cross-functional
+    agile team
+  use_cases:
+  - Automated model documentation generation and updating using LLMs
+  - Automated testing and validation of market and credit risk models
+  - Large-scale risk data analysis, reconciliation, and data quality checks
+  - Model lifecycle management including inventory, approvals, and periodic reviews
+  - Intelligent workflow assistance within model governance processes
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG]
+    ml: [Machine Learning, NLP]
+    web: [FastAPI]
+    databases: []
+    data: [Pandas, NumPy]
+    cloud: [AWS, GCP]
+    ops: [CI/CD, Git, Docker, Kubernetes]
+    languages: [Python, SQL]
+    domains: []
+    other: [Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13340419'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:50:39.659867'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

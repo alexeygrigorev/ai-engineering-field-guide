@@ -1,0 +1,53 @@
+company:
+  name: Accuknox
+  stage: null
+  focus: AI security platform protecting AI workloads and agents
+position:
+  title: AI Security Engineer Trainee
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds guardrails and security systems that shape
+      agent/LLM behavior: detecting prompt injection, tool misuse,
+      and rogue agent behavior, plus AI DLP over LLMs, RAG
+      pipelines, and agent workflows. Building guardrails and
+      output-quality monitoring for models is shaping, and
+      LLM/agent components are central, so it is ai-first.
+  responsibilities:
+  - Detect and stop prompt injection, tool misuse, data exfiltration and rogue agent
+    behavior in real time
+  - Build AI DLP and data security to find and protect sensitive data moving through
+    LLMs, RAG pipelines and agent workflows
+  - Implement eBPF- and LSM-based runtime protection for Kubernetes, containers and
+    AI inference workloads
+  - Build LLM-powered security tooling such as AI SOC triage, automated exposure validation
+    and remediation agents
+  - Ship production code quickly as a trainee engineer within an experienced security
+    team
+  use_cases:
+  - Real-time detection and blocking of prompt injection, tool misuse and rogue agent
+    behavior
+  - Protecting sensitive data as it moves through LLMs, RAG pipelines and agent workflows
+  - Runtime security enforcement for Kubernetes, containers and AI inference workloads
+  - AI SOC alert triage
+  - Automated exposure validation and self-directed remediation agents
+  skills:
+    genai: [LLMs, RAG, Fine-Tuning, LLM Evaluation, MCP, LangChain, LlamaIndex]
+    ml: [Evals]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [eBPF, Linux, Kubernetes, Containers, CNCF]
+    languages: [Go, Rust, C]
+    domains: []
+    other: [AI Security, Security Research]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12411311'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:11.026812'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: Sigmoid
+  stage: null
+  focus: Data science and AI engineering consulting services
+position:
+  title: Associate Lead Data Scientist - AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds multi-agent workflows, RAG architectures,
+      semantic caching, model routing, guardrails, and prompt
+      compression - all directly shaping LLM behavior and output
+      quality. Clear LLM/agent focus with production engineering.
+  responsibilities:
+  - Refactor prototypes and notebooks into production-ready microservices and software
+    packages
+  - Build scalable multi-agent workflows, DAGs, and RAG architectures using LangGraph,
+    LlamaIndex, or custom orchestration
+  - Implement performance optimizations such as semantic caching, prompt compression,
+    model routing, parallel tool invocation, and request batching
+  - Embed enterprise guardrails including prompt injection defense, PII redaction,
+    validation, and tracing/telemetry
+  - Package solutions as reusable starter kits and reference architectures for delivery
+    and platform teams
+  - Build AI-native frontend interfaces with React, Next.js, and TypeScript including
+    streaming SSE/WebSockets and HITL feedback loops
+  - Build Backend-for-Frontend layers and clean API contracts decoupling agent engines
+    from rendering
+  use_cases:
+  - Enterprise GenAI accelerators and production platforms
+  - Multi-agent and RAG-based enterprise solutions
+  - Real-time AI-native interfaces with streaming agent execution states
+  - Reusable solution accelerators for client and internal teams
+  skills:
+    genai: [LangGraph, LlamaIndex, CrewAI, RAG, AI Agents, Agentic Workflows, OpenAI
+        API, Anthropic API, Gemini, LLMs, Function Calling, Prompt Engineering, Guardrails,
+      Embeddings, Semantic Search, Generative AI, Claude Code, Cursor]
+    ml: [Fine-Tuning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12775701'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:40:53.598758'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

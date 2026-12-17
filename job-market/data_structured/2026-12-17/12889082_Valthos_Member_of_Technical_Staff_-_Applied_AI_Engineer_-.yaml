@@ -1,0 +1,60 @@
+company:
+  name: Valthos
+  stage: null
+  focus: |-
+    Applied biological intelligence for biosecurity and
+    biologics design
+position:
+  title: Member of Technical Staff - Applied AI Engineer - Core Capabilities
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops, post-trains, and evaluates biological
+      frontier models, including pre-/post-training language
+      models and reasoning agents, and builds evaluation
+      frameworks that shape model behaviour. That is shaping
+      LLM/agent components, so ai-first, even though classical ML
+      is also involved (which would still map to ai-first).
+  responsibilities:
+  - Develop, build, and apply modeling approaches, including adapting and post-training
+    biological frontier models, for biosecurity and precision biologics design
+  - Develop and apply evaluation frameworks to rigorously assess model performance
+    on key tasks
+  - Interrogate models to understand their biological learnings, capabilities, and
+    limitations
+  - Collaborate with computational biologists to understand biological data signal
+    and artifacts and create/curate datasets
+  - Collaborate with software engineers to build, deploy, and scale model training
+    and evaluation infrastructure
+  - Visualize and communicate results internally and externally
+  - Work with customers and external collaborators to understand their needs and represent
+    Valthos
+  - Contribute to crafting and executing the Valthos-wide R&D roadmap
+  use_cases:
+  - Assessing and responding to biological threats
+  - Rapid design of precision biologics
+  - Computational biology for federal and commercial use
+  - Model training and evaluation on noisy biological datasets
+  skills:
+    genai: [LLMs, Reasoning Agents]
+    ml: [PyTorch, Deep Learning, Model Training, Model Evaluation, Fine-Tuning, Time
+        Series Modeling, ML-Centric Bioinformatics, AlphaFold]
+    web: []
+    databases: []
+    data: [Data Pipelines, Training Infrastructure]
+    cloud: [AWS]
+    ops: [Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12889082'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:43:57.479347'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,55 @@
+company:
+  name: JobLeads
+  stage: null
+  focus: Job search and job matching platform for professionals
+position:
+  title: AI Engineer (Search & Matching) - fully remote within Germany (m/f/d) Remote
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval (embeddings, hybrid search, re-
+      ranking), builds LLM pipelines for query understanding, and
+      owns evaluation including LLM-as-judge setups and model
+      selection. This is directly shaping LLM output quality and
+      retrieval, so it is ai-first.
+  responsibilities:
+  - 'Design and improve retrieval systems over a large real-world corpus at scale:
+    embeddings, hybrid search, ranking, and re-ranking'
+  - 'Shape the vector search backbone: representation of jobs and resumes, embedding
+    model selection, vector dimensionality'
+  - Build LLM pipelines for understanding queries, resumes, and jobs — extraction,
+    enrichment, rewriting, matching
+  - 'Own evaluation as a scientific discipline: benchmark datasets, LLM-as-judge setups,
+    search relevance metrics (precision@k, NDCG, pairwise preference)'
+  - Build interactive prototypes for product managers and stakeholders to test approaches
+    before shipping
+  - Partner with engineers to bring benchmarked winners to production and follow through
+    into A/B test readouts
+  - Track the model and research landscape, re-evaluating as new models, techniques,
+    and papers appear
+  use_cases:
+  - Semantic job search matching candidates with millions of live jobs
+  - Resume-based matching between job seekers and job postings
+  - LLM-driven query understanding, extraction, enrichment, and rewriting
+  - Recommendations for job seekers across 40+ countries
+  - Search relevance evaluation with LLM-as-judge and offline metrics
+  skills:
+    genai: [Embeddings, RAG, Prompt Engineering, Agentic Workflows, LLMs, LLM Evaluation]
+    ml: [Machine Learning, Model Evaluation]
+    web: []
+    databases: [Vector Databases, Vector Search]
+    data: [A/B Testing, Data Pipelines]
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Semantic Search, Information Retrieval, Claude Code]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12594683'
+  location: DEU
+  remote: true
+  extracted_at: '2026-12-17T17:41:28.005752'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

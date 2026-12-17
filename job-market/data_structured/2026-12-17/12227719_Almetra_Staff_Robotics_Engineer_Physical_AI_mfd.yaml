@@ -1,0 +1,50 @@
+company:
+  name: Almetra
+  stage: null
+  focus: AI-driven automation of industrial manufacturing processes
+position:
+  title: Staff Robotics Engineer – Physical AI (m/f/d)
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role shapes model behaviour through reinforcement
+      learning, deep learning for grasping, and perception model
+      development, but all targets are classical ML/DL (RL,
+      computer vision, pose estimation) with no LLM or agent
+      component. Robotics manipulation work is ml-first.
+  responsibilities:
+  - Lead R&D efforts to prototype a new robotic manipulator, validating design specifications
+    and performance criteria
+  - Develop models for hybrid dynamical systems in robotic manipulators
+  - Design advanced planning algorithms for manipulation tasks such as pick-and-place
+    operations
+  - Train RL models in simulated and real-world environments to improve manipulation
+    performance
+  - Develop perception algorithms for object pose estimation, matching, and instance
+    segmentation
+  - Apply deep learning for end-to-end and self-supervised grasping
+  - Design middleware and software architecture for communication between sensors,
+    processors, and actuators
+  - Integrate hardware components including tactile, force, vision, and depth sensors
+  use_cases: []
+  skills:
+    genai: []
+    ml: [Machine Learning, Supervised Learning, Unsupervised Learning, Deep Learning,
+      PyTorch, TensorFlow, CUDA, Self-Supervised Learning, Instance Segmentation,
+      Object Pose Estimation, Model Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [NVIDIA Isaac Sim]
+    languages: [C++, Python]
+    domains: [Robotics, Reinforcement Learning, Computer Vision]
+    other: [ROS, Gazebo, V-REP, RGB-D Cameras]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12227719'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:29:51.967241'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

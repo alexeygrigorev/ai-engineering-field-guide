@@ -1,0 +1,52 @@
+company:
+  name: Hexaware Technologies
+  stage: null
+  focus: IT services and consulting
+position:
+  title: Gen AI Lead Developer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      Despite the "Gen AI Lead Developer" title, the description
+      describes an enterprise architect role for fraud systems
+      with no mention of shaping model behaviour (no prompts, RAG,
+      training, or evals). The AI naming is only in the title, so
+      per the rules it defaults to ai-support.
+  responsibilities:
+  - Shape enterprise-wide architectural strategy for a global financial institution's
+    complex, large-scale IT systems
+  - Review an entire portfolio of applications in alignment with the Fraud capability
+    model
+  - Review projects and assess architecture optionality and build-vs-buy decisions
+  - Develop solution architecture and lead portfolio rationalization assessments
+  - Lead definition of the north star architecture
+  - Lead estimation and roadmap definitions toward the north star and develop transition
+    architecture diagrams
+  - Translate sophisticated business challenges into robust solutions
+  - Build working relationships across technology and business teams, including external
+    stakeholders
+  use_cases:
+  - Fraud capability architecture for a financial institution
+  - Portfolio rationalization and application portfolio review
+  - Build-vs-buy architecture assessments
+  - North star and transition architecture roadmapping
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Enterprise Architecture, Systems Design, Fraud Domain]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11787769'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T18:05:46.417622'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

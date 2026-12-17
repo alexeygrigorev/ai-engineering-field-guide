@@ -1,0 +1,59 @@
+company:
+  name: Ultraviolette Automotive
+  stage: null
+  focus: |-
+    High-performance electric motorcycles designed and
+    engineered in India
+position:
+  title: Senior Design Engineer - Data & AI Tools
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-powered agent features:
+      interfaces and workflows for AI agents, prototyping with
+      LLMs and agent frameworks, and turning analyses into agent
+      workflows. Building agent flows and chat-with-rich-output
+      features is shaping model behaviour, with an LLM/agent
+      component, so it is ai-first.
+  responsibilities:
+  - Own end-to-end user experience of internal data and AI tools, from user research
+    and wireframes to production
+  - Design clear visualizations for time-series charts, fault summaries, vehicle histories
+    and live data
+  - Build and maintain a design system for consistency across tools
+  - Build web applications with component-based architecture, role-based access and
+    shared saved views
+  - Build fast visualizations and live views on streaming data (WebSocket/MQTT) and
+    streaming agent responses
+  - Design and build agentic interfaces where users ask questions, follow agent steps,
+    and approve or undo actions
+  - Prototype with LLMs and agent frameworks and test ideas with real users
+  - Work with platform engineers, data analysts and domain engineers on API design,
+    dashboards and standard metric definitions
+  use_cases:
+  - Internal data exploration tools and dashboards for vehicle and test data
+  - AI agents that answer questions about vehicle data and take actions with user
+    approval
+  - Live monitoring of streaming vehicle telemetry
+  - Self-serve analytics for engineering teams at an electric motorcycle company
+  - Fault summaries and vehicle history views
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, MCP, LangGraph]
+    ml: []
+    web: [React, WebSockets, REST APIs, Flask, Streamlit, Plotly, Dash, Vercel AI
+        SDK, HTML, CSS, Microservices]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [CI/CD]
+    languages: [Python, JavaScript, TypeScript]
+    domains: []
+    other: [Figma, D3, ECharts, MQTT]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12742749'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:42:34.364090'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

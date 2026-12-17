@@ -1,0 +1,49 @@
+company:
+  name: Atlas (atlascard.com)
+  stage: null
+  focus: Luxury travel concierge and credit card
+position:
+  title: Founding Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG systems, preference engines, and AI
+      orchestration layers with LLMs, directly shaping model
+      behavior and retrieval for a travel concierge product.
+      LLM/generative components are central, so ai-first.
+  responsibilities:
+  - Build AI recommendation and booking flows for hotels, dining, and flights
+  - Design and ship RAG systems for dynamic hotel and travel searches
+  - Build preference engines that learn from member interactions
+  - Integrate lightweight AI orchestration layers with Zendesk, Slack, and internal
+    tools
+  - Deploy and scale cloud-based, low-latency, high-availability AI systems
+  - Integrate LLMs into production AI systems for the travel concierge product
+  use_cases:
+  - AI-powered travel and hotel concierge for members
+  - Personalized recommendations for hotels, dining, and flights
+  - Automated booking and complex request handling
+  - Dynamic hotel and travel search via RAG
+  - AI orchestration across Zendesk, Slack, and internal tools
+  skills:
+    genai: [LLMs, OpenAI API, Anthropic API, RAG, Embeddings]
+    ml: [Hugging Face]
+    web: []
+    databases: [Vector Search, Pinecone, FAISS, PostgreSQL, Redis, Vector Databases]
+    data: []
+    cloud: [AWS, GCP]
+    ops: [Zendesk]
+    languages: [Python, Node.js, Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '4755049'
+  location: New York, USA
+  locations:
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:56:05.998237'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

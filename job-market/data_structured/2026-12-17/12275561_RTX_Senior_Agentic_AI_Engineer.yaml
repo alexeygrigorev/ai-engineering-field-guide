@@ -1,0 +1,62 @@
+company:
+  name: RTX
+  stage: null
+  focus: Aerospace and defense technology
+position:
+  title: Senior Agentic AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic AI systems, agent
+      orchestration, prompts, RAG, and tool calling, directly
+      shaping LLM behavior, so it is ai-first. It also touches
+      classical ML but the LLM/agent component dominates.
+  responsibilities:
+  - Design, build, and deploy intelligent AI agents with reasoning, planning, tool
+    use, and autonomous multi-step execution
+  - Develop multi-agent orchestration architectures including task decomposition,
+    state management, memory, and human-in-the-loop
+  - Develop LLM-powered applications with prompt engineering, context management,
+    model selection, and inference optimization
+  - Design and implement RAG solutions with data ingestion, embeddings, vector databases,
+    and semantic search
+  - Apply machine learning, classification, and predictive analytics to business problems
+    and agent capabilities
+  - Build APIs, data pipelines, and integrations connecting AI agents to enterprise
+    systems and workflows
+  - Implement testing, evaluation, CI/CD, monitoring, and guardrails for production
+    deployment
+  - Establish reusable AI components and reference architecture and mentor development
+    teams
+  use_cases:
+  - Enterprise AI agents that reason, plan, and autonomously execute complex multi-step
+    business workflows
+  - Multi-agent orchestration for task decomposition and coordination with human-in-the-loop
+    oversight
+  - Retrieval-augmented knowledge retrieval and semantic search over enterprise data
+  - LLM-powered intelligent automation of business processes in a regulated aerospace
+    and defense enterprise
+  - Enterprise workflow automation integrating AI agents with business applications
+    and data systems
+  skills:
+    genai: [Agentic Workflows, LangGraph, LangChain, Semantic Kernel, LLMs, Prompt
+        Engineering, Function Calling, Structured Outputs, RAG, Embeddings, MCP, Multi-Agent
+        Systems, Generative AI]
+    ml: [Machine Learning]
+    web: [APIs]
+    databases: [Vector Databases, Semantic Search]
+    data: [Data Pipelines, Databricks, Spark]
+    cloud: []
+    ops: [MLflow, Docker, Kubernetes, CI/CD, Observability]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12275561'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:39.541180'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

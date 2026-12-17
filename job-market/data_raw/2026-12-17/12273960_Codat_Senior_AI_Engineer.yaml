@@ -1,0 +1,128 @@
+job_id: 12273960
+title: Senior AI Engineer
+company: Codat
+location: London, GBR
+work_type: FULL_TIME
+company_size: 55 Employees
+description: |
+  About Codat
+
+  Codat is an advisory intelligence solution purpose-built for
+  modern commercial banking. Through rich, specialized data,
+  forward-looking insights, and integrated workflows, Codat
+  empowers banking teams to deepen their relationships, grow
+  their revenue, and simplify their day-to-day work.
+
+  Founded in 2017 and backed by JPMorgan, PayPal, Amex, Plaid,
+  and Shopify, Codat has successfully powered over 350,000
+  connections to business customers’ financial systems — and
+  is trusted by industry leaders to turn scattered information
+  into actionable, strategic advantages in real time, every
+  time.
+
+  The Role
+
+  Some of the biggest commercial banks in the world already
+  work with us. Their relationship managers would rather spend
+  time with clients than dig through the books to find out
+  what's changed. We're building this for them.
+
+  We're building the Advisory Intelligence Platform. It puts
+  Codat's client intelligence inside the assistant a banker
+  already uses, starting with Microsoft Copilot. A banker can
+  ask it anything about a client and get an answer from that
+  client's actual books. If they don't ask, it tells them
+  anyway when something important changes, and suggests what
+  to do.
+
+  It's a senior role and a hands-on one. Bankers make real
+  decisions based on what the assistant says, so impressing
+  people in a demo isn't enough. It has to be right. Codat is
+  AI-first, not AI bolted onto SaaS, and we work that way
+  ourselves, with agents handling the repetitive work so
+  engineers can focus on the hard problems. You'll build what
+  you design and look after it once it's live, and you'll have
+  a real say in where we take it.
+
+  What You'll Work On
+
+  - The reasoning layer. What goes into the model's context,
+    which tools it calls, and when it should break a question
+    into steps. Every number it gives has to trace back to a
+    source, and it needs to know when to say it doesn't know.
+    That last part is harder than it sounds.
+  - Evals. You'll build the eval sets and harness, and do the
+    analysis that tells us whether a change made the assistant
+    better or just different. When a banker corrects an
+    answer, that correction becomes a new test case.
+  - Model choice and token economics. Which model should handle
+    which job, and what that costs us per answer. Caching or a
+    smaller model is often enough. For some questions a banker
+    needs the strongest model available, and that's worth
+    paying for.
+  - The semantic and signal layers. You'll work on both with the
+    data engineers. That means the definitions the model is
+    allowed to use, and the signals that spot when something
+    changes for a client. How the model uses them is down to
+    you.
+  - The agents and MCP (Model Context Protocol) servers behind
+    the assistant. This covers the tools the assistant can
+    call, including the ones that will eventually let it draft
+    that email. You'll work out how they break, and add the
+    tracing we need to see what happened inside an answer.
+  - Classical modelling where it beats an LLM. Anomaly
+    detection, peer benchmarks, classifiers. Sometimes the
+    best answer is a simple statistical model, not an LLM.
+
+  You'll Probably Have
+
+  - Shipped LLM features that people actually used, and been the
+    person they came to when something broke. You've designed
+    how a model works with tools or structured data, and there
+    are things you'd do differently now.
+  - Built evals for your own work, and probably had one mislead
+    you. We'd like to hear what you changed.
+  - A feel for numbers, whether that comes from a quantitative
+    degree or from your work. You want the denominator before
+    you believe a percentage, and you notice when a headline
+    figure is really about the mix of the data.
+  - Opinions about models that come from using them. You've
+    chosen between models on how well they did and what they
+    cost, and you know when a classical model would do a
+    better job.
+  - Good engineering habits in Python or another general-purpose
+    language. That means tested, modular services rather than
+    notebooks. Strong SQL as well, and some experience with
+    CI/CD, Docker, cloud (we're on Azure) and tracing for LLM
+    systems.
+  - Led work without having the title. People followed an
+    approach you set because you made the case with evidence,
+    and you can explain the trade-offs to someone who isn't
+    technical.
+  - AI as part of how you work, for research and prototyping as
+    well as code.
+  - Useful, not essential: fintech, lending or accounting; Spark
+    or Databricks; semantic layers or metric views; fine-
+    tuning.
+
+  Don't tick every box? Apply anyway. We're more interested in
+  what you've built and how you knew it worked than in a
+  perfect match.
+
+  How We Work
+
+  We're a small team with plenty to do. Things move fast: we'd
+  rather ship something useful and improve it than polish it
+  in private. What you build is yours from start to finish.
+
+  There's no return-to-office mandate, and you can work hybrid
+  or fully remote. We trust you to be around when the team
+  needs you and to deliver what you said you would. What we
+  don't want is anyone staying online late to prove a point.
+industries:
+  - Fintech
+  - Software
+  - Financial Services
+posted_date: 2026-11-16
+url: "https://builtin.com/job/senior-ai-engineer/12273960"
+source: Built In

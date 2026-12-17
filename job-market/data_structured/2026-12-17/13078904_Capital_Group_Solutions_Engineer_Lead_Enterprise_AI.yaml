@@ -1,0 +1,59 @@
+company:
+  name: Capital Group
+  stage: null
+  focus: Global investment management firm
+position:
+  title: Solutions Engineer Lead, Enterprise AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/knowledge systems, agentic
+      workflows (LangGraph, Bedrock AgentCore), guardrails, and
+      evaluation approaches for LLM-based generative AI solutions,
+      which is shaping model behaviour via prompts, retrieval, and
+      agent flows. It is a hands-on technical leadership role, not
+      management.
+  responsibilities:
+  - Lead architecture, development, integration, and production deployment of generative
+    AI solutions for the Sales organization
+  - Design AI applications, retrieval and knowledge systems, and agentic workflows
+    with reliability, security, and observability
+  - Establish engineering standards including reusable architecture patterns, evaluation
+    approaches, guardrails, and operational standards
+  - Partner with Salesforce and enterprise architecture teams to select platforms
+    and implementation approaches for AI use cases
+  - Provide hands-on technical leadership to 3-4 engineers through solution design,
+    code reviews, and mentoring
+  - Collaborate with business, data science, security, risk, and governance teams
+    to resolve technical challenges
+  - Lead technical exploration and proofs of concept, translating successful approaches
+    into production-ready solutions
+  use_cases:
+  - Generative AI solutions supporting the Sales organization and business transformation
+  - Enterprise knowledge and retrieval systems for sales enablement
+  - Agentic workflows on AWS Bedrock and Kong AI Gateway infrastructure
+  - Salesforce-adjacent AI capabilities within business platforms
+  - Production AI delivery with governance and responsible-AI controls in a regulated
+    financial environment
+  skills:
+    genai: [Agentic Workflows, RAG, LangGraph, Generative AI]
+    ml: []
+    web: [APIs]
+    databases: [Knowledge Graphs, Graph Databases]
+    data: []
+    cloud: [AWS Bedrock, IAM]
+    ops: [Distributed Systems, MLOps, LLMOps, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Salesforce, System Design]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13078904'
+  location: Irvine, USA
+  locations:
+  - Irvine, USA
+  - Los Angeles, USA
+  extracted_at: '2026-12-17T17:47:41.968032'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

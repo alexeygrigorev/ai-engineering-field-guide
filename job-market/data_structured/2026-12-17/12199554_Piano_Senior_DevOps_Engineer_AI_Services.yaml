@@ -1,0 +1,59 @@
+company:
+  name: Piano
+  stage: null
+  focus: |-
+    Digital revenue optimization and analytics for media
+    companies
+position:
+  title: Senior DevOps Engineer AI Services
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role runs delivery pipelines, Kubernetes clusters,
+      endpoint fleets, and network/identity infrastructure for AI
+      services that another team builds. No prompt, retrieval,
+      model training, or output-quality work is present; the
+      deliverable is capacity and delivery infrastructure, so it
+      is ai-support.
+  responsibilities:
+  - Own CI/CD and release engineering pipelines for AI Services in GitLab CI, including
+    runner strategy, OCI layer caching, and build cost
+  - Run EKS clusters via Helm and ArgoCD with automated production sync, owning drift,
+    rollbacks, and half-applied syncs
+  - Manage AWS infrastructure (VPC, ALB, security groups, WAF, IAM, OIDC, EFS) in
+    Terraform with reversible changes
+  - Design tooling to deliver AI Services to end-user devices via MDM across Mac,
+    Windows, and Linux fleets with staged rollout and rollback
+  - Own the network edge path from office/VPN to AWS, including egress PoPs, allowlists,
+    WAF scopes, and TLS
+  - 'Operate identity plumbing: Entra ID app registrations, OIDC trust for CI, and
+    credential/JWT rotation'
+  - Join the platform on-call rotation, triage and resolve production incidents within
+    SLA, and lead post-incident reviews
+  - Run security operations (CVE scans, remediation at CVSS 8.5+) and telemetry/cost
+    pipelines (OTLP, ClickHouse, Grafana)
+  use_cases:
+  - Infrastructure delivery for AI-powered digital revenue optimization services
+  - Managed deployment of AI software to end-user devices via MDM
+  - Telemetry of AI usage and spend per user for finance reporting
+  - CI/CD delivery supporting 100+ production releases per year of AI Services
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: [ClickHouse]
+    data: []
+    cloud: [AWS, IAM, EKS]
+    ops: [GitLab CI, CI/CD, Kubernetes, Helm, ArgoCD, Terraform, Infrastructure as
+        Code, GitOps, Grafana, Monitoring, OpenTelemetry, OTLP]
+    languages: []
+    domains: []
+    other: [Microsoft Intune, Entra ID, MDM, WAF, Horizontal Pod Autoscaler, CVE Remediation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12199554'
+  location: Berlin, DEU
+  extracted_at: '2026-12-17T17:30:07.841130'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

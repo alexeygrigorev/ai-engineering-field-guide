@@ -1,0 +1,64 @@
+company:
+  name: Atlas Systems
+  stage: null
+  focus: |-
+    Software solutions in GRC, technology, procurement,
+    healthcare
+position:
+  title: P1-GP-Information Security Engineer (Generalist – AI & Automation Focus)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly requires developing AI agents, bots, and
+      applications for security use cases such as DLP and phishing
+      queue triage, and assessing prompt injection and AI output
+      risks. Building agent flows and judging AI behavior counts
+      as shaping, with LLM/agent components involved, so it is ai-
+      first.
+  responsibilities:
+  - Perform security monitoring, alert triage, investigation, escalation, and incident
+    response
+  - Support and manage security platforms including SIEM, EDR/XDR, IAM, DLP, vulnerability
+    management, endpoint and cloud security tools
+  - Drive vulnerability assessment, prioritization, remediation tracking, and validation
+    across applications, infrastructure, endpoints, and cloud
+  - Establish AI security governance and controls for GenAI, LLMs, AI agents, bots,
+    copilots, and AI-assisted development tools
+  - Assess AI risks including prompt injection, sensitive-data exposure, insecure
+    AI-generated code, and excessive agent permissions
+  - Develop AI agents, bots, and applications for use cases like DLP, phishing queue
+    triage, and due diligence questionnaires
+  - Automate security operations, investigation, reporting, and remediation using
+    Python, PowerShell, APIs, SOAR, and AI-assisted tools
+  - Support secure SDLC practices including threat modeling, API security, SAST/DAST/SCA,
+    and application security reviews
+  use_cases:
+  - Securing enterprise adoption of Generative AI, LLMs, AI agents, bots, copilots,
+    and AI-assisted development
+  - AI-embedded agents for Data Loss Prevention
+  - AI-driven phishing queue triage
+  - Automated due diligence questionnaire processing
+  - Security operations automation and incident response
+  - Protecting sensitive, customer, and regulated data from unauthorized AI or application
+    exposure
+  skills:
+    genai: [LLMs, Generative AI, AI Agents, Prompt Engineering, REST APIs]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [IAM, Cloud Security, MFA, RBAC]
+    ops: [SIEM, EDR/XDR, DLP, Vulnerability Management, SOAR, Threat Modeling, SAST/DAST/SCA,
+      Secrets Management, Incident Response, Threat Detection, Log Analysis, Encryption,
+      Secure SDLC, Security Automation, Risk Assessment, Compliance, Audit Readiness]
+    languages: [Python, PowerShell]
+    domains: []
+    other: [Phishing Triage]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13108870'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:47:09.780677'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

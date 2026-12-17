@@ -1,0 +1,60 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Banking and financial services with AI products
+position:
+  title: Senior Staff AI Engineer (Sr. Director, IC) - Analysis Platform
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs benchmarks, automated self-improving agent
+      systems, LLM chains, agent workflows, guardrails, and model
+      evaluation for analytical reasoning agents - clearly shaping
+      LLM behavior. LLM/agent components dominate.
+  responsibilities:
+  - Design ground-truth benchmarks and automated self-improving systems so agents
+    learn from production feedback
+  - Design, develop, test, deploy, and support AI components including LLM inference,
+    agents and multi-agent workflows, similarity search, guardrails, model evaluation,
+    and observability
+  - Build architectural patterns for multi-step data synthesis at scale
+  - Introduce foundation model optimization techniques to improve scalability, cost,
+    latency, and throughput of production AI systems
+  - Define and steer the technical AI architecture vision, integrating applied research
+    into production
+  - Establish AI performance, safety, and transparency standards guiding company-wide
+    model development
+  - Drive multi-year platform initiatives unifying data, compute, and model lifecycle
+    management
+  - Mentor senior technical leaders across research, data, and engineering
+  use_cases:
+  - Autonomous reasoning-driven analytical workflows for business analysts
+  - Agents and tooling for investigating complex problems and testing hypotheses
+  - Real-time personalized customer experiences in banking
+  - Fraud and unusual charge detection and customer notifications
+  - Enterprise AI platform serving model lifecycle, governance, and observability
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Multi-Agent Systems, Guardrails, LLM
+        Evaluation, Prompt Engineering]
+    ml: [Hugging Face, PyTorch, Fine-Tuning, Model Evaluation, CUDA]
+    web: []
+    databases: [Vector Databases, Vector Search]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: []
+    languages: [Python, Go, Scala, Java, C++, C#]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12403866'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:35:56.980654'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

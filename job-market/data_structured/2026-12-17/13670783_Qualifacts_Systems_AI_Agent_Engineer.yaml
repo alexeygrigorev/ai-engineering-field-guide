@@ -1,0 +1,51 @@
+company:
+  name: Qualifacts Systems
+  stage: null
+  focus: Behavioral health EHR software and SaaS solutions
+position:
+  title: AI Agent Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agents, skills, workflows, evaluation
+      agents, and prompt-based workflows (Claude Code, AgentCore,
+      MCP), directly shaping model behavior and output quality.
+      This is agent/LLM work, so it is ai-first.
+  responsibilities:
+  - Build and maintain Claude Code and AgentCore agents, skills, and workflows for
+    PDLC stages such as requirements, backlog creation, and QA planning
+  - Simplify build agents, move agents into production accounts, and support rollout,
+    incidents, changes, and documentation
+  - Build evaluation agents and checks comparing outputs against versioned gold examples,
+    recording evidence and regression results
+  - Connect agents to approved MCP tools and source systems while preserving traceability
+    and permission boundaries
+  - Write code, automated checks, setup guides, and runbooks through the team's review
+    and release process
+  - Identify where agents fail or save time with users and ship measured improvements
+    with baselines
+  use_cases:
+  - Automating PDLC stages such as requirements gathering, backlog creation, and QA
+    planning
+  - Agent-based evaluation of outputs against gold examples for regression detection
+  - QA automation and test planning in an EHR context
+  - Connecting agents to enterprise source systems with human-in-the-loop review
+  skills:
+    genai: [Claude Code, Agentic Workflows, MCP, Prompt Engineering, LLM Evaluation]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS Bedrock, AWS]
+    ops: [CI/CD, GitHub]
+    languages: [JavaScript, Node.js, Python]
+    domains: []
+    other: [ADO, Jira, Confluence, TestRail, Microsoft Entra]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13670783'
+  location: Vadodara, IND
+  extracted_at: '2026-12-17T17:52:43.161944'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

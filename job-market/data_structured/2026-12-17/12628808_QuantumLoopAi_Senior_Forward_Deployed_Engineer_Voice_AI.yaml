@@ -1,0 +1,53 @@
+company:
+  name: QuantumLoopAi
+  stage: null
+  focus: AI healthcare telephony and patient access solutions
+position:
+  title: Senior Forward Deployed Engineer (Voice AI)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a forward-deployed deployment engineer whose
+      work is telephony cutover: SIP trunking, number porting,
+      clinical system pairing, and fault triage. There is no
+      evidence of shaping EMMA's model behaviour through prompts,
+      retrieval, or evaluation; the AI product is owned elsewhere
+      and the deliverable here is a working phone deployment and
+      issue resolution.
+  responsibilities:
+  - Plan and own technical cutovers of practice telephone services onto EMMA, confirming
+    supplier dependencies, test numbers, clinical system pairing and go/no-go conditions
+  - Run SIP and telephone number porting changes, verify inbound call routing with
+    the practice, and document recovery/rollback plans
+  - Triage technical issues from Client Support and the deployment team, separating
+    defects, configuration problems and change requests
+  - 'Stay engaged during the first month after launch: reproduce failures, ship or
+    coordinate fixes, and confirm outcomes with the practice'
+  - Publish release and handover records with a named owner for every outstanding
+    issue
+  - Coach junior deployment engineers on standard checks and escalation
+  use_cases:
+  - AI receptionist (EMMA) answering and routing calls for NHS GP practices
+  - Patient call routing to the right member of the care team without repeated callbacks
+  - Telephone service migration and go-live for healthcare practices
+  - Fault diagnosis across porting providers, suppliers and internal services during
+    deployments
+  skills:
+    genai: []
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [SIP, Telephone Number Porting, Twilio, Clinical System Pairing]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12628808'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:39:32.738542'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,62 @@
+company:
+  name: Guidehouse
+  stage: null
+  focus: Consulting for government, investigations and compliance
+position:
+  title: AI/ML Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG systems, AI chatbots, and agentic
+      workflows, including re-ranking strategies and agentic
+      frameworks like LangChain/CrewAI, which is directly shaping
+      LLM behavior. It also involves classical ML (classification,
+      anomaly detection, graph analytics), making it a mixed role
+      that classifies as ai-first.
+  responsibilities:
+  - Design, develop, and deploy end-to-end AI/ML applications with a focus on RAG
+    systems, AI chatbots, and agentic workflows
+  - Construct and maintain scalable data pipelines feeding structured and unstructured
+    data into AI models
+  - Develop machine learning models for risk scoring, anomaly detection, classification,
+    clustering, and predictive analytics
+  - Apply graph analytics and entity resolution to identify hidden relationships and
+    link records across datasets
+  - Apply NLP techniques to extract entities, relationships, topics, and events from
+    unstructured text
+  - Develop and maintain REST APIs to serve model inferences and integrate AI capabilities
+    into larger systems
+  - Contribute to software architecture design ensuring scalability, reliability,
+    and security
+  - Deploy and manage applications and models in cloud environments, primarily AWS,
+    using infrastructure-as-code and DevOps practices
+  use_cases:
+  - Fraud and trafficking detection
+  - Risk scoring and anomaly detection for investigative decision-making
+  - AI chatbots and RAG-based search and discovery over mission data
+  - Entity resolution and graph-based link analysis across disparate datasets
+  - NLP-driven information extraction from documents and case notes
+  - Data triage and case prioritization for law enforcement-adjacent missions
+  skills:
+    genai: [RAG, AI Agents, Agentic Workflows, Prompt Engineering, MCP, Function Calling,
+      LangChain, Haystack, CrewAI, PydanticAI, Semantic Search, Conversational AI]
+    ml: [scikit-learn, NumPy, Pandas, NLTK, OpenCV, PyTorch, TensorFlow, CUDA, Anomaly
+        Detection, Machine Learning, Model Training, Model Evaluation]
+    web: [REST APIs]
+    databases: [Elasticsearch, OpenSearch, PostgreSQL, Oracle, DuckDB, SQL, Neo4j,
+      Amazon Neptune, TigerGraph, NetworkX, GraphFrames, Data Modeling]
+    data: [Data Pipelines, Entity Resolution, Graph Analytics]
+    cloud: [AWS, Boto3, AWS Strands Agents]
+    ops: [DevOps, Infrastructure as Code]
+    languages: [Python, JavaScript, TypeScript, asyncio]
+    domains: [NLP, Computer Vision]
+    other: [Explainable AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13579898'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T18:02:01.223807'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

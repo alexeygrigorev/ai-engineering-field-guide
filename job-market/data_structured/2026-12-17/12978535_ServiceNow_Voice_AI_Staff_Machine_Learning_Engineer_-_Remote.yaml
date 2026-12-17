@@ -1,0 +1,55 @@
+company:
+  name: ServiceNow
+  stage: null
+  focus: AI-powered enterprise workflow automation platform
+position:
+  title: Voice AI Staff Machine Learning Engineer - Remote/Hybrid
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly requires building agents with prompt
+      engineering and developing LLM-based experiences, and
+      contributes to the Voice Platform including conversation
+      management and speech generation with self-hosted Voice AI
+      models. Prompt engineering and agent design is directly
+      shaping LLM behavior, so it is ai-first despite also
+      involving speech (non-text) components.
+  responsibilities:
+  - Design, develop, and implement the core Voice Platform (audio acquisition, conversation
+    management, speech generation, API integration, self-hosted Voice AI models, Voice
+    Harness)
+  - Partner with product managers to work with customers, understand their use cases
+    and technology challenges, and build for their success
+  - Build and deploy large Voice AI distributed systems at scale across multiple regions
+    and datacenters
+  - Build high-quality, clean, scalable, reusable code enforcing software engineering
+    best practices
+  - Contribute to continuous improvement of the SRE practice by turning operational
+    use cases into tooling requirements
+  - Mentor colleagues and promote knowledge-sharing across Voice AI engineering disciplines
+  use_cases:
+  - Enterprise voice AI platform covering audio acquisition, conversation management,
+    and speech generation
+  - Self-hosted Voice AI models integrated with APIs at large operational scale
+  - LLM-based conversational agents and experiences within the ServiceNow AI platform
+  - Automating enterprise workflows and freeing people from busywork
+  skills:
+    genai: [LLMs, Prompt Engineering, AI Agents, Claude Code]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, DevOps]
+    languages: [Python, Golang, Java]
+    domains: []
+    other: [Cursor, Windsurf, Distributed Systems, Code Review, Unit Testing]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12978535'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:43:37.242074'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

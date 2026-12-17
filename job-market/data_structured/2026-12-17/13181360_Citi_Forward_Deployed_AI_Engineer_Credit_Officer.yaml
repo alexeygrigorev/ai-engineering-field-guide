@@ -1,0 +1,50 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Forward Deployed AI Engineer, Credit, Officer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      This is a forward deployed engineer role that designs and
+      integrates agentic AI solutions with trading desks and
+      promotes them to production on an agentic runtime, meaning
+      the person shapes agent behavior and deployments directly.
+      LLM/agent components (agentic AI, LangChain, ADK, LLM APIs)
+      are central to the role, so it is ai-first.
+  responsibilities:
+  - Work collaboratively with traders, quants, and product dev teams on AI solutions
+    and AI agents
+  - Run experiments with trading desks to integrate agentic AI into trading processes
+  - Promote AI solutions to production using Citi's agentic runtime environment
+  - Balance fast iteration with strong risk and control guardrails for agentic AI
+    deployments
+  - Build scalable infrastructure and common components for AI solutions
+  - Develop software in Python and JavaScript/React
+  - Collaborate with production support for stability, maintainability, and observability
+    of AI solutions
+  use_cases:
+  - Agentic AI for Spread products trading (Credit & Mortgage)
+  - Integrating AI agents into trading desk processes
+  - Promoting agentic AI solutions into production trading workflows
+  - Scalable infrastructure and shared components for AI solutions in trading
+  skills:
+    genai: [AI Agents, LangChain, Anthropic API, OpenAI API, Google ADK]
+    ml: []
+    web: [React]
+    databases: []
+    data: []
+    cloud: [Vertex AI]
+    ops: [Kubernetes, Docker, Helm, Observability]
+    languages: [Python, Java, JavaScript]
+    domains: []
+    other: [Distributed Applications]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13181360'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:50:51.622685'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

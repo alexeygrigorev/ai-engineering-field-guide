@@ -1,0 +1,52 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU and accelerated computing hardware and software
+position:
+  title: AI Infrastructure Engineer - NVIS
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role keeps large-scale Linux/SLURM/GPU HPC clusters
+      healthy through troubleshooting, monitoring, and automation.
+      It hosts and operates infrastructure for others' workloads
+      and never shapes model behaviour via prompts, retrieval,
+      training, or evals, so it is ai-support.
+  responsibilities:
+  - Verify node readiness, scheduler health, GPU availability, and critical cluster
+    services before validation
+  - Troubleshoot Linux, SLURM, GPU, network, and storage issues to keep validation
+    runs stable
+  - Separate infrastructure faults from workload or test failures and turn findings
+    into remediation steps and operational guidance
+  - Improve recurring issues through diagnostics, runbooks, alerts, and targeted automation
+  - Operate and maintain bare-metal Linux HPC / AI clusters and their operational
+    tooling
+  use_cases:
+  - Large-scale AI and HPC cluster operations
+  - Pre-validation system health assurance for GPU clusters
+  - Infrastructure fault diagnosis and remediation during system validation and early-life
+    cluster operation
+  - Operational tooling and automation for cluster health monitoring
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Ansible, Prometheus, Grafana, Alertmanager, SLURM, Docker, Kubernetes, NVIDIA
+        DCGM, NVIDIA Base Command Manager]
+    languages: [Python, Bash, Linux]
+    domains: []
+    other: [InfiniBand, RoCE, NVLink, NVSwitch, Bare-Metal Provisioning, Singularity,
+      Site Reliability Engineering]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12538321'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:50:16.193890'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

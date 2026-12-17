@@ -1,0 +1,54 @@
+company:
+  name: Artefact (artefact.com)
+  stage: null
+  focus: AI consulting and deployment services for enterprises
+position:
+  title: AI Applied Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly builds LLM applications and agents:
+      context design, retrieval/reranking, tool calling,
+      evaluation pipelines, guardrails, and choosing/fine-tuning
+      models based on output quality. This is direct shaping of
+      model behaviour with LLMs, so ai-first even though classical
+      ML (forecasting) is also present.
+  responsibilities:
+  - Build machine learning applications such as scoring and time series forecasting,
+    from data wrangling through training, evaluation, and deployment
+  - Build LLM applications and agents including context design, tool calling, and
+    multi-step workflows
+  - 'Design how agents use knowledge: retrieval queries, re-ranking, and citations'
+  - Build evaluation sets and pipelines with reference answers, automated scoring,
+    and expert review
+  - Track answer quality in production and fix degradation
+  - Choose models by quality, cost, and latency; fine-tune or distil models when prompting
+    is insufficient
+  - Add guardrails against wrong answers, data leaks, and prompt injection
+  - 'Process documents with LLMs: extraction, classification, summaries'
+  use_cases:
+  - Customer-facing automated answer systems
+  - 'Document processing: extraction, classification, summaries'
+  - Enterprise knowledge search and retrieval
+  - Forecasting and optimization engines
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Function Calling, RAG, Prompt Engineering,
+      Fine-Tuning, Guardrails, LLM Evaluation, MCP]
+    ml: [Machine Learning, Model Training, Reinforcement Learning, Deep Learning,
+      Forecasting]
+    web: []
+    databases: [Vector Databases]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [Model Deployment, Monitoring]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12408255'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:34:34.651217'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

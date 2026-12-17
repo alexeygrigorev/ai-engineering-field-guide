@@ -1,0 +1,56 @@
+company:
+  name: CAMP Systems International
+  stage: null
+  focus: |-
+    Aircraft compliance and health management for business
+    aviation
+position:
+  title: Senior Software Engineer - AI Solutions
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a full-stack .NET/Angular engineer whose AI work
+      is limited to using AI coding assistants (GitHub Copilot,
+      Cursor, Claude Code) and rolling them out to the team. This
+      is developer workflow enablement, not shaping model
+      behavior, and the AI is a tool the engineer uses rather than
+      the product, so it is ai-support.
+  responsibilities:
+  - Architect and implement scalable, high-performance web applications using .NET
+    and Angular/ExtJS
+  - Champion AI coding assistants and LLM-based tooling across the team and mentor
+    engineers in their use
+  - Manage the full software development lifecycle from requirements to deployment
+    and maintenance
+  - Perform code reviews and mentor junior developers to ensure coding standards
+  - Lead technical design discussions and make key architectural decisions
+  - Implement unit, integration, and automated tests; investigate and resolve production
+    issues
+  - Collaborate with product managers, designers, QA engineers, and other developers
+    to deliver features
+  - Optimize front-end and back-end performance for scalability and user experience
+  use_cases:
+  - Enterprise web applications for aircraft compliance and health management
+  - Business aviation maintenance and parts supplier platforms
+  - AI-assisted development workflows for the engineering team
+  skills:
+    genai: [LLMs]
+    ml: [Machine Learning]
+    web: [ASP.NET MVC, Web API, Angular, REST APIs, OAuth, ExtJS]
+    databases: [NHibernate, Oracle, Relational Databases]
+    data: []
+    cloud: [AWS]
+    ops: [Git, GitHub Copilot, Cursor, Claude Code, Docker, Kubernetes, CI/CD, Infrastructure
+        as Code]
+    languages: [.NET, C#, TypeScript, HTML, CSS, JavaScript]
+    domains: [NLP]
+    other: [JWT, xUnit, NUnit, Jasmine, Agile, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13066409'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:13.017259'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

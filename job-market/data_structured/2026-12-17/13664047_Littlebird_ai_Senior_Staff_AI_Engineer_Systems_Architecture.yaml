@@ -1,0 +1,50 @@
+company:
+  name: Littlebird ai
+  stage: Seed (raised $11M seed funding)
+  focus: Personalized AI teammate assistant for Mac and Android
+position:
+  title: Senior / Staff AI Engineer (Systems & Architecture)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs the agent's memory, graph-based retrieval,
+      entity/relationship extraction, hybrid search and re-
+      ranking, and agentic architecture with tool-using multi-step
+      reasoning. This is directly shaping LLM/agent output quality
+      via retrieval and agent design, so it is ai-first.
+  responsibilities:
+  - Design and implement next-generation AI memory system beyond vector-based memory
+  - Build entity and relationship extraction from unstructured text at scale
+  - Model temporal awareness for facts that change over time
+  - Implement graph-based retrieval to provide rich structured context to the agent
+  - Architect a scalable, debuggable multi-step agentic system with clean planner/tool
+    interfaces
+  - Build debugging and observability tooling for agentic flows
+  - Scale data ingestion, hybrid search (BM25 + vector), and re-ranking pipelines
+  use_cases:
+  - Personalized AI teammate for Mac and Android
+  - AI memory with entity and relationship extraction
+  - Temporal fact tracking for evolving user context
+  - Graph-based retrieval for structured agent context
+  - Multi-step tool-using agentic reasoning
+  - Hybrid search and re-ranking over user data
+  skills:
+    genai: [RAG, AI Agents, Agentic Workflows]
+    ml: []
+    web: []
+    databases: [Vector Databases, Vector Search, Knowledge Graphs]
+    data: [Data Pipelines]
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13664047'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:53:20.882369'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

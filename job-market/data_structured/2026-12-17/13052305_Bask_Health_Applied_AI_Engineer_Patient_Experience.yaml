@@ -1,0 +1,54 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: |-
+    Platform for launching direct-to-consumer telehealth
+    businesses
+position:
+  title: Applied AI Engineer, Patient Experience
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer writes prompt templates, designs RAG pipelines,
+      builds tool-calling with safeguards, evaluates model
+      outputs, and improves prompts/retrieval based on evaluations
+      — directly shaping LLM behavior across patient-facing
+      features. This is a clear ai-first applied LLM role.
+  responsibilities:
+  - Build and maintain AI-powered features across patient-facing applications
+  - Integrate LLMs into patient workflows and backend services
+  - Develop RAG pipelines and knowledge-grounded information retrieval
+  - Implement prompt templates, structured outputs, tool calling, and safeguards
+  - Evaluate model outputs and investigate hallucinations and failures
+  - Implement logging, tracing, and monitoring for AI services
+  - Collaborate with product and clinical stakeholders to enforce approved boundaries
+  - Own features from implementation through deployment and improvement
+  use_cases:
+  - AI-assisted patient navigation for onboarding and account processes
+  - Contextual help for questionnaires and patient portals
+  - Information retrieval and knowledge-grounded answers
+  - Automating repetitive steps for patients and internal teams
+  - Intelligent explanations of administrative workflows
+  - Guardrailed telehealth messaging and pharmacy coordination support
+  skills:
+    genai: [LLMs, Prompt Engineering, Structured Outputs, RAG, Function Calling, Embeddings,
+      Semantic Search, AI Agents, OpenAI API, Anthropic API, LLM Evaluation, Conversational
+        AI, Cursor, Claude Code]
+    ml: [Pandas]
+    web: [REST APIs, React, Next.js, Node.js, tRPC, Drizzle]
+    databases: [Vector Databases, Prisma, Relational Databases]
+    data: []
+    cloud: [AWS, AWS Lambda]
+    ops: [Git, Monitoring, Model Observability, Tracing, Feature Flags]
+    languages: [TypeScript, JavaScript, Python]
+    domains: []
+    other: [HIPAA Compliance, Human-in-the-Loop AI Workflows, A/B Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13052305'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:47.863842'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

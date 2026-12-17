@@ -1,0 +1,56 @@
+company:
+  name: 11:11 Systems
+  stage: null
+  focus: Managed IT and cloud infrastructure services
+position:
+  title: Developer, AI Solutions
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds governed AI agents, workflows, prompts, and
+      retrieval designs, including permissions-aware retrieval,
+      grounding, and iterative prompt testing - this is directly
+      shaping model behavior and output quality via LLM/agent
+      components. It also evaluates agent failures and retrieval
+      quality. Hence ai-first.
+  responsibilities:
+  - Build, test, version, and improve governed AI agents, workflows, prompts, and
+    retrieval on approved enterprise platforms
+  - Translate approved business use cases into technical solution designs with risks
+    and success criteria
+  - Build and troubleshoot integrations, APIs, webhooks, and data connections with
+    platform, data, and Security owners
+  - Diagnose Tier 3 issues involving retrieval quality, indexing anomalies, agent
+    and workflow failures, and permission-model behavior
+  - Perform root-cause analysis and implement durable fixes; author reproduction cases
+    for vendor escalations
+  - Produce reliability, quality, usage, and consumption telemetry for deployed AI
+    capabilities
+  - Document technical designs, agent and workflow definitions, and technical runbooks
+  - Apply standards for ethical and responsible AI use and support technical evaluation
+    of new vendor capabilities
+  use_cases:
+  - Governed enterprise AI agents and workflows for approved business use cases
+  - Permissions-aware enterprise search and retrieval
+  - AI-driven automation and integrations across enterprise platforms
+  - Responsible, measurable AI capabilities with telemetry and governance controls
+  skills:
+    genai: [AI Agents, Prompt Engineering, Claude Code, Codex, RAG, Grounding]
+    ml: []
+    web: [REST APIs, Webhooks, JSON]
+    databases: [Glean]
+    data: []
+    cloud: [AWS Bedrock]
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [SSO, SCIM, RBAC, Semantic Search, OAuth]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12422425'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:41:49.531774'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

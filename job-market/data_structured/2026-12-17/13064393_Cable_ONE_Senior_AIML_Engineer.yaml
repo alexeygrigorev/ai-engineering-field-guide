@@ -1,0 +1,60 @@
+company:
+  name: Cable ONE
+  stage: null
+  focus: Telecommunications and internet service provider
+position:
+  title: Senior AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent architectures, MCP strategy, context
+      engineering, RAG, orchestration, and evaluation frameworks
+      for LLM-based agentic systems, which is directly shaping
+      model behavior and output quality. All shaping targets are
+      LLM/agent components, so it is ai-first.
+  responsibilities:
+  - Define and own architecture and technical standards for AI/ML platforms, agent
+    frameworks, and agentic workflows
+  - Define MCP strategy, server integration patterns, tool contracts, access controls,
+    and lifecycle standards
+  - Design reusable patterns for agent orchestration, multi-agent coordination, and
+    escalation paths
+  - Establish standards for context engineering, memory, retrieval, grounding, and
+    knowledge packaging
+  - Define human-in-the-loop approval, governance, auditability, and safety controls
+  - Create evaluation frameworks and acceptance criteria for correctness, safety,
+    and hallucination reduction
+  - Review complex, high-risk, or net-new AI and agentic solution designs
+  - Mentor AI Engineers and guide technology-domain delivery teams on implementation
+    patterns
+  use_cases:
+  - Network intelligence agents that consume network APIs, automation services, and
+    operational data
+  - AI-assisted conversational and support experiences for network operations
+  - Governed agentic workflows translating engineering procedures and knowledge into
+    automation
+  - Knowledge retrieval and grounding over engineering documentation and network data
+    products
+  skills:
+    genai: [MCP, AI Agents, Agentic Workflows, RAG, Context Engineering, Prompt Engineering,
+      Function Calling, Embeddings, LLM Evaluation, Semantic Kernel, LangGraph, LangChain,
+      Azure OpenAI, LLMs, Guardrails]
+    ml: [Model Evaluation]
+    web: [REST APIs, Event-Driven Architecture]
+    databases: [Vector Databases, Graph Databases, Knowledge Graphs, Vector Search,
+      Semantic Search]
+    data: []
+    cloud: [Azure, Azure AI Foundry]
+    ops: [CI/CD, Git, Monitoring, Code Review]
+    languages: [Python]
+    domains: [NLP]
+    other: [Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13064393'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:05.636487'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

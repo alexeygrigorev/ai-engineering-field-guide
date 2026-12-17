@@ -1,0 +1,55 @@
+company:
+  name: ClanX
+  stage: null
+  focus: |-
+    AI solutions for regulated, document-heavy professional
+    workflows
+position:
+  title: Senior Applied AI Engineer (LLMs) - Remote
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains, fine-tunes, and evaluates LLMs themselves
+      (LoRA, QLoRA, PEFT, model selection, evaluation frameworks),
+      which is directly shaping model behavior with LLM
+      components, so it is ai-first.
+  responsibilities:
+  - Own end-to-end delivery of production AI and ML systems from experimentation to
+    deployment
+  - Train, fine-tune, and optimize machine learning models, including LLMs and open-weight
+    models
+  - Build and maintain training, data processing, and inference pipelines
+  - Improve model performance across accuracy, latency, reliability, and cost
+  - Implement MLOps best practices for deployment, monitoring, CI/CD, and automated
+    retraining
+  - Develop evaluation frameworks, benchmark datasets, and quality checks for production
+    models
+  - Design and maintain scalable APIs and services that expose AI capabilities
+  - Collaborate with Product, Backend, and Frontend teams to integrate AI into customer-facing
+    workflows
+  use_cases:
+  - LLM-powered applications for enterprise users
+  - AI for regulated, document-heavy professional workflows
+  - Fine-tuned AI models in production for accuracy, latency, and cost
+  - Scalable AI services integrated into customer-facing workflows
+  skills:
+    genai: [Fine-Tuning, LLMs, LoRA, PEFT, RAG]
+    ml: [Model Training, Model Evaluation, PyTorch, TensorFlow, scikit-learn, Model
+        Monitoring]
+    web: [APIs]
+    databases: [PostgreSQL, Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Kubernetes, CI/CD, MLOps]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12606414'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:38:52.655146'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

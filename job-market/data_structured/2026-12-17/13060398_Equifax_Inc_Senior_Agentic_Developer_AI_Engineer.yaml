@@ -1,0 +1,59 @@
+company:
+  name: Equifax Inc.
+  stage: null
+  focus: Consumer credit reporting and data analytics
+position:
+  title: Senior Agentic Developer (AI Engineer)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects, develops, and deploys LLM-powered
+      applications, RAG pipelines, multi-agent workflows, and
+      implements prompt/context versioning, evaluation pipelines,
+      and guardrails—directly shaping model behaviour and output
+      quality. LLM/agent components are central, so it is ai-
+      first.
+  responsibilities:
+  - Own end-to-end AI-native delivery using AI developer tooling across design, code
+    generation, testing, and shipping to production
+  - Architect, develop, and deploy LLM-powered applications, context pipelines, and
+    multi-agent workflows on GCP
+  - Build and maintain resilient APIs and event-driven microservices in Java/Spring
+    Boot and Python for AI orchestration
+  - Implement LLMOps practices including prompt/context versioning, automated evaluation
+    pipelines, latency tuning, and production tracing with Langfuse
+  - Modernize legacy monolithic modules into cloud-native Java microservices using
+    AI-assisted refactoring workflows
+  - Mentor engineers on AI-first development practices, lead architecture and code
+    reviews, and troubleshoot production issues
+  - Partner with Product, Data Science, and SRE teams to deliver measurable business
+    outcomes
+  - Own infrastructure-as-code, CI/CD pipelines, and production reliability for deployed
+    systems
+  use_cases:
+  - LLM-powered agentic applications serving millions of global users
+  - Retrieval-augmented generation with context pipelines for enterprise data
+  - Cloud-native APIs, microservices, and PaaS/SaaS platforms
+  - LLMOps monitoring, evaluation, and guardrails to keep agentic systems deterministic,
+    secure, and cost-efficient
+  - Modernization of legacy enterprise systems into modular cloud-native microservices
+  skills:
+    genai: [LLMs, Multi-Agent Systems, RAG, Agentic Workflows, LangChain, LlamaIndex,
+      Prompt Engineering, Vector Search, GitHub Copilot, Gemini, Cursor, Claude Code]
+    ml: []
+    web: [Spring Boot, Microservices, REST APIs, Angular, React]
+    databases: [BigQuery]
+    data: [Dataflow, Pub/Sub, Cloud Composer]
+    cloud: [GCP, Vertex AI, AWS, Azure]
+    ops: [Docker, Kubernetes, Terraform, Helm, CI/CD, Langfuse, DevSecOps, LangSmith]
+    languages: [Java, Python, TypeScript, JavaScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13060398'
+  location: Thiruvananthapuram, IND
+  extracted_at: '2026-12-17T17:57:30.984052'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

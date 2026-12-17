@@ -1,0 +1,59 @@
+company:
+  name: Freshfields Bruckhaus Deringer
+  stage: null
+  focus: Global law firm providing legal services
+position:
+  title: AI Data & Integration Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs the retrieval layer for AI applications
+      themselves: search indexes, embeddings, hybrid retrieval,
+      reranking, retrieval evaluation, and context/permissions
+      propagation for RAG and agent workflows. While a separate ML
+      team may own models, this engineer shapes LLM application
+      behaviour through retrieval and integration design, so Step
+      2 yields ai-first.
+  responsibilities:
+  - Own the architecture and technical design of data pipelines connecting document
+    management, knowledge, client, matter and business systems to AI platforms
+  - Lead design, implementation and operation of secure API integrations between enterprise
+    systems, cloud services, AI platforms and agent tools
+  - Ensure source permissions, information barriers and client restrictions remain
+    effective through processing, integration and retrieval, with propagation of updates,
+    permission changes and deletions
+  - Develop consistent data models linking clients, matters, people and documents,
+    providing governed data products and APIs for AI applications and agents
+  - Partner with AI evaluation engineers to turn data, retrieval and integration failure
+    modes into measurable tests and production controls
+  - Diagnose complex production issues across source systems, APIs, data pipelines,
+    indexes and consuming AI applications
+  - Lead technical delivery across internal teams and external partners, reviewing
+    architecture and code and mentoring engineers
+  use_cases:
+  - Enterprise search over legal and business information
+  - AI assistants and agent workflows with governed access to firm data
+  - Secure RAG retrieval with permissions, information barriers and traceability
+  - Data integration and synchronization between document management, knowledge, client
+    and matter systems and AI platforms
+  - Governed data products and APIs enabling AI agents to retrieve and act on legal
+    information
+  skills:
+    genai: [RAG, Embeddings, LLMs, MCP, AI Agents, Agentic Workflows, Prompt Engineering]
+    ml: []
+    web: [REST APIs, APIs]
+    databases: [Search Indexes, Knowledge Graphs]
+    data: [Data Pipelines, Data Engineering, Data Modeling]
+    cloud: []
+    ops: [CI/CD, Jenkins, Git]
+    languages: [Python, Java, C#]
+    domains: []
+    other: [iManage, Jira, Entity Resolution, Retrieval Evaluation, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11723923'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:27:23.671431'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

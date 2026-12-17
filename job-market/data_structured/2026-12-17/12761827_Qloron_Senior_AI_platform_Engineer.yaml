@@ -1,0 +1,54 @@
+company:
+  name: Qloron
+  stage: null
+  focus: AI-powered customer experience platform
+position:
+  title: Senior AI platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG pipelines, prompt engineering, AI agent
+      workflows, and LLM evaluation/guardrails - directly shaping
+      model behavior with LLM/agent components, so ai-first.
+  responsibilities:
+  - Design, build, and maintain AI agent workflows and orchestration patterns (e.g.,
+    LangGraph)
+  - Develop and optimize production-grade RAG systems (chunking, retrieval pipelines,
+    embeddings, response quality)
+  - Implement and manage LLM API integrations with retry logic, fallbacks, rate limiting,
+    and cost optimization
+  - Build advanced prompt engineering solutions (system prompts, few-shot learning,
+    structured outputs, versioning)
+  - Develop input validation, output filtering, and AI safety layers
+  - Implement AI observability and evaluation frameworks (tracing, regression testing,
+    quality checks)
+  - Build data ingestion pipelines for AI systems (document processing, embeddings,
+    vector storage)
+  - Write clean, testable, production-ready code and contribute to documentation and
+    runbooks
+  use_cases:
+  - AI-powered customer experience platform
+  - Customer-facing AI products in telecom domain
+  - Production RAG-based question answering and retrieval
+  - AI agent automation workflows
+  - AI safety and output quality monitoring
+  skills:
+    genai: [LangGraph, LangChain, RAG, Prompt Engineering, LLMs, Embeddings, Structured
+        Outputs, AI Agents, Guardrails, MCP, Fine-Tuning, OpenAI API, Anthropic API]
+    ml: []
+    web: [Microservices]
+    databases: [Vector Databases, pgvector, Pinecone, Qdrant, Weaviate]
+    data: [Kafka, RabbitMQ]
+    cloud: [AWS]
+    ops: [Docker, Kubernetes, LangSmith, Langfuse, LLMOps]
+    languages: [Python, Java, Go, Node.js]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12761827'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:43:32.483641'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

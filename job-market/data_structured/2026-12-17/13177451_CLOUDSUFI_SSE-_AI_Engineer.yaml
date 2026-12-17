@@ -1,0 +1,53 @@
+company:
+  name: CLOUDSUFI
+  stage: null
+  focus: Consulting/delivery services for Google Flutter program
+position:
+  title: SSE- AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and deploys LLM/agentic workflows for issue
+      triaging, PR review bots, and autonomous workflow agents,
+      including prompt engineering and shaping agent behavior.
+      These are agentic automation tools the person builds and
+      designs themselves, making it ai-first.
+  responsibilities:
+  - Architect and deploy LLM/agentic workflows to auto-classify, deduplicate, prioritize,
+    and route incoming Flutter issues
+  - Develop automated PR review assist bots, static analysis integrations, and regression
+    check triggers
+  - Build automated pipelines to track dependency upgrades and ensure SDK/release
+    freshness across Flutter Web, iOS, and Android builds
+  - Design and maintain scalable AI automation workflows and agentic tools for the
+    Dart and Flutter ecosystem
+  - Integrate AI automation tools into CI/CD systems and device testing matrix environments
+  - Serve as primary technical authority for AI tooling across six program workstreams
+  - Lead AI adoption and technical capability building within the regional delivery
+    center
+  - Partner with Google engineering leads, TPMs, and workstream leads to align AI
+    initiatives with delivery milestones
+  use_cases:
+  - Automated issue triaging for Flutter framework and application issues
+  - Pull request review automation and faster code review cycles
+  - SDK and release freshness across multi-platform Flutter builds
+  - Developer productivity acceleration and release quality engineering
+  skills:
+    genai: [LLMs, Agentic Workflows, AI Agents, Prompt Engineering, OpenAI API]
+    ml: []
+    web: [REST APIs]
+    databases: []
+    data: []
+    cloud: [GCP]
+    ops: [CI/CD, GitHub Actions, GitLab CI, DevOps, Test Automation]
+    languages: [Dart]
+    domains: []
+    other: [Flutter, Static Analysis, AST Parsing, Firebase Test Lab, Buganizer]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13177451'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:50:11.019156'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

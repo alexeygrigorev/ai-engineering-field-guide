@@ -1,0 +1,59 @@
+company:
+  name: The Modern Data Company
+  stage: null
+  focus: Agentic data platform for enterprise data products
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM-powered applications: RAG
+      pipelines, AI agents, prompt/context engineering, and
+      evaluation frameworks for model output quality. This is
+      direct shaping of LLM behavior, so it is ai-first.
+  responsibilities:
+  - Design, develop and productionise LLM-powered applications and agentic workflows
+    for enterprise data use cases
+  - Build end-to-end RAG pipelines covering ingestion, chunking, embeddings, indexing,
+    retrieval, reranking and grounded generation
+  - Develop AI agents that plan multi-step tasks, use tools and APIs, and operate
+    within guardrails
+  - Integrate foundation models and model-serving services via APIs; evaluate model
+    choices for quality, latency, cost and reliability
+  - Build evaluation frameworks for retrieval quality, answer relevance, faithfulness
+    and regression testing
+  - Apply prompt engineering, context engineering and orchestration patterns to improve
+    reliability of AI features
+  - 'Design for enterprise requirements: privacy, access control, tenant isolation,
+    auditability and observability'
+  - Monitor production systems and improve performance, resilience and cost
+  use_cases:
+  - Discover, understand and operate data products in an agentic data platform
+  - Enterprise data and analytics use cases powered by LLMs and RAG
+  - AI agents executing multi-step tasks over data with tools and APIs
+  - Grounded question answering over enterprise documents and data
+  skills:
+    genai: [LLMs, RAG, Agentic Workflows, AI Agents, Prompt Engineering, Context Engineering,
+      Fine-Tuning, LangChain, LangGraph, LlamaIndex, Semantic Kernel, Guardrails,
+      Embeddings, Function Calling]
+    ml: [NLP]
+    web: [REST APIs, Microservices, APIs]
+    databases: [Vector Search, pgvector, Milvus, Weaviate, Pinecone, Elasticsearch,
+      Vector Databases]
+    data: [Kafka, Spark, Airflow, Data Governance]
+    cloud: [AWS, Azure, GCP]
+    ops: [Docker, CI/CD, LangSmith, OpenTelemetry, Kubernetes, Model Deployment]
+    languages: [Python]
+    domains: [NLP]
+    other: [Observability, Responsible AI, Data Structures, Algorithms, Design Patterns]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12937546'
+  location: Hyderabad, IND
+  locations:
+  - Hyderabad, IND
+  - Indoor, IND
+  extracted_at: '2026-12-17T17:55:56.369228'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: Morgan Stanley
+  stage: null
+  focus: Global financial services and capital management
+position:
+  title: Lead AI Engineer - Vice President- Software Engineering
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agentic LLM solutions with
+      LangChain/LangGraph, RAG, tool-calling, and guardrails,
+      directly shaping model behavior and output quality. LLMs and
+      agents are central, so it is ai-first. VP is a rank, not
+      people management; the description says hands-on
+      engineering.
+  responsibilities:
+  - Build production AI systems using LLMs and multimodal models, retrieval and vector
+    databases, and orchestration frameworks integrated with internal tools and data
+  - Own the full lifecycle from discovery and prototyping through deployment, monitoring,
+    and support
+  - Track new model releases and agentic AI patterns and run experiments that influence
+    roadmaps and standards
+  - Write production-quality Python code and integrate APIs across internal platforms
+    and external providers
+  - Implement Dev/QA/Prod environment configuration and build processes with documentation
+  - Make architectural decisions balancing speed, scale, security, reliability, and
+    cost
+  - Build reusable components, templates, and playbooks for downstream teams
+  - Participate in technology evaluations and ongoing strategy
+  use_cases:
+  - Internal Audit planning, execution, and reporting automation
+  - Enterprise applications supporting audit activities with AI-assisted evidence
+    and consistency
+  - Agentic LLM solutions integrated with internal tools and data for audit workflows
+  skills:
+    genai: [LLMs, LangChain, LangGraph, MCP, RAG, Agentic Workflows, Function Calling,
+      OpenAI API, Anthropic API, GitHub Copilot, Guardrails]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases]
+    data: [Databricks]
+    cloud: [AWS, GCP, Azure]
+    ops: [CI/CD, Jenkins, GitHub, Git, Kubernetes, EKS, AKS, Linux]
+    languages: [Python]
+    domains: []
+    other: [Jira, Windows]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12565123'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:38:39.648218'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

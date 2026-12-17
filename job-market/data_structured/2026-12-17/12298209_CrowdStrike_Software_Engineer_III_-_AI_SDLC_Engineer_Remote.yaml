@@ -1,0 +1,56 @@
+company:
+  name: CrowdStrike
+  stage: null
+  focus: |-
+    AI-native cybersecurity, threat detection and breach
+    prevention
+position:
+  title: Software Engineer III - AI SDLC Engineer (Remote)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic LLM workflows for the
+      SDLC, tunes model routing, improves context grounding, and
+      builds agent evaluation benchmarks — all of which shape
+      model behaviour and output quality of LLM agents, making it
+      ai-first.
+  responsibilities:
+  - Design and build agentic workflows automating the SDLC from code generation through
+    review, testing, and release
+  - Improve context-grounding systems so agents resolve correct information on the
+    first try
+  - Tune model routing to match tasks to the best-suited models with cost efficiency
+    in mind
+  - Build observability and quality tooling including dashboards, usage insights,
+    and benchmark suites
+  - Establish internal benchmarks graded against real-world tasks (bug detection,
+    review quality, latency)
+  - Partner with engineering teams to turn high-friction workflow points into agent-driven
+    capabilities
+  - Promote responsible and effective AI adoption across the engineering organization
+  use_cases:
+  - 'Agentic AI across the software development lifecycle: code generation, review,
+    testing, and release'
+  - Automating well-scoped engineering work via AI agents with quality confidence
+  - Internal developer productivity platform for faster shipping
+  - Agent observability, benchmarking, and cost governance for engineering
+  skills:
+    genai: [Agentic Workflows, LLMs, Multi-Agent Systems, Prompt Engineering]
+    ml: []
+    web: []
+    databases: [Knowledge Graphs]
+    data: []
+    cloud: []
+    ops: [Kubernetes, Observability]
+    languages: [Go, Python]
+    domains: []
+    other: [A/B Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12298209'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:45.637058'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

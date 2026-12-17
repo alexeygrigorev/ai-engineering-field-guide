@@ -1,0 +1,50 @@
+company:
+  name: Quilter (quilter.ai)
+  stage: Series B
+  focus: AI-automated printed circuit board design
+position:
+  title: Senior/Staff Software Engineer, AI-Native CAD Integrations
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behaviour: designing agentic workflows
+      connecting LLMs to CAD automation tools, building agent
+      harnesses, and using evals to guide model and workflow
+      choices. LLM/agent components are involved, so it is ai-
+      first.
+  responsibilities:
+  - Lead integration design and delivery, extending Python parsers and exporters for
+    CAD tools
+  - Reverse-engineer proprietary file formats using native CAD tools, APIs, and LLM-driven
+    investigation workflows
+  - Evolve shared data models for boards, schematics, and design constraints
+  - 'Build correctness testing: fixtures, semantic checks, round-trip tests, and native-tool
+    validation'
+  - Build agentic harnesses connecting models to CAD automation and inspection tools
+    with iterative feedback loops
+  - Use evals to guide model and workflow choices and improve reliability, speed,
+    and cost
+  - 'Own production changes: scope deliveries, validate realistic designs, and turn
+    failures into fixes and regression coverage'
+  - Mentor teammates through reviews and difficult investigations
+  use_cases: []
+  skills:
+    genai: [LLMs, Agentic Workflows, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Evaluation]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13030279'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:56:58.944105'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

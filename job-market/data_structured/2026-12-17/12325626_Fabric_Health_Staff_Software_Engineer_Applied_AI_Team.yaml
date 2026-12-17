@@ -1,0 +1,52 @@
+company:
+  name: Fabric Health
+  stage: null
+  focus: Healthcare care delivery automation and clinical capacity
+position:
+  title: Staff Software Engineer, Applied AI Team
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role owns the application layer (widget, portal, Python
+      services) and explicitly does not design prompts or models;
+      those are owned by the AI/ML engineers it partners with. It
+      supports AI Intake with data flow and integration plumbing,
+      so no model-behaviour shaping is present.
+  responsibilities:
+  - Own the patient-facing widget, clinician portal, and Python service layer end-to-end
+  - Build and operate application plumbing supporting the AI Intake system, including
+    encounter data flow and partner platform integrations
+  - Advise on and drive full-stack architectural decisions across the stack
+  - Partner with AI/ML engineers to keep the application layer coordinated with the
+    conversation pipeline, prompts, and clinical-safety layer
+  - Build and scale internal tools used by the team and clinicians
+  - Ship and version shared components that other teams consume as dependencies
+  - Keep dependencies current and maintain operational excellence for shipped systems
+  - Mentor junior engineers and act as primary reviewer for application-side design
+    decisions
+  use_cases:
+  - Patient-facing clinical intake widget and clinician portal
+  - AI Intake system for healthcare encounters
+  - Encounter data flow and integration with partner healthcare platforms
+  - Internal tooling for engineers and clinicians
+  - Clinical care automation to reduce administrative burden
+  skills:
+    genai: [LLMs, Prompt Engineering, LLM Evaluation, LangGraph, AWS Bedrock]
+    ml: []
+    web: [React, Next.js, WebSockets]
+    databases: [Relational Databases]
+    data: []
+    cloud: []
+    ops: [Infrastructure as Code, LangSmith]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Caching, Braintrust, HIPAA Compliance, PHI, Accessibility, Internationalization]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12325626'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:08.850665'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

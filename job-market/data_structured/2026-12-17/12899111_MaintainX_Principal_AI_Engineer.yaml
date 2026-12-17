@@ -1,0 +1,49 @@
+company:
+  name: MaintainX
+  stage: null
+  focus: |-
+    Mobile-first work execution platform for industrial
+    frontline teams
+position:
+  title: Principal AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role integrates LLMs and AI tool execution into
+      production workflows and standardizes how AI workloads run,
+      which involves designing the tool-calling/agent integration
+      layer itself rather than merely consuming an API designed by
+      others. Shaping LLM and agent execution systems makes this
+      ai-first.
+  responsibilities:
+  - Build and operate scalable backend services and internal APIs for the AI platform
+  - Integrate LLMs and AI tool execution into reliable production-ready workflows
+  - Own production reliability for AI platform infrastructure through observability,
+    alerting, and incident response
+  - Improve performance and cost efficiency of AI runtimes through profiling, tuning,
+    and capacity planning
+  - Contribute to shared infrastructure including CI/CD, observability, and deployments
+  use_cases:
+  - Shared AI platform services enabling AI-powered product delivery at scale
+  - Production-ready LLM and AI tool execution workflows
+  - Reliable and cost-efficient AI runtime operations for industrial work execution
+  skills:
+    genai: [LLMs]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Terraform, Infrastructure as Code, Distributed Systems, CI/CD, Observability]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12899111'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:46:37.608547'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

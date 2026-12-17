@@ -1,0 +1,56 @@
+company:
+  name: Suki
+  stage: null
+  focus: AI voice assistant platform for healthcare
+position:
+  title: Senior Software Engineer - AI/ML
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds and monitors AI agents, multi-agent
+      systems, tool calling, RAG, model routing, and LLM evals end
+      to end, which is direct shaping of LLM behavior. LLM/agent
+      components are central, so it is ai-first.
+  responsibilities:
+  - Design, build, deploy and monitor real-time and background LLM agents, including
+    multi-agent systems for prior auth, referrals and orders
+  - 'Own the LLM layer: orchestration, tool calling, MCP, RAG, memory and state, model
+    routing and fallback, and inference across managed APIs and self-hosted models'
+  - Build eval pipelines and golden datasets, monitor production quality, and gate
+    releases on regressions
+  - Own shared backend services including audio streaming, note generation and access
+    control
+  - Evolve gRPC/REST APIs and SDKs for partners, scaling messaging, storage and data
+    on Kubernetes and GCP to HIPAA and SOC 2 standards
+  - Use AI coding agents across the development lifecycle and set tooling and review
+    practices
+  - Drive design reviews, mentor engineers, and stay hands-on in critical code and
+    incidents
+  use_cases:
+  - Ambient clinical documentation generated from patient-clinician conversations
+  - Pre-visit patient chart summarization
+  - Clinical question answering via Suki Ask
+  - Medical coding, order capture and form filling after visits
+  - Background agents for prior authorizations, referrals and follow-ups
+  - Partner platform enabling ambient and voice AI in EHRs and third-party products
+  skills:
+    genai: [LLMs, AI Agents, Multi-Agent Systems, Agentic Workflows, Function Calling,
+      MCP, RAG, Prompt Engineering, Fine-Tuning, LLM Evaluation, Embeddings]
+    ml: [Model Evaluation, Machine Learning]
+    web: [gRPC, REST APIs, Protocol Buffers, Microservices]
+    databases: []
+    data: [Kafka, Pub/Sub]
+    cloud: [GCP]
+    ops: [Kubernetes, Docker, Prometheus, Grafana, OpenTelemetry, vLLM, Triton, Monitoring,
+      Event-Driven Architecture]
+    languages: [Go, Python]
+    domains: []
+    other: [Claude Code, Cursor, FHIR, HL7, Distributed Systems, Speech Streaming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12033730'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:32:10.420217'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

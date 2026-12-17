@@ -1,0 +1,60 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Agentic AI Engineer - AVP
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM/agent behavior through prompt
+      and context engineering, RAG design, Graph RAG, and building
+      agentic workflows with LangGraph, CrewAI, and Google ADK. It
+      involves generative AI applications with LLMs, so it is ai-
+      first.
+  responsibilities:
+  - Build and integrate generative and agentic AI applications using pre-trained and
+    hosted foundation models
+  - Design context engineering and prompt engineering workflows combining instructions,
+    retrieved knowledge, tools, and memory
+  - Develop and maintain RAG systems covering chunking, embedding, hybrid search,
+    and re-ranking
+  - Build knowledge graphs and Graph RAG pipelines supporting multi-hop reasoning
+    and grounded responses
+  - Create agentic workflows and tool-using AI agents with frameworks like Google
+    ADK, LangGraph, or CrewAI, integrating external tools via MCP
+  - Support deployment, monitoring, and maintenance of generative AI and agentic applications
+    in production
+  - Perform data preprocessing, document ingestion, and API development in collaboration
+    with data scientists and engineers
+  use_cases:
+  - Production-ready agentic AI systems for enterprise controls technology
+  - Retrieval-grounded, context-aware generative AI applications
+  - Grounded, traceable question answering via Graph RAG and multi-hop reasoning
+  - Tool-using AI agents integrated with external tools and data sources
+  - AI-driven features at scale in a financial services environment
+  skills:
+    genai: [Context Engineering, Prompt Engineering, RAG, Graph RAG, Agentic Workflows,
+      Google ADK, LangGraph, CrewAI, MCP, LLMs, Embeddings, Generative AI, AI Agents,
+      OpenAI API, Gemini, Anthropic API, LangChain, LlamaIndex, Guardrails, OpenAI
+        Agents SDK, Knowledge Graphs]
+    ml: [Tokenization, Foundation Models]
+    web: [APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Git, Code Review]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13549343'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - DLF Cybercity, IND
+  extracted_at: '2026-12-17T17:50:17.953832'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

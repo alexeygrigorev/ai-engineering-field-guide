@@ -1,0 +1,55 @@
+company:
+  name: Hewlett Packard Enterprise
+  stage: null
+  focus: Global edge-to-cloud IT services and solutions
+position:
+  title: AI Engineer (Lead)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role's first listed responsibility is setting up AI
+      agent workflows, which is designing agent flows and shaping
+      model behaviour, and the required NVIDIA AI Enterprise stack
+      (NeMo, NIM) supports LLM/agent components. It also includes
+      classical ML model development, but a role shaping both LLM
+      and classical ML systems is ai-first.
+  responsibilities:
+  - Set up AI agent workflows
+  - Develop, implement, and optimize machine learning models including data pre-processing,
+    feature engineering, and hyperparameter tuning
+  - Deploy machine learning models into production environments with attention to
+    scalability, performance, and security
+  - Integrate models with existing software systems and infrastructure
+  - Monitor deployed model performance, collect metrics, and fine-tune models for
+    improvement
+  - Collaborate with cross-functional teams to design AI/ML solutions and architect
+    scalable systems
+  - Lead design review sessions and mentor junior and mid-level team members
+  - Deliver strategic presentations and reports to senior stakeholders
+  use_cases:
+  - AI agent workflow automation for IT operations
+  - Data mining and NLP to extract insights from datasets
+  - Production machine learning models for business problem solving
+  - Scalable AI/ML systems integrated with existing enterprise software
+  skills:
+    genai: [AI Agents]
+    ml: [Machine Learning, Deep Learning, Neural Networks, Reinforcement Learning,
+      Transformers, Transfer Learning, TensorFlow, PyTorch, Keras, scikit-learn, Model
+        Evaluation, Fine-Tuning, Hyperparameter Tuning, Feature Engineering, Pandas,
+      NumPy, Model Training, Generative Models]
+    web: []
+    databases: []
+    data: [Data Mining, Data Visualization]
+    cloud: [NVIDIA AI Enterprise]
+    ops: [Git, Model Deployment]
+    languages: [Python, R, Java]
+    domains: [NLP]
+    other: [Statistics]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12217500'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:30:27.518442'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

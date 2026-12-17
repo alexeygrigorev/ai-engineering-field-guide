@@ -1,0 +1,59 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location-sharing and safety mobile app
+position:
+  title: Staff AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds the agent runtime/orchestration platform,
+      MCP gateway, LLM gateway routing, evals, and
+      retrieval/memory infrastructure — directly shaping agent and
+      LLM system behavior, not merely consuming APIs. Multiple
+      LLM/agent components make it ai-first.
+  responsibilities:
+  - Establish the vision and paved paths for AI-native engineering best practices
+    across Life360
+  - Build the agent runtime and orchestration platform including identity, authorization,
+    and audit
+  - Operate the MCP gateway and connector infrastructure with secure, auditable agent
+    access to internal systems
+  - 'Support the LLM gateway: model routing, auth, rate limits, token budgets, and
+    cost attribution'
+  - Build eval and regression infrastructure with golden datasets, offline evals,
+    and CI hooks
+  - 'Set up observability: prompt/response tracing, cost per request, quality signals,
+    and drift detection'
+  - Enable memory, retrieval, and knowledge infrastructure shared by agents
+  - 'Own production components end to end: SLOs, dashboards, deployment pipelines,
+    and incident response'
+  use_cases:
+  - Agent runtime and orchestration platform for internal and member-facing agents
+  - MCP gateway brokering agent access to internal data, APIs, repos, and SaaS tools
+  - LLM gateway with model routing, token budgets, and per-team cost attribution
+  - Evaluation and regression infrastructure for AI output quality
+  - Memory, retrieval, and shared knowledge infrastructure for agents
+  - AI inference serving at member scale with latency and reliability guarantees
+  skills:
+    genai: [MCP, Agentic Workflows, LLMs, LLM Evaluation, RAG, Prompt Engineering,
+      Claude Code, Cursor, GitHub Copilot, AI Agents]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock]
+    ops: [Distributed Systems, Infrastructure as Code, Observability, Monitoring,
+      Model Deployment, CI/CD]
+    languages: []
+    domains: []
+    other: [SOC 2, GDPR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12169285'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:12.257427'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,61 @@
+company:
+  name: Capital One
+  stage: null
+  focus: Banking and financial services
+position:
+  title: AI Engineer 5 (FM Hosting, LLM inference)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role includes foundation model training, LLM inference
+      optimization, model evaluation, guardrails, and multi-agent
+      orchestration - all shaping LLM behaviour and quality, not
+      just serving models others built. Optimizing model internals
+      for scalability, latency, and throughput confirms shaping,
+      and with LLM/generative targets this is ai-first.
+  responsibilities:
+  - Partner with cross-functional engineers, scientists, TPMs, and PMs to deliver
+    AI-powered products
+  - Design, develop, test, deploy, and support AI software components including foundation
+    model training, LLM inference, agents, guardrails, model evaluation, and observability
+  - Invent and apply foundation model optimization techniques to improve scalability,
+    cost, latency, and throughput of production AI systems
+  - Design and optimize multi-model orchestration pipelines integrating LLMs, vector
+    search, and domain-specific models
+  - Establish cost-performance governance reviews tracking GPU utilization, throughput,
+    and inference cost efficiency
+  - Lead design councils and design review boards for AI engineering standards
+  - Mentor Principal and Manager-level AI engineers and contribute to the long-term
+    technical roadmap
+  use_cases:
+  - Real-time personalized banking customer experiences
+  - Informing customers about unusual charges and answering questions in real time
+  - Proprietary AI models and platforms empowering teams across Capital One
+  - LLM inference and foundation model hosting at production scale
+  - Agentic AI systems for how associates work and customers interact with the bank
+  skills:
+    genai: [Agentic Workflows, LLMs, Guardrails, Model Evaluation, AI Agents]
+    ml: [PyTorch, Hugging Face, Foundation Model Training, Model Training, Model Compression,
+      Quantization, Machine Learning, LLM Inference]
+    web: []
+    databases: [Vector Databases, Vector Search, Similarity Search]
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: []
+    languages: [Python, Go, Scala, CUDA, Java, C++, C#]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12920129'
+  location: McLean, USA
+  locations:
+  - McLean, USA
+  - San Jose, USA
+  - New York, USA
+  - Cambridge, USA
+  - San Francisco, USA
+  extracted_at: '2026-12-17T17:44:27.987130'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

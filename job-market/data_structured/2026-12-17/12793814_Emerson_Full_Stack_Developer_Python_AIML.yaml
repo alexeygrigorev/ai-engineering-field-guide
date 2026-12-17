@@ -1,0 +1,57 @@
+company:
+  name: Emerson
+  stage: null
+  focus: Automation technology and software
+position:
+  title: Full Stack Developer – Python (AI/ML)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role includes building LLM-backed applications with RAG,
+      embeddings, reranking, prompt engineering, model
+      orchestration, agentic AI frameworks (AutoGen, CrewAI), and
+      MCP server development - all shaping LLM behaviour. This is
+      an LLM-focused role, so it is ai-first despite also covering
+      classical ML and full-stack work.
+  responsibilities:
+  - Design and develop RESTful and GraphQL APIs using FastAPI, Django, and Flask
+  - Architect scalable backend systems, microservices, and asynchronous workloads
+    using Redis and RabbitMQ
+  - Build data models and knowledge graphs (Neo4j, Postgres AGE) and handle vector
+    databases (pgvector, Qdrant)
+  - Develop responsive web interfaces using React and integrate APIs and UI components
+  - Deploy and operate containerized services with Docker, Kubernetes, Nginx, and
+    Terraform; ensure observability with Prometheus and Grafana
+  - Integrate ML models into enterprise applications using TensorFlow, PyTorch, scikit-learn,
+    and XGBoost
+  - Contribute to LLM integration, prompt engineering, model orchestration, and inference
+    pipelines, including agentic AI with AutoGen and CrewAI and MCP server development
+  - Mentor junior and mid-level engineers, conduct code reviews, and participate in
+    architectural discussions
+  use_cases:
+  - LLM-backed applications with RAG retrieval and reranking for enterprise systems
+  - Agentic AI workflows and MCP server deployment
+  - Knowledge graph and vector data management for AI applications
+  - Machine learning model integration into enterprise applications
+  - Scalable enterprise web services and APIs with observability and secure deployment
+  skills:
+    genai: [RAG, Prompt Engineering, Embeddings, LLMs, AutoGen, CrewAI, MCP, Agentic
+        Workflows]
+    ml: [PyTorch, TensorFlow, scikit-learn, XGBoost, Model Evaluation]
+    web: [FastAPI, Django, Flask, REST APIs, GraphQL, React, Microservices, OAuth,
+      JWT]
+    databases: [PostgreSQL, MySQL, Neo4j, Knowledge Graphs, pgvector, Qdrant, Redis]
+    data: [RabbitMQ, Pandas, NumPy, Polars, Feature Engineering]
+    cloud: []
+    ops: [Docker, Kubernetes, Terraform, Prometheus, Grafana, OpenTelemetry, Quantization]
+    languages: [Python, JavaScript, TypeScript, SQL]
+    domains: []
+    other: [SHAP, LIME, A/B Testing, Nginx, Agile, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12793814'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:43:24.285935'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

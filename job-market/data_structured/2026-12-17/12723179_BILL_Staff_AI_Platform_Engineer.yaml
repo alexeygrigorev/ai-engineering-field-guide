@@ -1,0 +1,63 @@
+company:
+  name: BILL
+  stage: null
+  focus: |-
+    Financial automation and payments for small and midsize
+    businesses
+position:
+  title: Staff AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents and MCP tooling as the product:
+      designing agent workflows, tool use, prompt and context
+      design, and evaluating agent output for code review, build
+      triage, and ticket resolution automations. This is shaping
+      model behavior directly on LLM/agent components, so it is
+      ai-first.
+  responsibilities:
+  - Build and expand a shared registry of MCP servers, tools, and skills that engineering
+    teams publish to and discover from
+  - Engineer the hosting layer that runs agents unattended on BILL infrastructure,
+    covering scheduling, isolation, credential handling, and audit trails
+  - Build agents that implement features to internal standards, automate code review,
+    and run architecture and quality checks in the build pipeline
+  - Build agents that triage build failures, clean up flaky tests, and resolve developer
+    friction tickets end to end with human handoff
+  - 'Own safety controls for unattended action: approval gates, scoped and time-limited
+    credentials, and audit records'
+  - Drive cost control through smart gateway routing, context management, and a central
+    knowledge base with per-run cost and reliability reporting
+  - Manage on-premise self-hosted model hardware and gateways supporting open-weight
+    models and agentic infrastructure
+  - Partner with InfoSec on threat modeling for agents including prompt injection,
+    data exfiltration, and tool/model approval
+  use_cases:
+  - Automated code review and quality checks at commit time
+  - Build failure triage and flaky test cleanup
+  - End-to-end resolution of developer friction tickets
+  - Feature implementation agents aligned to internal engineering standards
+  - Developer productivity platform with governed, unattended AI agents
+  - Cost and reliability observability for agentic AI workloads
+  skills:
+    genai: [LLMs, MCP, AI Agents, Prompt Engineering, Context Engineering, Function
+        Calling, LLM Evaluation, LiteLLM]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, IAM]
+    ops: [CI/CD, Kubernetes, Docker, GPU Infrastructure, Model Deployment, Secrets
+        Management]
+    languages: [TypeScript, Golang]
+    domains: []
+    other: [SOC 2, PCI Compliance, Threat Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12723179'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:43:06.449809'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

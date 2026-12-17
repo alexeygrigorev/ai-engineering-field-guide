@@ -1,0 +1,63 @@
+company:
+  name: Atlas
+  stage: null
+  focus: |-
+    Global workforce platform with compliance and payroll
+    services
+position:
+  title: Senior Security Engineer, AI & DevSecOps
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds security guardrails for AI assistants, AI
+      agents, and AI-assisted development, and performs AI
+      security assessments and threat modeling on AI applications.
+      Building guardrails for LLM/AI systems is shaping model
+      behaviour, so the AI-first classification applies.
+  responsibilities:
+  - Design and implement secure architectures for enterprise AI platforms, AI assistants,
+    AI APIs, and AI-enabled applications
+  - Build and maintain a secure AI sandbox environment supporting experimentation
+    and responsible AI adoption
+  - Develop security guardrails for AI-assisted development including AI-generated
+    code, AI agents, and AI workflows
+  - Integrate SAST, DAST, SCA, secret scanning, IaC scanning, and cloud security scanning
+    into CI/CD pipelines
+  - Review AI applications, integrations, and AI-generated solutions prior to production
+    deployment
+  - Perform AI security assessments, threat modeling, and architecture reviews
+  - Support vulnerability management, incident response, and threat detection involving
+    AI platforms and cloud services
+  - Support ISO/IEC 27001, 27017, 27018 compliance and AI governance initiatives
+  use_cases:
+  - Secure enterprise AI platform adoption and AI sandbox experimentation
+  - Security guardrails for AI-assisted development and AI agents
+  - AI application security review and threat modeling
+  - Secure cloud-native applications, APIs, and containers across multi-cloud environments
+  - Secure Software Development Lifecycle automation with security scanning gates
+  - AI governance and ISO compliance
+  skills:
+    genai: [AI Agents, MCP, RAG, Guardrails, ChatGPT, Claude, Gemini, Prompt Engineering,
+      Responsible AI]
+    ml: [LLMs]
+    web: [REST APIs, APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Azure, AWS, GCP, Azure AI Foundry, Azure ML, IAM, Microsoft Entra ID]
+    ops: [CI/CD, GitHub Actions, Azure DevOps, Jenkins, GitHub, Docker, DevSecOps,
+      Monitoring, Microsoft Defender for Cloud, Microsoft Defender XDR, Microsoft
+        Sentinel, SonarQube, SonarCloud, Snyk, Checkov, DefectDojo, Wiz, SentinelOne,
+      Microsoft Purview, Microsoft Intune]
+    languages: [Python, PowerShell, Bash]
+    domains: []
+    other: [SAST, DAST, SCA, Secret Scanning, IaC Scanning, Threat Modeling, Zero
+        Trust, CISSP]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12447660'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:50.904182'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

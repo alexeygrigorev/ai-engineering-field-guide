@@ -1,0 +1,58 @@
+company:
+  name: Mission UK & EU
+  stage: null
+  focus: |-
+    Underwriting capital and turnkey platform for Program
+    Administrators
+position:
+  title: Machine Learning Ops, AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates infrastructure, CI/CD,
+      security, and monitoring for AI platforms that others build.
+      Drift detection, governance evidence, and model lifecycle
+      controls are operations and monitoring deliverables, not
+      shaping model behaviour directly, so it is ai-support.
+  responsibilities:
+  - Define production-readiness standards for agentic AI platforms covering deployment,
+    security, observability, scalability, and auditability
+  - Design, build, and operate secure AI infrastructure across Azure and AWS
+  - Build and maintain CI/CD pipelines for infrastructure, applications, models, prompts,
+    and agents using Azure DevOps and Bitbucket Pipelines
+  - Create reusable Terraform and Bicep modules with policy-as-code controls
+  - Implement security controls including IAM, secrets management, encryption, and
+    network security
+  - Operationalize AI governance with model/agent inventories, version tracking, approvals,
+    and audit evidence
+  - Implement end-to-end monitoring, logging, tracing, and alerting including model
+    drift and output quality monitoring
+  - Define incident response, escalation, and remediation procedures; lead root-cause
+    analysis
+  use_cases:
+  - Production-grade infrastructure for agentic AI platforms
+  - Model and agent lifecycle governance with drift detection and audit evidence
+  - Secure deployment and rollback of models, prompts, and agents
+  - Monitoring of AI platform reliability, model performance, and output quality
+  - Cloud cost and capacity management for AI workloads
+  skills:
+    genai: [RAG, LLMs]
+    ml: [Machine Learning]
+    web: [APIs, OAuth, JWT]
+    databases: []
+    data: [Databricks, Data Pipelines, Spark]
+    cloud: [AWS, Azure, IAM]
+    ops: [MLOps, CI/CD, Terraform, Bicep, Azure DevOps, Bitbucket Pipelines, Docker,
+      Kubernetes, Monitoring, Observability, Infrastructure as Code, DevOps]
+    languages: [Python, SQL]
+    domains: []
+    other: [Responsible AI, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12178870'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:28:58.666741'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

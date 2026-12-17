@@ -1,0 +1,60 @@
+company:
+  name: 6sense
+  stage: null
+  focus: |-
+    B2B revenue intelligence and contextual intelligence
+    platform
+position:
+  title: Sr. AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM agent behavior directly: extending
+      LangGraph orchestrators, designing agent patterns, MCP tool
+      design, retrieval/grounding (chunking, reranking), and
+      building evals and guardrails. This is clearly LLM/agentic
+      work, so ai-first.
+  responsibilities:
+  - Extend LangGraph agent orchestrators with typed state, conditional routing, checkpointing,
+    and human-in-the-loop workflows
+  - Design and scale the MCP layer, APIs, and tools that agents use to access 6sense
+    data and take action
+  - Optimize tool design for agent success including schemas, error handling, and
+    token efficiency
+  - Improve permission-aware retrieval and grounding through chunking, hybrid search,
+    reranking, and context assembly
+  - Build evaluation frameworks with golden datasets, tool-call accuracy, end-to-end
+    task success metrics, and release gates
+  - Enforce security, tenant isolation, and runtime guardrails against prompt injection
+    and data leakage
+  - Onboard external MCP clients, partners, and agent platforms with integration guides
+    and trust boundaries
+  - Investigate customer-reported issues, write design docs, conduct code reviews,
+    and participate in on-call rotations
+  use_cases:
+  - B2B contextual intelligence layer exposed via agents and MCP
+  - Customer-facing agents accessing 6sense data and taking actions
+  - Partner and external agent integrations via MCP and APIs
+  - Permission-aware retrieval and grounding of B2B intent and entity data
+  - Agent evaluation, tracing, and task success analytics
+  skills:
+    genai: [LangGraph, MCP, AI Agents, Agentic Workflows, Function Calling, LLMs,
+      Prompt Engineering, Guardrails, LLM Evaluation, RAG]
+    ml: []
+    web: [APIs]
+    databases: [Knowledge Graphs, Snowflake]
+    data: [Kafka, Databricks, Spark]
+    cloud: [AWS]
+    ops: [Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '11894330'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:54.262251'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

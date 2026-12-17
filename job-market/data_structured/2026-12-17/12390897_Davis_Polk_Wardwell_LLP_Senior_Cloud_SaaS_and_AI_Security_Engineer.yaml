@@ -1,0 +1,62 @@
+company:
+  name: Davis Polk & Wardwell LLP
+  stage: null
+  focus: Elite global law firm with legal services
+position:
+  title: Senior Cloud, SaaS and AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly designs security controls for generative
+      and agentic AI systems, including AI gateway and guardrails,
+      and adversarially tests AI workflows for prompt injection
+      and excessive agent permissions - red-teaming and guardrail
+      building are shaping model behaviour per the rules. The AI
+      components are LLMs, RAG and agents, so ai-first.
+  responsibilities:
+  - Design and implement security controls for cloud infrastructure including Azure
+    and Microsoft 365 tenants, landing zones, segmentation and identity guardrails
+  - Secure the infrastructure behind AI projects including model hosting, vector and
+    data stores, data pipelines, networking, secrets and APIs
+  - Review cloud, SaaS and AI designs before deployment and lead threat modeling
+  - Build security into infrastructure as code with hardened modules, policy as code
+    and CI/CD checks
+  - Deploy, tune and operate CNAPP and SSPM tooling and drive prioritized findings
+    to remediation
+  - Design controls for generative and agentic AI systems including LLM applications,
+    RAG and AI agents, covering data boundaries, AI gateway and guardrails, and SIEM
+    logging
+  - Enforce least-privilege access for AI agents, secure MCP servers and agent-to-tool
+    connections, and require human approval for high-impact actions
+  - Threat model and adversarially test AI workflows for prompt injection, data leakage
+    and excessive agent permissions, and detect unapproved AI use
+  use_cases:
+  - Securing cloud, SaaS and AI platforms at a global law firm
+  - Guardrails and security controls for generative and agentic AI systems including
+    LLM applications and RAG
+  - Adversarial testing of AI workflows for prompt injection, data leakage and excessive
+    agent permissions
+  - Cloud and SaaS posture management and drift detection
+  - Risk assessment and governance of AI use cases, tools and vendor AI features
+  skills:
+    genai: [RAG, AI Agents, LLMs, Guardrails, MCP, Prompt Engineering, LLM Evaluation,
+      Embeddings, Semantic Search, Context Engineering]
+    ml: []
+    web: []
+    databases: [Vector Databases, Vector Search, Pinecone, Weaviate, FAISS, PostgreSQL,
+      Snowflake]
+    data: []
+    cloud: [Azure, Microsoft 365, Azure OpenAI, Azure AI Foundry, Microsoft Copilot]
+    ops: [Terraform, Bicep, CI/CD, Infrastructure as Code, Docker, Monitoring, Model
+        Monitoring, LangSmith, MLOps, Distributed Systems]
+    languages: [Python, SQL]
+    domains: []
+    other: [Prompt Injection]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12390897'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:40:53.052039'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

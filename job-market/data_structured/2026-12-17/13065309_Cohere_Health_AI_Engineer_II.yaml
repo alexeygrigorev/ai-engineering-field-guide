@@ -1,0 +1,57 @@
+company:
+  name: Cohere Health
+  stage: null
+  focus: |-
+    Clinical intelligence and prior authorization platform for
+    healthcare
+position:
+  title: AI Engineer II
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds and maintains services giving AI agents
+      access to clinical context, registers and versions prompts,
+      and runs evaluation suites against quality criteria — direct
+      shaping of LLM/agent behavior and output quality. It also
+      monitors and deploys models, but the shaping work (prompt
+      versioning, evals) makes it ai-first.
+  responsibilities:
+  - Build and maintain backend services and tools that give AI agents access to clinical
+    data, guidelines, and policy context
+  - Test and deploy models that identify, predict, and generate clinical findings
+    from structured and unstructured data
+  - Write and maintain test coverage for models and platform services, and run evaluation
+    suites before rollout
+  - Register and version prompts and models, and report accuracy, latency, and cost
+    results to senior engineers
+  - Monitor deployed models and services for performance degradation and cost anomalies,
+    and triage alerts using runbooks
+  - Preprocess and manage large datasets to ensure clean inputs for training and inference
+  - Collaborate with data scientists and application engineers to bring AI capabilities
+    into production
+  use_cases:
+  - Prior authorization and payer-provider clinical decision support
+  - Clinical findings identification, prediction, and generation from structured and
+    unstructured data
+  - Agentic AI for healthcare operations optimizing speed, cost, and quality of care
+  - Payment accuracy and care policy workflows for health plans
+  skills:
+    genai: [AI Agents, RAG, Model Evaluation]
+    ml: [Model Deployment]
+    web: [Microservices]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Model Monitoring, Monitoring, CI/CD, Git]
+    languages: []
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13065309'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:57:35.800826'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

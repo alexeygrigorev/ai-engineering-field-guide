@@ -1,0 +1,63 @@
+company:
+  name: Digit88 Technologies Private Limited
+  stage: null
+  focus: |-
+    AI-native product engineering services for intelligent
+    software
+position:
+  title: Fullstack AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM orchestration, agentic
+      workflows, RAG pipelines, and prompt/eval engineering — all
+      shaping model behaviour. LLMs are central, so ai-first.
+  responsibilities:
+  - Architect, build, and deploy full-stack AI applications from React frontend and
+    Node.js backend to AI orchestration layer
+  - Build REST and streaming APIs (SSE/WebSockets) supporting real-time AI interactions,
+    authentication, and third-party integrations
+  - Design multi-step LLM pipelines, tool-calling workflows, and stateful agents using
+    LangChain and LangGraph
+  - Build and optimize end-to-end RAG pipelines including chunking, embeddings, hybrid
+    search, reranking, and vector database integrations
+  - Drive prompt engineering, context management, token optimization, and model routing
+    for accuracy, latency, and cost efficiency
+  - Implement tracing and automated evaluation frameworks with LangSmith or LangFuse
+    for production quality monitoring
+  - Establish CI/CD pipelines, observability (OpenTelemetry, Grafana), caching, and
+    security practices for fault-tolerant applications
+  - Collaborate directly with product and client stakeholders to deliver measurable
+    business outcomes
+  use_cases:
+  - Production GenAI/LLM applications with real-time streaming interfaces
+  - Agentic multi-step AI workflows with tool calling and stateful agents
+  - Document ingestion and RAG-based question answering over unstructured enterprise
+    data
+  - Conversational AI products
+  - Cost- and latency-optimized LLM-powered enterprise SaaS
+  - AI observability and evaluation to ensure production quality
+  skills:
+    genai: [LangChain, LangGraph, Agentic Workflows, RAG, Embeddings, Prompt Engineering,
+      LLMs, Generative AI, Function Calling, LLM Evaluation, DeepEval, Guardrails,
+      Structured Outputs, MCP, Claude Code, Cursor, GitHub Copilot, Reranking]
+    ml: [RAGAS]
+    web: [React, Next.js, Node.js, REST APIs, WebSockets, Express, NestJS, Fastify,
+      Redux, Zustand, TanStack Query, OAuth, Playwright, Cypress, FastAPI]
+    databases: [Redis, Pinecone, Weaviate, Qdrant, pgvector, Chroma, PostgreSQL, MongoDB,
+      Vector Search, Hybrid Search]
+    data: [BullMQ, RabbitMQ, Kafka]
+    cloud: [Azure Document Intelligence, AWS Textract, AWS, Azure, GCP]
+    ops: [OpenTelemetry, Grafana, LangSmith, Langfuse, CI/CD, Docker, Kubernetes,
+      Terraform, Jest, Vitest, Supertest]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Unstructured, Docling, Apache Tika]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12398581'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:35:37.876534'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

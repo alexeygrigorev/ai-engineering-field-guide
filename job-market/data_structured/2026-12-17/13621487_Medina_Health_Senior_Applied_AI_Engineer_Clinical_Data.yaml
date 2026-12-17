@@ -1,0 +1,50 @@
+company:
+  name: Medina Health
+  stage: null
+  focus: Post-acute and long-term clinical care
+position:
+  title: Senior Applied AI Engineer, Clinical Data
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and improves LLM pipelines (prompts,
+      context design, model choice, structured outputs, evals) for
+      clinical document extraction, directly shaping model
+      behaviour and output quality. LLM components dominate, so
+      it's ai-first.
+  responsibilities:
+  - Design and improve LLM pipelines extracting diagnoses and clinical facts from
+    scanned PDFs, OCR text, and EHR exports
+  - Build evaluations measuring accuracy against clinician rulings and reference outputs
+  - Turn clinical reviewers' rulings into deterministic test-backed rules
+  - Balance accuracy, cost, and speed via model choice, prompt/context design, caching,
+    and concurrency
+  - Run production pipelines on Azure
+  - Handle patient health information securely by design
+  - Help the team adopt AI-native development practices
+  use_cases:
+  - Automated diagnosis coding packets from hospital charts
+  - Draft History & Physical note generation
+  - Structured extraction of diagnoses and clinical facts from clinical documents
+  - Clinician review support with deterministic, test-backed rules
+  skills:
+    genai: [LLMs, Prompt Engineering, Structured Outputs, LLM Evaluation, Agentic
+        Workflows, Claude Code, Fine-Tuning]
+    ml: []
+    web: [APIs]
+    databases: [SQL]
+    data: [Data Engineering, Data Pipelines, Databricks]
+    cloud: [Azure, Azure OpenAI]
+    ops: [CI/CD, Git, Docker]
+    languages: [Python, SQL]
+    domains: []
+    other: [ICD-10-CM Coding, HIPAA Compliance, OCR, EHR Data]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13621487'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:50:44.925210'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

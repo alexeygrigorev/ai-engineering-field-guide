@@ -1,0 +1,51 @@
+company:
+  name: Checkmate (itsacheckmate.com)
+  stage: null
+  focus: Restaurant technology and digital ordering solutions
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a senior full-stack web engineer who uses AI
+      coding agents (Claude Code, Codex) to accelerate
+      development. There is no prompt design, retrieval, agent
+      orchestration, or model training - AI is a developer
+      productivity tool, not the product being shaped.
+  responsibilities:
+  - Design, build, test, deploy, and maintain scalable web applications
+  - Leverage AI coding agents to accelerate product development and defect resolution
+  - Develop and maintain RESTful and/or GraphQL APIs and asynchronous background processing
+  - Build and maintain responsive, high-performance React.js interfaces
+  - Write and optimize SQL queries across PostgreSQL/MySQL databases
+  - Improve reliability, scalability, and maintainability of large enterprise systems
+    and pay down technical debt
+  - Own features end-to-end from design through deployment and monitoring
+  - Mentor junior engineers and contribute to code reviews, automated testing, CI/CD
+    pipelines, and deployment workflows
+  use_cases:
+  - Web-based restaurant-tech SaaS platform
+  - Digital ordering solutions for restaurant brands
+  - First-party ordering including web, app, kiosks, and catering
+  - Phone Ordering AI and Drive-thru AI products
+  - Enterprise menu management across digital channels
+  skills:
+    genai: [Claude Code, Codex]
+    ml: []
+    web: [React, REST APIs, GraphQL, Automated Testing]
+    databases: [PostgreSQL, MySQL]
+    data: []
+    cloud: [AWS]
+    ops: [Docker, CI/CD, GitHub Actions, Datadog, Monitoring]
+    languages: [Python, JavaScript, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13074146'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:00.258434'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: GE Healthcare
+  stage: null
+  focus: Medical technology and digital healthcare solutions
+position:
+  title: Senior AI Engineer – Intelligent Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG patterns, tool/function calling, prompt
+      management, evaluation frameworks, and guardrails for LLM-
+      based automation systems themselves, which is direct shaping
+      of model behaviour on LLM components. It also mentions
+      classical ML, but LLM work makes it ai-first.
+  responsibilities:
+  - Own end-to-end AI automation architectures from ingestion and orchestration to
+    model inference, human-in-the-loop, and monitoring/feedback loops
+  - Design and implement AI automation solutions using Microsoft Power Platform and
+    AWS Bedrock, defining RAG patterns, tool/function calling, prompt management,
+    and evaluation frameworks
+  - Select services and reference designs across Azure and AWS for secure, scalable
+    deployments
+  - Develop APIs, microservices, and integration layers for enterprise systems (ERP,
+    CRM, ITSM)
+  - Integrate AI solutions with RPA platforms (Power Automate, UiPath) and business
+    applications
+  - Lead design reviews, threat modelling, and post-incident reviews
+  - Establish guardrails for safety, privacy, governance, PII handling, model versioning,
+    and auditability
+  - Collaborate with Product/Business to identify automation opportunities and shape
+    roadmaps and success metrics
+  use_cases:
+  - Enterprise AI-powered automation to improve speed, quality, and scalability of
+    business operations
+  - Subscriptions business management and scaling (lifecycle, billing, retention)
+  - Automation of enterprise workflows spanning ERP, CRM, and ITSM systems
+  - AI/ML-driven alerting and anomaly detection
+  - Operational efficiency and customer experience enhancement
+  skills:
+    genai: [RAG, Function Calling, Prompt Engineering, AWS Bedrock, Azure OpenAI]
+    ml: [LLMs]
+    web: [APIs, Microservices]
+    databases: []
+    data: []
+    cloud: [Azure, AWS, AWS Lambda, API Gateway, AKS, Azure Functions]
+    ops: [CI/CD, Docker, Guardrails]
+    languages: []
+    domains: []
+    other: [Power Platform, Power Automate, Power Apps, UiPath, RPA]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12619000'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:39:12.020014'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

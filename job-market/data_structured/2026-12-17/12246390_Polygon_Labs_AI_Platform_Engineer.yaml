@@ -1,0 +1,89 @@
+company:
+  name: Polygon Labs
+  stage: null
+  focus: Blockchain payments and onchain money infrastructure
+position:
+  title: AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships agent workflows, MCP servers,
+      guardrails, and LLM eval frameworks—directly shaping
+      agent/model behavior and output quality. LLM/agent
+      components are central, so it's ai-first.
+  responsibilities:
+  - Move agentic workflows into production with SLAs for real users (spec-to-PR agents,
+    AI code review, incident triage, KYB review)
+  - Build and manage MCP servers including design, hosting, security, and per-user
+    OAuth authentication
+  - Develop autonomous agents that plan and act across tools through trust stages
+  - 'Embed guardrails: agent identities, scoped credentials, audit logs, approval
+    gates, least-privilege access'
+  - Build evaluation frameworks with test sets, regression suites, and live production
+    scoring
+  - 'Instrument agent observability: tracing, latency, cost, drift detection, and
+    Operator dashboards'
+  - Track AI spend across providers with budgets, alerts, and attribution
+  - Create skills and plugins centralizing company knowledge, versioned for consistent
+    agent output
+  use_cases:
+  - Agent-driven automation across engineering, business development, compliance,
+    support, and finance
+  - Spec-to-PR coding agents and AI code review
+  - Incident triage automation
+  - KYB (know-your-business) compliance review automation
+  - Company knowledge centralization for consistent agent output
+  - Spend tracking and attribution across AI providers
+  skills:
+    genai: [Agentic Workflows, MCP, Claude Code, Codex, Anthropic API, OpenAI API,
+      Guardrails, LLM Evaluation, Prompt Engineering, Embeddings, Semantic Search,
+      AI Agents]
+    ml: []
+    web: [OAuth, SSO]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Cloud Infrastructure]
+    ops: [Langfuse, LangSmith, Observability, OpenTelemetry, Grafana, Datadog, CI/CD,
+      GitHub Actions, Docker, Monitoring]
+    languages: [TypeScript, Python, Go]
+    domains: []
+    other: [Okta, SCIM, OpenRouter, LiteLLM, n8n, GitHub Apps, 1Password, System Design,
+      Data Modeling, Code Review, Blockchain, Fine-Tuning, Slack, GitHub, Jira, HubSpot,
+      Modal, Agent Memory]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12246390'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:29:25.877204'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

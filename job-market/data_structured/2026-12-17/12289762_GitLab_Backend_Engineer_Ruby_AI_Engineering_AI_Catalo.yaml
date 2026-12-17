@@ -1,0 +1,51 @@
+company:
+  name: GitLab
+  stage: null
+  focus: DevSecOps orchestration platform for software delivery
+position:
+  title: 'Backend Engineer (Ruby), AI Engineering: AI Catalog'
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds the Duo Agent Platform itself: how agents
+      are created, connected to tools, executed, and observed
+      across GitLab. Designing agent flows, tool integrations, and
+      execution harnesses is shaping agent behavior, and the
+      LLM/agent component makes it ai-first rather than classical
+      ML.
+  responsibilities:
+  - Develop, ship and maintain features for the Duo Agent Platform in the GitLab monolith
+    (Ruby) and the AI Gateway (Python)
+  - Design, implement and review GraphQL and REST APIs and their backend logic
+  - Work with Product Management, UX, frontend, backend and AI specialists to refine
+    requirements and ship improvements iteratively
+  - Improve and extend automated testing with RSpec and other frameworks
+  - Share standards and learnings for responsible AI integration across engineering
+  - Participate in Tier 2 on-call rotations, root cause analysis, and improve observability
+    and resiliency
+  - Track the competitive landscape to keep the agent platform best-in-class
+  use_cases:
+  - Platform for AI agents that work across the software delivery lifecycle
+  - Agent creation, sharing and connection to tools inside and outside GitLab
+  - Agent execution and observation across GitLab
+  - Catalog of agents and agent flows for customers
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: [Ruby on Rails, GraphQL, REST APIs, Vue]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Ruby, Python, SQL]
+    domains: []
+    other: [RSpec]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12289762'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:30:50.379511'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

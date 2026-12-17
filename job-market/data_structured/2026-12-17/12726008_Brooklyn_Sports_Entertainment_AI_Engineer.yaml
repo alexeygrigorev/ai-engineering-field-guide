@@ -1,0 +1,59 @@
+company:
+  name: Brooklyn Sports & Entertainment
+  stage: null
+  focus: |-
+    Sports, entertainment, and hospitality company owning
+    Brooklyn Nets and Barclays Center
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agent workflows, tool-calling
+      patterns, guardrails, and evaluation pipelines for LLM
+      agents (LangGraph, Amazon Bedrock), directly shaping model
+      behavior and output quality. LLM/agent components dominate,
+      so it is ai-first.
+  responsibilities:
+  - Design and build agent-based workflows automating internal processes across ticketing,
+    partnerships, HR, digital products, and venue operations
+  - Develop agent orchestration patterns using LangGraph and Amazon Bedrock
+  - Build integrations with Salesforce, internal APIs, analytics dashboards, and operational
+    data platforms
+  - Implement reliable tool-calling patterns for agents to safely execute operational
+    tasks
+  - Build CodeAI agents supporting code generation, test creation, documentation,
+    debugging, and pull request analysis
+  - Contribute to internal AI-assisted development pipelines and guardrails
+  - Participate in deployment, monitoring, and incident response for AI systems
+  - Improve agent reliability through evaluation pipelines, observability metrics,
+    and tool-call success monitoring
+  use_cases:
+  - Automating ticketing workflows with an agent that gathers sales insights, CRM
+    data, and historical context for client meeting preparation
+  - Generalized AI Coworker agent assisting teams across departments with research,
+    reporting, and operational tasks
+  - CodeAI agents for code generation, test creation, documentation, debugging, and
+    pull request analysis
+  - Automating business workflows across partnerships, HR, and venue operations
+  - AI-assisted internal development pipelines
+  skills:
+    genai: [LangGraph, Agentic Workflows, AI Agents, Function Calling, Guardrails,
+      Codex, Cursor, Claude Code, LLM Evaluation, LLMs]
+    ml: []
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: [AWS Bedrock, AWS]
+    ops: [Monitoring, LLMOps]
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Salesforce]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12726008'
+  location: Brooklyn, USA
+  extracted_at: '2026-12-17T17:38:52.429649'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

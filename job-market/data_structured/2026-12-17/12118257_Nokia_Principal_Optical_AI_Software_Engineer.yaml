@@ -1,0 +1,58 @@
+company:
+  name: Nokia
+  stage: null
+  focus: Network infrastructure and optical communication systems
+position:
+  title: Principal Optical AI Software Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds software for subsea optical communications
+      and uses AI-assisted development tools, coding agents, and
+      generative AI as productivity aids. It does not shape any
+      model's behaviour through prompts, retrieval, training, or
+      evals — the AI tools are consumed to write and prototype the
+      actual (non-AI-model) software. Under the edge case for AI
+      coding assistants, this is ai-support.
+  responsibilities:
+  - Design and develop software solutions to optimize subsea optical links for performance,
+    reliability, and operational efficiency
+  - Create user-focused applications and interfaces for commissioning and operating
+    EDFA and Raman backhaul systems
+  - Develop analytics and decision-support algorithms to assess cable aging, recommend
+    retesting strategies, and streamline recommissioning
+  - Design automation and optimization solutions for upgrading existing cable systems
+    with minimal operational impact
+  - Build simulation, modeling, and data-analysis capabilities for cable commissioning,
+    network optimization, and predictive performance assessment
+  - Collaborate with optical, systems, and software engineers to translate technical
+    requirements into software solutions
+  - Participate in customer demonstrations and proof-of-concept activities showcasing
+    software capabilities
+  use_cases:
+  - Subsea optical link performance optimization and reliability
+  - Cable commissioning and recommissioning decision support
+  - Cable aging assessment and predictive degradation analysis
+  - Automation of capacity upgrades for existing subsea cable systems
+  - Optical network simulation and modeling for performance prediction
+  skills:
+    genai: [Generative AI]
+    ml: [Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: []
+    domains: [Optical Communications]
+    other: [EDFA Amplification, Raman Amplification, Submarine Optical Communication
+        Systems, Optical Power Flow Analysis, GN Models]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12118257'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:28:12.729478'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

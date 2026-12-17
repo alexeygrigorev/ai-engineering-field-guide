@@ -1,0 +1,54 @@
+company:
+  name: Ciklum
+  stage: null
+  focus: Custom product engineering for enterprises and startups
+position:
+  title: Senior Artificial Intelligence/Machine Learning Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and evaluates LLM agents, multi-
+      agent systems, RAG pipelines, prompts, and guardrails
+      directly - shaping model behaviour and output quality.
+      Forward-deployed engineer adapting AI solutions at client
+      sites, which is also ai-first.
+  responsibilities:
+  - Embed with client teams to map and decompose manual business workflows into modular
+    AI-agent pipelines
+  - Own the full lifecycle of AI solutions from discovery and architecture through
+    deployment, evaluation, and iteration
+  - Architect, build, and optimize multi-agent networks, tool integrations, and reusable
+    agent skills
+  - Integrate AI workflows with client enterprise infrastructure such as SharePoint,
+    Email, Jira, and SAP
+  - Design and build MCP servers to standardize tool integration across agents
+  - Build RAG pipelines with vector databases, custom chunking, and retrieval optimization
+  - Translate technical concepts into actionable solutions for non-technical stakeholders
+  use_cases:
+  - Automation of manual business workflows for enterprise clients
+  - Document processing of unstructured sources such as PDFs, Excel, and emails
+  - Multi-agent task delegation and result aggregation across enterprise systems
+  - RAG-based retrieval over client databases and document repositories
+  - Enterprise integration with SharePoint, Jira, Email, and SAP
+  skills:
+    genai: [LLMs, RAG, AI Agents, Multi-Agent Systems, Agentic Workflows, Function
+        Calling, Prompt Engineering, Guardrails, LangGraph, CrewAI, AutoGen, Strands,
+      MCP, Embeddings, Chain-of-Thought, LLM Evaluation]
+    ml: []
+    web: [FastAPI, REST APIs, OAuth]
+    databases: [Vector Databases, pgvector, Pinecone, OpenSearch]
+    data: []
+    cloud: [AWS, AWS Lambda, AWS S3, ECS]
+    ops: [Docker, CI/CD, GitHub Actions, Observability]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13679959'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:51:57.185389'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

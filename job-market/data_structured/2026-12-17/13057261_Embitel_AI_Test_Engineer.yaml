@@ -1,0 +1,54 @@
+company:
+  name: Embitel
+  stage: null
+  focus: Automotive software development for VW Group's CARIAD
+position:
+  title: AI Test Engineer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role evaluates perception system output quality
+      (analyzing performance, identifying edge cases, defining
+      acceptance criteria, judging feature readiness), which is
+      shaping via evaluation. The targets are classical
+      perception/ADAS systems (computer vision, sensor fusion)
+      with no LLM or agent component, so it is ml-first.
+  responsibilities:
+  - Define, implement, and maintain KPIs to measure system performance and quality
+  - Develop automated KPI computation, validation, benchmarking, and reporting workflows
+  - Build scalable data processing and ground-truth evaluation pipelines
+  - Analyze perception performance, identify edge cases, and root causes of failures
+  - Develop dashboards, visualizations, and KPI reporting tools for stakeholders
+  - Translate product and system requirements into measurable validation criteria
+  - Integrate KPI frameworks into validation infrastructure and CI/CD workflows
+  - Define feature-specific validation strategies, test scenarios, and coverage criteria
+    for nominal, edge-case, and regression conditions
+  - Ensure KPI traceability from stakeholder requirements to validation results
+  - Evaluate feature readiness through performance assessments and provide data-driven
+    release recommendations
+  use_cases:
+  - Perception validation for ADAS and autonomous driving applications
+  - KPI measurement and reporting for perception system quality
+  - Ground-truth evaluation of perception performance on large-scale sensor datasets
+  - Edge-case and regression testing for ADAS perception functions
+  - Data-driven feature readiness and release decisions
+  skills:
+    genai: []
+    ml: [Object Detection, Tracking, Sensor Fusion, Open3D, OpenCV]
+    web: [Streamlit]
+    databases: []
+    data: [NumPy, Pandas, SciPy]
+    cloud: []
+    ops: [Pytest, Regression Testing, CI/CD, Docker, Git]
+    languages: [Python, C++, SQL, Bash]
+    domains: [Computer Vision]
+    other: [Plotly, Validation Methodologies, KPI Engineering, Ground-Truth Annotation,
+      Performance Benchmarking]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13057261'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:45:54.834634'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

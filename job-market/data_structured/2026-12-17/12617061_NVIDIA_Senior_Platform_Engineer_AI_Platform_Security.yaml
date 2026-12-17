@@ -1,0 +1,48 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU hardware and accelerated computing platforms
+position:
+  title: Senior Platform Engineer, AI Platform Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role includes leading adversarial testing (prompt
+      injection, tool misuse, sandbox escape) against AI agents
+      and building detection and guardrail-like controls for
+      misbehaving agents, which is directly shaping/evaluating
+      model output quality and safety. The target is LLM-driven
+      agents, so it is ai-first rather than ml-first.
+  responsibilities:
+  - Partner with AI researchers, ML engineers, and platform teams to turn agent usage
+    insights into secure paths to production, including safe reinforcement learning
+  - Build and operate gateways, proxies, and sandboxes through which AI agents access
+    GPU clusters, with identity, limits, and audit trails
+  - Map workloads to risk-rated infrastructure and harden Kubernetes, container runtimes,
+    compute nodes, multi-cloud networking, and access controls
+  - Lead adversarial testing of controls (credential replay, sandbox escape, egress
+    bypass, prompt injection) and build detection and incident response for misbehaving
+    agents
+  - Translate security policy into enforceable controls, runbooks, and release criteria
+    with measurable risk and quality metrics
+  use_cases: []
+  skills:
+    genai: [AI Agents, Prompt Injection, MCP]
+    ml: [PyTorch, NeMo, Reinforcement Learning]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, Slurm, MLOps, CI/CD, Linux, DevSecOps]
+    languages: [Go, Python, Rust, C++]
+    domains: []
+    other: [eBPF, gVisor, Firecracker, Distributed Systems]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12617061'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:40:42.911880'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

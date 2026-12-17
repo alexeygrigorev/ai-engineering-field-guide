@@ -1,0 +1,53 @@
+company:
+  name: PeopleLoop
+  stage: null
+  focus: AI-powered benefits and PEO solutions
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behaviour: writing prompts,
+      designing retrieval and tool use, building guardrails,
+      structured outputs, evals, and human-in-the-loop feedback
+      loops. It is explicitly applied AI with hosted LLMs, not
+      classical ML.
+  responsibilities:
+  - Build AI-powered product features for admin, broker, and employee workflows
+  - Integrate and optimize hosted LLM endpoints, tuning latency, cost, throughput,
+    and quality
+  - Build ingestion pipelines that extract and structure data from plan documents
+    using AI
+  - Design grounded, traceable, and auditable AI outputs
+  - Develop systems combining prompting, retrieval, and tool use with guardrails and
+    structured outputs
+  - Create evaluation workflows measuring accuracy, grounding, and user impact
+  - Design human-in-the-loop workflows with review, approval, and feedback learning
+  - Set engineering standards for AI feature development and mentor other engineers
+  use_cases:
+  - Document ingestion and structured data extraction from benefits plan documents
+  - Compliance reasoning over people operations documents
+  - Personalized benefits recommendations and decision support for employees and admins
+  - Automation of complex HR, broker, and admin workflows
+  - Explainable, auditable AI outputs for benefits and PEO products
+  skills:
+    genai: [LLMs, Prompt Engineering, RAG, Agentic Workflows, Structured Outputs,
+      Guardrails, LLM Evaluation, Function Calling]
+    ml: [Model Evaluation]
+    web: [APIs]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Human-in-the-Loop]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12421382'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:36:30.014772'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

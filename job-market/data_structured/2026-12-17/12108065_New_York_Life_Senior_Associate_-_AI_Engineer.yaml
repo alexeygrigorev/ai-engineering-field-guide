@@ -1,0 +1,61 @@
+company:
+  name: New York Life
+  stage: null
+  focus: Life insurance and financial services
+position:
+  title: Senior Associate - AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, implements, and refines LLM/RAG approaches
+      (embeddings, retrieval optimization, prompt orchestration)
+      and helps design agentic AI solutions with guardrails and
+      evaluators, so the person shapes model behaviour of
+      LLM/agent components. It also builds classical ML models,
+      and a role shaping both is ai-first.
+  responsibilities:
+  - Execute AI/ML initiatives in partnership with data, technology, product and business
+    teams
+  - Deliver business-aligned OKRs tied to enterprise value creation
+  - 'Contribute to the end-to-end model lifecycle: data exploration, feature engineering,
+    training/validation, deployment, monitoring, and iteration'
+  - Design, build, and validate supervised and unsupervised ML models (classification,
+    regression, survival analysis, clustering)
+  - Apply statistical methods including hypothesis testing, causal inference, and
+    A/B testing to validate model performance
+  - Develop and operationalize models on AWS/GCP (SageMaker, Bedrock) and data platforms
+    (Snowflake, Databricks)
+  - Assist in designing agentic AI-powered solutions with human-in-the-loop checkpoints,
+    escalation thresholds, and safety guardrails
+  - Implement and refine LLM/RAG approaches with vector stores, embeddings, retrieval
+    optimization, and prompt orchestration
+  - Build lightweight UI prototypes (e.g., Streamlit) and expose AI capabilities via
+    APIs and dashboards
+  use_cases:
+  - Automating routine business tasks with agentic AI and human-in-the-loop checkpoints
+  - Improving client, agent, and employee experiences for a life insurance company
+  - Efficiency gains through traditional ML, Generative AI, and Agentic AI solutions
+  - LLM/RAG solutions with retrieval optimization for enterprise knowledge access
+  - Insurance and consumer finance ML use cases such as classification, regression,
+    and survival analysis
+  skills:
+    genai: [Generative AI, AI Agents, LLMs, Prompt Engineering, RAG, Embeddings, Agentic
+        Workflows, Guardrails, LLM Evaluation]
+    ml: [Machine Learning, Model Training, Feature Engineering, Model Evaluation,
+      SHAP, Probabilistic Modeling, Model Monitoring, Model Interpretability]
+    web: [Streamlit]
+    databases: [Snowflake, Vector Databases]
+    data: [Statistical Methods, Databricks]
+    cloud: [AWS, GCP, SageMaker, AWS Bedrock]
+    ops: [CI/CD, MLOps, Git, GitHub]
+    languages: [Python, SQL]
+    domains: []
+    other: [Hypothesis Testing, Causal Inference, A/B Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12108065'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:26:39.775012'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

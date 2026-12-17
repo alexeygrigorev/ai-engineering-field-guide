@@ -1,0 +1,58 @@
+company:
+  name: Relanto
+  stage: null
+  focus: IT services and consulting
+position:
+  title: Lead AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent flows, orchestration, RAG pipelines,
+      evaluation frameworks, guardrails, and prompt engineering
+      for LLM-based systems, which is squarely shaping model
+      behavior. Heavy LLM/agent component, no classical ML focus,
+      so ai-first.
+  responsibilities:
+  - Design and develop cloud-native AI applications, agentic workflows, and reusable
+    AI platform capabilities
+  - Architect agent-based solutions with orchestration, state, memory, context, and
+    multi-agent patterns
+  - Design and implement RAG pipelines covering ingestion, chunking, embeddings, indexing,
+    retrieval, and re-ranking
+  - Establish evaluation strategies and integrate automated evaluations into the engineering
+    lifecycle
+  - Implement guardrails and security controls against prompt injection, hallucinations,
+    and unsafe responses
+  - Build and maintain REST APIs, asynchronous services, tool integrations, and connectors
+    for AI agents
+  - Deploy and operate AI services on AWS or GCP with CI/CD, monitoring, and observability
+  - Provide technical leadership, mentorship, and code reviews to engineers
+  use_cases:
+  - Cloud-hosted agentic AI applications and platforms
+  - Enterprise AI agents with tool use and multi-agent orchestration
+  - RAG-based document retrieval and grounded answer generation
+  - Human-in-the-loop review and approval of business-critical AI decisions
+  - Production monitoring, evaluation, and cost optimization of AI services
+  skills:
+    genai: [AI Agents, Agentic Workflows, Semantic Kernel, LangGraph, LangChain, Multi-Agent
+        Systems, LLMs, RAG, Prompt Engineering, Function Calling, Embeddings, Guardrails,
+      Fine-Tuning, MCP, Generative AI, Structured Outputs]
+    ml: [Transformers, Model Evaluation, RLHF]
+    web: [REST APIs, JSON]
+    databases: [Vector Databases, Vector Search, Semantic Search, Pinecone, Weaviate,
+      Milvus, OpenSearch, PostgreSQL, pgvector, MySQL, MongoDB, DynamoDB, NoSQL]
+    data: [Kafka, RabbitMQ, Event-Driven Architecture]
+    cloud: [AWS, GCP, AWS Bedrock, ECS, EKS]
+    ops: [Docker, CI/CD, GitHub Actions, Kubernetes, Observability, Monitoring, Terraform,
+      Infrastructure as Code, LLMOps]
+    languages: [Python, Java, Go, pytest]
+    domains: [NLP]
+    other: [Distributed Systems, Code Review, Responsible AI, Test-Driven Development]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12213249'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T18:05:49.429163'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: Revspire
+  stage: null
+  focus: |-
+    AI-powered conversational software for home services
+    businesses
+position:
+  title: Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes agent behavior through model selection,
+      prompting, context, orchestration, and evaluation of
+      conversational LLM agents, which is squarely ai-first. The
+      work centers on LLM-powered voice/SMS/email agents, not
+      classical ML.
+  responsibilities:
+  - Analyze production conversations, calls, and traces to identify agent failure
+    patterns
+  - Define quality dimensions and build evaluation datasets using human review, automated
+    graders, and production metrics
+  - Run experiments with offline evaluations and controlled rollouts to compare approaches
+  - 'Improve voice agent experience: turn-taking, interruptions, latency, transcription
+    errors, and naturalness'
+  - Ship improvements to production and monitor reliability, cost, and regressions
+  - Build reusable datasets, evaluations, debugging tools, and release checks from
+    production findings
+  - Improve agents through model selection, prompting, context, and orchestration
+  use_cases:
+  - Customer service agents handling voice, SMS, and email for home services businesses
+  - Booking appointments and managing customer experience for roofing, HVAC, and plumbing
+    companies
+  - 'Voice conversational experience: turn-taking, interruptions, latency, and naturalness'
+  - Automated evaluation and quality improvement of production agents
+  skills:
+    genai: [LLMs, AI Agents, Prompt Engineering, LLM Evaluation, Multi-Agent Systems]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: [Experimentation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13051389'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:48:50.255937'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

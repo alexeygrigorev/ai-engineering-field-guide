@@ -1,0 +1,59 @@
+company:
+  name: Healthfirst, Inc
+  stage: null
+  focus: Health insurance and healthcare services
+position:
+  title: Sr AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role goes beyond oversight: it develops reusable
+      security patterns and guardrails for AI architectures and
+      builds/automates security tests and tools to evaluate LLM,
+      RAG, and agentic AI output behaviour. Since the targets are
+      LLM and agent components, it is ai-first.
+  responsibilities:
+  - Perform security architecture reviews and threat modeling for AI-enabled applications
+  - Conduct hands-on security testing of LLM, RAG, and agentic AI solutions
+  - Identify vulnerabilities such as prompt injection, sensitive-data exposure, insecure
+    retrieval, excessive permissions, and unsafe tool use
+  - Assess security risks of AI agents, model integrations, vector databases, and
+    third-party AI services
+  - Develop reusable security patterns and guardrails for common AI architectures
+  - Build and automate security tests and tools used to evaluate AI applications
+  - Assess how PHI and PII flow through prompts, models, APIs, retrieval systems,
+    embeddings, vector stores, and agents
+  - Partner with privacy, compliance, legal, risk, and AI governance teams to translate
+    requirements into technical controls
+  use_cases:
+  - Security testing and threat modeling of LLM, RAG, and agentic AI applications
+    in healthcare
+  - Protecting PHI and PII flowing through prompts, retrieval systems, and AI agents
+  - Securing AI agents' tool permissions, API access, and authorization
+  - Red teaming and penetration testing of production generative AI systems
+  - Secure and responsible AI adoption in a regulated healthcare environment
+  skills:
+    genai: [LLMs, RAG, AI Agents, Prompt Injection, MCP, Guardrails, Embeddings, Azure
+        OpenAI, AWS Bedrock, Vertex AI, Generative AI]
+    ml: []
+    web: [APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, DevSecOps, Terraform, Infrastructure as Code, CloudFormation, Red
+        Teaming]
+    languages: [Python]
+    domains: []
+    other: [Threat Modeling, Vulnerability Assessment, Penetration Testing, Incident
+        Response, OWASP, MITRE ATLAS, SBOM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12439621'
+  location: Lake Mary, USA
+  locations:
+  - Lake Mary, USA
+  - New York, USA
+  extracted_at: '2026-12-17T17:37:05.457532'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

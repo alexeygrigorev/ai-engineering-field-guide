@@ -1,0 +1,54 @@
+company:
+  name: UpSmith
+  stage: null
+  focus: |-
+    AI-powered customer outreach automation for home services
+    companies
+position:
+  title: AI Software Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents that hold customer conversations,
+      take actions on a shop's behalf, and know when to escalate —
+      designing agent flows and shaping LLM output quality is
+      core. LLMs are used throughout the product, so this is ai-
+      first.
+  responsibilities:
+  - Build AI agents that hold real customer conversations, take actions on a shop's
+    behalf, and escalate to humans when needed
+  - Build decision systems determining which customers to contact, when, and why,
+    with configurable and explainable logic
+  - Turn messy data from client systems into reliable inputs for products and agents
+  - Build client-facing products giving owners and office teams visibility into their
+    business and UpSmith's work
+  - Improve and replace client-critical systems without disruption
+  - Own core platform systems end to end, shaping technical direction and architectural
+    decisions
+  - Test rigorously whether models work and measure business impact of shipped work
+  use_cases:
+  - Automated customer outreach via phone and text for home services companies
+  - Booking maintenance appointments, following up on estimates, and confirming jobs
+  - Re-engaging lapsed customers for HVAC, plumbing, and electrical shops
+  - Keeping technicians busy by managing shop workloads
+  - Client dashboards showing business activity and UpSmith's actions
+  skills:
+    genai: [LLMs, AI Agents]
+    ml: []
+    web: [React]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [AWS]
+    ops: []
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12415776'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:42.393056'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

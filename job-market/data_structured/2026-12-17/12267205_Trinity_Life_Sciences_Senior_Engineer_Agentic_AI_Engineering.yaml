@@ -1,0 +1,56 @@
+company:
+  name: Trinity Life Sciences
+  stage: null
+  focus: Life sciences commercialization and evidence-based solutions
+position:
+  title: Senior Engineer, Agentic AI Engineering
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds and operates cloud, container, and GPU
+      infrastructure that supports AI teams' agentic applications.
+      It does not shape model behaviour (no prompt engineering,
+      RAG design, or training/fine-tuning ownership); it
+      provisions, deploys, and monitors models and platforms
+      others build, which is ai-support per the serving/hosting
+      edge case.
+  responsibilities:
+  - Build and maintain cloud infrastructure across AWS, Azure or GCP to support AI
+    applications and services
+  - Configure and manage Kubernetes clusters and Docker-based containerised environments
+    for AI workloads
+  - Assist in setting up MCP servers, AI gateways, model access services and AI guardrails
+  - Support GPU-based infrastructure for model training, fine-tuning and inference
+  - Develop and maintain infrastructure automation using Terraform, CloudFormation,
+    Python, Shell and Bash
+  - Implement CI/CD pipelines and reusable deployment configurations
+  - Monitor cloud infrastructure, AI services and containers using CloudWatch or Langfuse
+    for observability
+  - Collaborate with AI engineers, data scientists and security teams on access controls
+    and data protection
+  use_cases:
+  - Cloud and container infrastructure for Agentic AI platforms
+  - Model deployment and serving for AI workloads
+  - Digital Twins
+  - Talk to Your Data enterprise solutions
+  - GPU infrastructure for model training, fine-tuning and inference
+  skills:
+    genai: [MCP, Guardrails]
+    ml: []
+    web: []
+    databases: [Snowflake]
+    data: []
+    cloud: [AWS, Azure, GCP, SageMaker, IAM]
+    ops: [Kubernetes, Docker, Terraform, CloudFormation, CI/CD, Git, Langfuse, CloudWatch,
+      Model Deployment]
+    languages: [Python, Bash, Shell]
+    domains: []
+    other: [DevOps, Code Review]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12267205'
+  location: Gurugram, IND
+  extracted_at: '2026-12-17T17:36:19.300042'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,57 @@
+company:
+  name: UFS LLC
+  stage: null
+  focus: Technology and services partner for community banks
+position:
+  title: Lead AI ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/RAG, MCP tool orchestration,
+      guardrails, and the evaluation harness for an LLM platform —
+      directly shaping model behaviour and output quality. LLM
+      components dominate, so it is ai-first.
+  responsibilities:
+  - Build retrieval and verifications over data systems with shown queries and citations
+    for every answer
+  - Stand up self-hosted open-weight model serving and embeddings inside bank environments
+    and evolve RAG to a dedicated standard
+  - Design the MCP tool layer exposing audited read-only tools (metrics, documents,
+    customer 360)
+  - Build and maintain the evaluation harness as a release gate (golden-question regression,
+    groundedness and retrieval metrics)
+  - 'Implement LLM guardrails: PII redaction, prompt-injection defenses, cost and
+    row limits'
+  - Partner with data teams so the model selects governed metrics from the semantic
+    layer rather than improvising SQL
+  - Document model architecture, evaluation methodology, and guardrail controls for
+    audits and security reviews
+  - Track latency, cost, and quality trade-offs across model versions and deployment
+    configurations
+  use_cases:
+  - Verified, cited answers over governed banking data metrics
+  - Text-to-metrics querying against a semantic layer for community banks
+  - Customer 360 and document retrieval with audited tool access
+  - Guarded LLM assistant with PII redaction and prompt-injection defenses in a regulated
+    banking environment
+  skills:
+    genai: [RAG, Prompt Engineering, LlamaIndex, Haystack, MCP, Function Calling,
+      Guardrails, Embeddings, LLMs, LLM Evaluation]
+    ml: [vLLM, Fine-Tuning, NLP, CUDA]
+    web: []
+    databases: [Qdrant, pgvector]
+    data: [dbt]
+    cloud: []
+    ops: [Ollama]
+    languages: [Python, SQL]
+    domains: []
+    other: [Text-to-SQL, NIST CSF 2.0]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12218826'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:28:44.838107'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

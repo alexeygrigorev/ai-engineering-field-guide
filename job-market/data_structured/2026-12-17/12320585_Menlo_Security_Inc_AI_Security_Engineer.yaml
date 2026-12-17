@@ -1,0 +1,86 @@
+company:
+  name: Menlo Security Inc.
+  stage: null
+  focus: Browser and AI agent security platform
+position:
+  title: AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains and retrains proprietary Prompt Injection
+      SLMs and other detection models, and builds the
+      benchmark/evaluation harnesses that judge model detection
+      quality, which directly shapes model behaviour and output
+      quality. The targets include SLMs (language models), so Step
+      2 classifies it as ai-first despite the heavy data-pipeline
+      emphasis.
+  responsibilities:
+  - Design and operate automated data collection, mining, and web-scraping pipelines
+    to gather threat samples from surrogate traffic and web sources
+  - Build data processing, annotation, and dataset curation workflows for training
+    and retraining models such as Prompt Injection SLMs, Shadow-AI detection models,
+    Malicious Macro classifiers, and PII detection
+  - Capture false-positive samples from live user/DDR flows and integrate them into
+    model retraining pipelines
+  - Develop automated benchmarking and evaluation harnesses to test model detection
+    quality, runtime performance, and accuracy against baseline models
+  - Build automated pipelines for model training across various models
+  - Work with research and software engineering teams to turn detection telemetry
+    into model improvements
+  - Track dataset size, diversity, labeling accuracy, and ingestion throughput as
+    key KPIs
+  use_cases:
+  - Training Prompt Injection SLMs to detect prompt injection attacks in web traffic
+    and agent workflows
+  - Shadow-AI detection models for identifying unauthorized AI usage
+  - Malicious macro classifiers for document threat detection
+  - PII and content classification engines for data protection
+  - Security evaluation benchmarks comparing proprietary models against baseline models
+  skills:
+    genai: []
+    ml: [Machine Learning, Model Training, Fine-Tuning, Model Evaluation, NLP]
+    web: []
+    databases: []
+    data: [Data Pipelines, Web Scraping]
+    cloud: [AWS, GCP]
+    ops: [Docker, Terraform, Kubernetes, Linux]
+    languages: [Python, C++, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12320585'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - AUT
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:31:17.737615'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

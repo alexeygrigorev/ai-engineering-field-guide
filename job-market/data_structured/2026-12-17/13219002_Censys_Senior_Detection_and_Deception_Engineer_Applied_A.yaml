@@ -1,0 +1,54 @@
+company:
+  name: Censys
+  stage: null
+  focus: Internet visibility and threat intelligence platform
+position:
+  title: Senior Detection and Deception Engineer, Applied AI, Intelligence
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds internet-facing honeypots, sensors, and
+      signature-based detections (Suricata/Zeek); nothing in the
+      responsibilities involves shaping LLM or classical ML model
+      behaviour. The 'Applied AI' team name does not override the
+      absence of any model work, so the role is ai-support.
+  responsibilities:
+  - Co-own the sensor and lure architecture including design, placement, capture paths,
+    and handoff into the data pipeline
+  - Decide sensor placement across providers, ASNs, and geographies and maintain the
+    placement/coverage model
+  - Estimate and track per-sensor and per-lure infrastructure costs across compute,
+    egress, and storage, and contribute forecasts
+  - Serve as technical point of contact with SRE, data engineering, research, product,
+    and legal teams
+  - Assist with milestone planning, task breakdown, estimation, and stakeholder status
+    communication
+  - Define and maintain the detection methodology (tagging, versioning, validation,
+    precision) and author high-priority detections
+  - Mentor teammates across detection, deception, and infrastructure and present work
+    at tech talks
+  use_cases:
+  - Internet-wide adversary observation through attacker-facing sensors and lures
+  - Detection of attacker and scanner activity against internet-facing services
+  - Threat intelligence and hunting capabilities on the Censys platform
+  - Deception technology to study and fingerprint adversary behavior
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: [BigQuery]
+    data: []
+    cloud: []
+    ops: [Terraform, Infrastructure as Code, Docker]
+    languages: [Go, Python, SQL]
+    domains: []
+    other: [Suricata, Zeek, Snort, Networking, FinOps, Honeypots, Deception]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13219002'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:49:58.310086'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

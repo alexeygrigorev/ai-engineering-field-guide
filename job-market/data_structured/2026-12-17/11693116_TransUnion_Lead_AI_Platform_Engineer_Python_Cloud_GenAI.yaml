@@ -1,0 +1,64 @@
+company:
+  name: TransUnion
+  stage: null
+  focus: Credit reporting and information services
+position:
+  title: Lead AI Platform Engineer (Python, Cloud & GenAI)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes LLM behaviour: prompt engineering,
+      context management, structured outputs, RAG pipeline design,
+      agent orchestration, and LLM evaluation frameworks. It
+      combines these with platform engineering, but the GenAI
+      design work is first-person responsibility, making it ai-
+      first.
+  responsibilities:
+  - Design and develop production-grade Python services, APIs, and microservices using
+    FastAPI and Flask
+  - Architect cloud-native infrastructure on GCP including GKE, Cloud Run, and event-driven
+    distributed systems
+  - Build data pipelines and infrastructure using BigQuery, Pub/Sub, Dataflow, and
+    Cloud Composer
+  - Establish infrastructure-as-code with Terraform and CI/CD automation, plus observability
+    and SRE practices
+  - Design production LLM applications with prompt engineering, context management,
+    and structured outputs
+  - Build RAG pipelines with embeddings, vector databases, reranking, and GraphRAG
+    knowledge architectures
+  - Define AI evaluation standards, golden datasets, and regression testing for LLM
+    applications and agents
+  - Design agentic AI orchestration patterns including tool calling, memory management,
+    and human-in-the-loop controls
+  - Mentor engineers, lead architecture reviews, and establish engineering standards
+    across teams
+  use_cases:
+  - Enterprise AI platform enabling product, data science, and engineering teams to
+    build intelligent systems
+  - Production LLM applications and GenAI services for enterprise business challenges
+  - Retrieval-augmented knowledge search and grounded generation over enterprise data
+  - Agentic AI workflows with tool calling and human-in-the-loop controls
+  - Real-time and batch data pipelines supporting analytics and ML training
+  - Cloud-native platform reliability and developer productivity
+  skills:
+    genai: [LangChain, LlamaIndex, LLMs, Generative AI, RAG, Prompt Engineering, Structured
+        Outputs, AI Agents, Agentic Workflows, Function Calling, LLM Evaluation]
+    ml: [PyTorch, Hugging Face, Transformers, Embeddings]
+    web: [FastAPI, Flask, REST APIs, GraphQL, Microservices]
+    databases: [Vector Databases]
+    data: [Pub/Sub, Dataflow, Cloud Composer, Cloud Storage, Data Pipelines]
+    cloud: [GCP, GKE, BigQuery, Vertex AI, IAM, Cloud Run, Cloud Build, Cloud Monitoring,
+      Cloud Logging]
+    ops: [Docker, Kubernetes, Terraform, CI/CD, Git, Infrastructure as Code, Prometheus,
+      Grafana, OpenTelemetry, Observability]
+    languages: [Python, Java, Go, TypeScript, asyncio]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11693116'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:26:54.533977'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

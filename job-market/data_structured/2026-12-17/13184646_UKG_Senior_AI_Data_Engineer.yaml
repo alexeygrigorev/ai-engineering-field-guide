@@ -1,0 +1,57 @@
+company:
+  name: UKG
+  stage: null
+  focus: Workforce management and HCM software platform
+position:
+  title: Senior AI Data Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core work is leading data platform and pipeline
+      engineering (ETL/ELT, lakehouse, cloud data architecture)
+      with no hands-on shaping of model behavior. Generative AI,
+      RAG, and embeddings appear only as things the candidate
+      "should be willing to learn" and as datasets prepared for
+      others' AI use cases, so this is ai-support.
+  responsibilities:
+  - Lead the architecture and delivery of scalable batch and streaming data pipelines,
+    data products, and lakehouse solutions across cloud environments
+  - Translate business, reporting, analytics, and AI requirements into technical designs,
+    data models, and delivery plans
+  - Build and review production-grade data solutions using Python, PySpark, SQL, Spark,
+    BigQuery, Azure Databricks, and Azure Data Lake
+  - Establish reusable engineering patterns for orchestration, metadata, schema evolution,
+    incremental processing, and backfills
+  - Define and uphold standards for coding, peer review, testing, version control,
+    CI/CD, and operational readiness
+  - Own reliability and performance of critical pipelines including monitoring, alerting,
+    recovery, and cost optimization
+  - Implement data quality controls, reconciliation, lineage, and observability
+  - Mentor and coach data engineers while providing technical direction and unblocking
+    delivery
+  - Prepare governed, well-documented datasets for AI and Generative AI use cases
+    including retrieval and semantic search workflows
+  use_cases:
+  - Analytics and reporting data platforms
+  - Governed curated datasets for enterprise AI and Generative AI use cases
+  - Semantic search and retrieval workflows over structured and unstructured data
+  - Cloud lakehouse migration and modernization from legacy data platforms
+  skills:
+    genai: [Embeddings, RAG, Generative AI, LLMs]
+    ml: []
+    web: []
+    databases: [Relational Databases, Vector Search]
+    data: [PySpark, Spark, Databricks, Data Pipelines, ETL, Data Modeling, Data Governance]
+    cloud: [GCP, Azure, BigQuery, AWS Bedrock]
+    ops: [CI/CD, Monitoring, Git]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13184646'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:47:20.756798'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

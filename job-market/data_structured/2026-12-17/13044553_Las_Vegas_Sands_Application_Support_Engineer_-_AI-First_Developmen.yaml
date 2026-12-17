@@ -1,0 +1,55 @@
+company:
+  name: Las Vegas Sands
+  stage: null
+  focus: Hospitality and casino resort operations
+position:
+  title: Application Support Engineer - AI-First Development
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role uses AI coding assistants (Claude Code, Copilot,
+      Cursor) as tools to debug and fix code, but never shapes
+      model behavior, prompts as product, retrieval, or agent
+      design. AI is used to do engineering/support work, which is
+      explicitly ai-support.
+  responsibilities:
+  - Serve as first line of technical support for the team's application portfolio,
+    triaging and prioritizing tickets by business impact
+  - Reproduce reported issues, gather logs and data samples, and document clear reproduction
+    steps
+  - Use AI-assisted development tools (Claude Code, GitHub Copilot) to navigate the
+    codebase, trace defects, and propose fixes, critically verifying AI output
+  - Analyze application logs, telemetry, and monitoring dashboards to identify errors
+    and failure patterns
+  - Write and run SQL queries to investigate data issues and confirm application behavior
+  - Implement small, well-scoped bug fixes and minor enhancements via pull request
+    workflow with tests and engineer review
+  - Build and maintain runbooks, known-error records, and troubleshooting guides;
+    track support metrics
+  - Escalate out-of-scope issues to the product team with complete diagnostic packages
+  use_cases:
+  - Production application support and incident management for a corporate AI-first
+    development portfolio
+  - AI-assisted debugging of defects in applications whose code is largely AI-generated
+  - Bug fixes and minor enhancements with test coverage and change management
+  - Data issue investigation and approved data corrections
+  skills:
+    genai: [MCP]
+    ml: []
+    web: [REST APIs]
+    databases: [Relational Databases]
+    data: []
+    cloud: [Azure]
+    ops: [Claude Code, GitHub Copilot, Git, CI/CD]
+    languages: [C#, JavaScript, TypeScript, Python, SQL, PowerShell, Bash]
+    domains: []
+    other: [Cursor, Jira, ServiceNow, Azure Monitor, ITIL]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13044553'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:07.451369'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

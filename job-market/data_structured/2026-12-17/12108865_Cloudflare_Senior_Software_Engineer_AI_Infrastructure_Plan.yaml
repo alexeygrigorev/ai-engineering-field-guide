@@ -1,0 +1,58 @@
+company:
+  name: Cloudflare
+  stage: null
+  focus: Global network and Internet security services
+position:
+  title: Senior Software Engineer, AI & Infrastructure Planning
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds multi-agent systems on Cloudflare Workers
+      with tool calling, structured output, multi-agent
+      orchestration, and prompt/eval iteration, translating
+      planning functions into LLM-driven workflows. The person
+      directly shapes agent and LLM behavior, so it is ai-first.
+  responsibilities:
+  - Collaborate with capacity planning, networking, and data center engineering teams
+    to encode domain expertise into structured specifications, data contracts, and
+    agent capabilities
+  - Architect, deploy, and maintain scalable production agents and durable workflows
+    on the Cloudflare Workers ecosystem (Durable Objects, Workflows, D1, R2, Queues,
+    Vectorize, Workers AI, AI Gateway)
+  - Translate infrastructure planning functions such as forecasting, supply planning,
+    and cost modeling into LLM-driven or deterministic agent workflows
+  - Implement risk tiering, approval checkpoints, audit logs, and execution lineage
+    for safe autonomous operations
+  - Incorporate predictive statistical and ML models into agent systems with BigQuery
+    pipelines and monitoring
+  - Author technical specifications and RFCs, perform peer design reviews, and set
+    architectural standards for AI agent deployment
+  use_cases:
+  - Agent-driven capacity forecasting and supply planning for a global network
+  - Automated cost modeling for infrastructure decisions
+  - Narrative documentation and executive approval workflows for planning
+  - Auditable autonomous infrastructure planning replacing notebooks and email threads
+  skills:
+    genai: [LLMs, Function Calling, Structured Outputs, Multi-Agent Systems, Prompt
+        Engineering, LLM Evaluation, AI Agents, LangGraph, AutoGen, A2A, Agentic Workflows]
+    ml: [Machine Learning, Forecasting]
+    web: [Hono, Zod, OpenAPI, React, Astro, HTTP APIs]
+    databases: [BigQuery, D1, Vectorize]
+    data: []
+    cloud: [Cloudflare Workers]
+    ops: [CI/CD, GitLab CI, Terraform]
+    languages: [TypeScript, SQL, Python]
+    domains: []
+    other: [Infrastructure Planning, Capacity Planning, BGP, Time Series Modeling]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12108865'
+  location: Austin, USA
+  locations:
+  - Austin, USA
+  - Lisbon, PRT
+  - London, GBR
+  extracted_at: '2026-12-17T17:26:37.680047'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

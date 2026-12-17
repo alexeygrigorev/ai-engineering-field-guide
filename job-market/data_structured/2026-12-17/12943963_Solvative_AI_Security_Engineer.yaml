@@ -1,0 +1,62 @@
+company:
+  name: Solvative
+  stage: null
+  focus: |-
+    Commerce, industrial IoT, and healthcare platform
+    development
+position:
+  title: AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds guardrails, input/output
+      filters, and automated security evals for LLM applications,
+      and runs adversarial testing (prompt injection, jailbreaks)
+      to shape model behavior and output quality — that is shaping
+      LLM systems, so ai-first. It is also customer-facing via
+      client security reviews and calls.
+  responsibilities:
+  - Threat model AI features and agent workflows covering prompts, retrieval layers,
+    tools, memory, and model APIs
+  - 'Run adversarial testing against LLM applications: prompt injection, jailbreaks,
+    data exfiltration, and excessive agent permissions'
+  - Review and harden MCP servers, tool integrations, and API connectors including
+    scopes and authentication
+  - Build and maintain guardrails, input and output filters, and automated security
+    evals that run in CI
+  - 'Own security for the AI delivery pipeline: secrets handling, supply chain, and
+    model-provider risk'
+  - Support client security questionnaires, penetration test responses, and compliance
+    reviews (HIPAA, SOC 2)
+  - Investigate security incidents involving AI systems end to end and write postmortems
+    and fixes
+  - Write engineering standards for building AI features safely
+  use_cases:
+  - Securing LLM and agent features in commerce, industrial IoT, and healthcare platforms
+  - Adversarial testing of production LLM applications including prompt injection
+    and data exfiltration
+  - Hardening MCP servers, tool integrations, and agent permissions
+  - Guardrails and automated security evals in CI for AI releases
+  - Compliance and security assurance for healthcare clients (HIPAA, SOC 2)
+  skills:
+    genai: [LLMs, AI Agents, MCP, RAG, Guardrails, Prompt Injection, LLM Evaluation]
+    ml: [Model Evaluation, ML Security]
+    web: [API Security]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP, IAM]
+    ops: [CI/CD, SAST, DAST, DevSecOps, Infrastructure as Code, Containers]
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: [OWASP Top 10, OWASP Top 10 for LLM Applications, Threat Modeling, STRIDE,
+      MITRE ATLAS, NIST AI Risk Management Framework, Authentication, Secure Code
+        Review, Sandboxing, Burp Suite, garak, PyRIT, promptfoo, PII, HIPAA Compliance,
+      SOC 2, Secrets Detection, OSCP, CISSP, CCSP, Post-Quantum Cryptography]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12943963'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:45:09.382908'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

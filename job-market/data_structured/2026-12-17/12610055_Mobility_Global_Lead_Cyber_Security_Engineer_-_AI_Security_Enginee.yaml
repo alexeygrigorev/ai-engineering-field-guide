@@ -1,0 +1,63 @@
+company:
+  name: Mobility Global
+  stage: null
+  focus: Global mobility company securing AI/ML platforms
+position:
+  title: Lead Cyber Security Engineer - AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds guardrails, policy checks, and abuse
+      telemetry/monitoring for LLM and agent behavior (prompt
+      abuse, unsafe autonomous behavior, tool invocation), which
+      is shaping model output quality and safety. The systems
+      secured are LLM/agent stacks (MCP, agents, RAG), so it is
+      ai-first.
+  responsibilities:
+  - Design and implement the identity root of trust for AI agents, models, workloads,
+    tools, and MCP servers
+  - Define patterns for workload identity, non-human identity lifecycle, authentication,
+    authorization, delegation, and secretless least-privilege access
+  - Build reusable secure-by-design guardrails, libraries, templates, reference architectures,
+    and deployment controls for AI/ML teams
+  - Integrate AI security requirements into CI/CD, infrastructure-as-code, API gateways,
+    agent gateways, and model endpoints
+  - Implement telemetry and monitoring for prompt and model abuse, anomalous tool
+    invocation, policy violations, and unsafe autonomous behavior
+  - Manage and operate AI security platforms and integrations spanning identity systems,
+    ticketing, and evidence repositories
+  - Develop AI threat models and machine-consumable detection logic to support rapid
+    containment and response
+  - Provide hands-on design support to approved AI projects and document control exceptions
+  use_cases:
+  - Identity root of trust and least-privilege access for AI agents, models, and MCP
+    servers
+  - Abuse detection and monitoring for prompt and model misuse, tool abuse, and unsafe
+    autonomous agent behavior
+  - Secure-by-design guardrails and policy checks embedded into developer and AI delivery
+    pipelines
+  - AI threat modeling and automated detection/containment for security incidents
+  - Governance and auditable lifecycle control for non-human identities
+  skills:
+    genai: [MCP, RAG, Function Calling, Agentic Workflows, Prompt Orchestration, LLMs,
+      Guardrails]
+    ml: []
+    web: [APIs, OAuth]
+    databases: [Secrets Management]
+    data: []
+    cloud: []
+    ops: [CI/CD, Kubernetes, DevSecOps, Infrastructure as Code, Observability, Model
+        Monitoring, Docker]
+    languages: [Python, Go, Java, C#, TypeScript]
+    domains: []
+    other: [IAM, Zero Trust, NIST AI RMF, OWASP, MITRE ATLAS, SIEM, RBAC, CNAPP, Agent
+        Gateways]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12610055'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:51:21.568153'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

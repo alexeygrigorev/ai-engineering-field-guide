@@ -1,0 +1,57 @@
+company:
+  name: Armacell Austria GmbH
+  stage: null
+  focus: Industrial insulation and engineered foams manufacturer
+position:
+  title: AI Platform and Solutions Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops and deploys agents, workflows, and
+      automations on Azure AI, integrates MCP endpoints, and runs
+      proofs of concept evaluating emerging models and tools. This
+      includes designing agent flows and evaluating model output
+      quality within governance constraints, which is shaping
+      LLM/agent behaviour rather than merely consuming an API. RAG
+      and agents are LLM components, so ai-first.
+  responsibilities:
+  - Configure and maintain approved Azure AI platform components for identity, model
+    access, deployment, logging, tracing, evaluation and guardrails
+  - Implement monitoring for usage, errors, latency, cost and policy exceptions
+  - Support model onboarding, access control, deployment automation and cost management
+  - Develop, test and deploy applications, agents, workflows and automations within
+    established architecture and governance
+  - Integrate solutions through approved connectors, APIs and secured AI or MCP endpoints
+  - Produce documentation, test evidence and handover materials
+  - Contribute to CI/CD pipelines, application lifecycle management and production
+    support
+  - Evaluate emerging models and tools through controlled proofs of concept and share
+    findings
+  use_cases:
+  - Governed enterprise AI platform operations
+  - Agent and workflow automation for business processes
+  - Enterprise interoperability via connectors and AI/MCP endpoints
+  - Reliable and cost-controlled model deployment and monitoring
+  - Evaluation of emerging AI models and tools through proofs of concept
+  skills:
+    genai: [RAG, AI Agents, MCP, Copilot Studio]
+    ml: []
+    web: [APIs]
+    databases: [Dataverse]
+    data: []
+    cloud: [Azure, Azure AI Foundry]
+    ops: [CI/CD, Infrastructure as Code, Monitoring, Distributed Systems]
+    languages: [Python, C#, JavaScript, PowerShell]
+    domains: []
+    other: [Power Automate, Microsoft 365, Power Platform]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12542035'
+  location: Singapore, SGP
+  locations:
+  - Singapore, SGP
+  - Pune, IND
+  extracted_at: '2026-12-17T17:39:04.358288'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

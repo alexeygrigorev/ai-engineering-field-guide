@@ -1,0 +1,56 @@
+company:
+  name: Hipp Health
+  stage: null
+  focus: |-
+    AI-native healthcare operations platform for ambulatory
+    providers
+position:
+  title: AI Agent Engineer — Patient Intake
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships AI agents end-to-end: agent
+      architecture, orchestration, tool design, escalation logic,
+      and evaluations of LLM behavior, which is clearly shaping
+      LLM/agent output quality. No classical ML component is
+      involved.
+  responsibilities:
+  - Design and ship AI agents supporting patient and caregiver intake workflows
+  - Build multi-step agents that collect information, answer questions, and move cases
+    toward admission
+  - Integrate agents with scheduling systems, practice data, communication channels,
+    and APIs
+  - Develop tools, state models, and orchestration logic for long-running workflows
+  - Establish escalation paths for clinical, operational, privacy, and safety-sensitive
+    situations
+  - Build evaluations covering accuracy, completion, tone, safety, and operational
+    outcomes
+  - Analyze agent traces and user behavior to identify failure patterns
+  - Implement monitoring and safeguards for production reliability
+  use_cases:
+  - Patient intake automation for ambulatory healthcare providers
+  - Inquiry management and information collection for practices
+  - Guiding families through complex intake workflows toward admission
+  - Care coordination and follow-up across scheduling and communication channels
+  - Escalation handling for clinical, privacy, and safety-sensitive situations
+  skills:
+    genai: [AI Agents, Agentic Workflows, LLMs, Function Calling, RAG, Structured
+        Outputs, LLM Evaluation, Conversational AI]
+    ml: []
+    web: [APIs]
+    databases: [Databases]
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, TypeScript]
+    domains: []
+    other: [HIPAA Compliance, Omnichannel Agent Systems, Identity Resolution]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13009756'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:56:40.978532'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

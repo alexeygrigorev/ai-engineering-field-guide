@@ -1,0 +1,58 @@
+company:
+  name: NFL
+  stage: null
+  focus: Professional sports league and media organization
+position:
+  title: Principal AI Platform Infrastructure Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly shapes model behavior and output quality:
+      designing RAG architectures, MCP services, agent flows,
+      guardrails, prompt tracking, and AI evaluation practices
+      themselves. LLM/generative components (Copilot, AI
+      assistants, RAG, agents) dominate, so it is ai-first.
+  responsibilities:
+  - Define and evolve enterprise reference architectures for generative AI, AI assistants,
+    Copilot, agent-based systems, RAG platforms, and MCP services
+  - Design and implement AI platform infrastructure including model integration patterns,
+    AI gateways, security boundaries, identity integration, and API management
+  - Architect centralized AI observability with monitoring, logging, audit trails,
+    prompt tracking, and anomaly detection
+  - Lead evaluation, deployment, and operationalization of enterprise AI platforms
+    and services
+  - Establish technical controls and guardrails for AI systems including data access
+    controls, DLP integration, human approval requirements, and agent action boundaries
+  - Maintain the NFL AI Service Catalog with approved tools, models, ownership, and
+    support processes
+  - Define engineering standards for AI-assisted software development, AI-driven code
+    review, and prompt engineering
+  - Act as senior technical advisor for AI architecture decisions, vendor evaluations,
+    and AI platform strategy
+  use_cases:
+  - Enterprise AI assistants and Microsoft Copilot governance
+  - Generative AI applications and AI agents for League business services
+  - MCP services and RAG-based enterprise knowledge retrieval
+  - AI-assisted software engineering and code review
+  - Centralized governance, observability, and control of AI models and agents
+  skills:
+    genai: [Microsoft Copilot, Generative AI, AI Agents, MCP, RAG, Prompt Engineering,
+      LLMs, Embeddings, Vector Search, Guardrails, LLM Evaluation]
+    ml: [Machine Learning]
+    web: [APIs, OAuth]
+    databases: []
+    data: []
+    cloud: [AWS, Azure]
+    ops: [Monitoring, Observability, Infrastructure as Code, CI/CD, Terraform, Azure
+        DevOps]
+    languages: [Python, C#, Java]
+    domains: []
+    other: [NIST AI Risk Management Framework, OpenID Connect]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12455166'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:35:04.294510'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

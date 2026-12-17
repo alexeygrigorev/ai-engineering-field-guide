@@ -1,0 +1,78 @@
+company:
+  name: Nebius
+  stage: 'Publicly traded (Nasdaq: NBIS)'
+  focus: AI cloud infrastructure platform
+position:
+  title: Senior AI Infrastructure Systems Engineer (R&D / GPU / AI)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role diagnoses hardware and platform failures (GPU,
+      PCIe, firmware, cooling) in AI infrastructure. The engineer
+      does not shape model behaviour — no prompt design,
+      retrieval, training, or eval work; the deliverable is
+      infrastructure reliability, not model output quality.
+  responsibilities:
+  - Form technical hypotheses and design targeted diagnostic tests for platform failures
+  - Analyze system logs and low-level hardware data to determine true root causes
+  - Distinguish GPU, host, firmware, interconnect, thermal, and physical hardware
+    failures
+  - Troubleshoot issues lacking existing procedures and turn findings into repeatable
+    diagnostic procedures
+  - Work across Linux, GPU servers, PCIe, firmware, power, and cooling
+  - Benchmark systems for performance, stability, power efficiency, and thermal behaviour
+  - Debug at kernel, firmware, and low-level hardware interfaces (I2C, SMBus, PMBus,
+    register maps)
+  use_cases:
+  - Reliability of large-scale GPU clusters in an AI cloud
+  - Diagnosing hardware failures in NVIDIA GPU server platforms
+  - Performance, thermal, and power optimization of AI compute infrastructure
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Linux, NVIDIA GPU Diagnostics, DCGM, NCCL Testing, NVLink, NVSwitch, Fabric
+        Manager, PCIe]
+    languages: [Python, Go]
+    domains: []
+    other: [Firmware, BIOS/UEFI, BMC, CPLD/FPGA, I2C, SMBus, PMBus, Linux Kernel Debugging,
+      System Benchmarking, Root Cause Analysis]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12560216'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:38:05.735178'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

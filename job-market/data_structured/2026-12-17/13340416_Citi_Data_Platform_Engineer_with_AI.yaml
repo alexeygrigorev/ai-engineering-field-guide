@@ -1,0 +1,56 @@
+company:
+  name: Citi
+  stage: null
+  focus: Global banking and financial services
+position:
+  title: Data Platform Engineer with AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly requires designing and developing AI
+      Agents and MCP tool interfaces, plus RAG grounding for
+      agents in enterprise data — shaping agent behavior and
+      retrieval, so ai-first. The data engineering portion is
+      secondary plumbing, but the LLM/agent component dominates
+      the classification.
+  responsibilities:
+  - Design, develop, and optimize scalable ETL/ELT data pipelines using Python and
+    Starburst
+  - Transform complex raw data into high-quality, analytics-ready datasets and actionable
+    data models for enterprise reporting and BI
+  - Design and implement Lakehouse architectures using Delta Lake, Apache Iceberg,
+    or Apache Hudi
+  - Build and maintain robust data solutions ensuring integrity, scalability, performance,
+    and security across enterprise data platforms
+  - Design, develop, and integrate AI Agents into data engineering workflows and software
+    systems
+  - Set up and configure MCP servers exposing data tools, database connections, and
+    APIs as contextual resources for LLM-powered agents
+  - Collaborate with data architects, business stakeholders, and cross-functional
+    technology teams to deliver end-to-end data solutions
+  use_cases:
+  - Enterprise reporting and business intelligence
+  - Analytics-ready datasets and data models for advanced analytics
+  - LLM-powered agents querying, transforming, and validating data autonomously
+  - Natural language querying and automated schema inference over enterprise data
+  - Grounding AI agents in enterprise data via RAG and vector retrieval
+  skills:
+    genai: [AI Agents, MCP, RAG, LLMs, Llama]
+    ml: []
+    web: []
+    databases: [MongoDB, Oracle, Snowflake, Delta Lake, Data Modeling, Relational
+        Databases, Data Warehousing, Vector Databases, Pinecone, Weaviate, Chroma]
+    data: [ETL, Databricks, Spark, Hadoop, Airflow, Flink, Data Pipelines, Data Quality]
+    cloud: [Gemini]
+    ops: [Distributed Systems]
+    languages: [Python, Java, SQL, PL/SQL, Bash]
+    domains: []
+    other: [Starburst, Trino, Data Virtualization]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13340416'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:52:41.283752'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,230 @@
+job_id: 12444324
+title: "Senior Analytics Engineer, AI & Agents"
+company: AssemblyAI
+location: New York, USA
+locations:
+  - New York, USA
+  - San Francisco, USA
+work_type: FULL_TIME
+company_size: 90 Employees
+description: |
+  Why AssemblyAI
+
+  AssemblyAI builds the best-in-class Voice AI models powering
+  the next generation of voice applications. We have a lab,
+  and we also power our own models in our own proprietary
+  inference environment. Our models serve 500M+ inference
+  calls monthly, and process nearly 2 million hours of audio
+  daily. The Voice AI space is at an inflection point; we’re
+  looking for the best talent we can find to join a rapidly
+  scaling team that's defining the future of the industry.
+
+  We are one of the most capital-efficient AI companies on the
+  planet - and are rapidly approaching $1M ARR per employee.
+  We sit among the top 5 most revenue-dense teams within the
+  fastest-growing AI companies today. We have thousands of
+  customers building with us including the top startups and
+  world-renowned enterprises, and are serving at tremendous
+  scale: we process nearly 2 million hours of audio daily and
+  handle more than 15 million API calls every day. This is a
+  rare growth-stage opportunity where the business is proven,
+  the revenue is durable, and the growth trajectory is steep
+  and getting steeper. We have a super flat culture and expect
+  our employees to be deeply intimate with the details at all
+  levels.
+
+  If you've ever felt buried under layers of bureaucracy,
+  starved of real ownership, or frustrated watching your work
+  disappear into a slow-moving org, AssemblyAI is built
+  differently. The company operates as a true meritocracy,
+  with no heavy planning or approval processes and no
+  gatekeeping on the tools or information you need. For anyone
+  who genuinely cares about voice AI, not as a trend to chase,
+  but as a technology to build, this is the place where the
+  most interesting problems at the most interesting scale are
+  being solved by a team small enough that you'll actually
+  know everyone's name.
+
+  About the role:
+
+  AssemblyAI is hiring a Senior Analytics Engineer to build
+  the agents that do analytics engineering work, and to help
+  run the data infrastructure they work in.
+
+  Our Analytics team owns a broad and expanding set of data
+  domains—including revenue, ARR, product usage, cost, go-to-
+  market metrics, and customer behavior—with new domains added
+  as product launches dictate. Every team at AssemblyAI relies
+  on our centralized warehouse, dbt projects, and semantic
+  layer for single-source-of-truth reporting.
+
+  You will own some of these domains outright. Which ones
+  depends on your strengths and where the team needs you, and
+  the mix will change as the company grows. You will also know
+  the others well enough to review a teammate’s changes and
+  cover for them when needed.
+
+  We already lean on agents across the team, and want them to
+  do most of the routine work of an analytics or data
+  engineer. You will build the environment that makes that
+  possible. That means agents that write and review dbt
+  models, add tests and documentation, triage failed runs,
+  trace a wrong number to its source, and handle upstream
+  schema changes. They need context, tools, guardrails, and
+  evals to do it well.
+
+  Your stakeholders include business partners consuming our
+  metrics, the core data team, and autonomous agents operating
+  alongside them. The objective is maximum analytical leverage
+  and dependable operational output per engineer.
+
+  What You’ll Do:Automate Analytics Engineering Workflows
+
+  - Build agents that do the routine work of the role: writing
+    and reviewing dbt models, adding tests and docs, triaging
+    failed runs, tracing bad numbers to their source and
+    handling upstream schema changes.
+  - Build the environment those agents work in: sandboxed
+    warehouse access, scoped permissions, CI gates and a
+    review path for every change an agent proposes.
+  - Give agents the context a good engineer carries:
+    conventions, lineage, metric definitions and known
+    gotchas, written where a model will find them.
+  - Build the tools they call: MCP servers, governed query
+    endpoints, and connectors to the warehouse, dbt, Looker,
+    GitHub and Slack.
+  - Write evals. Build answer keys from data we know is right,
+    measure accuracy before and after each change, and make
+    failures loud.
+  - Run agents in production: scheduling, retries, cost and
+    latency tracking, and one clear owner per job.
+  - Judge when an agent is the wrong tool and a script, a dbt
+    test, or a person does the job better.
+
+  Scale Core Data Infrastructure
+
+  - Own dbt models and metric definitions across GTM, accounts,
+    funnels, usage, revenue, ARR, and cost domains.
+  - Extend the semantic layer to ensure uniform metric
+    definitions across Looker, direct SQL queries, and agent
+    interfaces.
+  - Run what surrounds the warehouse: ingestion, orchestration,
+    CI, deploys and infrastructure as code. Work with our
+    Platform team wherever the need arises.
+  - Keep it healthy with tests, freshness and lineage checks,
+    cost and performance tuning, and alerts that reach the
+    right owner.
+  - Bring in new sources (product events, Salesforce, billing,
+    enrichment vendors) without breaking what is downstream.
+  - Keep access to sensitive data controlled for people and
+    agents: who can query what, and how it is logged.
+
+  Cross-Functional Collaboration
+
+  - Find the repetitive work analysts and engineers do by hand,
+    and take it off their plates.
+  - Set the standard through code review, written conventions
+    and teaching others to build with agents.
+  - Partner with the stakeholders in your domains, such as
+    Finance, GTM and Product, so they trust the numbers and
+    know where to find them.
+  - Support domains you don’t own when a teammate is out or a
+    launch needs extra hands.
+  - Make self-serve the default. Anyone at AssemblyAI should be
+    able to ask a data question in Looker or through an agent
+    and get a governed answer.
+
+  What You’ll Need:
+
+  - 5+ years in analytics engineering or data engineering,
+    including end-to-end ownership of a production dbt project
+    (or equivalent).
+  - Expert-level SQL and Python capabilities.
+  - Deep expertise in data modeling and metric design, with
+    hands-on semantic-layer work (LookML, dbt Semantic Layer,
+    Cube or similar).
+  - Proven track record running production data infrastructure
+    (orchestration, CI/CD, monitoring, cost control and
+    infrastructure as code).
+  - An LLM agent or workflow you shipped that people rely on in
+    production, ideally one that automated engineering or data
+    work. You can explain how you measured its accuracy.
+  - Healthy skepticism toward results, whether they come from
+    you or an agent. You check the number before it reaches a
+    stakeholder.
+  - Working knowledge of how agents are built: tool use, MCP or
+    similar protocols, context design and evaluating model
+    output.
+  - Daily use of AI coding tools such as Claude Code or Cursor,
+    with a point of view on getting dependable work from them.
+  - A habit of spotting repeated work and building the system
+    that does it.
+  - Clear writing. Much of this job is writing that agents and
+    people both read.
+  - Clear communication with non-technical partners. You can
+    turn a loose business question into a defined metric and
+    explain the answer in plain language.
+  - Range across data domains. You have worked in more than one
+    of revenue, cost, usage or go-to-market data, and you pick
+    up a new one quickly.
+
+  Nice to Have:
+
+  - Proficiency with BigQuery, Looker,  LookML, or GCP (Cloud
+    Run and Terraform).
+  - Experience building agents for code review, CI triage, or
+    technical documentation.
+  - Familiarity with multi-agent frameworks, Claude Agent SDK,
+    or custom MCP servers.
+  - Data observability or data-quality tooling you built or ran.
+  - Domain experience in API-first, usage-based SaaS companies,
+    or Voice AI / speech-to-text technologies.
+
+  Few people will match every line here. If the agentic work
+  describes you, we’d like to hear from you.
+
+  Pay Transparency:
+
+  AssemblyAI strives to recruit and retain exceptional talent
+  from diverse backgrounds while ensuring pay equity for our
+  team. Our salary ranges are based on paying competitively
+  for our size, stage, and industry, and are one part of many
+  compensation, benefit, and other reward opportunities we
+  provide.
+
+  There are many factors that go into salary determinations,
+  including relevant experience, skill level, qualifications
+  assessed during the interview process, and maintaining
+  internal equity with peers on the team. The range shared
+  below is a general expectation for the function as posted,
+  but we are also open to considering candidates who may be
+  more or less experienced than outlined in the job
+  description. In this case, we will communicate any updates
+  in the expected salary range.
+
+  The provided range is the expected salary for candidates in
+  the U.S. Outside of those regions, there may be a change in
+  the range which will be communicated to candidates
+  throughout the interview process.
+
+  Salary range: $180,000 - $230,000
+
+  Using AI in your interview If you’re selected for an
+  interview, please read our Candidate AI Guidance. It
+  explains how you can use AI at each stage of our process,
+  from your application and take-home to the interviews
+  themselves.
+
+  GDPR privacy notice If you’re applying from the EU or UK,
+  please review our Job Applicant Privacy Notice before
+  applying.
+
+  Keep exploring AssemblyAI Transcribe: Speech-to-Text |
+  Streaming Speech-to-Text Understand: Speech Understanding |
+  LLM Gateway Interact: Voice Agent API | Dictation API
+
+  Try our models in the Playground See how 50+ LLMs rank on
+  real voice tasks: Voice Standard Bench Watch us on YouTube
+posted_date: 2026-11-24
+url: "https://builtin.com/job/senior-analytics-engineer-ai-agents/12444324"
+source: Built In

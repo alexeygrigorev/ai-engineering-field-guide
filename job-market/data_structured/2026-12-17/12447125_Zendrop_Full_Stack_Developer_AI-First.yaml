@@ -1,0 +1,49 @@
+company:
+  name: Zendrop
+  stage: null
+  focus: E-commerce order fulfillment platform for merchants
+position:
+  title: Full Stack Developer (AI-First)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role uses coding agents (Claude Code, Codex, Cursor) as
+      tools to write code, which per the rules is ai-support: the
+      deliverable is web application features, not shaping LLM
+      behavior. LLM APIs appear only as a "plus" qualification,
+      and MCP servers/agent skills are likewise a bonus, so
+      there's no LLM-shaping work in the core responsibilities.
+  responsibilities:
+  - Ship merchant-facing features end to end, from data model to API to UI, directing
+    agents through the whole path
+  - 'Decide the architecture before the agent builds it: system boundaries, sync vs.
+    queued work, contracts, and denormalization'
+  - 'Review and catch agent-generated code errors: unscalable queries, missing failure
+    paths, and costly abstractions'
+  - Make agent output verifiable with tests, contracts, and rollback-safe changes
+  - Bring new tooling and workflows into the team when improvements are found
+  - Instrument and monitor production systems to verify agent-written code works
+  use_cases:
+  - Merchant-facing e-commerce feature development
+  - Fulfillment platform functionality
+  - Agent-driven web application development and review
+  skills:
+    genai: [Claude Code, Codex, Cursor, LLM APIs, MCP]
+    ml: []
+    web: [Laravel, Vue]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Datadog, New Relic, Sentry, Observability]
+    languages: [SQL, PHP, JavaScript]
+    domains: []
+    other: [Shopify, Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12447125'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:42:43.876611'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

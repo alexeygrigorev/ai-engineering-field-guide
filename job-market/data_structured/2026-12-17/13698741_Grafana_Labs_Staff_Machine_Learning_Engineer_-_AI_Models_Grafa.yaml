@@ -1,0 +1,50 @@
+company:
+  name: Grafana Labs
+  stage: Backed by Lightspeed, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG,
+    and Lead Edge Capital
+  focus: Observability platform and Grafana Cloud
+position:
+  title: Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role trains and fine-tunes language models (Grafana O11y
+      Qwen, Gavel) for tool use, telemetry querying, and agent
+      evaluation, including building evals and training data —
+      direct shaping of LLM behavior, so ai-first.
+  responsibilities:
+  - Train and fine-tune specialized models for observability tasks and agent evaluation
+  - Develop pipelines to generate, curate, and validate synthetic training datasets
+    including multi-step agent sessions
+  - Build reproducible evaluations with held-out data and investigate regressions
+  - Take models from training to production and own their performance end to end
+  - Shape infrastructure and tooling for shipping new models fast and repeatably
+  - Collaborate with product managers, engineers, and observability experts on model
+    development
+  - Provide technical guidance and code review to other engineers
+  use_cases:
+  - Observability agents that query telemetry and investigate incidents
+  - Agent evaluation models (Gavel) to check whether agents did what users asked
+  - Tool use, telemetry querying, and dashboard creation by specialized models
+  - Open-weight model releases for the Grafana community
+  skills:
+    genai: [LoRA, AI Agents, Structured Outputs, Function Calling, RLHF]
+    ml: [PyTorch, Hugging Face, Fine-Tuning, Model Evaluation, Model Training, Knowledge
+        Distillation, Reinforcement Learning, Quantization, Distributed Training]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [vLLM]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13698741'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:52:19.691087'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

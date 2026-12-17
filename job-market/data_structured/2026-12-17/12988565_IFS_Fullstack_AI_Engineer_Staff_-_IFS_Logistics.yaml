@@ -1,0 +1,59 @@
+company:
+  name: IFS
+  stage: Billion-dollar revenue company
+  focus: |-
+    Enterprise logistics SaaS platform with AI-native transport
+    automation
+position:
+  title: Fullstack AI Engineer (Staff) - IFS Logistics
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly owns where agents sit in each surface,
+      and the guardrails, observability and cost controls for
+      agentic behaviour, with RAG and agent frameworks in the tech
+      stack — the person shapes agent and LLM behaviour, not just
+      consuming an API. Staff-level technical leadership but
+      explicitly hands-on, not management.
+  responsibilities:
+  - Set technical direction and architecture for the new Experience squad, defining
+    service boundaries and contracts across the platform
+  - Own the end-to-end user journey across four product areas, including identity,
+    permission and navigation models
+  - Design where agents sit in each surface, with guardrails, observability and cost
+    controls for safe agentic behaviour
+  - Build SSO, tenancy and permissions following an 'all data visible by default'
+    model
+  - Deliver IFS Intelligence and IFS Cloud integration, including the Project Oliver
+    embedding path
+  - Build and maintain a commercially load-bearing demo environment used weekly
+  - Review React and Django code, pair with and raise standards of squad engineers
+  - Act as the squad's technical voice to the VP Product and Director of Software
+    Architecture
+  use_cases:
+  - Unifying transport data and optimizing carrier spend for enterprise shippers
+  - Agent-led product architecture across a logistics platform (agentic audit, agent-managed
+    fulfilment rules)
+  - Cross-product SSO, identity and permissions across Data Connect, TPAO, Shipper
+    TMS and Revenue Protect
+  - AI copilot/IFS Intelligence embedded into enterprise logistics surfaces
+  - Automating shipment execution from first login to shipment resolved
+  skills:
+    genai: [LLMs, RAG, AI Agents, Claude Code]
+    ml: []
+    web: [Django, REST APIs, React, Django REST Framework]
+    databases: [BigQuery]
+    data: [dbt, Pub/Sub]
+    cloud: [GCP]
+    ops: [Kubernetes, Terraform, CI/CD, LLM Evaluation, Observability]
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: [Cursor, Jira, Superset, Notion, Code Review]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12988565'
+  location: Staines-upon-Thames, GBR
+  extracted_at: '2026-12-17T17:56:31.133699'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,59 @@
+company:
+  name: Trading Technologies
+  stage: null
+  focus: SaaS trading technology platform for capital markets
+position:
+  title: Senior AI Engineer – TCA Teammate
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and owns the intelligence layer of an LLM-
+      powered natural-language assistant, doing prompt
+      engineering, tool calling, structured outputs, semantic
+      modeling, evals, and guardrails — clear LLM shaping work.
+      Hence ai-first.
+  responsibilities:
+  - Design, build, and own the intelligence layer of the TCA Teammate natural-language
+    assistant
+  - Develop AI capabilities for querying trading data, generating insights, charts,
+    and reports via natural language
+  - Build a semantic layer mapping natural-language requests to TCA measures, benchmarks,
+    dimensions, and workflows
+  - Develop secure data query, validation, optimization, and execution against Snowflake
+  - Implement AI-driven workflows translating user requests into charts, reports,
+    and application actions
+  - Establish safeguards for data security, tenant isolation, prompt injection, and
+    unauthorized access
+  - Build automated evaluation frameworks measuring answer accuracy, reliability,
+    and regression
+  - Monitor and optimize AI application performance, latency, and LLM usage costs
+  use_cases:
+  - Natural-language querying of trading data in TCA platform
+  - Generating analytical insights, charts, and reports from natural language
+  - Text-to-SQL translation and execution against Snowflake for trading analytics
+  - Transaction Cost Analysis for institutional trading clients across asset classes
+  - Secure multi-tenant AI assistant within the TT TCA platform
+  skills:
+    genai: [Prompt Engineering, Function Calling, Structured Outputs, LLMs, AI Agents,
+      RAG, Vector Databases, LangChain, LangGraph, LLM Evaluation, Guardrails]
+    ml: []
+    web: [React, Flask]
+    databases: [Snowflake]
+    data: [Data Pipelines]
+    cloud: [AWS, AWS Bedrock]
+    ops: []
+    languages: [Python, TypeScript, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12759806'
+  location: Ahmedabad, IND
+  locations:
+  - Ahmedabad, IND
+  - IND
+  remote: true
+  extracted_at: '2026-12-17T17:53:32.252377'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

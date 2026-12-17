@@ -1,0 +1,54 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: AI research initiative improving frontier AI models
+position:
+  title: Kubernetes Engineer, AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role's core work is evaluating and providing rubric-
+      based feedback on AI-generated Kubernetes solutions and
+      benchmark tasks to improve frontier AI models. Judging model
+      output quality and shaping evaluation standards for AI
+      systems is shaping model behaviour, and the targets are
+      frontier AI/LLM systems, so it is ai-first.
+  responsibilities:
+  - Evaluate Kubernetes tasks and cluster-operation scenarios for technical accuracy
+    and production readiness
+  - Review Kubernetes manifests, Helm charts, and deployment configurations for correctness
+    and maintainability
+  - Assess cluster networking, storage, RBAC, and security configurations
+  - Analyse failure scenarios such as CrashLoopBackOff, OOMKilled, scheduling failures,
+    and pod eviction
+  - Evaluate production readiness including autoscaling, high availability, and observability
+  - Provide structured, rubric-based written feedback to improve AI model performance
+    on Kubernetes tasks
+  - Collaborate with AI researchers and infrastructure engineers to refine benchmark
+    tasks and evaluation methodologies
+  use_cases:
+  - Evaluating and benchmarking AI models on Kubernetes and infrastructure engineering
+    tasks
+  - Improving AI model performance on complex cluster operations scenarios
+  - Establishing reliable evaluation standards for AI-generated infrastructure solutions
+  skills:
+    genai: []
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Kubernetes, Docker, Helm, Prometheus, Grafana, Istio, Horizontal Pod Autoscaler,
+      Site Reliability Engineering]
+    languages: [Python]
+    domains: []
+    other: [CKA, CKAD]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12418054'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:23.226748'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: SWIFT
+  stage: null
+  focus: Secure financial messaging services for global banking
+position:
+  title: Applied AI Security Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly evaluates and selects frontier LLMs on
+      real detection tasks, designs prompts/methodology for AI-
+      assisted vulnerability detection, and routes/judges model
+      output through validation pipelines. This is shaping model
+      behaviour and quality of LLM output, so it is ai-first.
+  responsibilities:
+  - Run frontier AI models against SWIFT's applications to find vulnerabilities beyond
+    conventional tooling
+  - Build and extend the methodology and framework for AI in the SDLC through direct
+    experimentation
+  - Build the at-scale pipeline validating findings, deduplicating, and routing real
+    issues to remediation
+  - Run head-to-head technical evaluations of frontier models on real detection tasks
+    to decide model choices
+  - Integrate AI-assisted detection into SWIFT's software development and existing
+    security tooling
+  - Identify vulnerability classes current tooling cannot detect and build new detection
+    approaches for them
+  - Document and defend the methodology to AI and Security peers
+  use_cases:
+  - AI-assisted vulnerability detection in SWIFT's financial applications
+  - Security testing of large multi-language codebases
+  - Model evaluation and selection for security detection tasks
+  - Integrating AI detection into software development lifecycle security tooling
+  skills:
+    genai: [LLMs, OpenAI API, Anthropic API, Prompt Engineering]
+    ml: [A/B Testing]
+    web: [APIs]
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Application Security, Vulnerability Research, Static Analysis, Dynamic
+        Analysis, Automation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12407689'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:33:40.790615'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

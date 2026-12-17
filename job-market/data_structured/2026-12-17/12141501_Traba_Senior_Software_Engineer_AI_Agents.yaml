@@ -1,0 +1,52 @@
+company:
+  name: Traba
+  stage: null
+  focus: |-
+    AI operating system for industrial supply chain staffing and
+    automation
+position:
+  title: Senior Software Engineer (AI Agents)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agent harnesses, orchestration,
+      tool use, retrieval, structured outputs, MCP servers, evals,
+      and prompt tuning on LLMs — directly shaping model
+      behaviour. LLM/agent components dominate, so it is ai-first.
+  responsibilities:
+  - Embed with customers and operators to understand supply chain operations and design
+    agents that take work off their plate
+  - Build production agent systems on frontier LLMs with tool use, sub-agents, retrieval,
+    structured outputs, MCP servers, and orchestration
+  - 'Own evaluation as a first-class discipline: datasets from real traces, rubrics,
+    graders, and experiments'
+  - Architect the data, services, and APIs the agent layer depends on, integrating
+    internal systems with customer WMS, TMS, and ERP environments
+  - Codify repeatable deployment patterns to speed up new customer rollouts
+  - Partner with the CTO, product, and operators to take 0-to-1 ideas to scaled deployments
+  use_cases:
+  - Autonomous agents operating inside customers' supply chain workflows
+  - Automation of manual workflows for logistics providers, manufacturers, and 3PLs
+  - Synthesis of marketplace data streams into decision intelligence and insights
+  - Integration with customer WMS, TMS, and ERP systems
+  - Industrial workforce staffing and labor management
+  skills:
+    genai: [LLMs, AI Agents, Prompt Engineering, LLM Evaluation, Function Calling,
+      Structured Outputs, MCP, Agentic Workflows, RAG]
+    ml: []
+    web: [APIs]
+    databases: [PostgreSQL]
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12141501'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:33:04.292725'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

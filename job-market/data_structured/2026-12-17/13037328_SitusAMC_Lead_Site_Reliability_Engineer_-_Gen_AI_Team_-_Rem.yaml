@@ -1,0 +1,51 @@
+company:
+  name: SitusAMC
+  stage: null
+  focus: Real estate financial services and digital transformation
+position:
+  title: Lead Site Reliability Engineer - Gen AI Team - Remote
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is an SRE/infrastructure role: building AWS
+      environments, automation, monitoring, and pipelines. AI-
+      related items (Bedrock, agents, RAG, fine-tuning) appear
+      only as "good to have" nice-to-haves, so the person does not
+      shape model behaviour as their job.
+  responsibilities:
+  - Build and maintain new AWS infrastructure environments and capabilities
+  - Drive automation solutions to remove toil and streamline engineering and SRE processes
+  - Develop and maintain monitoring tools, alerts, and dashboards for system health
+    and performance
+  - Identify and resolve performance bottlenecks and availability issues
+  - Implement patching and vulnerability remediation policies
+  - Manage IAM roles and conduct basic security audits
+  - Build and administrate automated CI/CD pipelines and source code repositories
+    in Azure DevOps
+  - Participate in incident response and conduct post-incident root cause analyses
+  - Mentor and share knowledge among team members
+  use_cases:
+  - Automated AWS cloud infrastructure for real estate platform teams
+  - Serverless infrastructure supporting messaging and event-driven systems
+  - Gen AI platform operations using Bedrock services, agents, and knowledge bases
+  skills:
+    genai: [AI Agents, LLMs, Fine-Tuning, RAG]
+    ml: []
+    web: []
+    databases: [Vector Databases]
+    data: [RabbitMQ, Kafka]
+    cloud: [AWS Lambda, AWS, IAM, AWS Bedrock]
+    ops: [Terraform, CloudFormation, Azure DevOps, GitHub, CI/CD, GitHub Actions,
+      Kubernetes, CloudWatch, Datadog]
+    languages: [Python]
+    domains: []
+    other: [Agile, ITIL]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13037328'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:17.160888'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

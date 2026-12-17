@@ -1,0 +1,57 @@
+company:
+  name: Elastic
+  stage: null
+  focus: Search, security, and observability AI platform
+position:
+  title: Principal Security Research Engineer, AI Security (Endpoint)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs policy enforcement, real-time visibility,
+      and threat prevention (guardrails) for LLM applications,
+      coding assistants, and autonomous agents on endpoints,
+      including defenses against prompt injection and tool abuse.
+      Building guardrails and evaluating AI output safety is
+      shaping model/workflow behavior, and the targets are
+      LLM/agentic systems, so it is ai-first.
+  responsibilities:
+  - Shape the architecture and technical direction of next-generation AI Security
+    endpoint protections built on Elastic Defend
+  - Lead cross-functional technical alignment with security researchers, platform
+    engineers, data scientists, and product leaders
+  - Drive proactive AI and agentic security research, turning emerging threat spaces
+    into validated prototypes
+  - Design protections for fleet scale, low-latency enforcement, privacy, and reliability
+    across Windows and macOS
+  - Engage with enterprise design partners and security leaders to translate customer
+    context into engineering strategy
+  - Author critical technical designs and core code, and mentor senior engineers across
+    a distributed team
+  - Publish original research and present at Tier-1 security conferences
+  use_cases:
+  - Real-time visibility and policy enforcement for AI workflows on enterprise endpoints
+  - Threat prevention for AI applications, coding assistants, and autonomous agents
+  - Detection and blocking of prompt injection, sensitive-data exposure, and tool
+    abuse
+  - Tamper-resistant, low-latency endpoint protection across Windows and macOS fleets
+  - Malware protection and endpoint detection within the Elastic Defend SIEM solution
+  skills:
+    genai: [LLMs, MCP, AI Agents, Prompt Injection]
+    ml: [Machine Learning]
+    web: []
+    databases: [Elasticsearch, Kibana]
+    data: []
+    cloud: []
+    ops: [Red-Teaming, Threat Modeling]
+    languages: [C++, Go, Rust, Python, TypeScript]
+    domains: []
+    other: [Endpoint Security, Windows Internals, macOS Internals, TLS, eBPF]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13682677'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:53:40.440322'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

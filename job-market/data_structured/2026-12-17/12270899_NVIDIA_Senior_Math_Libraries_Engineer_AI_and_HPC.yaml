@@ -1,0 +1,51 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU hardware and accelerated computing math libraries
+position:
+  title: Senior Math Libraries Engineer – AI and HPC
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds GPU math libraries (dense linear algebra
+      kernels, JIT, fusions) that accelerate AI and HPC workloads.
+      The engineer does not shape model behavior — no prompts,
+      retrieval, agents, training, or model evaluation — they
+      deliver high-performance library infrastructure that others
+      consume. AI/ML appears only as application context and a
+      bonus qualification.
+  responsibilities:
+  - Scope, design, and implement high-quality, high-performance numerical dense linear
+    algebra software on GPUs
+  - Own execution of projects involving multiple engineers and teams
+  - Provide technical leadership and feedback to library engineers and mentor interns
+  - Work with product management and internal/external customers on feature and performance
+    requirements and library technical roadmaps
+  - Improve library performance and reduce maintenance overhead through re-architecting
+  - Coordinate with multiple teams to explain complex solutions and drive projects
+    to completion
+  use_cases:
+  - GPU-accelerated dense linear algebra kernels for AI and HPC
+  - Kernel generation, JITing, and operator fusion for matrix operations
+  - Math libraries powering healthcare, NLP, VR, deep learning, autonomous vehicles,
+    and data analytics workloads
+  skills:
+    genai: []
+    ml: [CUDA, Machine Learning, Deep Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Distributed Systems]
+    languages: [C++, Python]
+    domains: []
+    other: [MPI, OpenMP, OpenACC, pthreads, JIRA, Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12270899'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:29.215624'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

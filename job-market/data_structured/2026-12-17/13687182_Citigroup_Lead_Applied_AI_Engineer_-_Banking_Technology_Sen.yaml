@@ -1,0 +1,54 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global investment, corporate and commercial banking
+position:
+  title: Lead Applied AI Engineer - Banking Technology, Senior Vice President
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds agentic systems, RAG,
+      tool/function calling, MCP integrations, and LLM/agent
+      evaluation harnesses, directly shaping model behaviour and
+      output quality. LLM and agent components are central, so it
+      is ai-first. Technical leadership and mentoring, but no
+      direct reports mentioned, so not management.
+  responsibilities:
+  - Design, architect and build enterprise-scale agentic and generative AI solutions
+    for banking businesses, writing production-grade code yourself
+  - Build agentic systems across multiple LLM providers, connecting them to banking
+    systems through tools such as MCP and APIs behind secure interfaces
+  - Define quality metrics, test harnesses and A/B experiments to evaluate agent accuracy
+    and safety, deciding what ships
+  - Own resiliency, observability, cost, latency and security of probabilistic AI
+    systems in production under regulatory constraints
+  - Work with product, business and risk partners from use case through MVP to production
+  - Guide architectural decisions across AI, data and application teams and mentor
+    engineers
+  - Evaluate emerging agent and autonomy techniques and adopt the useful ones into
+    the platform
+  use_cases:
+  - Agents that plan and act across Investment, Corporate and Commercial Banking workflows
+  - Removing manual effort, simplifying processes and reducing risk in banking operations
+  - Agentic systems connected to banking systems via tools and APIs
+  - Production AI systems with quality metrics trusted by business users
+  skills:
+    genai: [LLMs, Agentic Workflows, RAG, Function Calling, MCP, Google ADK, Generative
+        AI, AI Agents, LLM Evaluation]
+    ml: []
+    web: [APIs, Microservices, REST APIs, Angular]
+    databases: []
+    data: []
+    cloud: []
+    ops: [Kubernetes, CI/CD, Observability]
+    languages: [Python, Java, TypeScript, Node.js]
+    domains: []
+    other: [Event-Driven Architecture, A/B Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13687182'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:52:03.640552'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

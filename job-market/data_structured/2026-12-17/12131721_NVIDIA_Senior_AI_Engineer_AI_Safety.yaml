@@ -1,0 +1,51 @@
+company:
+  name: NVIDIA
+  stage: null
+  focus: GPU and accelerated computing for AI
+position:
+  title: Senior AI Engineer, AI Safety
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic automation loops, guardrails, harm-
+      detection models, and LLM-driven auto-research
+      frameworks—directly shaping model behavior and output
+      quality with clear LLM/agent components, so it is ai-first.
+  responsibilities:
+  - Architect and deploy foundational agentic automation loops spanning safety evaluations,
+    red-teaming, model testing, post-training and ablations
+  - Develop specialized models for harm detection, content quality coordination, and
+    run-time guard-railing
+  - Build automated research frameworks using LLMs and autonomous agents to discover
+    vulnerabilities, generate safety datasets, and propose alignment techniques
+  - Engineer proof-of-concept safety interventions into scalable production solutions
+  - Partner with researchers, platform engineers, and data scientists to bridge research
+    and automated systems
+  - Coordinate with Research and Model Development teams on novel safety model delivery
+  use_cases:
+  - Harm detection and content moderation models
+  - Dynamic run-time AI guardrails
+  - Automated red-teaming and model safety evaluations
+  - LLM-driven automated safety research and vulnerability discovery
+  - Safety dataset generation and alignment benchmarking
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, Multi-Agent Systems, Guardrails, Fine-Tuning,
+      LangChain, AutoGen, Semantic Kernel, Prompt Engineering]
+    ml: [PyTorch, Machine Learning]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Rust, Python]
+    domains: []
+    other: [Red-Teaming]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12131721'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:24.426306'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

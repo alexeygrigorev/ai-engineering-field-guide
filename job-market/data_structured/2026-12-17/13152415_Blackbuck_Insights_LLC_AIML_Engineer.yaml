@@ -1,0 +1,53 @@
+company:
+  name: Blackbuck Insights LLC
+  stage: null
+  focus: Data engineering and analytics consulting services
+position:
+  title: AI/ML Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a data engineering position building ETL/ELT
+      pipelines and cloud data solutions. AI appears only as
+      "basic understanding of AI models and Machine Learning",
+      with no responsibilities shaping model behavior, output
+      quality, or retrieval. Per the rules, AI as a vague/bonus
+      mention makes this ai-support.
+  responsibilities:
+  - Design, develop, and maintain scalable ETL/ELT data pipelines using Python, SQL,
+    Apache Airflow, and Snowflake
+  - Build and manage cloud-based data solutions using Azure and GCP services including
+    Azure Functions and cloud storage
+  - Develop Python-based integrations with REST and GraphQL APIs to load data into
+    Snowflake
+  - Design and maintain data warehouse solutions with incremental loading, SQL query
+    optimization, and data quality assurance
+  - Automate data workflows and implement CI/CD with Jenkins, Git, Bitbucket, Docker,
+    Kubernetes, Terraform, and CloudFormation
+  - Monitor and troubleshoot production data pipelines, implement error handling and
+    logging, and collaborate with cross-functional teams
+  use_cases:
+  - Business reporting and analytics data pipelines
+  - Cloud data warehousing with Snowflake
+  - Data integration from multiple sources via APIs
+  - Workflow automation and production pipeline monitoring
+  skills:
+    genai: []
+    ml: [Machine Learning]
+    web: [REST APIs, GraphQL]
+    databases: [Snowflake]
+    data: [Apache Airflow, ETL, Data Pipelines]
+    cloud: [AWS, GCP, Azure, Azure Functions]
+    ops: [DevOps, Azure DevOps, CI/CD, Jenkins, Git, Docker, Kubernetes, Terraform,
+      CloudFormation, Infrastructure as Code]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13152415'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:58:25.481773'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

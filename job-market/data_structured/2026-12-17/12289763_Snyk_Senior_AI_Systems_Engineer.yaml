@@ -1,0 +1,54 @@
+company:
+  name: Snyk
+  stage: null
+  focus: Developer security platform with AI security agents
+position:
+  title: Senior AI Systems Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and operates agentic systems
+      powered by LLMs — including tool calling, multi-step
+      reasoning, prompting, retrieval, and building eval suites
+      that drive improvements to prompts and agent behavior. This
+      is directly shaping LLM behavior, so it's ai-first.
+  responsibilities:
+  - Design, implement, and operate production AI agents powered by LLMs, handling
+    tool calling, multi-step reasoning, and integration with multiple APIs and data
+    sources
+  - Build and maintain evaluation infrastructure with structured evals measuring accuracy,
+    safety, and latency, tied to business outcomes
+  - Improve prompts, tools, and agent behavior based on eval-driven feedback
+  - 'Shape the internal AI platform: shared libraries, patterns, and standards for
+    prompting, tool orchestration, retrieval, and monitoring'
+  - Deploy cloud-native applications using containerization and microservices architecture
+  - Contribute to agile development cycles with CI/CD pipelines
+  - Analyze and enhance system performance for high availability, low latency, and
+    efficient resource utilization
+  - Mentor junior engineers and collaborate cross-functionally with product, design,
+    and engineering teams
+  use_cases:
+  - Security agents that find, fix, and govern risk in code alongside engineers
+  - AI agents that write and secure code at development speed
+  - Automated security workflow replacing manual security queues
+  - Agentic integration with multiple APIs and data sources for risk analysis
+  skills:
+    genai: [LangChain, AI Agents, Agentic Workflows, Tool Calling, LLMs, Prompt Engineering,
+      LLM Evaluation, Pydantic AI, Atomic Agents]
+    ml: [Machine Learning]
+    web: [Node.js, Microservices]
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Docker, Kubernetes, CI/CD]
+    languages: [Python, Go]
+    domains: []
+    other: [Agile]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12289763'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:31:35.036036'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

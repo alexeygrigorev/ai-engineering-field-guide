@@ -1,0 +1,58 @@
+company:
+  name: Bask Health
+  stage: null
+  focus: |-
+    Platform for launching direct-to-consumer telehealth
+    businesses
+position:
+  title: AI Engineer, Merchant Copilots
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: building copilots
+      with prompt engineering, tool calling, RAG pipelines,
+      evaluating AI outputs, and improving prompts/retrieval. LLM-
+      centric, so ai-first.
+  responsibilities:
+  - Design, build, and maintain AI-powered merchant copilots across the platform
+  - Develop conversational assistants that help merchants navigate platform features
+    and workflows
+  - Integrate LLMs into merchant-facing applications and backend services
+  - Build RAG pipelines for merchant documentation and platform knowledge
+  - Implement tool-calling systems that let assistants interact with authorized platform
+    functionality
+  - Design safeguards against unauthorized tool use, prompt injection, and unreliable
+    outputs
+  - Evaluate AI outputs and improve prompts, retrieval logic, and model configurations
+  - Implement monitoring, logging, and tracing; optimize latency, reliability, and
+    costs
+  use_cases:
+  - Conversational merchant assistants for a telehealth commerce platform
+  - AI-powered platform navigation and configuration guidance
+  - Natural language retrieval of business and operational data
+  - RAG over merchant documentation and help content
+  - Automation of repetitive administrative tasks like storefront setup
+  - AI-generated operational summaries for merchants
+  skills:
+    genai: [LLMs, Generative AI, Prompt Engineering, Structured Outputs, Function
+        Calling, RAG, Embeddings, Anthropic API, OpenAI API, Guardrails, AI Agents,
+      Claude Code, Cursor]
+    ml: []
+    web: [APIs, Node.js, React, Next.js, tRPC]
+    databases: [Vector Databases, Relational Databases, Prisma, Drizzle, Semantic
+        Search]
+    data: []
+    cloud: [AWS]
+    ops: [Git, Monitoring]
+    languages: [TypeScript, JavaScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13052303'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:47:12.544571'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

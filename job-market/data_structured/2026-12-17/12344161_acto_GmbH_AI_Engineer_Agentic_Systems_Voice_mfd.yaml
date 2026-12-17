@@ -1,0 +1,52 @@
+company:
+  name: acto GmbH
+  stage: null
+  focus: Agentic AI productivity platform for sales
+position:
+  title: AI Engineer – Agentic Systems (Voice) (m/f/d)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agentic workflows, tool-using agents,
+      memory/retrieval, and agent evaluation - all direct shaping
+      of LLM behavior. Voice agents involve prompt-driven
+      conversation and dialogue management, with LLM components
+      across chat and voice, so it is ai-first.
+  responsibilities:
+  - Design, implement, and optimize agentic workflows using LLMs across chat, meeting
+    prep, and recommendations
+  - Build agents that interact with external APIs, databases, and environments
+  - Advance voice agents including real-time conversation pipelines, ASR, TTS, turn-taking,
+    and dialogue management with low latency
+  - Implement retrieval, long-term memory, and state tracking into agent architectures
+  - Deploy agents in production with product teams and keep them healthy
+  - Design and run experiments evaluating agent performance, correctness, latency,
+    and hallucination rates
+  - Translate product requirements into scalable, testable agentic features
+  use_cases:
+  - Chat-based AI agents
+  - Meeting preparation agents
+  - Recommendation agents
+  - Voice agents with real-time conversation, ASR, and TTS
+  - Agents interacting with APIs and structured data
+  skills:
+    genai: [Agentic Workflows, LLMs, AI Agents, Prompt Engineering, LangChain, LangGraph,
+      Function Calling, RAG]
+    ml: [Hugging Face, PyTorch, Ray]
+    web: [REST APIs, APIs]
+    databases: [NoSQL]
+    data: []
+    cloud: []
+    ops: [Coval, Bluejay]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12344161'
+  location: Berlin, DEU
+  remote: true
+  extracted_at: '2026-12-17T17:32:46.020564'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

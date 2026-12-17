@@ -1,0 +1,49 @@
+company:
+  name: SecurityScorecard
+  stage: null
+  focus: Cybersecurity ratings and risk monitoring platform
+position:
+  title: Staff Software Engineer, AI (Squad Lead)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds full-stack product features and rolls out AI
+      coding agents (Claude Code, Cursor, Codex) as the squad's
+      development workflow. The agents are a tool the engineers
+      use to ship faster, not the product itself, and the person
+      does not shape model behaviour through prompts, retrieval,
+      or training. Per the edge case on AI coding tool rollout,
+      this is ai-support.
+  responsibilities:
+  - Build, ship, and iterate on user-facing features across the stack from API to
+    UI
+  - Set AI-first workflows using coding agents, including guardrails and tests for
+    the squad
+  - 'Lead a squad of two engineers: set direction, review designs, unblock and mentor'
+  - Drive cross-team delivery across platform, product and design teams
+  - Design services, data models and APIs that scale
+  - Ship in small increments, measure impact, and iterate
+  use_cases:
+  - Cybersecurity risk ratings platform features
+  - Third-party risk management and security monitoring
+  - Board reporting and cyber insurance underwriting tooling
+  skills:
+    genai: [Claude Code, Cursor, Codex, LLMs]
+    ml: []
+    web: [Node.js, React, NestJS, REST APIs, gRPC]
+    databases: [PostgreSQL, ClickHouse]
+    data: [Kafka]
+    cloud: [AWS]
+    ops: [Kubernetes, Terraform, Jenkins]
+    languages: [TypeScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12484542'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:11.166212'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

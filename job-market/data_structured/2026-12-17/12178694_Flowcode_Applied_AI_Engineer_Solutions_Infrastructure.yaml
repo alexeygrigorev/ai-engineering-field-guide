@@ -1,0 +1,52 @@
+company:
+  name: Flowcode
+  stage: null
+  focus: |-
+    Personalization platform connecting customer touchpoints,
+    CRM/CDP data, and real-time decisioning
+position:
+  title: 'Applied AI Engineer: Solutions & Infrastructure'
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role extends an AI prebuild engine through API and MCP
+      tools and builds agents and automations, which is designing
+      agent flows and tool-calling themselves, not merely
+      consuming an AI API. LLM/agent components are central, so it
+      is ai-first.
+  responsibilities:
+  - Extend the AI prebuild engine on the API and MCP tools so more of each launch
+    is created automatically
+  - Design data pipelines, webhooks, and background jobs that scale across many accounts
+  - Scope and deliver technical onboarding with customer teams from first call to
+    production
+  - Add monitoring, testing, and alerting so problems surface before customers see
+    them
+  - Build agents and automations that remove manual steps from operations and customer
+    success
+  - Document systems and share recurring patterns with product and engineering teams
+  use_cases:
+  - Automated prebuilding of marketing campaigns, hubs, and experiences for customer
+    launches
+  - Connecting AI-generated build work to CRM and CDP customer data
+  - Agentic automation of manual operations and customer success steps
+  - Reliable multi-account data routing, webhooks, and background processing
+  skills:
+    genai: [MCP, AI Agents, Claude Code, Cursor]
+    ml: []
+    web: [APIs, Webhooks, Full-Stack Development]
+    databases: [Databases]
+    data: [Data Pipelines]
+    cloud: [Cloud Infrastructure]
+    ops: []
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12178694'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:28:39.797387'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

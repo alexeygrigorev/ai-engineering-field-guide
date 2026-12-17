@@ -1,0 +1,55 @@
+company:
+  name: Barclays
+  stage: null
+  focus: Global financial services and banking
+position:
+  title: Assistant Vice President - Applied AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds LLM applications, agentic
+      workflows, RAG, prompt engineering, and evaluation pipelines
+      for agentic systems, directly shaping model behavior and
+      output quality. LLM/agent components are central, so it is
+      ai-first.
+  responsibilities:
+  - Design and build core AI/ML solutions powering enterprise AI capabilities
+  - Develop agentic workflows and LLM applications including multi-agent orchestration
+    and tool use
+  - Build evaluation pipelines and MLOps tooling for production-grade AI systems
+  - Deliver scalable, secure software solutions with production-grade quality
+  - Collaborate cross-functionally with product managers, designers, and engineers
+    to define requirements and solution strategies
+  - Mentor junior engineers and guide collaborative assignments
+  - Advise on complex issues, influence decisions, and contribute to policy development
+    and risk mitigation
+  - Engage in code reviews and promote code quality and knowledge sharing
+  use_cases:
+  - Enterprise AI capabilities for a global bank
+  - Multi-agent AI workflows with tool use and planning
+  - LLM applications with RAG-based retrieval
+  - Evaluation and monitoring of multi-step AI workflows in production
+  - AI safety controls including guardrails, content filtering, and PII redaction
+  - Model serving for high-throughput, low-latency workloads
+  skills:
+    genai: [Agentic Workflows, LLMs, Multi-Agent Systems, Function Calling, Prompt
+        Engineering, RAG, LangGraph, Google ADK, OpenAI API, LLM Evaluation, Semantic
+        Search, Guardrails, LoRA, RLHF]
+    ml: [Fine-Tuning]
+    web: [FastAPI, APIs, Microservices, REST APIs, gRPC, OpenAPI]
+    databases: [Vector Databases, Knowledge Graphs]
+    data: []
+    cloud: [AWS, AWS Bedrock, SageMaker, AWS S3, IAM]
+    ops: [Docker, Kubernetes, CI/CD, Infrastructure as Code, Terraform, CloudFormation,
+      OpenTelemetry, Observability, vLLM]
+    languages: [Python, asyncio, Go, Java]
+    domains: []
+    other: [Responsible AI, OAuth]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12261474'
+  location: Bengaluru East, IND
+  extracted_at: '2026-12-17T17:30:05.822371'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

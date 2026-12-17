@@ -1,0 +1,53 @@
+company:
+  name: OpenSesame
+  stage: null
+  focus: |-
+    AI-powered workplace training and workforce development
+    marketplace
+position:
+  title: Applied AI Engineer, Internal Automation
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and ships production RAG systems and custom
+      AI agents, directly shaping LLM retrieval and agent
+      workflows for internal operations. Step 1 is satisfied with
+      LLM components, so ai-first.
+  responsibilities:
+  - Build modular tools, intelligent workflows, and production-grade RAG systems for
+    internal business operations
+  - Mature AI proofs-of-concept into reliable production systems
+  - Establish engineering rigor with Test-Driven Development, CI/CD automation, and
+    infrastructure-as-code
+  - Implement monitoring, logging, and observability standards for internal automation
+    APIs targeting 99.9% uptime
+  - Partner with internal AI Champions in Sales, Marketing, and Finance to identify
+    workflow bottlenecks
+  - Build a reusable component library of automation blocks and standardized development
+    patterns
+  - Improve the CI/CD pipeline to reduce manual deployment steps and accelerate delivery
+  use_cases:
+  - Internal workflow automation for Sales, Marketing, and Finance
+  - Production RAG-based internal tools
+  - Reusable modular automation components across business units
+  - Self-service intelligent workflows for non-technical internal teams
+  skills:
+    genai: [RAG, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD, Terraform, Infrastructure as Code, Observability, Monitoring, Logging]
+    languages: []
+    domains: []
+    other: [Test-Driven Development]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12732905'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:39:36.350237'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

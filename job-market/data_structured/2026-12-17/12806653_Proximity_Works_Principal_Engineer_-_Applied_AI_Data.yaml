@@ -1,0 +1,60 @@
+company:
+  name: Proximity Works
+  stage: null
+  focus: |-
+    Technology, design and consulting partner for sports, media
+    and entertainment
+position:
+  title: Principal Engineer - Applied AI & Data
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds production AI pipelines (agents, retrieval,
+      structured extraction), designs agent-vs-deterministic
+      architecture, and builds evaluation frameworks with LLM
+      judges and regression tests — clearly shaping LLM behavior,
+      so ai-first.
+  responsibilities:
+  - Architect and build the data and intelligence infrastructure layer all Sports
+    OS products run on
+  - 'Build continuous ingestion at scale: crawling, cleaning, deduplicating and preparing
+    external and proprietary data'
+  - Build production AI pipelines with agents, retrieval and structured extraction
+    meeting coverage, accuracy and cost targets
+  - Decide where deterministic pipelines should replace agents for high-volume, predictable
+    work
+  - Design automated evaluation frameworks using gold datasets, LLM judges and regression
+    tests
+  - Track and reduce cost per unit of output for every model call and build pipeline
+    observability and audit trails
+  - Own build-or-buy decisions on models, vendors, data sources and infrastructure
+  - Extend the platform to video and media content workflows
+  use_cases:
+  - Sports intelligence infrastructure (Sports OS) for leagues, teams and commercial
+    partners
+  - Live match data ingestion and multi-source data fusion
+  - Automated entity resolution and data preparation at scale
+  - Production agents, retrieval and structured extraction for sports content
+  - Automated quality evaluation of AI pipelines
+  - Extending data and evaluation workflows to video and media content
+  skills:
+    genai: [AI Agents, RAG, Structured Outputs, LLM Evaluation, Prompt Engineering,
+      Embeddings, Vision-Language Models, Speech-to-Text, LLMs, Coding Agents]
+    ml: []
+    web: [APIs]
+    databases: [PostgreSQL]
+    data: [Data Pipelines, Entity Resolution]
+    cloud: []
+    ops: [Observability, Monitoring]
+    languages: [Python]
+    domains: [NLP]
+    other: [Distributed Queues and Workers, Data Rights and Privacy, System Design]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12806653'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:43:29.622917'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

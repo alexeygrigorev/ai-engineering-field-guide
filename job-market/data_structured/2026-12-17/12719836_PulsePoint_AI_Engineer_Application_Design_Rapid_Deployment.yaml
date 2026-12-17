@@ -1,0 +1,54 @@
+company:
+  name: PulsePoint
+  stage: Portfolio company of KKR and Warburg Pincus
+  focus: |-
+    Online media and software services across health,
+    automotive, legal, home/travel verticals
+position:
+  title: AI Engineer (Application Design & Rapid Deployment)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, builds multi-agent LangGraph
+      workflows, and designs LLM evaluation frameworks (Ragas,
+      TruLens, LLM-as-a-judge), directly shaping model behavior
+      and output quality. LLM/agent components dominate, so ai-
+      first.
+  responsibilities:
+  - Serve as designer and builder for new user-facing AI applications end to end,
+    mapping UI, backend logic, and AI agents
+  - Build complex stateful multi-agent systems and cyclic workflows using LangGraph
+    for enterprise use cases
+  - Rapidly prototype high-fidelity MVPs using full-stack skills and AI-assisted development
+    tools like Claude Code
+  - Design, build, and maintain automated LLM testing and evaluation frameworks measuring
+    accuracy, latency, hallucinations, and regression
+  - Act as power-user of the internal AI Development Framework and provide feedback
+    to the core architecture team
+  - Integrate AI capabilities into workflows safely and effectively
+  use_cases:
+  - User-facing enterprise AI applications for health, automotive, legal, and home/travel
+    verticals
+  - Sophisticated stateful multi-agent enterprise workflows
+  - Automated LLM application quality assurance (accuracy, latency, hallucination,
+    regression testing)
+  skills:
+    genai: [LangGraph, Claude Code, Agentic Workflows, Multi-Agent Systems, AI Agents,
+      LLMs, Prompt Engineering, LLM Evaluation, LLM-as-a-Judge, Ragas, TruLens]
+    ml: []
+    web: [React, Next.js, Full-Stack Development]
+    databases: [Vector Databases, Pinecone, Qdrant, Milvus, Relational Databases]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [MLOps, LangSmith]
+    languages: [Python, Node.js]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12719836'
+  location: El Segundo, USA
+  extracted_at: '2026-12-17T17:41:42.008040'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

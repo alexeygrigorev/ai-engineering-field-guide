@@ -1,0 +1,50 @@
+company:
+  name: Simform
+  stage: null
+  focus: Digital engineering services in Cloud, Data, AI/ML
+position:
+  title: Software Engineer (AI Full-stack)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds RAG pipelines, prompt design,
+      agent-based systems, and LLM evaluation directly, which is
+      shaping model behaviour. LLM components via Azure OpenAI are
+      central, so it's ai-first.
+  responsibilities:
+  - Design and build AI-powered features across the full stack, including RAG pipelines,
+    speech and document processing workflows, and agent-based systems
+  - Build and integrate solutions using Azure OpenAI, Azure AI Speech, and Azure Document
+    Intelligence
+  - Develop APIs and services in Python and TypeScript (Node.js)
+  - Build serverless components using Azure Function Apps with supporting services
+    such as App Service, Cosmos DB, and Azure AI Search
+  - Work with stakeholders to turn requirements into working prototypes and take them
+    to production
+  - Design for security, observability, and reliability, and document architecture
+    decisions
+  use_cases:
+  - AI-powered full-stack products from prototype to production
+  - RAG pipelines and retrieval-based search
+  - Speech and document processing workflows
+  - Agent-based systems
+  - Client-facing prototypes taken to production systems
+  skills:
+    genai: [RAG, Prompt Engineering, LLM Evaluation, LLMs]
+    ml: []
+    web: [Node.js, React, FastAPI]
+    databases: [Cosmos DB]
+    data: []
+    cloud: [Azure OpenAI, Azure, Azure Functions]
+    ops: [Observability]
+    languages: [Python, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12452587'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:36:28.469787'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

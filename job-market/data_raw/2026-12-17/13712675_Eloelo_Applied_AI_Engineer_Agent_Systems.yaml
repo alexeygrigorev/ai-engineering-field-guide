@@ -1,0 +1,176 @@
+job_id: 13712675
+title: Applied AI Engineer, Agent Systems
+company: Eloelo
+location: Bengaluru, IND
+work_type: FULL_TIME
+company_size: 181 Employees
+description: |
+  Applied AI Engineer, Agent Systems
+
+  Eloelo Group · Job description
+
+  Team: Applied AI (Voxy and Multi-character AI)
+
+  Location: Bengaluru
+
+  Experience: 1 to 5 years
+
+  About Eloelo Group
+
+  Eloelo Group builds consumer AI and entertainment products
+  for the next billion users: Story TV (micro-dramas), Master
+  (micro-learning), Dolphin AI (AI video studio), and Voxy (AI
+  companion). We are based in Bengaluru and have raised $130
+  million from technology, media, and entertainment investors.
+
+  The products you will work on
+
+  - Voxy is an AI companion app: text chat, voice notes, images,
+    and live voice calls with a character that has moods and
+    remembers you.
+  - Multi-character AI is our platform of many AI characters,
+    each with its own persona, voice, and memory, holding live
+    voice calls with users.
+
+  The role
+
+  You will build the brain of our AI companions and
+  characters: what they say, what they remember, and how they
+  decide. That means the agent harness around the model and
+  the backend service it runs in, because here they are the
+  same thing. You own a feature from the prompt to the pod.
+
+  Our users speak Hindi and Hinglish first, and they come back
+  every day. A reply that is slow, forgetful, or out of
+  character is a bug.
+
+  What you will build
+
+  - The Voxy reply engine. A Spring Boot service that routes
+    every reply across Gemini on Vertex AI, our fine-tuned
+    Gemma models, Sarvam, Llama, and Amazon Bedrock. Each path
+    has its own prompt format, sampling settings, timeouts,
+    and fallback chain, and the model a user gets is decided
+    by live experiments.
+  - Memory on Voxy. Recent messages sit in Redis. Kafka-
+    triggered workers summarise them into short-term and long-
+    term memory in Qdrant and extract user facts into
+    Postgres. At reply time the service embeds the latest
+    messages and retrieves the memories that matter.
+  - Memory for Multi-character AI. A dedicated memory service
+    scoped to each user and character. Every spoken turn is
+    written durably in milliseconds; Kafka workers then build
+    micro-summaries, call summaries, long-term memories,
+    follow-ups, and fact corrections, and keep a ready-to-use
+    context for the voice agent.
+  - Persona and prompt systems. Prompts stored in Postgres as
+    versioned configuration per mood, edited through a CMS,
+    with separate sets for text and voice.
+  - Reply choreography. A reactive service that paces seen,
+    typing, and multi-bubble replies, cancels the in-flight
+    reply when the user sends again, and falls back to a push
+    notification when the socket is gone.
+  - Proactive agents. Re-engagement messages written by the
+    model, and the logic that decides when to send them.
+  - Output quality controls. A second, smaller model that
+    detects bad output and triggers regeneration.
+  - Evaluation and experiments. Judge models that score
+    conversations and call transcripts, a tool that compares
+    candidate models side by side, and A/B experiments on
+    models, prompts, and limits. Every reply and memory job
+    publishes an analytics event with model, tokens, and cache
+    details.
+
+  Our stack
+
+  - Languages and frameworks: Java 17 and 21 with Spring Boot 3
+    and 4 (Spring MVC, plus Reactor and WebClient in the
+    reply-pacing service) and LangChain4j. Python with FastAPI
+    for analytics and judge services.
+  - Models: Gemini 2.5 Flash on Vertex AI with explicit context
+    caching; fine-tuned Gemma variants and Llama on hosted
+    OpenAI-compatible endpoints; Sarvam; Amazon Bedrock;
+    Vertex AI embeddings.
+  - Data: Postgres (JPA, JDBC, Flyway migrations, JSONB), Redis
+    (buffers, locks, runtime switches), Qdrant for vector
+    search, MongoDB for chat messages, and Kafka on AWS MSK.
+  - Infrastructure: AWS, Kubernetes on EKS with Helm and Argo
+    CD, autoscaling, and OpenTelemetry with SigNoz.
+    Integration tests on Testcontainers.
+  - Experimentation: an in-house A/B service on Redis, analytics
+    in Athena, and LLM judges.
+
+  What we are looking for
+
+  - You have shipped an LLM feature to real users, and you can
+    say what it cost, how fast it was, and how you knew it was
+    good.
+  - You have built the harness around a model, not only called
+    it: tool calling, context engineering, memory, guardrails,
+    and evals.
+  - Strong backend engineering in Java (Spring Boot) or Python,
+    and a willingness to work in the other. Most of this
+    role’s code is Java. You write the service, not only the
+    prompt.
+  - Working knowledge of queues, caches, and databases under
+    load: idempotent Kafka consumers, concurrency control, and
+    what happens on a retry or a redelivery.
+  - Hands-on experience with at least one of: multi-model
+    routing, retrieval or memory systems, fine-tuned or self-
+    hosted open models, or LLM evaluation.
+  - Comfort with infrastructure: containers, Kubernetes, CI/CD,
+    monitoring, and debugging your own service in production.
+  - You think in failure modes, and you reach for a measurement
+    before an opinion.
+
+  Skills and keywords
+
+  The terms we search for. You do not need all of them, and
+  equivalent tools count.
+
+  - AI harnessing and agents: agent harness, agent
+    orchestration, agent loops (ReAct, plan-and-execute), tool
+    calling, function calling, Model Context Protocol (MCP),
+    multi-agent systems, sub-agents, agent memory, context
+    engineering, context window management, prompt
+    engineering, prompt caching, structured outputs, JSON
+    schema, guardrails, human-in-the-loop.
+  - LLM engineering: model routing, LLM gateway, fallbacks,
+    streaming inference, token and cost optimisation, latency
+    optimisation (p95, time to first token), fine-tuning
+    (LoRA, QLoRA, PEFT), model serving (vLLM, TGI, Ollama),
+    quantisation, open-weight models (Gemma, Llama, Qwen),
+    LangChain, LangChain4j, LangGraph, LlamaIndex, LiteLLM.
+  - Memory and retrieval: RAG, embeddings, vector databases
+    (Qdrant, pgvector, Milvus, Pinecone), hybrid search,
+    rerankers, semantic search, summarisation pipelines,
+    episodic and semantic memory, knowledge extraction.
+  - Evaluation: LLM evals, LLM-as-judge, golden datasets, prompt
+    regression testing, A/B testing, tracing and observability
+    (Langfuse, LangSmith, OpenTelemetry).
+  - Backend and infrastructure: Java, Spring Boot, Python,
+    FastAPI, microservices, distributed systems, Kafka, Redis,
+    PostgreSQL, MongoDB, REST APIs, WebSockets, Docker,
+    Kubernetes, AWS, CI/CD.
+
+  Good to have
+
+  - Conversational or companion products, or work with Hindi,
+    Hinglish, or other code-mixed languages.
+  - A vector database in production, context caching, or other
+    token and cost controls.
+  - Experience building or running an experimentation platform.
+
+  The bar
+
+  We hire for depth over years. One or two years with real
+  ownership counts for more than five without it. We would
+  rather keep a seat open than fill it with an average hire,
+  so the process is demanding. Expect to walk us through a
+  system you built, in detail.
+
+  The values we hire for are Innovation, Hustle, Going above
+  and beyond, Ownership, and Collaboration.
+posted_date: 2026-12-17
+url: "https://builtin.com/job/applied-ai-engineer-agent-systems/13712675"
+source: Built In

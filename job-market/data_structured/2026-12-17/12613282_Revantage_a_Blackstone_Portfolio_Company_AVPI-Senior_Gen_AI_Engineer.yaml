@@ -1,0 +1,61 @@
+company:
+  name: Revantage, a Blackstone Portfolio Company
+  stage: null
+  focus: |-
+    Real estate services and property management (Blackstone
+    portfolio)
+position:
+  title: AVPI-Senior Gen AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role drives prompt engineering, agent workflow design,
+      MCP tool integrations, RAG, and LLM evaluation/optimization
+      for Claude and OpenAI models, directly shaping model
+      behavior and output quality. LLMs and agents are central, so
+      it is ai-first.
+  responsibilities:
+  - Architect, develop, and own end-to-end delivery of enterprise AI-powered applications
+    using Claude, ChatGPT, OpenAI, and Anthropic APIs
+  - Lead design of intelligent agents, copilots, agentic workflows, and knowledge
+    management systems with architectural guardrails
+  - Drive prompt engineering, multi-step agent workflow design, memory and context
+    management, and MCP-based tool integrations
+  - Own AI model performance evaluation and optimization programs covering accuracy,
+    latency, cost, and user experience
+  - Architect backend services and RESTful APIs/microservices with Python frameworks
+    such as FastAPI, Flask, or Django
+  - Lead front-end architecture and build scalable interfaces with React, Next.js,
+    or Angular
+  - Design and govern secure authentication, authorization, and user management across
+    AI application surfaces
+  - Architect connectivity of AI solutions to vector stores, data lakehouses, and
+    real-time event streams with data governance standards
+  - Lead integration strategy across enterprise systems, databases, APIs, CRMs, and
+    SaaS platforms
+  use_cases:
+  - Enterprise AI-powered applications for leasing, operations, and property management
+  - Intelligent agents, copilots, and knowledge management systems
+  - RAG-based access to structured and unstructured enterprise data
+  - AI model evaluation and optimization for accuracy, latency, and cost
+  skills:
+    genai: [LLMs, Generative AI, Claude, ChatGPT, OpenAI API, Anthropic API, RAG,
+      Prompt Engineering, AI Agents, Agentic Workflows, Copilots, MCP, LangChain,
+      LangGraph, LlamaIndex, CrewAI, Fine-Tuning, LLM Evaluation, Context Engineering]
+    ml: [AI Model Evaluation]
+    web: [React, Next.js, Angular, FastAPI, Flask, Django, REST APIs, Microservices]
+    databases: [Vector Databases, NoSQL]
+    data: [Databricks]
+    cloud: [Azure OpenAI, AWS Bedrock, Vertex AI, Azure, AWS, GCP]
+    ops: [CI/CD, Observability, Automated Testing, Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: [AI Governance, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12613282'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:37:45.767359'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

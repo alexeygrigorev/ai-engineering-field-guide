@@ -1,0 +1,56 @@
+company:
+  name: Alliant Insurance Services
+  stage: null
+  focus: Insurance brokerage and employee benefits services
+position:
+  title: Divisional Artificial Intelligence Engineer II
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns platform features like model routing,
+      evaluation instrumentation, and tool calling, and
+      measures/improves model selection and token usage, which
+      directly shapes model behavior and output quality on LLM-
+      based agent systems. It develops production services
+      integrating foundation-model APIs and designs eval
+      workflows.
+  responsibilities:
+  - Own design and delivery of bounded platform features such as resumable agent tasks,
+    context transfer into and out of sandboxes, model routing, and evaluation instrumentation
+  - Develop and maintain production services in TypeScript and/or Python, integrating
+    foundation-model APIs, tool calling, human review flows, Postgres, and AWS services
+  - Design and implement tests, traces, and evaluation workflows that reveal model
+    and platform regressions and diagnose issues using production evidence
+  - Improve reliability through error handling, retries, idempotency, timeouts, monitoring,
+    and operational documentation
+  - Measure and improve task-level cost and performance including token usage and
+    model selection
+  - Convert repeated product-team needs into documented, reusable interfaces and components
+  - Participate in architecture and code reviews, identify risks, and support release
+    and incident response
+  - Mentor less experienced engineers on implementation practices and platform conventions
+  use_cases:
+  - Shared internal AI platform supporting multiple product teams
+  - Resumable agent task execution and sandbox context transfer
+  - Model routing and selection balancing cost, latency, and quality
+  - Evaluation and monitoring of model and platform behavior in production
+  skills:
+    genai: [LLMs, Function Calling]
+    ml: []
+    web: [APIs]
+    databases: [PostgreSQL]
+    data: []
+    cloud: [AWS]
+    ops: [Monitoring]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Automated Testing]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12943386'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:45:52.687966'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

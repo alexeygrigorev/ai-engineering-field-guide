@@ -1,0 +1,50 @@
+company:
+  name: Motorway
+  stage: Series C
+  focus: |-
+    UK online car-selling marketplace connecting sellers and
+    dealers
+position:
+  title: Senior Generative AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns prompting, retrieval, agent design, evals,
+      guardrails, and monitoring for LLM-powered features -
+      clearly shaping model behaviour. LLMs and agentic workflows
+      are the core deliverable, so it is ai-first.
+  responsibilities:
+  - Own AI features end to end, from ambiguous problem to reliable production system
+  - Build retrieval and data foundations, treating retrieval quality as a first-class
+    engineering problem
+  - Design evaluation and monitoring for quality, reliability, and safety
+  - Build AI applications and agents using LLMs, orchestration, APIs, and data systems
+  - Make decisions on models, cost, and latency and document the reasoning
+  - Prototype quickly and harden reusable patterns into shared components
+  - Raise team quality through code review and design feedback
+  - Represent technical decisions to product managers and stakeholders
+  use_cases:
+  - Agentic workflows in the customer journey for car sellers
+  - LLM-powered tooling for the dealer network
+  - AI features that shape buyer and seller marketplace experience
+  - Retrieval-grounded AI applications for the car-selling platform
+  skills:
+    genai: [LLMs, Agentic Workflows, Prompt Engineering, RAG, LLM Evaluation, Guardrails,
+      AI Agents, Function Calling, Structured Outputs, Embeddings, Vector Databases]
+    ml: [Machine Learning, MLOps]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: [AWS, GCP]
+    ops: [CI/CD, Observability, Monitoring, Code Review]
+    languages: [Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12187280'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:29:55.921558'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

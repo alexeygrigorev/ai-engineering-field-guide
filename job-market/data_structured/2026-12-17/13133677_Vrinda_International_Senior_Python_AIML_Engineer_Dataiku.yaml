@@ -1,0 +1,54 @@
+company:
+  name: Vrinda International
+  stage: null
+  focus: IT services and consulting
+position:
+  title: Senior Python + AI/ML Engineer (Dataiku)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG systems, agentic workflows, prompt
+      engineering, and vector database retrieval using
+      LangChain/LangGraph, directly shaping LLM behavior.
+      LLM/agent components are central, so it is ai-first.
+  responsibilities:
+  - Design and implement AI/ML solution architectures using Dataiku as the core platform
+  - Develop and optimize Generative AI applications including RAG systems and agentic
+    workflows with LangChain, LangGraph, and LangSmith
+  - Engineer scalable data processing pipelines with PySpark and ETL tools for model
+    training and inference
+  - Build and maintain REST APIs and microservices with FastAPI or Django for AI model
+    integration
+  - Manage cloud infrastructure and containerization on AWS or GCP using Docker and
+    Kubernetes with CI/CD automation
+  - Implement vector database solutions (ChromaDB, Pinecone, Weaviate) for embeddings
+    and semantic search
+  - Collaborate on prompt engineering to refine model outputs
+  - Ensure security, scalability, and reliability of deployed AI systems
+  use_cases:
+  - Enterprise generative AI applications
+  - Retrieval-augmented generation for knowledge retrieval
+  - Multi-agent orchestration workflows
+  - Semantic search over embeddings in vector databases
+  - AI/ML product development on the Dataiku platform
+  skills:
+    genai: [LangChain, LangGraph, LangSmith, RAG, Agentic Workflows, Multi-Agent Systems,
+      Prompt Engineering, LLMs, Generative AI, Embeddings, Semantic Search]
+    ml: [Dataiku, Machine Learning]
+    web: [REST APIs, FastAPI, Django, Microservices]
+    databases: [ChromaDB, Pinecone, Weaviate, Vector Databases, PostgreSQL, MySQL,
+      MongoDB, NoSQL, Relational Databases]
+    data: [PySpark, ETL, Data Pipelines]
+    cloud: [AWS, GCP]
+    ops: [Docker, Kubernetes, CI/CD]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13133677'
+  location: Ahmedabad, IND
+  extracted_at: '2026-12-17T17:47:16.189183'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,60 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing for AI research and engineering clients
+position:
+  title: DevOps / SRE Engineer (Kubernetes, Terraform), AI Expert
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role's core work is evaluating AI-generated technical
+      solutions, writing detailed expert feedback, and building
+      evaluation rubrics and benchmarks for next-generation
+      Generative AI models. Judging model output quality and
+      feeding it back as training signal is shaping, and the
+      targets are LLM/Generative AI models, so it is ai-first.
+  responsibilities:
+  - Collaborate with AI research and engineering teams to identify technical knowledge
+    gaps and improve model performance in DevOps and infrastructure domains
+  - Design domain-specific technical tasks and develop accurate solutions for infrastructure
+    and automation problems
+  - Create realistic technical scenarios involving Kubernetes manifests, Terraform
+    modules, CI/CD pipelines, and deployment workflows
+  - Evaluate AI-generated solutions for technical correctness, scalability, efficiency,
+    and applicability
+  - Identify errors, security vulnerabilities, reliability gaps, and performance bottlenecks
+    in AI-generated configurations and scripts
+  - Provide detailed written expert feedback to improve the quality of AI-generated
+    technical outputs
+  - Develop structured evaluation rubrics and benchmarks for Kubernetes, IaC, CI/CD,
+    and cloud infrastructure quality
+  use_cases:
+  - Improving technical accuracy and reliability of next-generation Generative AI
+    models
+  - Evaluating AI-generated DevOps and infrastructure solutions against expert solutions
+  - Training AI models to solve real-world Kubernetes, Terraform, and CI/CD challenges
+  - Building evaluation rubrics and benchmarks for AI training datasets
+  - Strengthening AI model capabilities in incident management, debugging, and system
+    recovery
+  skills:
+    genai: [Generative AI]
+    ml: []
+    web: [Microservices]
+    databases: []
+    data: []
+    cloud: [AWS, CloudFormation, GCP, Azure]
+    ops: [Kubernetes, Docker, Terraform, Pulumi, CI/CD, GitHub Actions, Jenkins, ArgoCD,
+      Prometheus, Grafana, OpenTelemetry, Monitoring, Observability, Distributed Systems,
+      Infrastructure as Code]
+    languages: [Python, Bash, Go]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12319513'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:32:34.213747'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

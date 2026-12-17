@@ -1,0 +1,64 @@
+company:
+  name: Brain Co.
+  stage: null
+  focus: |-
+    AI-first transformation for government and enterprise
+    institutions
+position:
+  title: Security Engineer, Application & AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs agent security controls themselves: tool
+      scoping, permission boundaries, output validation,
+      guardrails, and credential handling for agentic AI products.
+      Building guardrails and output-quality/safety controls for
+      LLM agents is shaping model behaviour, so with an LLM/agent
+      component present it is ai-first.
+  responsibilities:
+  - 'Own secure development practices across products: AuthN/AuthZ, secrets management,
+    input handling, and secure-by-default standards'
+  - Integrate security into the development lifecycle including code review, CI/CD
+    pipelines, and pre-deployment checks
+  - Conduct threat modeling across product features and release cycles and translate
+    risk into shipped controls
+  - Build security tooling and automated checks, using AI to scale code analysis and
+    security review
+  - 'Define the application-layer security model for agentic products: agent scoping,
+    authorization, trust boundaries, and third-party integration patterns'
+  - Establish secure agent design patterns with product and ML engineers, including
+    guardrails and review checklists
+  - Define and enforce data protection standards for sensitive data (PHI, PII, government
+    records) flowing through AI pipelines
+  - 'Build safeguards against unauthorized data exposure: access controls, output
+    filtering, and audit logging'
+  use_cases:
+  - Agent authorization, tool scoping, and trust boundary enforcement for agentic
+    AI products
+  - Secure integration of agents with third-party systems and APIs
+  - Data protection for PHI, PII, and government records flowing through AI pipelines
+    and agent outputs
+  - Security tooling and automated review for a fast-moving AI product codebase
+  - Security delivery into regulated government and healthcare environments
+  skills:
+    genai: [AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CI/CD]
+    languages: [Python, Go, TypeScript]
+    domains: []
+    other: [Code Review, AuthN/AuthZ, Secrets Management, Threat Modeling, OWASP Top
+        10, Secure SDLC, Cryptography, SAST/DAST, FedRAMP, HIPAA Compliance, SOC 2,
+      ISO 27001]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13330364'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:52:22.390197'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

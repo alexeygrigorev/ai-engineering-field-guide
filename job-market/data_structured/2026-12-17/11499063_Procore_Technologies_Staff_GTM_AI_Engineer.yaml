@@ -1,0 +1,47 @@
+company:
+  name: Procore Technologies
+  stage: null
+  focus: |-
+    Construction management software with AI and data-driven
+    insights
+position:
+  title: Staff GTM AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds agent runtimes with LangGraph, designs
+      memory/context systems, and creates evals for agent accuracy
+      — all direct shaping of LLM agent behavior. There is a clear
+      LLM/agent component, so it's ai-first.
+  responsibilities:
+  - Build agents that handle multi-step sales workflows reliably for GTM teams
+  - Design and scale durable agent runtimes in Python with LangGraph on AWS
+  - Design memory and context systems with access controls and data privacy
+  - Build the seller-facing app where sellers monitor accounts and run agents
+  - Create evals and observability to measure and improve agent accuracy
+  - Partner with sellers and sales leaders to identify and own solutions end to end
+  - Set technical direction, mentor engineers, and lead AI-native engineering adoption
+  use_cases:
+  - Sales assistant agents for go-to-market teams
+  - Multi-step sales workflow automation
+  - Account monitoring and insights for sellers
+  - Agent memory and context management with access controls
+  skills:
+    genai: [LangGraph, AI Agents, LLMs]
+    ml: []
+    web: [React, Slack Apps]
+    databases: [Snowflake]
+    data: [Databricks, Kafka]
+    cloud: [AWS]
+    ops: []
+    languages: [Python, TypeScript]
+    domains: []
+    other: [Temporal, Salesforce]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11499063'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:25:46.414249'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

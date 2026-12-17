@@ -1,0 +1,55 @@
+company:
+  name: Securly
+  stage: null
+  focus: AI-powered K-12 student safety and wellness for schools
+position:
+  title: Senior Software Engineer – AI Chat Platform (Go, LLM Integrations)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The engineer designs and owns prompt, safety/guardrail,
+      retrieval (pgvector RAG), and multi-provider LLM routing
+      logic for a generative AI chat product themselves. LLM-
+      driven product work, not just calling an API another team
+      designed, so it is ai-first.
+  responsibilities:
+  - Build and own core parts of Securly AI Chat, a production generative AI assistant
+    for K-12 students, teachers, and admins
+  - Build a multi-provider LLM engine with primary/fallback providers and per-policy
+    model selection
+  - Build real-time Go chat services with streaming over WebSockets, reconnect handling,
+    and conversation resume
+  - Implement safety and privacy layers including PII masking, safety and deflection
+    logic, role-based access, and audit logging
+  - Build retrieval and memory features with PostgreSQL and pgvector plus real-time
+    knowledge sources
+  - Extend backend monitoring of third-party generative AI tools used in classrooms
+  - Maintain platform health via observability, structured logging, tests, and API
+    documentation
+  use_cases:
+  - K-12 student AI chat assistant for students, teachers, and admins
+  - School visibility and control over third-party AI tools like ChatGPT and Gemini
+    via browser extension
+  - PII masking and safety deflection in an education setting
+  - Retrieval-augmented knowledge and memory for chat conversations
+  - Compliance with generative AI safety standards in education
+  skills:
+    genai: [OpenAI API, Gemini, Anthropic API, Prompt Engineering, Guardrails, LLMs,
+      Generative AI]
+    ml: [Embeddings]
+    web: [WebSockets, Server-Sent Events, OAuth, Chi, Gorilla, Angular]
+    databases: [PostgreSQL, pgvector, Vector Search, Liquibase, Flyway]
+    data: []
+    cloud: [Vertex AI, AWS, AWS ECS, AWS RDS, AWS Secrets Manager]
+    ops: []
+    languages: [Go, TypeScript]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12383624'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:35:00.756232'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

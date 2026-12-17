@@ -1,0 +1,65 @@
+company:
+  name: Orion Innovation
+  stage: null
+  focus: Global business and technology consulting services
+position:
+  title: Senior Data & AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs retrieval/RAG architectures, builds multi-
+      agent workflows with LangGraph/LangChain, evaluates
+      embedding models, and builds LLM evaluation pipelines and
+      prompt templates - direct shaping of LLM behavior, so ai-
+      first.
+  responsibilities:
+  - Build scalable pipelines to process PDFs, documents, tables, logs, and APIs into
+    metadata-enriched chunks for LLM applications
+  - Design hybrid retrieval architectures integrating dense/sparse vector search,
+    knowledge graphs, and reranking
+  - Build stateful, tool-calling multi-agent systems using Python, LangGraph, and
+    LangChain
+  - Evaluate, benchmark, and optimize embedding models and vector databases (Azure
+    AI Search, pgvector, Pinecone, Databricks Vector Search)
+  - Develop version-controlled prompt templates and context-assembly libraries with
+    performance baselines
+  - Build continuous evaluation pipelines using RAGAS, TruLens, and MLflow measuring
+    faithfulness, hallucination rates, latency, and PII compliance
+  - Integrate Generative AI solutions with Microsoft Fabric, Databricks Mosaic AI,
+    Snowflake Cortex, and Azure AI Foundry
+  - Develop reusable RAG pipelines, agent templates, evaluation frameworks, and platform-independent
+    AI accelerators with CI/CD, telemetry, and rollback capabilities
+  use_cases:
+  - Enterprise context engines converting documents, tables, logs, and APIs into governed,
+    low-latency retrieval for LLM applications
+  - Hybrid retrieval and Graph RAG over multimodal enterprise data across business
+    domains
+  - Autonomous multi-agent workflows with human-in-the-loop checkpoints and approval
+    workflows
+  - RAG evaluation and AI safety monitoring measuring faithfulness, hallucination,
+    latency, and PII compliance
+  - Platform-independent GenAI accelerators deployable across Microsoft Fabric, Databricks,
+    and Snowflake
+  skills:
+    genai: [LangGraph, LangChain, LlamaIndex, RAG, Prompt Engineering, Embeddings,
+      MCP, Function Calling, Agentic Workflows, Multi-Agent Systems, Azure OpenAI,
+      Fine-Tuning, Guardrails, LLM Evaluation, Generative AI, GraphRAG]
+    ml: [NLP, Model Evaluation]
+    web: [FastAPI, APIs]
+    databases: [Snowflake, pgvector, Pinecone, Vector Databases, Vector Search, Knowledge
+        Graphs, SQL]
+    data: [PySpark, Data Pipelines, Data Governance, Databricks]
+    cloud: [Azure AI Foundry, Azure]
+    ops: [Docker, Git, CI/CD, MLflow, Observability]
+    languages: [Python]
+    domains: []
+    other: [Microsoft Fabric, Snowflake Cortex, RAGAS, TruLens, Semantic Caching,
+      Databricks Mosaic AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13623665'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T18:02:25.365795'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

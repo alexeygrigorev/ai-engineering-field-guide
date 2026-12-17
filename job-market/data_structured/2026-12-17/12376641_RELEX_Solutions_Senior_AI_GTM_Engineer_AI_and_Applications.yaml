@@ -1,0 +1,56 @@
+company:
+  name: RELEX Solutions
+  stage: null
+  focus: Supply chain and retail planning software
+position:
+  title: Senior AI GTM Engineer, AI and Applications
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role owns Claude plugins, skills, connectors,
+      guardrails, prompt testing, human-in-the-loop design, and
+      agent workflows - all direct shaping of LLM/agent behaviour.
+      No classical ML component, so ai-first.
+  responsibilities:
+  - Own Claude and other AI in the Sales division, including plugins, skills, and
+    connectors, and their release, support, and retirement
+  - Define what Claude may read and change in Salesforce and related systems, with
+    guardrails in place
+  - Design human-in-the-loop workflows determining what runs autonomously vs with
+    human involvement
+  - Ensure context portability so seller context lives in Salesforce and maintained
+    sources
+  - Build Cortex applications within Sales and self-built systems outside of Cortex
+  - Connect AI to systems around Salesforce (enrichment, intent data, engagement,
+    quotes, signatures)
+  - Apply AI data-handling policy covering permissions and data visibility
+  - Test prompts and models before release and provide technical leadership for AI
+    applications outside Salesforce
+  use_cases:
+  - AI productivity surface for sales sellers built on Claude
+  - Sales automation with human-in-the-loop safeguards in Salesforce and surrounding
+    systems
+  - Sales applications built on RELEX's internal AI platform Cortex
+  - Connecting AI to sales tooling for enrichment, intent, engagement, quotes, and
+    signatures
+  - Governed AI data access ensuring sellers see only permitted data
+  skills:
+    genai: [MCP, Anthropic API, Claude Code, AI Agents, Guardrails, Prompt Engineering,
+      LLMs]
+    ml: []
+    web: [APIs, OAuth, Webhooks, REST APIs]
+    databases: []
+    data: []
+    cloud: [Cloud Hosting]
+    ops: [Monitoring]
+    languages: [TypeScript, Python]
+    domains: []
+    other: [Salesforce]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12376641'
+  location: London, GBR
+  extracted_at: '2026-12-17T17:32:52.034680'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

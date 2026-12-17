@@ -1,0 +1,58 @@
+company:
+  name: GSK
+  stage: null
+  focus: 'Global biopharma: vaccines and specialty medicines'
+position:
+  title: Staff AI/ML Engineer - Controllable Biology
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role develops SOTA deep learning models for biological
+      networks and sequence data (genomics, gene regulatory
+      networks) with no LLM or agent component, so Step 2 gives
+      ml-first. The person designs and trains models and defines
+      metrics, which is clearly shaping.
+  responsibilities:
+  - Convert complex biological questions into tractable mathematical problems for
+    computational methods
+  - Design, implement, and deliver SOTA deep learning models end to end, from data
+    sourcing to deployment
+  - Define metrics, benchmarks, and technical strategy/roadmaps for AI/ML products
+  - Mentor and delegate tasks to junior colleagues in a multidisciplinary engineering
+    team
+  - Set standards for machine learning, software engineering, code review, and agentic
+    development best practices
+  - Communicate progress and results to leadership and the broader organisation
+  - Partner with stakeholders to ensure models are explainable, safe, and relevant
+  use_cases:
+  - Drug discovery through models controlling biological networks
+  - Machine learning on genetic, functional genomic, and single-cell experimental
+    data
+  - Biological sequence and network data modelling (genomics, transcriptomics, proteomics,
+    gene regulatory networks)
+  - Disease biology modelling for new therapies
+  skills:
+    genai: []
+    ml: [Deep Learning, Machine Learning, PyTorch, Model Evaluation, Neural Networks,
+      Predictive Modeling, Model Deployment]
+    web: []
+    databases: []
+    data: [Data Pipelines]
+    cloud: []
+    ops: [CI/CD, Code Review]
+    languages: [Python]
+    domains: [Bioinformatics]
+    other: [Genomics]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '13056903'
+  location: London, GBR
+  locations:
+  - London, GBR
+  - Boston, USA
+  - City of San Jose, USA
+  - Heidelberg, DEU
+  extracted_at: '2026-12-17T17:47:17.572306'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

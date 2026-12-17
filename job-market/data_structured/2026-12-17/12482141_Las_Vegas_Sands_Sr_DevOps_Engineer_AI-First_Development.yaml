@@ -1,0 +1,64 @@
+company:
+  name: Las Vegas Sands
+  stage: null
+  focus: Integrated resorts and casino/hospitality company
+position:
+  title: Sr DevOps Engineer – AI-First Development
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and maintains AI agent workflows that
+      produce CI/CD pipeline code and infrastructure-as-code,
+      including context engineering, prompt design, RAG, and agent
+      orchestration to shape agent output quality. This is shaping
+      LLM/agent behavior directly, so it is ai-first, not merely
+      using AI coding assistants.
+  responsibilities:
+  - Create, own, and maintain CI/CD pipelines for Central Development applications
+    from source control through build, test, release, and deployment
+  - Design AI agent workflows that produce pipeline code, infrastructure-as-code,
+    environment configuration, and deployment artifacts
+  - Build and maintain platform context, project memory files, and reusable agent
+    skills so agents produce correct, consistent outputs
+  - Configure and operate application cloud environments using infrastructure-as-code,
+    including compute, storage, databases, and managed services
+  - Manage environment configuration, secrets, promotion workflows, and configuration
+    drift across development, test, staging, and production
+  - Operate the multi-layer verification framework, review and approve AI-generated
+    code, and apply human-in-the-loop governance checkpoints
+  - Implement monitoring, logging, alerting, backup/recovery, and cost optimization
+    for cloud environments
+  - Mentor team members on AI-assisted DevOps practices, context engineering, and
+    verification methodologies
+  use_cases:
+  - AI-agent-driven CI/CD pipeline and infrastructure-as-code generation for application
+    delivery
+  - Automated cloud environment provisioning and configuration management across dev,
+    test, staging, and production
+  - Human-in-the-loop verification and governance of AI-generated pipeline and infrastructure
+    code
+  - Pipeline reliability, incident response, and deployment quality monitoring for
+    delivery pipelines
+  skills:
+    genai: [Claude Code, Cursor, GitHub Copilot, Windsurf, Prompt Engineering, RAG,
+      LLMs, MCP, Context Engineering, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [Azure, AWS, GCP, Azure Monitor]
+    ops: [CI/CD, Azure DevOps, GitHub Actions, GitLab CI, Jenkins, Terraform, Pulumi,
+      Bicep, Docker, Kubernetes, Helm, ArgoCD, GitOps, Infrastructure as Code, DevSecOps,
+      Ansible, Observability, Prometheus, Grafana, Datadog]
+    languages: [Python, Go, TypeScript, Bash, PowerShell]
+    domains: []
+    other: [Code Review, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12482141'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:38:10.625012'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

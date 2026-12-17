@@ -1,0 +1,54 @@
+company:
+  name: Jade Global
+  stage: null
+  focus: IT services and consulting
+position:
+  title: Java Backend + AI Agent Developer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds AI agents and agentic workflows directly,
+      including tool/function calling, RAG, multi-agent
+      collaboration, and prompt engineering pipelines integrated
+      with LLMs. This is shaping LLM/agent behavior, making it ai-
+      first.
+  responsibilities:
+  - Develop, optimize, and maintain high-performance Java backend applications
+  - Build robust microservices using Spring Boot and Spring Cloud
+  - Design scalable RESTful APIs and event-driven architectures
+  - Work with relational and NoSQL databases
+  - Build and integrate AI agents using LangChain, LangGraph, AutoGen, and LlamaIndex
+  - Develop agentic workflows with tool calling, task planning, and RAG
+  - Integrate LLMs into Java-based systems
+  - Build pipelines for prompt engineering, model orchestration, and inference
+  use_cases:
+  - AI agent integration in Java-based backend systems
+  - Task planning and retrieval-augmented generation workflows
+  - Multi-agent collaboration and dynamic reasoning
+  - LLM-powered microservices and event-driven systems
+  - Production deployment of agentic systems
+  skills:
+    genai: [LangChain, LangGraph, OpenAI API, AutoGen, LlamaIndex, Function Calling,
+      RAG, Agentic Workflows, LLMs, Mistral, Llama, Prompt Engineering, Embeddings,
+      Fine-Tuning]
+    ml: [Hugging Face]
+    web: [Spring Boot, Spring Cloud, Microservices, REST APIs, Event-Driven Architecture]
+    databases: [MySQL, PostgreSQL, MongoDB, Redis, NoSQL, Vector Databases, Pinecone,
+      FAISS, Milvus, Weaviate, Chrom]
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [Docker, Kubernetes]
+    languages: [Java, Python, SQL]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12856880'
+  location: Pune, IND
+  locations:
+  - Pune, IND
+  - Hyderabad, IND
+  extracted_at: '2026-12-17T17:42:10.373615'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

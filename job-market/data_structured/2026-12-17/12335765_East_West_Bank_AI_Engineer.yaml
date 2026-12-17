@@ -1,0 +1,58 @@
+company:
+  name: East West Bank
+  stage: null
+  focus: Commercial banking bridging US and Asia markets
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role architects LLM-enabled solutions including RAG,
+      agentic workflows, MCP, and function calling, and evaluates
+      LLM platforms — directly shaping model behavior and output
+      quality. Both shaping and LLM-focused, so ai-first.
+  responsibilities:
+  - Design, develop, and deploy enterprise AI and Generative AI applications for banking
+    use cases
+  - Architect LLM-enabled solutions spanning RAG, vector search, agentic workflows,
+    MCP, and tool/function calling
+  - Build production-grade services and APIs using Python, FastAPI/Flask, Azure OpenAI,
+    Azure ML, Databricks, and ADLS
+  - Establish engineering practices for CI/CD, testing, model evaluation, observability,
+    security, and responsible AI controls
+  - Establish reusable AI engineering frameworks, reference architectures, and governance
+    controls
+  - Partner with business, risk, compliance, legal, and vendor teams to meet regulatory
+    and risk expectations
+  - Prototype with stakeholders, convert pilots to scalable implementations, and define
+    adoption metrics
+  - Evaluate LLM platforms for accuracy, latency, cost, security, and explainability
+  use_cases:
+  - Customer service AI applications
+  - Fraud detection
+  - Document processing
+  - Knowledge management and enterprise search
+  - Operational efficiency and employee productivity
+  - Decision-support and workflow automation
+  skills:
+    genai: [RAG, Agentic Workflows, MCP, Function Calling, Prompt Engineering, Embeddings,
+      OpenAI API, Anthropic API, Gemini, Azure OpenAI, AWS Bedrock, Llama, Mistral,
+      LangChain, LlamaIndex, Semantic Kernel, LLM Evaluation, Generative AI, LLMs]
+    ml: []
+    web: [FastAPI, Flask, APIs, Microservices]
+    databases: [Vector Databases]
+    data: [Databricks, Data Pipelines]
+    cloud: [Azure, Azure ML, Azure AI Search]
+    ops: [CI/CD, MLOps, LLMOps, Observability, Monitoring, Model Deployment, Distributed
+        Systems, DevSecOps]
+    languages: [Python]
+    domains: []
+    other: [Responsible AI, GitHub Copilot]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12335765'
+  location: Pasadena, USA
+  extracted_at: '2026-12-17T17:33:37.520058'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

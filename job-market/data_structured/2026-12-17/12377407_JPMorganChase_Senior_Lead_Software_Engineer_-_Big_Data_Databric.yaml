@@ -1,0 +1,54 @@
+company:
+  name: JPMorganChase
+  stage: null
+  focus: Commercial and investment bank data technology
+position:
+  title: Senior Lead Software Engineer - Big Data, Databricks, Spark, Python, AI/Agentic
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds data platforms, ETL, and warehouses; AI
+      appears only as enterprise-authorized AI-assisted
+      engineering tools (code review, test acceleration) the
+      person promotes and validates, which is developer workflow,
+      not shaping model behavior.
+  responsibilities:
+  - Own data platform architecture, roadmap, reliability, cost, and production support
+  - Mentor engineers and set technical direction for the team
+  - Architect data warehouse and data lake solutions on Databricks with sound data
+    modeling
+  - Build reusable ETL and processing frameworks covering ingestion, transformation,
+    data quality, and auditability
+  - Ship high-volume batch and streaming pipelines with Spark/PySpark and Kafka/Kinesis
+  - Tune performance and cost across Spark, Databricks, SQL engines, and NoSQL stores
+    on AWS
+  - Govern models, aggregates, and data marts behind business and regulatory reporting
+  - Drive adoption and governance of approved AI-assisted engineering practices across
+    teams
+  use_cases:
+  - Data warehouses and data lakes for analytics on Databricks
+  - High-volume batch and streaming data pipelines for ingestion and transformation
+  - Business and regulatory reporting from governed models, aggregates, and data marts
+  - Reliable, cost-optimized data platform operations in a regulated financial services
+    environment
+  skills:
+    genai: []
+    ml: []
+    web: [Microservices, Spring Boot, APIs]
+    databases: [Snowflake, Redshift, BigQuery, Azure Synapse, PostgreSQL, Oracle,
+      DynamoDB, MongoDB, Cassandra]
+    data: [Databricks, Spark, PySpark, Kafka, Airflow, Data Engineering, ETL, Data
+        Pipelines, Data Modeling]
+    cloud: [AWS, AWS S3, AWS Lambda]
+    ops: [CI/CD, Git, Docker, Kubernetes, Terraform, Infrastructure as Code, CloudFormation]
+    languages: [SQL, Python]
+    domains: []
+    other: [Tableau, Power BI, Agile, Responsible AI, GitHub, Data Governance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12377407'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:33:07.923100'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

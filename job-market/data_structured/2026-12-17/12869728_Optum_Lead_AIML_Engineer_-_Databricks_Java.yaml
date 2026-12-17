@@ -1,0 +1,55 @@
+company:
+  name: Optum
+  stage: null
+  focus: |-
+    Healthcare services, pharmacy benefits, and care delivery
+    technology
+position:
+  title: Lead AI/ML Engineer - Databricks , Java
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role explicitly develops AI-enabled capabilities
+      leveraging LLMs and agentic frameworks, and strategizes
+      AI/agentic solutions (Databricks Genie, Snowflake Cortex,
+      Fabric Copilot), meaning the person shapes how these AI
+      systems behave. The AI component involves LLMs and agents,
+      so it is ai-first rather than ml-first.
+  responsibilities:
+  - Design and implement cloud-native data platforms (Azure Data Lake, Databricks,
+    Snowflake) with batch and streaming
+  - Build data pipelines using Python/Scala, Spark, SQL, Kafka, and Azure Data Factory
+    orchestration
+  - Develop AI-enabled capabilities leveraging Microsoft Copilot, Azure AI Services,
+    LLMs, agentic frameworks, and machine learning
+  - Lead and mentor data engineers and enforce coding, testing, and CI/CD best practices
+  - Build and optimise batch and real-time pipelines across APIs, databases, and streams
+  - Drive adoption of modern tools including Kafka, Airflow, Spark, Fabric, and Snowflake
+  - Implement cloud-based solutions with CI/CD, Terraform-based IaC, monitoring, and
+    cost optimisation
+  - Provide leadership and accountability for performance of managers and senior professional
+    staff
+  use_cases:
+  - Healthcare data platforms for improving health outcomes and care delivery
+  - AI-enabled reporting and data quality improvement
+  - Batch and real-time enterprise data pipelines
+  - Enterprise lakehouse and data warehouse analytics
+  skills:
+    genai: [LLMs, Agentic Workflows, Copilot Studio]
+    ml: []
+    web: []
+    databases: [Snowflake, NoSQL]
+    data: [Databricks, Spark, PySpark, Kafka, Airflow, Delta Lake]
+    cloud: [Azure, AWS, GCP, Azure Data Factory, Azure AI Services]
+    ops: [CI/CD, Terraform, Databricks Workflows]
+    languages: [Python, Scala, SQL, Java]
+    domains: []
+    other: [Power BI, Data Governance]
+  is_customer_facing: false
+  is_management: true
+meta:
+  job_id: '12869728'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:55:04.337418'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

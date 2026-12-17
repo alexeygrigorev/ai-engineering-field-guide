@@ -1,0 +1,58 @@
+company:
+  name: RoomPriceGenie
+  stage: null
+  focus: Revenue management and pricing software for hotels
+position:
+  title: 'Talent Pool: Senior AI-native Fullstack Engineer (m/f/d)'
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a fullstack engineer who uses AI agents (Claude
+      Code, Cursor, Codex) as development tools and helps other
+      engineers adopt AI-native workflows. There is no work on
+      prompts, retrieval, or model behaviour as the product; AI is
+      the coding workflow, which is explicitly ai-support.
+  responsibilities:
+  - Own user-facing features end to end, from idea to production and monitoring, across
+    frontend and backend
+  - Build clear, fast and accessible UX for hoteliers who are not revenue management
+    experts
+  - Build API endpoints and modify existing backend services
+  - Turn data and pricing results into views and explanations hoteliers can act on
+  - Build with AI agents, spec-driven development and guardrails (tests, code reviews,
+    observability)
+  - Share AI-native ways of building and help other engineers adopt them
+  - Work with Product and Design to shape and measure solutions
+  use_cases:
+  - Price recommendations for independent hotels
+  - Revenue management insights for hoteliers
+  - Processing hotel reservations, availability, competitor prices and local events
+    data
+  - Explaining to hoteliers why they receive each price recommendation
+  skills:
+    genai: [AI Agents, Claude Code, Cursor, Codex]
+    ml: []
+    web: [React, Vue, Angular, Svelte, APIs, Django]
+    databases: [Snowflake]
+    data: [Dagster]
+    cloud: [AWS]
+    ops: [CI/CD, Datadog]
+    languages: [TypeScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12268861'
+  location: ESP
+  locations:
+  - ESP
+  - AUT
+  - DEU
+  - PRT
+  - ROU
+  - GBR
+  remote: true
+  extracted_at: '2026-12-17T17:32:02.668615'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

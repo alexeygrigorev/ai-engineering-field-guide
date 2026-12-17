@@ -1,0 +1,50 @@
+company:
+  name: Traba
+  stage: null
+  focus: AI operating system for industrial supply chain
+position:
+  title: Staff Software Engineer (AI Agents)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role directly designs agent orchestration, evals,
+      prompts, retrieval architecture, tool/MCP surfaces, and
+      model strategy — clearly shaping model behavior. LLM/agent
+      systems are central, so ai-first.
+  responsibilities:
+  - Architect Traba's agent platform end-to-end, including orchestration runtime,
+    eval and observability stack, and integration layer to WMS/TMS/ERP systems
+  - 'Own foundational technical decisions: model strategy, harness design, retrieval
+    and memory architecture, tool/MCP surface, and quality measurement'
+  - Spend time in the field with customers and operators, translating observations
+    into product and deployment patterns
+  - 'Build evaluation as an engineering discipline: datasets, graders, regression
+    suites, and experimentation tooling'
+  - Hire and mentor engineers and set quality standards
+  - Partner with CTO, product, and ops leadership on the multi-year platform roadmap
+  use_cases:
+  - Autonomous AI agents acting inside customers' industrial facility workflows
+  - Automating manual workflows for logistics providers, manufacturers, and 3PLs
+  - Synthesizing marketplace data for decision intelligence
+  - Integrating agents with customer operational systems (WMS/TMS/ERP)
+  - Temporary workforce staffing automation
+  skills:
+    genai: [LLMs, AI Agents, Agentic Workflows, RAG, Prompt Engineering, MCP, Function
+        Calling, Fine-Tuning, LLM Evaluation]
+    ml: []
+    web: [APIs]
+    databases: [PostgreSQL]
+    data: [Kafka, RabbitMQ]
+    cloud: []
+    ops: [Distributed Systems, Observability]
+    languages: [Python, TypeScript, Node.js]
+    domains: []
+    other: []
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12141535'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:28:48.605566'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

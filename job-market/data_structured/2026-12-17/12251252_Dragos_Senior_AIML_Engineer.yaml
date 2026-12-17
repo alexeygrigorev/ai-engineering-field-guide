@@ -1,0 +1,58 @@
+company:
+  name: Dragos
+  stage: null
+  focus: OT/ICS cybersecurity for critical infrastructure
+position:
+  title: Senior AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM behavior directly: designing prompts,
+      harnesses, agent loops, retrieval/RAG, LLM evals, and
+      deciding between models and fine-tuning. LLMs and embedding
+      models are central, so it is ai-first.
+  responsibilities:
+  - Apply LLMs and embedding models to cybersecurity data problems in the ICS/OT domain
+    (RAG, semantic search, extraction, summarization, classification)
+  - Design and build LLM harnesses with prompt/context management, function calling,
+    agent loops, structured outputs, and guardrails
+  - Build and maintain embedding pipelines including chunking, vector storage, retrieval
+    tuning, and re-ranking
+  - Design and run LLM evaluations with golden datasets, task-specific metrics, and
+    LLM-as-judge to catch regressions
+  - Integrate LLM outputs into data pipelines and product workflows for batch and
+    near-real-time processing
+  - Deploy and operate solutions with Terraform and Kubernetes, defining infrastructure
+    as code and managing releases
+  - Evaluate open-source, self-hosted, and commercial models against use cases, deciding
+    between prompting, retrieval, tool use, and fine-tuning
+  - Troubleshoot LLM behavior in production including hallucinations, retrieval misses,
+    and prompt regressions
+  use_cases:
+  - Summarizing and triaging network activity for security analysts
+  - Enriching and classifying assets in ICS/OT environments
+  - Retrieving relevant threat intelligence via semantic search
+  - Helping ICS/OT security analysts focus on the threats that matter
+  - Extraction, summarization, and classification of cybersecurity data
+  skills:
+    genai: [LLMs, RAG, Semantic Search, Prompt Engineering, Function Calling, Structured
+        Outputs, Guardrails, Embeddings, Fine-Tuning, LLM Evaluation, AI Agents, MCP]
+    ml: []
+    web: []
+    databases: [Vector Search]
+    data: [Data Pipelines, Kafka, RabbitMQ]
+    cloud: []
+    ops: [Terraform, Kubernetes, Helm, CI/CD, Infrastructure as Code, vLLM, Monitoring,
+      OpenTelemetry, Langfuse]
+    languages: [Python, Rust, SQL]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12251252'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:29:32.577726'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

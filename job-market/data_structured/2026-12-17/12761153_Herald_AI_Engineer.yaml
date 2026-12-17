@@ -1,0 +1,50 @@
+company:
+  name: Herald
+  stage: Series A
+  focus: Commercial insurance submission workflow APIs
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM-driven AI features (Babbix agent) end-
+      to-end: designing prompts, choosing models, and building
+      evals to judge model output quality. This is clearly shaping
+      LLM behaviour, making it ai-first.
+  responsibilities:
+  - Ship AI features from prototype to production, working with product and design
+  - Build the backend these AI features run on, including the model calls
+  - Own reliability, cost and quality of Herald's AI systems in production
+  - Join the on-call rotation for the systems built
+  - Build evals that show whether a change helps, and use them to pick models and
+    prompts
+  - Try new models and tools as they come out and adopt the ones that work
+  - Turn messy broker email and documents into trusted structured data
+  use_cases:
+  - Reading broker email and client documents to build insurance submissions
+  - Extracting and structuring data from messy email and PDFs
+  - Getting quotes from insurance carriers
+  - Answering questions about a client's insurance file
+  - End-to-end insurance placement workflow automation for brokers
+  skills:
+    genai: [LLMs, Prompt Engineering, AI Agents, LLM Evaluation]
+    ml: []
+    web: []
+    databases: [PostgreSQL]
+    data: []
+    cloud: [GCP]
+    ops: [Kubernetes]
+    languages: [Python]
+    domains: []
+    other: [Temporal, OCR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12761153'
+  location: Brussels, BEL
+  locations:
+  - Brussels, BEL
+  - New York, USA
+  extracted_at: '2026-12-17T17:40:37.499035'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

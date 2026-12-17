@@ -1,0 +1,52 @@
+company:
+  name: iTech India
+  stage: null
+  focus: Custom web/mobile and AI/ML solutions for global clients
+position:
+  title: Senior - AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds LLM/RAG-based solutions (search, QA,
+      summarization) and designs RAG with vector databases,
+      directly shaping LLM output quality. It also includes
+      Document AI/OCR work, but the LLM component makes it ai-
+      first.
+  responsibilities:
+  - Own end-to-end lifecycle of AI features from requirements to deployment and monitoring
+  - Build LLM/RAG-based solutions using vector databases for search, QA, extraction
+    and summarization over documents
+  - Develop Document AI pipelines for OCR post-processing, entity/key-value extraction,
+    classification and layout/table understanding
+  - Deploy models as scalable APIs/microservices in cloud and on-prem environments
+  - Work directly with client stakeholders to refine requirements and present solutions
+  - Act as technical lead on 2-3 AI projects, guiding architecture, design and best
+    practices
+  - Mentor junior AI engineers via code reviews, design discussions and technical
+    coaching
+  - Design with security, privacy and cost in mind for data-sensitive domains
+  use_cases:
+  - Document AI and OCR for invoices, legal documents, resumes and plant drawings
+  - 'LLM-based apps: RAG, copilots, intelligent search and summarization'
+  - Entity/key-value extraction and document classification
+  - API-first SaaS products and on-prem enterprise solutions for BFSI, healthcare,
+    legal and HR
+  skills:
+    genai: [LLMs, RAG, LangChain, LlamaIndex]
+    ml: [PyTorch, TensorFlow, Hugging Face, spaCy, NLP]
+    web: [REST APIs, Microservices]
+    databases: [pgvector, FAISS, Chroma, OpenSearch, PostgreSQL, MySQL]
+    data: []
+    cloud: [AWS, GCP]
+    ops: [Docker, CI/CD, MLOps, MLflow, Model Deployment]
+    languages: [Python, SQL, Go, Rust, C++, Scala]
+    domains: [Computer Vision]
+    other: [OCR, DVC, GDPR, HIPAA Compliance]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12527074'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:39:31.194837'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

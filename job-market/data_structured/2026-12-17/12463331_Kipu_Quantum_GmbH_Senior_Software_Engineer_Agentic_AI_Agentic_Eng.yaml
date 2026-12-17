@@ -1,0 +1,52 @@
+company:
+  name: Kipu Quantum GmbH
+  stage: null
+  focus: Quantum computing platform with agentic AI services
+position:
+  title: Senior Software Engineer (Agentic AI & Agentic Engineering)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops product-facing agents (Tinkuq, Paqari)
+      with evals, monitoring, and MCP-based tool interfaces, and
+      builds LLM applications with RAG and tool use. This is
+      directly shaping LLM/agent behaviour, so it is ai-first.
+  responsibilities:
+  - Build backend services, APIs and frontends of the Kipu Quantum Hub in a cloud-native
+    Kubernetes architecture
+  - Make architecture decisions for distributed systems including microservices, asynchronous
+    messaging and API design
+  - Ship small changes frequently and safely with automated tests and CI/CD
+  - Develop product agents and make them reliable with evals, monitoring and cost
+    control
+  - Build MCP interfaces that let LLMs work safely with APIs, quantum services and
+    hardware backends
+  - Make AI coding agents a productive, reliable part of how the team builds software
+  - Collaborate with quantum physicists and data scientists through pairing and feedback
+  use_cases:
+  - Agentic platform that engineers quantum computing solutions and writes/runs code
+    for users
+  - Matchmaker agent that advises whether quantum computing fits a user's problem
+  - Quantum optimization and machine learning workloads on real quantum hardware
+  - LLM agents safely interfacing with quantum services and hardware backends
+  skills:
+    genai: [LLMs, RAG, MCP, AI Agents, LLM Evaluation, Function Calling, Generative
+        AI]
+    ml: []
+    web: [REST APIs, Microservices]
+    databases: []
+    data: []
+    cloud: [AWS]
+    ops: [Kubernetes, CI/CD, Docker]
+    languages: [Java, TypeScript, Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12463331'
+  location: Berlin, DEU
+  remote: true
+  extracted_at: '2026-12-17T17:36:39.380897'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

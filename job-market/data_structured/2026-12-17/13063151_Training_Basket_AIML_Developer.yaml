@@ -1,0 +1,47 @@
+company:
+  name: Training Basket
+  stage: null
+  focus: IT training and job placement services
+position:
+  title: AI/ML Developer
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role builds classical computer vision and deep learning
+      systems (facial recognition, motion detection, GANs, YOLO),
+      with no LLM, agent, or prompt-shaped components. Model
+      behaviour is shaped through training/evaluating vision
+      models, so it is ml-first.
+  responsibilities:
+  - Build facial recognition solutions
+  - Develop motion detection systems
+  - Implement image and video processing pipelines
+  - Research deepfake detection using GANs
+  - Train animal detection models
+  - Collaborate using Git and containerize work with Docker
+  use_cases:
+  - Facial recognition
+  - Motion detection
+  - Image and video processing
+  - Deepfake research and detection
+  - Animal detection
+  skills:
+    genai: []
+    ml: [TensorFlow, PyTorch, Keras, OpenCV, GANs, YOLO, SSD, Mask R-CNN, Dlib, FaceNet,
+      DeepFace]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Git, Docker]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13063151'
+  location: Noida, IND
+  extracted_at: '2026-12-17T17:45:59.090279'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,54 @@
+company:
+  name: The General Intelligence Company of New York
+  stage: null
+  focus: Autonomous agents that run entire businesses
+position:
+  title: Applied AI Engineer - Agent
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes LLM agent behaviour directly: prompting
+      strategies, tool calling, agent orchestration, evaluation
+      pipelines, guardrails, and RAG for the Cofounder agent.
+      LLM/agent work is central, so ai-first.
+  responsibilities:
+  - 'Design and implement agent improvements end-to-end: prompting strategies, tool
+    selection, action planning, memory usage, safety/guardrails, and recovery paths'
+  - Build evaluation pipelines including offline evals (golden tasks, regression suites,
+    behavior tests), online metrics, and experimentation frameworks (A/B, canaries,
+    guardrail thresholds)
+  - 'Productionize applied LLM techniques: function/tool-calling orchestration, self-reflection,
+    retrieval/RAG, multi-agent handoffs, caching/embedding strategies, and hallucination
+    reduction'
+  - 'Improve core backend systems: job orchestration, retries/backoff, idempotency,
+    auditability, scalable memory and context routing, and data pipelines across Gmail,
+    Slack, Notion, Linear, and Google Workspace'
+  - Add observability and tracing for agent actions and outcomes
+  - Partner with product and infra to define success metrics and ship fast, safe iterations
+  - Write clean, well-tested code and document design decisions and runbooks
+  use_cases:
+  - Autonomous agent that acts as a business cofounder, running entire businesses
+  - Agent reliability and autonomy improvements with measurable user outcomes
+  - Agent tool use across Gmail, Slack, Notion, Linear, and Google Workspace
+  - Hallucination reduction and safe agent behavior with guardrails
+  - Memory and context routing for long-running agent performance
+  skills:
+    genai: [Prompt Engineering, Function Calling, RAG, Embeddings, LLMs, Guardrails,
+      Agentic Workflows, Multi-Agent Systems, AI Agents]
+    ml: [Model Evaluation, A/B Testing]
+    web: []
+    databases: [Redis, PostgreSQL, Snowflake]
+    data: [Data Pipelines]
+    cloud: []
+    ops: [Observability, Datadog, OpenTelemetry, Distributed Systems]
+    languages: [Python]
+    domains: []
+    other: [Memory Architectures]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13375244'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:49:56.669587'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

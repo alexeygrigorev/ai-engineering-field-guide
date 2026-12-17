@@ -1,0 +1,61 @@
+company:
+  name: Citigroup
+  stage: null
+  focus: Global banking and financial services technology
+position:
+  title: AI and DevOps Site Reliability Engineer - Vice President
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role operates and supports AI/GenAI platforms
+      (deployment, monitoring, troubleshooting, reliability)
+      without shaping model behaviour via prompts, retrieval
+      design, training, or evals. The deliverable is capacity and
+      reliability, which is ai-support even though it names vLLM-
+      like AI/LLM platform operations.
+  responsibilities:
+  - Support day-to-day operations of AI, DevOps, CI/CD, and application support platforms
+    ensuring reliability and performance objectives
+  - Lead major incident management, service restoration, root cause analysis, and
+    continuous improvement
+  - Implement monitoring, alerting, logging, tracing, and observability solutions
+  - Support production environments including OpenShift, Kubernetes, ECS, and cloud-native
+    distributed platforms
+  - Support operation, deployment, monitoring, and troubleshooting of Generative AI,
+    Agentic AI platforms, AI agents, and LLM-powered services
+  - Monitor AI platform health, model performance, token utilization, and operational
+    metrics
+  - Support AI governance controls, Responsible AI practices, and operational monitoring
+    standards
+  - Develop operational documentation, runbooks, and support procedures; mentor junior
+    team members
+  use_cases:
+  - Operational support and reliability of enterprise Generative AI and AI agent platforms
+  - CI/CD and developer platform services for software delivery pipelines
+  - Production support for container orchestration and cloud-native distributed platforms
+  - Observability and monitoring of LLM-powered services including model performance
+    and token utilization
+  - AI governance and Responsible AI operational controls in a regulated financial
+    environment
+  skills:
+    genai: [LLMs, RAG, AI Agents, Agentic Workflows, MCP, Function Calling, Generative
+        AI, Agentic AI Frameworks]
+    ml: []
+    web: []
+    databases: [PostgreSQL, Oracle, MongoDB, Redis]
+    data: []
+    cloud: [ECS]
+    ops: [SRE, CI/CD, DevOps, Jenkins, GitHub, Harness, Kubernetes, Docker, Prometheus,
+      Grafana, Splunk, ELK Stack, Datadog, Dynatrace, OpenTelemetry, Monitoring, Observability,
+      Chaos Engineering, Model Monitoring]
+    languages: [Java, Python, Go]
+    domains: []
+    other: [OpenShift, Artifactory, Tekton, Responsible AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13712902'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:52:48.694598'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

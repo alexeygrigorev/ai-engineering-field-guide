@@ -1,0 +1,60 @@
+company:
+  name: Capco
+  stage: null
+  focus: |-
+    Global technology and management consulting for financial
+    services
+position:
+  title: AI/ML Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG architectures (chunking, embeddings,
+      reranking, grounding), builds agentic AI workflows with tool
+      calling and guardrails, and establishes LLM evaluation
+      frameworks — all direct shaping of LLM behavior, so ai-
+      first.
+  responsibilities:
+  - Design and implement end-to-end DocAI solutions including ingestion, classification,
+    extraction, validation, and human-in-the-loop review
+  - Build and orchestrate Agentic AI systems with tool use, planning, memory, and
+    guardrails for multi-step process automation
+  - Develop RAG architectures for enterprise knowledge retrieval including chunking,
+    embeddings, indexing, reranking, and grounding
+  - Implement and operate vector database solutions including schema design and performance
+    tuning
+  - Establish LLM/RAG evaluation frameworks covering quality, grounding, latency,
+    and cost with production monitoring
+  - Apply security, privacy, and responsible AI practices aligned to organizational
+    standards
+  - Collaborate with architects and platform teams to define reference architectures
+    and CI/CD pipelines for AI delivery
+  - Produce technical documentation and support incident triage and continuous improvement
+  use_cases:
+  - Document understanding and intelligent document processing for structured and
+    unstructured documents
+  - Enterprise knowledge retrieval via semantic search and RAG
+  - Automated multi-step business process workflows via agentic AI
+  - AI services for Internal Audit requirements
+  - Intelligent automation in regulated financial services environments
+  skills:
+    genai: [RAG, Agentic Workflows, Embeddings, Guardrails, Function Calling, LLMs,
+      LangChain, LlamaIndex, Prompt Engineering]
+    ml: [Machine Learning, Model Evaluation, NumPy, Pandas, OCR]
+    web: [FastAPI, React]
+    databases: [Vector Databases, Semantic Search, BigQuery]
+    data: [Data Pipelines]
+    cloud: [GCP, Cloud Run, IAM]
+    ops: [CI/CD, LLMOps, MLOps, Monitoring, Docker, Kubernetes]
+    languages: [Python]
+    domains: []
+    other: [Document AI]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13330761'
+  location: IND
+  remote: true
+  extracted_at: '2026-12-17T17:50:24.138170'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

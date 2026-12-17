@@ -1,0 +1,57 @@
+company:
+  name: Aligned Automation
+  stage: null
+  focus: |-
+    Digital transformation and AI services for enterprise
+    operations
+position:
+  title: AI Developer – Celonis Analyst
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs prompts, classification logic, and output
+      schemas for LLMs, and evaluates model output quality —
+      clearly shaping model behavior on LLM/NLP components. Hence
+      ai-first.
+  responsibilities:
+  - Build reasoning-capable AI models using LLMs and NLP techniques to classify and
+    extract information from unstructured data such as case logs, emails, chat logs
+    and voice transcripts
+  - Design prompts, classification logic and output schemas for consistent, explainable
+    and accurate results
+  - Convert model output into clean, structured tables ready to be loaded into Celonis
+  - Push classified data into Celonis through Data Integration or APIs and link it
+    to data models and Knowledge Models
+  - Work with Celonis modelers and analysts to define how AI-generated attributes
+    are used in KPIs, PQL, views and dashboards
+  - Evaluate model accuracy using test sets and human review and keep improving performance
+  - Build pipelines to process data at scale, including speech-to-text conversion
+    for voice data
+  - Ensure data privacy, security and compliance when handling sensitive unstructured
+    data
+  use_cases:
+  - Classifying and extracting information from unstructured case logs, emails, chats
+    and voice transcripts
+  - Feeding structured AI-generated attributes into Celonis Knowledge Models for process
+    analysis
+  - Supporting process mining analysis and KPIs, PQL, views and dashboards in Celonis
+  - Speech-to-text conversion of voice data for classification at scale
+  skills:
+    genai: [LLMs, Prompt Engineering, Structured Outputs]
+    ml: [Machine Learning, NLP, Model Evaluation]
+    web: [APIs]
+    databases: [Relational Databases]
+    data: [Data Pipelines]
+    cloud: []
+    ops: []
+    languages: [Python]
+    domains: []
+    other: [Process Mining, Celonis]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12375016'
+  location: Pune, IND
+  extracted_at: '2026-12-17T17:33:00.922857'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

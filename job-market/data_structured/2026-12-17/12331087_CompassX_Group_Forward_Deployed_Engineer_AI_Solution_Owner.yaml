@@ -1,0 +1,54 @@
+company:
+  name: CompassX Group
+  stage: null
+  focus: Boutique business and technology consulting
+position:
+  title: Forward Deployed Engineer (AI Solution Owner)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role builds custom internal applications at client sites
+      using AI coding assistants (Claude Code, Cursor, Codex) as
+      tools to write code; the description explicitly states no
+      model training or ML work is involved. The person never
+      shapes model behavior through prompts, retrieval, or evals
+      as product — the AI is a development tool, not the
+      deliverable.
+  responsibilities:
+  - Work with business users and stakeholders to understand workflows and scope a
+    first release
+  - Build working prototypes using AI coding tools and gather early feedback and sign-off
+  - Take applications to production, connecting them to client data and systems with
+    testing and integration
+  - Bring in architects and engineers for parts requiring deeper expertise
+  - Drive adoption through training, feedback, and post-launch fixes
+  - Present progress and results to senior stakeholders and travel to client sites
+    for workshops and rollouts
+  use_cases:
+  - Custom internal tools replacing spreadsheets, email approvals, and disconnected
+    systems for industrial and manufacturing clients
+  - Applications integrated with client ERP, CRM, and data/BI systems
+  - Enterprise process automation from prototype to production
+  skills:
+    genai: [Claude Code, Cursor, Codex, Emergent]
+    ml: []
+    web: [React, APIs, OAuth]
+    databases: []
+    data: []
+    cloud: []
+    ops: []
+    languages: [Python, SQL]
+    domains: []
+    other: [ERP, Oracle]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12331087'
+  location: Irvine, USA
+  locations:
+  - Irvine, USA
+  - Los Angeles, USA
+  remote: true
+  extracted_at: '2026-12-17T17:31:50.190163'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,58 @@
+company:
+  name: The Carlyle Group
+  stage: null
+  focus: Global private equity and investment management firm
+position:
+  title: Lead Data Engineer – Data Engineering, Analytics & AI
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a data engineering lead role; the core work is
+      pipelines, Snowflake, and dbt. AI involvement is limited to
+      enabling AI teams with trusted data (plumbing), and AI tools
+      like Cursor/Copilot are used for developer productivity.
+      RAG/MCP familiarity is listed as nice-to-have, not shaped by
+      this role.
+  responsibilities:
+  - Lead architecture, design, development, deployment, and support of end-to-end
+    enterprise data engineering solutions
+  - Design and implement scalable ingestion frameworks across databases, APIs, SaaS
+    platforms, files, and third-party providers
+  - Build and optimize batch and incremental ETL/ELT pipelines including CDC and event-driven
+    patterns
+  - Develop reusable dbt transformations, dimensional models, and curated data marts
+    for enterprise analytics
+  - Design and optimize Snowflake solutions including query tuning, data sharing,
+    and cost optimization
+  - Develop and troubleshoot data workflows using managed Apache Airflow
+  - Establish automated data quality, reconciliation, observability, and lineage standards
+  - Collaborate with AI engineering teams to build trusted, secure, AI-ready data
+    products and data-access interfaces
+  use_cases:
+  - Enterprise reporting and analytics data products for an investment management
+    firm
+  - Curated data marts and governed metrics for dashboards and self-service BI
+  - AI-ready structured and unstructured data integration for enterprise AI applications
+  - Near-real-time and event-driven data ingestion for business applications
+  - Data sharing and consumption across business, analytics, AI, and technology teams
+  skills:
+    genai: [RAG, MCP, AI Agents]
+    ml: [Snowpark]
+    web: [REST APIs]
+    databases: [Snowflake, Kafka, Snowpipe Streaming, Snowflake Cortex, Vector Search]
+    data: [dbt, ETL, Apache Airflow, Fivetran, SnapLogic, Data Observability, Change
+        Data Capture, Dimensional Modeling, Data Lineage]
+    cloud: []
+    ops: [Cursor, GitHub Copilot, Git, CI/CD, Monitoring]
+    languages: [Python, SQL]
+    domains: []
+    other: [Power BI, DAX, Snowflake Dynamic Tables, Snowflake Streams, Snowflake
+        Tasks, Atlan, Monte Carlo, Salesforce, Medallion Architecture, Data Contracts]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '11828968'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:26:15.655386'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

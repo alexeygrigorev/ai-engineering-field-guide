@@ -1,0 +1,62 @@
+company:
+  name: Life360
+  stage: null
+  focus: Family location-sharing and safety mobile app
+position:
+  title: Senior Data Engineer, Ads Data (AI Native)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role is a data engineer building and operating
+      Databricks/Spark pipelines, semantic layers, and metrics for
+      ads reporting. LLM use is limited to AI coding assistants
+      for productivity and building tooling that supports the
+      team's LLM workflow, not shaping a model's behavior as the
+      product. No prompt design, RAG, or model output-quality work
+      defines the role.
+  responsibilities:
+  - Enhance, extend, and operate batch and streaming pipelines and Delta Lake tables
+    on Databricks across ingestion, orchestration, storage, and serving
+  - Partner with analysts, ad strategists, and sales to turn questions into data and
+    insights products such as campaign performance and revenue reporting
+  - Build and maintain dbt models and tests for curated Silver/Gold datasets and own
+    the semantic layer and core business metrics
+  - Manage Databricks and AWS infrastructure as code with Terraform
+  - Integrate and reconcile data from ad platforms, CRM, partner feeds, and internal
+    systems, including legacy migrations
+  - Implement data quality tests, monitoring, lineage, SLAs, alerting, and data contracts,
+    leading root-cause analysis
+  - Tune Spark and Databricks workloads for performance and cost, making cost-aware
+    design decisions
+  - Establish engineering best practices, mentor engineers, and apply data governance
+    and compliance controls
+  - Build tools, skills, and agents that give the team's LLMs more context to speed
+    up development and debugging
+  use_cases:
+  - Ads campaign performance, audience, and revenue reporting
+  - Self-serve data access for analysts, ad strategists, and sales teams
+  - Data quality, lineage, and governance for a large-scale data platform
+  - Cost and performance optimization of ads data pipelines
+  - LLM tooling and agents to accelerate team development and debugging
+  skills:
+    genai: [GitHub Copilot, Cursor, Claude Code, AI Agents, LLMs]
+    ml: []
+    web: []
+    databases: []
+    data: [Databricks, Spark, PySpark, Delta Lake, Unity Catalog, Structured Streaming,
+      dbt, AWS S3, Airflow, Data Modeling, Data Pipelines, Data Governance]
+    cloud: [AWS, IAM]
+    ops: [Terraform, Git, CI/CD, Docker]
+    languages: [Scala, SQL, Python]
+    domains: []
+    other: [Dimensional Modeling, Star Schemas, Medallion Architecture, Code Review,
+      GDPR, CCPA, SOX, Tableau, Looker, Domo]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12155566'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:27:41.220781'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

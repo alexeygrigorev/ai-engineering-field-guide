@@ -1,0 +1,61 @@
+company:
+  name: Kong
+  stage: null
+  focus: API management and AI connectivity platform
+position:
+  title: Staff Solutions Engineer (AI Connectivity)
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      This is a pre-sales solutions engineer role whose
+      deliverable is winning technical deals via demos, PoCs, and
+      workshops on Kong's platform. While they demo AI governance
+      capabilities like prompt guardrails and semantic caching,
+      they configure and evangelize a product they do not shape;
+      shaping model behaviour or designing retrieval/agent systems
+      is done by Kong's product and engineering teams. AI coding
+      tools and LLM/MCP knowledge are tools of the job, not the
+      product being built.
+  responsibilities:
+  - Lead the technical sale with new and existing Enterprise and Strategic customers
+    in the DACH region, partnering with Account Executives
+  - Run discovery and map customer requirements to Kong solutions through architecture
+    design, demos, and proofs of concept
+  - Lead proofs of concept and technical evaluations end to end, owning technical
+    validation and stakeholder alignment
+  - Deliver demos of Kong's AI and API governance capabilities including AI Gateway,
+    MCP governance, LLM traffic management, semantic caching and prompt guardrails
+  - Run API and AI technical workshops to validate Kong's fit for modern and agentic
+    architectures
+  - Use AI tools to build tailored demos, prototypes and customer messaging
+  - Work with Product, Engineering and Support to feed customer needs into the roadmap
+  - Create technical content and thought leadership via blogs, webinars, workshops
+    and industry events
+  use_cases:
+  - Secure connectivity between AI agents/LLMs and enterprise APIs, data and systems
+  - AI gateway and API gateway management with security, governance, cost control
+    and observability
+  - MCP governance and LLM traffic management
+  - Semantic caching and prompt guardrails for LLM traffic
+  - Event streaming and integration across enterprise architectures
+  skills:
+    genai: [LLMs, AI Agents, MCP, RAG, Prompt Engineering, Claude Code, GitHub Copilot,
+      Codex]
+    ml: []
+    web: [REST APIs, GraphQL, OAuth, Microservices]
+    databases: []
+    data: [ETL, Kafka]
+    cloud: [AWS, Azure, GCP]
+    ops: [Kubernetes, DevOps, CI/CD]
+    languages: [German]
+    domains: []
+    other: [mTLS, iPaaS]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12897929'
+  location: DEU
+  remote: true
+  extracted_at: '2026-12-17T17:44:09.827217'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

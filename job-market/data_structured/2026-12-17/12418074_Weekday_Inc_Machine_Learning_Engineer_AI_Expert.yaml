@@ -1,0 +1,54 @@
+company:
+  name: Weekday, Inc.
+  stage: null
+  focus: Staffing and talent marketplace for AI/ML contractors
+position:
+  title: Machine Learning Engineer, AI Expert
+  ai_type:
+    type: ml-first
+    reasoning: |-
+      The role evaluates the quality and methodological rigor of
+      ML experiments (model selection, hyperparameter tuning,
+      evaluation metrics, reproducibility) and feeds structured
+      feedback to improve model training and assessment — judging
+      model output quality is shaping. The description explicitly
+      states this is not LLM application development or MLOps, so
+      it is classical applied ML.
+  responsibilities:
+  - Evaluate applied machine learning tasks used for AI model training and assessment
+  - Review experiment designs, model-selection approaches, and hyperparameter tuning
+    methodologies
+  - Assess dataset quality and identify data leakage, contamination, and preprocessing
+    issues
+  - Detect metric gaming, evaluation inconsistencies, and misleading experimental
+    conclusions
+  - Review model performance claims against reported metrics and assess reproducibility
+  - Provide structured rubric-based written feedback to improve evaluation standards
+  - Collaborate with AI researchers and subject-matter experts to refine task specifications
+    and evaluation frameworks
+  use_cases:
+  - Evaluation and quality assurance of ML tasks used to train frontier AI systems
+  - Experimental rigor review for model training and assessment
+  - Data quality validation including leakage and contamination detection
+  - Model performance claim verification and reproducibility assessment
+  skills:
+    genai: []
+    ml: [Model Evaluation, Model Training, Machine Learning, Hyperparameter Tuning,
+      Supervised Learning, Unsupervised Learning, Cross-Validation]
+    web: []
+    databases: []
+    data: [Data Quality]
+    cloud: []
+    ops: []
+    languages: []
+    domains: []
+    other: [Kaggle, Statistical Evaluation]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12418074'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:57.759791'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

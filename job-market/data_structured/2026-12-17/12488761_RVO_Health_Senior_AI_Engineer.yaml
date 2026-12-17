@@ -1,0 +1,53 @@
+company:
+  name: RVO Health
+  stage: null
+  focus: Health technology and consumer health information services
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds AI agents, evaluation pipelines,
+      and LLM-powered applications, shaping model behaviour
+      through agent workflows and evals. LLM components are
+      explicitly named, so it is ai-first.
+  responsibilities:
+  - Design, build, and iterate on AI agents integrated with enterprise tools such
+    as Outlook, Slack, and internal data sources
+  - Develop and maintain evaluation pipelines and feedback loops to continuously improve
+    quality and reliability
+  - Build and maintain APIs, backend services, and integrations connecting AI capabilities
+    to existing tools
+  - Collaborate with AI Ops, security, IT, and platform engineering to ensure production-grade,
+    secure, observable systems
+  - Contribute to a repeatable framework for building new AI Assistants and a marketplace
+    of shared skills/plugins
+  - Evaluate new models, tools, and libraries and make adoption recommendations
+  - Identify and mitigate risks related to AI outputs, data handling, and responsible
+    use
+  - Contribute to technical documentation, runbooks, and onboarding materials
+  use_cases:
+  - Automating internal corporate workflows with AI agents
+  - AI assistants integrated with enterprise tools like Outlook and Slack
+  - Internal operations automation for AI adoption across the company
+  - Shared marketplace of AI skills and plugins for organizational enablement
+  skills:
+    genai: [LLMs, AI Agents, LLM Evaluation]
+    ml: []
+    web: [REST APIs, APIs]
+    databases: []
+    data: []
+    cloud: [Cloud Infrastructure]
+    ops: [CI/CD, Observability, Code Review]
+    languages: []
+    domains: []
+    other: [Jira, Slack]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12488761'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:35:54.103113'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

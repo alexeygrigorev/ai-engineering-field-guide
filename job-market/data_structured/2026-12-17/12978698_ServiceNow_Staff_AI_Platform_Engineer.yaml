@@ -1,0 +1,59 @@
+company:
+  name: ServiceNow
+  stage: null
+  focus: |-
+    Cloud-based workflow automation platform with AI-enhanced
+    enterprise software
+position:
+  title: Staff AI Platform Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and builds production LLM and agentic
+      systems, including multi-agent orchestration, tool calling,
+      RAG, retrieval design, evaluation, and guardrails - clear
+      model-behavior shaping with LLMs involved. AI-assisted
+      development advocacy is secondary; the primary work is ai-
+      first.
+  responsibilities:
+  - Own a major AI-powered product subsystem end-to-end, from architecture through
+    production at scale
+  - Design and build production-grade LLM and agentic systems including multi-agent
+    orchestration, tool calling, planning loops, context management, and retrieval
+  - Design RAG and retrieval systems with embeddings, vector search, hybrid search,
+    and re-ranking over enterprise data
+  - Establish AI evaluation strategies, quality metrics, observability, and guardrails
+    for production AI systems
+  - Integrate frontier models from OpenAI, Anthropic, Google, balancing capability,
+    cost, latency, and reliability
+  - Remain hands-on building full-stack systems across frontend, APIs, distributed
+    services, data, and cloud infrastructure
+  - Provide technical direction, architecture reviews, and mentorship to engineers
+    across teams
+  - Champion AI coding agents and establish AI-assisted engineering practices
+  use_cases:
+  - Exposure analysis that ranks security findings by exploitability rather than severity
+  - AI-powered security and risk solutions for ServiceNow and its customers
+  - Intelligent enterprise applications with LLM and agentic capabilities
+  - Retrieval-grounded answers over enterprise data sources
+  - Human-in-the-loop security workflows with AI evaluation and guardrails
+  skills:
+    genai: [LLMs, Agentic Workflows, Multi-Agent Systems, Function Calling, RAG, Embeddings,
+      OpenAI API, Anthropic API, Gemini, Prompt Engineering, Guardrails]
+    ml: [Model Evaluation]
+    web: [React]
+    databases: [Vector Search, APIs]
+    data: []
+    cloud: []
+    ops: [Distributed Systems, Monitoring, Claude Code, Codex, Cursor]
+    languages: [TypeScript, Python, Java, Go]
+    domains: []
+    other: [Event-Driven Architecture]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12978698'
+  location: Hyderabad, IND
+  extracted_at: '2026-12-17T17:45:27.807412'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,53 @@
+company:
+  name: RhythmX AI
+  stage: null
+  focus: AI-powered healthcare precision care and patient engagement
+position:
+  title: Senior AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role fine-tunes LLMs, uses prompt engineering with
+      PEFT/LoRA, builds RAG systems, and integrates STT/TTS into
+      conversational interfaces — directly shaping model behavior.
+      LLM/generative components are central, so it's ai-first
+      despite classical ML and multimodal work.
+  responsibilities:
+  - Fine-tune SLMs/LLMs and develop ML models for healthcare-specific use cases
+  - Build multimodal AI systems integrating text, structured medical data, and images
+  - Evaluate and integrate STT and TTS models into conversational interfaces
+  - Customize foundation models using domain adaptation, PEFT, LoRA, and prompt engineering
+  - Deploy models end-to-end with Azure ML and implement monitoring, drift detection,
+    and auto-retraining pipelines
+  - Process and curate large-scale healthcare datasets, including EHR and clinical
+    data, with synthetic data augmentation
+  - Lead bias mitigation, adversarial stress testing, and evaluation strategies combining
+    clinical KPIs
+  - Provide technical guidance to junior AI engineers and contribute to architectural
+    decisions
+  use_cases:
+  - Voice assistants and conversational interfaces for real-world care settings
+  - Multimodal AI systems combining text, medical data, and images
+  - Healthcare-specific AI for precision care and care orchestration
+  - Patient engagement AI across health systems
+  - Clinical decision support aligned with patient outcomes
+  skills:
+    genai: [LLMs, Generative AI, Fine-Tuning, Prompt Engineering, LoRA, RAG, LangChain]
+    ml: [Machine Learning, PyTorch, TensorFlow, NLP, Deep Learning, Model Training,
+      Model Evaluation]
+    web: [APIs]
+    databases: [Vector Databases]
+    data: []
+    cloud: [Azure, Azure ML]
+    ops: [MLOps, CI/CD, Model Deployment, Git]
+    languages: [Python]
+    domains: []
+    other: [HIPAA Compliance, GDPR, Responsible AI, Agile, Whisper, ElevenLabs, EHR]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13342305'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:49:30.461294'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

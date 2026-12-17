@@ -1,0 +1,87 @@
+company:
+  name: Form3
+  stage: null
+  focus: Cloud-native payments platform
+position:
+  title: Senior Platform Security Engineer - AI Resilience & Security Enhancements
+    (Contract)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, evaluates and implements controls for
+      autonomous agent execution, including policy enforcement,
+      sandboxing, isolation and auditability - they build
+      guardrails for LLM agents themselves, which is shaping agent
+      behaviour boundaries rather than merely consuming an API.
+      AI-assisted code security analysis is also present. Under
+      Step 1/Step 2, this maps to ai-first.
+  responsibilities:
+  - Design and implement controls for secure autonomous agent execution including
+    policy enforcement, permissions, sandboxing, isolation and auditability
+  - Detect vulnerable or unsafe code changes before merge and integrate security controls
+    into CI/CD and pull request workflows
+  - Explore existing tooling and AI-assisted approaches to code security, evaluating
+    accuracy, false positives, bypasses and usability
+  - Strengthen production access with privileged-access controls, least privilege,
+    session controls and auditability
+  - Strengthen CI/CD and software supply chain security including secure builds, dependency
+    and container scanning, provenance, artefact signing and SBOMs
+  - Build security automation and platform controls practical for engineering teams
+    to use and maintain
+  - Work directly with engineers on technical design, prototyping and implementation
+  - Produce technical documentation and handover material, delivering changes with
+    structured low-risk practices
+  use_cases:
+  - Secure execution of autonomous AI agents in engineering workflows
+  - AI-assisted detection of vulnerable or unsafe code changes
+  - Production privileged access controls and auditability
+  - CI/CD and software supply chain security for a payments platform
+  - Security automation integrated into developer workflows
+  skills:
+    genai: [LLMs, AI Agents, Guardrails]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP, IAM]
+    ops: [CI/CD, Kubernetes, Terraform, Infrastructure as Code, DevSecOps, Docker]
+    languages: [Go, Python]
+    domains: []
+    other: [RBAC, Supply Chain Security, SBOMs, Container Security, Threat Modelling,
+      Sandboxing, mTLS, PKI, Cryptography]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12749327'
+  location: GRC
+  locations:
+  - GRC
+  - NOR
+  - ITA
+  - ESP
+  - HUN
+  - CYP
+  - FRA
+  - POL
+  - SWE
+  - TUR
+  - BEL
+  - DEU
+  - DNK
+  - EST
+  - FIN
+  - HRV
+  - UKR
+  - BGR
+  - PRT
+  - ISL
+  - ROU
+  - LUX
+  - CHE
+  - NLD
+  - IRL
+  - CZE
+  remote: true
+  extracted_at: '2026-12-17T17:42:28.623540'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

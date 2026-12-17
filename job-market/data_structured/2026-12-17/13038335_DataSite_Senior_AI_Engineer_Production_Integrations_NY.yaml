@@ -1,0 +1,53 @@
+company:
+  name: DataSite
+  stage: null
+  focus: M&A deal infrastructure and workflow software
+position:
+  title: Senior AI Engineer, Production & Integrations (NY Hybrid)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role builds production LLM-powered applications, agents,
+      and MCP servers, including LLM evaluations and output-
+      quality monitoring, which is shaping model behavior. Forward
+      Deployed Engineers adapting AI solutions are ai-first per
+      the edge cases.
+  responsibilities:
+  - Design, build and ship production AI applications, agents and automations from
+    technical design through deployment, monitoring and iteration
+  - Design and implement integrations between AI solutions and enterprise systems
+    including Salesforce and Workday
+  - Build in quality via automated tests, LLM evaluations, tracing and observability,
+    error handling, fallbacks and human-in-the-loop controls
+  - Set up and maintain CI/CD, environments and release practices for the team's solutions
+  - Build reusable components such as approved connectors, agent tooling, MCP servers
+    and evaluation harnesses
+  - 'Own solutions post-launch: debug production issues, manage model and API changes,
+    pay down technical debt'
+  - Partner with Security, Data, IT and enterprise application teams to meet enterprise
+    requirements
+  - Review code, pair with teammates and raise the engineering bar across the team
+  use_cases:
+  - Go-to-market and sales workflow automation for M&A dealmakers
+  - AI solutions embedded with shared service and go-to-market teams
+  - Enterprise system integrations connecting AI agents to business applications
+  - Automations that help sellers sell more effectively and serve customers better
+  skills:
+    genai: [LLMs, AI Agents, MCP, LLM Evaluation]
+    ml: []
+    web: [APIs, Distributed Systems]
+    databases: []
+    data: []
+    cloud: [AWS, Azure, GCP]
+    ops: [CI/CD, Docker, Kubernetes, Observability]
+    languages: [Python, SQL]
+    domains: []
+    other: [Salesforce, Workday]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13038335'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:47:10.294489'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

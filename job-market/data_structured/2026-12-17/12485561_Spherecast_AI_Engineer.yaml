@@ -1,0 +1,51 @@
+company:
+  name: Spherecast
+  stage: null
+  focus: AI supply chain management software for consumer goods
+position:
+  title: AI Engineer
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role shapes model behavior directly: designing prompts,
+      multi-step agent flows, structured outputs, tools/functions,
+      and evaluation pipelines for LLM-powered agents. This is
+      clearly LLM/agent work, making it ai-first.
+  responsibilities:
+  - Build Agnes, the AI Supply Chain Manager, end-to-end from prototypes to production
+  - Design and maintain evaluation pipelines to iterate on prompts and agent workflows
+  - Design tools/functions, structured outputs, and multi-step agent flows robust
+    to edge cases
+  - Select LLMs based on strengths, latency, cost, and use case tradeoffs
+  - Implement LLM observability and monitoring with logging, traces, quality metrics,
+    and feedback loops
+  - Ship LLM-powered automations and agents that drive real-world supply chain outcomes
+    (POs, TOs, bookings)
+  - Work directly with the core team on the product
+  use_cases:
+  - 'AI supply chain planning: deciding what to produce, where to make it, and how
+    to move goods'
+  - Simulating thousands of supply chain options and executing the best plan
+  - Generating real-world outcomes like purchase orders, transfer orders, and bookings
+  - Programmable physical flow of goods across factories, warehouses, and channels
+  skills:
+    genai: [Anthropic API, OpenAI API, Gemini, LLMs, AI Agents, Prompt Engineering,
+      LLM Evaluation, Function Calling, Structured Outputs, Agentic Workflows, Self-Hosted
+        LLMs]
+    ml: [Hugging Face]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [Monitoring]
+    languages: []
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12485561'
+  location: New York, USA
+  extracted_at: '2026-12-17T17:37:58.027816'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

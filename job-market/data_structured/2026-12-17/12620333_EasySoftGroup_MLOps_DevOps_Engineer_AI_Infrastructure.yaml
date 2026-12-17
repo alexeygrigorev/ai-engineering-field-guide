@@ -1,0 +1,61 @@
+company:
+  name: EasySoftGroup
+  stage: null
+  focus: |-
+    Software company building AI-powered products and
+    infrastructure
+position:
+  title: MLOps / DevOps Engineer – AI Infrastructure
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role runs, hosts, and scales infrastructure for models
+      and AI products that other teams build — model-serving
+      endpoints, autoscaling, monitoring, CI/CD. It does not write
+      prompts, design retrieval, or shape model behaviour; AI
+      tools are used to improve the engineer's own productivity.
+      Per the edge case rules, serving models is ai-support.
+  responsibilities:
+  - Support and maintain scalable, highly available, and secure cloud infrastructure
+  - Provision and manage cloud resources with Infrastructure as Code (Terraform, Terragrunt,
+    CloudFormation)
+  - Maintain and optimize CI/CD pipelines for application and ML model deployments
+  - Operate and scale ML platform infrastructure including Databricks and AWS SageMaker
+    clusters, jobs, and model-serving endpoints
+  - Support production model-serving infrastructure with compute capacity, provisioned
+    throughput, and autoscaling for inference workloads
+  - Deploy and secure infrastructure supporting AI and agentic products, including
+    agents, MCP, and integrations
+  - Maintain monitoring, logging, metrics, and alerting with tools such as Prometheus,
+    Grafana, Coralogix, and CloudWatch
+  - Support incident response, conduct root cause analysis, and maintain operational
+    documentation
+  use_cases:
+  - Production AI and machine learning application infrastructure
+  - Model serving and inference workloads at scale
+  - ML platform operations on Databricks and SageMaker
+  - Infrastructure for agentic applications and integrations
+  - Model drift, data quality, and inference performance monitoring
+  - CI/CD and deployment automation for engineering workflows
+  skills:
+    genai: [MCP, AI Agents]
+    ml: []
+    web: []
+    databases: []
+    data: [Databricks]
+    cloud: [IAM, AWS, AWS Lambda, AWS S3, API Gateway, SageMaker, EKS, GCP]
+    ops: [Terraform, CloudFormation, Infrastructure as Code, DevSecOps, CI/CD, GitLab
+        CI, Jenkins, Kubernetes, MLOps, Monitoring, Prometheus, Grafana, CloudWatch,
+      Coralogix, Observability, Docker, Helm, Istio, Linkerd, Traefik, Linux, Kong]
+    languages: [Python, Bash]
+    domains: []
+    other: [Apigee, FinOps, Event-Driven Architecture, Networking]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12620333'
+  location: Los Angeles, USA
+  remote: true
+  extracted_at: '2026-12-17T17:37:59.852274'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

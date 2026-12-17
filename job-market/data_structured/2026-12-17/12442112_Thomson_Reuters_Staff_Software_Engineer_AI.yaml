@@ -1,0 +1,51 @@
+company:
+  name: Thomson Reuters
+  stage: null
+  focus: Legal, tax, risk, and compliance information and software
+position:
+  title: Staff Software Engineer AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs RAG architectures, autonomous agents with
+      multi-step reasoning, and adapts AI models for specialized
+      domains - clear LLM/agent shaping work. No people management
+      despite Staff title; mentoring and technical direction are
+      IC work.
+  responsibilities:
+  - Design and lead complex AI systems, including RAG architectures and autonomous
+    agents with multi-step reasoning
+  - Architect model integration through APIs, data pipelines, and microservices
+  - Adapt and customize AI models for specialized domains such as legal, tax, fraud,
+    and compliance
+  - Set AI architecture standards and turn business requirements into technical roadmaps
+  - Evaluate emerging AI techniques and lead proofs of concept
+  - Mentor senior and junior engineers
+  - Lead MLOps and LLMOps design and implementation, including testing, monitoring,
+    and governance
+  - Improve system performance across latency, cost, and user experience
+  use_cases:
+  - AI-driven systems for legal, tax, risk, and compliance
+  - Autonomous agents with multi-step reasoning
+  - Domain-adapted AI models for legal, tax, fraud, and compliance
+  - Enterprise-grade AI products serving customers at scale
+  - Governed AI delivery with monitoring and regulatory compliance
+  skills:
+    genai: [RAG, AI Agents, OpenAI API, Anthropic API, Embeddings, Semantic Search]
+    ml: [PyTorch, TensorFlow, JAX]
+    web: [Microservices, APIs]
+    databases: [Vector Databases]
+    data: [Data Pipelines]
+    cloud: [AWS, Azure, GCP]
+    ops: [MLOps, LLMOps, Docker, Kubernetes, Terraform]
+    languages: [Python]
+    domains: []
+    other: []
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12442112'
+  location: Bengaluru, IND
+  extracted_at: '2026-12-17T17:34:35.743355'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

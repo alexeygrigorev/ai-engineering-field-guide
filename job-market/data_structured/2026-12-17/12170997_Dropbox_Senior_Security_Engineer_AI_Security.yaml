@@ -1,0 +1,55 @@
+company:
+  name: Dropbox
+  stage: null
+  focus: Cloud storage and collaboration platform
+position:
+  title: Senior Security Engineer, AI Security
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs and implements guardrails and security
+      controls (prompt injection defenses, secure agent access,
+      MCP security, trust boundaries) for LLM/agent systems, which
+      is building guardrails around model behaviour — shaping, and
+      with LLM/agent components involved, ai-first.
+  responsibilities:
+  - Design, deploy and operate infrastructure-level security controls for Dropbox's
+    AI and agentic infrastructure, including cloud infrastructure, Kubernetes and
+    data stores
+  - Design and implement secure authentication, authorization and networking patterns
+    for AI agents and other non-human actors
+  - Lead security implementation for secure usage of AI tools and governance
+  - Review the infrastructure stack from a security perspective and provide hardening
+    mechanisms and recommendations
+  - Deploy, build and operate security infrastructure solutions for on-prem and cloud
+    infrastructure
+  - Collaborate with cross-functional teams and lead security initiatives to influence
+    product decisions
+  - Participate in on-call rotations for team services
+  use_cases:
+  - Securing AI and agentic workflows in a cloud collaboration platform
+  - Defending against prompt injection and AI supply-chain attacks
+  - Secure agent access and MCP tool integration security
+  - Identity and authorization for non-human workloads and agents
+  skills:
+    genai: [Agentic Workflows, MCP, Prompt Injection]
+    ml: []
+    web: []
+    databases: []
+    data: []
+    cloud: [AWS, GCP, Azure]
+    ops: [Kubernetes, Infrastructure as Code, Cloud Security]
+    languages: [Bash, Python, Go, Rust, Ruby, Node.js, C++, Java]
+    domains: []
+    other: [SPIFFE/SPIRE, OAuth 2.1, OIDC, Policy-as-Code, Security Automation, Container
+        Security, SIEM, SOAR, OWASP LLM and Agentic Security Guidance, NIST AI RMF,
+      CISSP, CISM]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12170997'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:33:38.767285'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

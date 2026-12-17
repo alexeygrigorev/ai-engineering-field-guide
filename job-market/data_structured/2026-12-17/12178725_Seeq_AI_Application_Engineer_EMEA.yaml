@@ -1,0 +1,63 @@
+company:
+  name: Seeq
+  stage: null
+  focus: |-
+    Advanced analytics and decision intelligence software for
+    industrial process data
+position:
+  title: AI Application Engineer, EMEA
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs, builds, and operationalizes AI agents and
+      prompts, designs agent orchestration, tool/skill design, and
+      evaluation of agent behavior — clear LLM shaping. Customer-
+      facing delivery framing does not change this.
+  responsibilities:
+  - Design and build agentic AI solutions that extend and orchestrate Agent Q for
+    multi-step industrial workflows
+  - Build custom AI agents outside Seeq to interface industrial applications with
+    Agent Q and Seeq's AI platform
+  - Implement Skills and Code Tools in Python (Seeq Data Lab, SPy library) giving
+    agents governed access to enterprise systems
+  - Configure Agent Extensibility to wire Seeq Intelligence into customer ecosystems
+    (CMMS, MES, Power BI/Teams, Microsoft Copilot, Snowflake, Databricks)
+  - Write production-quality Python for agent Skills, Data Lab notebooks, and scheduled/event-triggered
+    workflows
+  - Author and consume REST/HTTPS APIs with authentication patterns (SSO, delegated
+    permissions) for governed agent access
+  - Apply prompt engineering, agent instruction design, and evaluation techniques
+    for consistent agent behavior
+  - Create enablement kits and coach customer SMEs and partners; support pre-sales
+    engagements and demos
+  use_cases:
+  - Anomaly-to-action workflows integrating industrial software (historians, CMMS,
+    APM)
+  - AI-generated operational reporting for process manufacturers
+  - Batch deviation analysis and root cause investigations
+  - Condition-monitor-driven investigations
+  - Encoding customer SME knowledge and internal documentation into shareable agent
+    workflows
+  - Microsoft Copilot integrations and closed-loop industrial workflows
+  skills:
+    genai: [Agentic Workflows, Prompt Engineering, Function Calling, LLMs, AI Agents,
+      Copilot Studio]
+    ml: [Feature Engineering]
+    web: [REST APIs]
+    databases: [SQL, Snowflake]
+    data: [Pandas, Databricks]
+    cloud: [Azure, AWS, GCP, AWS Lambda, Azure ML]
+    ops: [CI/CD, Git, Code Review, Unit Testing, Monitoring]
+    languages: [Python]
+    domains: []
+    other: [Microsoft Copilot, Microsoft Fabric, SharePoint, Power BI, Tableau, AVEVA
+        PI, OPC UA, Time Series Analytics, IBM Maximo, Seeq]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '12178725'
+  location: GBR
+  remote: true
+  extracted_at: '2026-12-17T17:33:53.114336'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,56 @@
+company:
+  name: Hone Health
+  stage: null
+  focus: Online medical clinic for health and longevity
+position:
+  title: AI-Native Software Engineer
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The core deliverable is C#/.NET clinical applications; AI
+      coding agents (Claude Code) are the engineer's tooling for
+      producing that code, which per the edge cases is ai-support.
+      Even though the role builds agent instructions, skills, MCP
+      integrations, and evals, those are internal developer-
+      workflow assets, not a shipped AI product.
+  responsibilities:
+  - Build and ship features in C#/.NET, SQL Server, and Azure using AI coding agents
+    like Claude Code as the primary workflow
+  - Break work into tasks agents can execute, run several in parallel, then review,
+    test, and merge results
+  - 'Own the quality of agent-produced code: review every diff, write tests, and be
+    able to explain every change'
+  - 'Build agent effectiveness tooling: agent instructions, skills, conventions, MCP
+    integrations, and evals for the codebase'
+  - Identify and automate engineering work such as code review, migrations, and incident
+    triage
+  - Raise the team's AI practice by sharing workflows, reviewing others' agent usage,
+    and mentoring developers
+  - Design end-to-end technical solutions with business and clinical stakeholders
+  - Protect patient data by keeping PHI out of non-HIPAA-reviewed AI environments
+  use_cases:
+  - Lab ordering platform for an online medical clinic
+  - Physician encounter management
+  - Medication management
+  - Membership management
+  - 'Automated engineering workflows: code review, migrations, incident triage'
+  skills:
+    genai: [Claude Code, Cursor, GitHub Copilot, MCP, AI Agents, LLM Evaluation]
+    ml: [Entity Framework]
+    web: [React, Angular, Vue, API Design, Swagger, Postman, Razor Pages]
+    databases: [SQL Server, Azure SQL]
+    data: []
+    cloud: [Azure, AWS, GCP]
+    ops: [CI/CD]
+    languages: [C#, .NET]
+    domains: []
+    other: [EF Core Query Tuning, Generics, Dependency Injection, Caching, HIPAA Compliance]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12996359'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:46:31.246187'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

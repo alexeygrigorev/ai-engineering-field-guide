@@ -1,0 +1,57 @@
+company:
+  name: Quadric
+  stage: Series C
+  focus: Edge AI general-purpose neural processing unit hardware
+position:
+  title: AI Kernel Engineer (Customer Facing)
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role develops and optimizes AI and LLM kernels and
+      operators, including quantization and compiler tooling, on
+      the Quadric NPU — optimizing model internals is shaping. LLM
+      inference kernels and operators are named explicitly, so per
+      Step 2 it is ai-first.
+  responsibilities:
+  - Convert 2-3 active customer evaluations into committed design wins by getting
+    workloads running at target latency and accuracy on Chimera
+  - 'Port customer models onto Chimera: architect, adapt, profile and write custom
+    kernels and operators'
+  - Develop highly efficient AI and LLM kernels and operators in C/C++ and Python
+    for neural network inference
+  - Profile kernel and model performance across compute throughput, data movement
+    and parallel execution; fix micro-architecture and software bottlenecks
+  - Work directly with customer engineering teams to debug failures, hit benchmark
+    targets and guide model-architecture tradeoffs
+  - 'Codify learnings into reusable assets: SDK skills, porting playbooks and agentic
+    content for Claude Code-based field engineering workflows'
+  - Partner with SDK, compiler and product teams to relay customer learnings and shape
+    the roadmap
+  - Mentor engineers on kernel optimization and customer-facing technical practice
+  use_cases:
+  - Edge AI inference on NPU hardware for automotive, industrial, robotics and embedded
+    devices
+  - Running neural network inference and C++ code on a single programmable GPNPU architecture
+  - Fast LLM and AI kernel execution in cars, cameras and network appliances
+  - Customer workload porting and performance optimization on edge silicon
+  - Agentic field engineering workflows using Claude Code-based tooling
+  skills:
+    genai: [LLMs, Claude Code, MCP]
+    ml: [Quantization, Neural Networks, Model Evaluation]
+    web: []
+    databases: []
+    data: []
+    cloud: []
+    ops: [CUDA, Triton]
+    languages: [C++, C, Python]
+    domains: []
+    other: [DSP, NEON, Assembly Language Programming, Performance Profiling]
+  is_customer_facing: true
+  is_management: false
+meta:
+  job_id: '13090558'
+  location: USA
+  remote: true
+  extracted_at: '2026-12-17T17:48:11.177286'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

@@ -1,0 +1,67 @@
+company:
+  name: CreatorIQ
+  stage: null
+  focus: Enterprise infrastructure platform for creator marketing
+position:
+  title: MLOps / DevOps Engineer – AI Infrastructure
+  ai_type:
+    type: ai-support
+    reasoning: |-
+      The role operates and scales infrastructure that other teams
+      build: model serving endpoints, Databricks/SageMaker
+      clusters, CI/CD pipelines, and monitoring. It does not shape
+      model behaviour itself — model evaluation and quality
+      thresholds are owned by ML Engineering, and the AI tools
+      (copilots, agentic workflows) are used to improve DevOps
+      productivity, not as the product. This is serving/hosting
+      models someone else designs, which is ai-support.
+  responsibilities:
+  - Support and maintain scalable, secure, highly available cloud infrastructure using
+    Infrastructure as Code (Terraform, Terragrunt, CloudFormation)
+  - Maintain and optimize CI/CD pipelines with GitLab CI/CD and Jenkins, supporting
+    application and ML model deployments with zero-downtime strategies
+  - Operate and scale ML platform infrastructure including Databricks and SageMaker
+    clusters, jobs compute, ML pipelines, and model serving endpoints
+  - Manage production model-serving infrastructure including compute capacity, provisioned
+    throughput, and autoscaling for high-throughput inference
+  - Maintain infrastructure-level monitoring for model drift, data quality, inference
+    performance, and serving health, partnering with ML Engineering on model evaluation
+  - Implement cloud security best practices, DevSecOps principles, IAM/role-based
+    access controls, and disaster recovery activities
+  - Maintain observability via monitoring, logging, metrics, and alerting with Prometheus,
+    Grafana, Coralogix, and CloudWatch
+  - Help design, deploy, operate, and secure infrastructure supporting AI and agentic
+    products, including MCP and agents
+  use_cases:
+  - Infrastructure automation and deployment for cloud and ML/AI systems
+  - Production ML model serving and inference scaling
+  - AI and agentic product infrastructure including MCP and agent integrations
+  - CI/CD pipeline automation for applications and ML models
+  - Cloud security, observability, and incident response for AI infrastructure
+  - AI-assisted DevOps productivity and troubleshooting workflows
+  skills:
+    genai: [MCP, AI Agents]
+    ml: [Model Evaluation]
+    web: []
+    databases: []
+    data: [Databricks]
+    cloud: [AWS, EKS, AWS Lambda, API Gateway, IAM, AWS S3, SageMaker, GCP]
+    ops: [Terraform, CloudFormation, CI/CD, GitLab CI, Jenkins, Kubernetes, Model
+        Deployment, Monitoring, Prometheus, Grafana, CloudWatch, DevSecOps, Infrastructure
+        as Code, DevOps, MLOps, Linux, Helm, GitHub Copilot, Model Monitoring]
+    languages: [Python, Bash]
+    domains: []
+    other: [Site Reliability Engineering, FinOps, Incident Response, Vulnerability
+        Management]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '12400108'
+  location: USA
+  locations:
+  - USA
+  - Los Angeles, USA
+  remote: true
+  extracted_at: '2026-12-17T17:34:11.618170'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2

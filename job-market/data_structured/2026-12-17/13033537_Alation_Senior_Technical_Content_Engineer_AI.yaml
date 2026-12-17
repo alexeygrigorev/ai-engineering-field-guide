@@ -1,0 +1,56 @@
+company:
+  name: Alation
+  stage: null
+  focus: Data intelligence and governance platform (AIOS)
+position:
+  title: Senior Technical Content Engineer, AI
+  ai_type:
+    type: ai-first
+    reasoning: |-
+      The role designs the retrieval layer (page structure,
+      metadata, chunking, MCP, llms.txt) that grounds AI
+      assistants and agents, and evaluates AI answers against
+      source docs to fix hallucinations and content gaps. That is
+      directly shaping LLM output quality, so it is ai-first.
+  responsibilities:
+  - Own end-to-end documentation for assigned Alation product areas including concepts,
+    guides, troubleshooting, and release notes
+  - Build and maintain OpenAPI-driven API reference docs, developer guides, and code
+    samples
+  - Monitor documentation drift and knowledge gaps via release diffs, support cases,
+    and assistant conversations
+  - Use AI tools and agents to draft and update content, defining review gates and
+    error checks
+  - Structure content for retrieval so AI assistants and external agents return grounded
+    answers
+  - Run documentation as code with Markdown, Git, GitHub, and CI/CD publishing
+  - 'Build documentation automation: linting, link checks, spec validation, and drift
+    detection'
+  - Evaluate AI answers against source docs, find hallucinations, and fix underlying
+    content
+  use_cases:
+  - Product and API documentation for a data intelligence platform
+  - Grounding AI assistants and external agents with accurate, retrievable knowledge
+    content
+  - Reducing support tickets and improving product adoption through better docs
+  - Detecting and fixing hallucinations and content gaps in AI-generated answers
+  skills:
+    genai: [MCP, RAG, Embeddings, Claude Code, Cursor, GitHub Copilot, Prompt Engineering,
+      LLMs, AI Agents]
+    ml: []
+    web: [OpenAPI, Swagger]
+    databases: [Snowflake, BigQuery]
+    data: [Databricks]
+    cloud: []
+    ops: [GitHub Actions, CI/CD, Git, GitHub, Feature Flags]
+    languages: [Python, JavaScript]
+    domains: []
+    other: [Vale, Markdown, YAML, llms.txt, Agile, Jira]
+  is_customer_facing: false
+  is_management: false
+meta:
+  job_id: '13033537'
+  location: Chennai, IND
+  extracted_at: '2026-12-17T17:46:07.361048'
+  model: glm-5.2
+  prompt_sha: ef6fdeb19af2
