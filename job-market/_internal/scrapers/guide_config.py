@@ -1,5 +1,4 @@
-"""AI Engineering Field Guide: data layout and Greenhouse sample for the shared collector."""
-import re
+"""AI Engineering Field Guide: data layout for the shared collector."""
 import sys
 from pathlib import Path
 
@@ -7,11 +6,10 @@ INTERNAL_ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(INTERNAL_ROOT))
 
 from field_guide_core import GuideConfig
-from field_guide_core.greenhouse import GreenhouseConfig
 
 from pipeline_paths import JOB_MARKET_ROOT, LISTING_CSV_FIELDS
 
-# Built In is the collection source (see AGENTS.md § Scrape); the shared layout also reprocesses
+# Built In is the only collection source (see AGENTS.md § Scrape); the shared layout also reprocesses
 # the stored corpus (dedup, extraction) with the shared implementation.
 CONFIG = GuideConfig(
     name="AI Engineering",
@@ -25,34 +23,4 @@ CONFIG = GuideConfig(
     raw_yaml_dir=JOB_MARKET_ROOT / "data_raw",
     structured_yaml_dir=JOB_MARKET_ROOT / "data_structured",
     failed_queue_file=INTERNAL_ROOT / "jobs" / "queue" / "failed_urls.txt",
-)
-
-SOURCE = "greenhouse_employer_board_sample"
-GREENHOUSE = GreenhouseConfig(
-    source=SOURCE,
-    staging_root=JOB_MARKET_ROOT.parent / ".tmp" / "job-market" / SOURCE,
-    boards={
-        "anthropic": "Anthropic",
-        "cloudflare": "Cloudflare",
-        "databricks": "Databricks",
-        "elastic": "Elastic",
-        "mongodb": "MongoDB",
-    },
-    markets={
-        "los_angeles": r"los angeles",
-        "berlin": r"berlin",
-        "london": r"london",
-        "amsterdam": r"amsterdam",
-        "new_york": r"new york(?: city)?|nyc",
-        "india": (
-            r"india|bengaluru|bangalore|hyderabad|mumbai|pune|chennai|"
-            r"gurugram|gurgaon|noida|(?:new )?delhi|kolkata"
-        ),
-    },
-    title_pattern=re.compile(
-        r"\b(?:ai|ml|llms?|artificial intelligence|machine learning|deep learning|"
-        r"generative ai|gen[ -]?ai)\b", re.IGNORECASE
-    ),
-    user_agent="AIEngineeringFieldGuide/1.0",
-    listing_csv_fields=LISTING_CSV_FIELDS,
 )

@@ -6,17 +6,10 @@ permitted fetch" stopped the Built In collection in PR 16. Alexey (2026-12-17):
 """
 import re
 import unittest
-from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
-DOCS = (
-    "AGENTS.md",
-    "README.md",
-    "job-market/README.md",
-    "job-market/_internal/PIPELINE.md",
-    "job-market/_internal/extract_process.md",
-    ".claude/commands/fetch-jobs.md",
-)
+from instruction_docs import FIXED, ROOT, instruction_docs
+
+DOCS = instruction_docs()
 RULE = "we don't check robots"
 
 # A line that treats a source's robots.txt or Terms of Use as a reason to check, stop or ask.
@@ -47,6 +40,9 @@ def stop_lines(text):
 class DocsTest(unittest.TestCase):
     def test_agents_keeps_the_rule(self):
         self.assertIn(RULE, (ROOT / "AGENTS.md").read_text(encoding="utf-8"), "AGENTS.md lost the rule")
+
+    def test_every_fixed_doc_is_tracked(self):
+        self.assertEqual(sorted(set(FIXED) - set(DOCS)), [], "an instruction doc is gone or renamed")
 
     def test_docs_carry_no_stop_wording(self):
         for name in DOCS:

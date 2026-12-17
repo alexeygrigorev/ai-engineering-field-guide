@@ -21,5 +21,3 @@ jobs:
           python-version: "3.13"
       - run: pip install -r job-market/_internal/scrapers/requirements.txt
       - run: python3 -m unittest discover -s job-market/_internal/scrapers -p 'test_*.py'
-      - name: Default job runs the pinned shared collector
-        run: python3 -c "import sys; sys.path.insert(0, 'job-market/_internal/scrapers'); import collect_greenhouse as c; assert c.greenhouse.collect.__module__ == 'field_guide_core.greenhouse'; print(c.greenhouse.__file__)"
