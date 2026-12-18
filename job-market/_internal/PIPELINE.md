@@ -181,7 +181,9 @@ Either change silently rewrites what the numbers mean. The `glm-5.1` to
 `glm-5.2` switch mid-2026 moved the AI-First share by up to 10 percentage
 points and added 6 skills per job, none of it real. Extract to a staging
 directory first, never over `data_structured/`, and run the checks in
-[eval/](eval/):
+[eval/](eval/). Staging and eval output goes only to a gitignored folder:
+a `run*/` folder under this directory, `eval/run*/`, or `.tmp/`. The batches
+carry posting prose and stay local (AGENTS.md § Scrape):
 
 ```bash
 # cheap, no judge, run these on every scrape - not just prompt changes.

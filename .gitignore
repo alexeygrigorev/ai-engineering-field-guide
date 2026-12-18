@@ -43,9 +43,16 @@ uv.lock
 research_html/
 jobs/*.json
 jobs/*.html
-jobs/raw
 **/*.pkl
 **/*.parquet
+
+# Scrape output that is not for git (AGENTS.md § Scrape). A rule with a slash inside is
+# anchored to this file: the old "jobs/raw" rule never matched job-market/_internal/jobs/raw/,
+# so every new page showed as untracked. scrapers/test_scrape_output_is_ignored.py checks this.
+/job-market/_internal/jobs/raw/
+/job-market/_internal/run*/
+/job-market/_internal/eval/run*/
+.local/
 
 # Work in progress
 /_work-in-progress/
