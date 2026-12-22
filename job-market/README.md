@@ -1,6 +1,6 @@
 # Job Market Data
 
-9,760 AI Engineer job descriptions from builtin.com (February - November 2026, 10 monthly scrapes) covering LA (Global), New York, London, Amsterdam, Berlin, and India.
+11,255 AI Engineer job descriptions from builtin.com (February - December 2026, 11 monthly scrapes) covering LA (Global), New York, London, Amsterdam, Berlin, and India.
 
 For analysis and insights based on this data, see [role/](../role/).
 
@@ -14,17 +14,17 @@ For analysis and insights based on this data, see [role/](../role/).
 
 ## Highlights
 
-- 6,721 jobs (68.9%) are AI-First (RAG, agents, LLMs)
-- 2,504 jobs (25.7%) are AI-Support (platforms, infrastructure, tooling)
-- 442 jobs (4.5%) are traditional ML rebranded as "AI Engineer"
-- 3,112 unique companies, led by Speechify (248), Capital One (195), Citi (123)
+- 7,799 jobs (69.3%) are AI-First (RAG, agents, LLMs)
+- 2,837 jobs (25.2%) are AI-Support (platforms, infrastructure, tooling)
+- 505 jobs (4.5%) are traditional ML rebranded as "AI Engineer"
+- 3,459 unique companies, led by Speechify (249), Capital One (217), Citi (149)
 
 Top skills:
 
-- Python (71.6%), TypeScript (19.0%), Java (17.3%)
-- RAG (40.1%), prompt engineering (34.8%), CI/CD (36.9%)
-- AWS (39.3%), Docker (24.2%), Kubernetes (23.6%)
-- LangChain (21.1%), SQL (14.6%), PyTorch (17.0%)
+- Python (71.5%), TypeScript (19.4%), Java (17.2%)
+- RAG (40.4%), prompt engineering (35.0%), CI/CD (37.2%)
+- AWS (38.8%), Docker (24.4%), Kubernetes (23.7%)
+- LangChain (20.6%), SQL (15.0%), PyTorch (16.5%)
 
 Umbrella terms like "LLMs" and "Machine Learning" are excluded from this list - the extraction prompt tags them so broadly (any GenAI-adjacent posting) that their share reflects wording, not what the job actually needs. See [_internal/analysis/common.py](_internal/analysis/common.py) for the full skill taxonomy.
 
